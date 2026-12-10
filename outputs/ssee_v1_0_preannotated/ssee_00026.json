@@ -1,0 +1,96 @@
+{
+  "text_id": "ssee_00026",
+  "issue": "ODQNv28i1",
+  "page": 7,
+  "split": "train",
+  "tags": [
+    "DebrisRiskEvent"
+  ],
+  "text": "Another component that directly supports the sub-millimeter orbital debris measurements is in situ data (i.e., returned surface inspections and analyses). The ODPO works closely with NASA’s Hypervelocity Impact Technology (HVIT) team to analyze returned surfaces from various spacecraft. Data collections used in ORDEM development include Space Transportation System (STS or the Space Shuttle) exposed surfaces; Hubble Space Telescope (HST) MLI; and a Wide Field Planetary Camera 2 radiator [3]. These provide key data on the LEO orbital debris environment from approximately 1993 to 2011, and data analysis continues with materials returned from HST for future ORDEM development and verification and validation efforts.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 76,
+        "latency_s": 1.38
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 103,
+        "latency_s": 1.77
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 67,
+        "latency_s": 1.18
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00026",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "text_id": "ssee_01126",
+  "issue": "ODQNv25i3",
+  "page": 5,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "Modeling the destructive reentry of space vehicles is critical to estimating the human casualty risk posed by fragments that may survive to impact Earth’s surface. Several recent studies have made clear that the current standard assumptions for how fiber-reinforced polymer (FRP) composites demise are inadequate for the task of computing ground casualty risk.An initial study by Lips, et al., determined from arc-jet tests that carbon-overwrapped pressure vessels may not demise even when most of the polymer matrix has pyrolyzed [1].The NASA Orbital Debris ProgramOffice(ODPO)followeduponthesestudieswiththePhaseIand Phase II test campaigns conducted at the University ofTexas atAustin (UT) Inductively Coupled Plasma (ICP) Torch Facility, described in detail in references [2] and [3], respectively.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 110,
+        "latency_s": 1.96
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 85,
+        "latency_s": 1.58
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_01126",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

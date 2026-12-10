@@ -1,0 +1,115 @@
+{
+  "text_id": "ssee_00586",
+  "issue": "ODQNv19i4",
+  "page": 8,
+  "split": "test",
+  "tags": [
+    "DetectionEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "From a space safety standpoint, the development and deployment processes for CubeSats differ significantly from that of most satellites. For large satellites, extensive design reviews and documentation are completed, including assessing requirements associated with reentry survivability. Typical CubeSat missions selected for ISS deployment have a less rigorous review process that may not evaluate aspects beyond overall design feasibility. CubeSat design teams often do not have the resources to ensure their design is compliant with reentry risk requirements. A study was conducted to examine methods to easily identify the maximum amount of a given material that can be used in the construction of a CubeSat without posing harm to persons on the ground. The results demonstrate that there is not a general equation or relationship that can be used for all materials; instead a limit can be placed on the specific heat of ablation for an object to determine if a reentry analysis is necessary for the component. In addition, the limit on specific heat of ablation for a number of generic materials that have been previously used as benchmarking materials for reentry survivability analysis tool comparison will be utilized as illustration. ♦",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 97,
+        "latency_s": 1.77
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 87,
+        "latency_s": 1.57
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 82,
+        "latency_s": 1.59
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 34,
+        "latency_s": 0.63
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 58,
+        "latency_s": 1.09
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00586",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

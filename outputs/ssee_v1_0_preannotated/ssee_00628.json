@@ -1,0 +1,199 @@
+{
+  "text_id": "ssee_00628",
+  "issue": "ODQNv27i3",
+  "page": 8,
+  "split": "dev",
+  "tags": [
+    "FragmentationEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "Orbital Debris Quarterly News 8 Only the FY-1C, Cosmos 1408, and Cosmos 2251 events produced more cataloged debris to date than the fragmentation of the CZ-6A rocket body in November 2022. In the case of NOAA 16, only 5 other additional explosions produced more cataloged debris, and only one other event produced more than 400 [1]; however, these other event clouds are totally or mostly decayed from orbit or, in the singular case of the Cosmos 1275 cloud, does not significantly influence spatial density in the critical altitude bands considered herein. Thus, both explosion events included here would have been considered “major” events with long-term consequences absent the accidental and intentional collisions of the last two decades, with the CZ-6A rocket body being the single largest debris cloud in history under this scenario. In reality, the CZ-6A event is now the single largest debris cloud attributable to a rocket body. Figure 1 depicts the distribution in spatial density of the cataloged portion of these debris clouds with respect to each other and the total U.S. Satellite Catalog on 01 June 2023.",
+  "link_details": [
+    {
+      "mention": "CZ-6A",
+      "old_id": "c0_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 296,
+        "latency_s": 5.47
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 168,
+        "latency_s": 3.07
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 45,
+        "latency_s": 0.8
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 456,
+        "latency_s": 8.0
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 72,
+        "latency_s": 1.27
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 1,
+      "tok": 291,
+      "latency_s": 5.3
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00628",
+    "b_v1": {
+      "triples": 42,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:RocketBody": 1,
+        "entity_typed:Orbit": 2,
+        "event_typed:FragmentationEvent": 2,
+        "provenance:ObservationData": 2,
+        "causal_typed:DirectCausalAssertion": 1
+      }
+    },
+    "c_l1": {
+      "triples": 32,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:RocketBody": 1,
+        "entity_typed:Orbit": 2,
+        "event_typed:FragmentationEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_full": {
+      "triples": 32,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:RocketBody": 1,
+        "entity_typed:Orbit": 2,
+        "event_typed:FragmentationEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 因果证据无机制词支撑删除: c1 quote='the fragmentation of the CZ-6A rocket body in November 2022.'"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c0_o1",
+            "hasEndTime": "2022-11-01T00:00:00Z",
+            "hasEventID": "CZ-6A_fragmentation",
+            "hasOccurrenceTime": "2022-11-01T00:00:00Z",
+            "hasStartTime": "2022-11-01T00:00:00Z",
+            "involvesObject": "c0_o1",
+            "occursInOrbit": "c0_o2"
+          },
+          "evidence_quote": "the fragmentation of the CZ-6A rocket body in November 2022."
+        },
+        {
+          "local_id": "c3_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c0_o1",
+            "hasEndTime": null,
+            "hasEventID": "CZ-6A火箭残骸事件",
+            "hasOccurrenceTime": null,
+            "hasStartTime": null,
+            "involvesObject": "c0_o1",
+            "occursInOrbit": "c3_o_orbit"
+          },
+          "evidence_quote": "al collisions of the last two decades, with the CZ-6A rocket body being the single largest debris cloud in history under this scenario."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "RocketBody",
+          "slots": {
+            "hasObjectID": "CZ-6A",
+            "hasOrbit": "c0_o2"
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c3_o_orbit",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "text_id": "ssee_00302",
+  "issue": "ODQNv25i3",
+  "page": 1,
+  "split": "train",
+  "tags": [],
+  "text": "Comparison of the NASA ORDEM 3.1 and ESA MASTER-8 Models 2 Validation of a New Fiber-Reinforced Polymer Charring Model with X-Ray Computed Tomography 5 Meeting Reports 8 Upcoming Meetings 9 Monthly ObjectType Charts by Number and Mass 10 Space Missions and Satellite Box Score 12 The 58th session of the Scientific and Technical Subcommittee (STSC) of the United Nations (UN) Committee on the Peaceful Uses of Outer Space (COPUOS) was held at the Vienna International Centre (VIC) in Vienna on 19-30 April 2021. It was postponed from the usual February schedule because of the COVID-19 pandemic.The session followed an in-person and virtual hybrid format, although most attendees participated remotely due to VIC on-site and travel restrictions.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 62,
+        "latency_s": 1.19
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 75,
+        "latency_s": 1.37
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00302",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

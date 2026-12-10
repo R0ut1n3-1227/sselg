@@ -1,0 +1,202 @@
+{
+  "text_id": "ssee_00395",
+  "issue": "ODQNv27i1",
+  "page": 8,
+  "split": "train",
+  "tags": [
+    "DebrisRiskEvent"
+  ],
+  "text": "In early 2018, DSS-15 was decommissioned and replaced with DSS-25 (and occasionally DSS-26) of the Deep Space Network Apollo Cluster. This increased the bistatic baseline from approximately 500 m to approximately 10 km. The instantaneous bistatic beam overlap was significantly reduced, requiring altitudes of interest to be targeted. Observations in CY2018 focused on an approximately 100 km wide altitude window centered at 800 km slant range from DSS-14, as this is approximately the region of highest small-OD flux (ODQN, vol. 23, issue 1 & 2, pp. 8, 2019) [2]. In 2019, DSS-14 was offline for maintenance, and the ODPO designed an annual survey observation plan to sample altitudes from 700 km to 1000 km efficiently, since many NASA satellites populate this range. It was determined that four overlapping pointings could be used to optimize coverage over the altitude regime of interest without significant sensitivity loss relative to the legacy system at any given pointing. This new observation plan was implemented for measurements beginning in CY2020.",
+  "link_details": [
+    {
+      "mention": "(清理未引用占位轨道 ×1)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 2.49
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 416,
+        "latency_s": 7.16
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 394,
+        "latency_s": 7.07
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 67,
+        "latency_s": 1.13
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00395",
+    "b_v1": {
+      "triples": 20,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 3,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 2,
+        "EventDataEvidenceShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00395/c1_o1",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        },
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00395/c2_os1",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        },
+        {
+          "shape": "EventDataEvidenceShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00395/c2_d1",
+          "message": "空间事件缺少数据证据（detectedFromData 或 supportedByData）",
+          "path": null,
+          "value": "https://w3id.org/tc-sssao/inst/ssee_00395/c2_d1",
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Orbit": 1,
+        "entity_typed:ObservationSystem": 1,
+        "entity_typed:DetectionEvent": 1,
+        "event_typed:TrackingEvent": 1,
+        "coercion_failure": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 22,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Orbit": 1,
+        "entity_typed:ObservationSystem": 1,
+        "event_typed:TrackingEvent": 1,
+        "coercion_failure": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_full": {
+      "triples": 22,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Orbit": 1,
+        "entity_typed:ObservationSystem": 1,
+        "event_typed:TrackingEvent": 1,
+        "coercion_failure": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 2
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 类-集合归位: c2_d1(DetectionEvent) entities→events",
+      "L1 悬空对象引用删除: c2_d1.occursInOrbit ['c2_o1']",
+      "L1 类型错配引用移除: c1_e1.involvesObject c1_o1(Orbit 非 SpaceObject 族)",
+      "L1 类型错配引用移除: c2_d1.involvesObject c2_os1(ObservationSystem 非 SpaceObject 族)",
+      "L1 观测系统数据挂载: c2_os1.generatesData→data_c1_e1（原值 ['c2_d1']）"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c1_e1",
+          "class": "TrackingEvent",
+          "slots": {
+            "occursInOrbit": "c1_o1",
+            "hasOccurrenceTime": "2018"
+          },
+          "evidence_quote": "Observations in CY2018 focused on an approximately 100 km wide altitude window centered at 800 km slant range from DSS-14, as this is approximately the region of highest small-OD flux."
+        },
+        {
+          "local_id": "c2_d1",
+          "class": "DetectionEvent",
+          "slots": {
+            "hasOccurrenceTime": "2019-01-01T00:00:00Z",
+            "hasEndTime": "2019-12-31T23:59:59Z"
+          }
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c1_o1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c2_os1",
+          "class": "ObservationSystem",
+          "slots": {
+            "generatesData": "data_c1_e1",
+            "hasLocation": "DSS-14"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

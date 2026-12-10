@@ -1,0 +1,148 @@
+{
+  "text_id": "ssee_00892",
+  "issue": "ODQNv29i1",
+  "page": 3,
+  "split": "test",
+  "tags": [
+    "DetectionEvent"
+  ],
+  "text": "ML Applications continued from page 2 continued on page 4 Figure 2. An example of a typical detection by the ML model. This object was detected in data obtained on 7 March 2023. This object appears in only 2 images and the model finds the object each time. While the simulated data used to train the model does not have streaks with bright nodules throughout, as with this detection, the machine model can still accurately detect them. Set Name Number of Objects Percent of Total Manual review 275 / 289 95% OCS 154 / 289 53% ML 194 / 289 67% ML/OCS combined 244 / 289 84% Total 289 -Table. Results from manual review, the OCS algorithm, and the new ML model for GEO survey data from 2023. The 194 objects for ML include 14 objects that were missed during manual review.",
+  "link_details": [
+    {
+      "mention": "c0_o1",
+      "old_id": "c0_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 403,
+        "latency_s": 7.06
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 74,
+        "latency_s": 1.39
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 80,
+        "latency_s": 1.48
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00892",
+    "b_v1": {
+      "triples": 18,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 18,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 18,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "affectsObject": "c0_o1",
+            "hasEndTime": "2023-03-07T23:59:59Z",
+            "hasEventID": "DE_2023_03_07",
+            "hasOccurrenceTime": "2023-03-07T00:00:00Z",
+            "hasStartTime": "2023-03-07T00:00:00Z",
+            "involvesObject": "c0_o1",
+            "occursInOrbit": "c0_o_orbit"
+          },
+          "evidence_quote": "This object was detected in data obtained on 7 March 2023."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasOrbit": "c0_o_orbit"
+          }
+        },
+        {
+          "local_id": "c0_o_orbit",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

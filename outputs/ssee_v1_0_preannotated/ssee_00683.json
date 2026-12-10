@@ -1,0 +1,105 @@
+{
+  "text_id": "ssee_00683",
+  "issue": "ODQNv23i3",
+  "page": 8,
+  "split": "train",
+  "tags": [
+    "DebrisRiskEvent"
+  ],
+  "text": "The ISTS “Space Debris (Cataloging, In-situ Measurement, and Modeling)” sessions were chaired by Rongyu Sun from the Chinese Academy of Sciences and Kumi Nitta from JAXA. Two papers representing NASA ODPO were presented in this session: Drew Vavrin (Jacobs JETS/NASA ODPO) presented “Summary of the NASA Large Constellations Parametric Study” and Drake Gates (Jacobs JETS/NASA ODPO) presented “An Extended Parametric Study of the Effects of Large Constellations on the Future Debris Environment.” While all papers addressed topics of interest to the general ODQN readership, three notable papers were Shengxian Yu “A Dynamical Criterion for Catalogue Correlation of Space Debris,” Masahiro Furumoto “Improvement in an Estimation Method of the Debris Environment Utilizing In-situ Measurements,” and Rongyu Sun “Optical Survey and Catalogue Space Object in High Earth Orbital Region.” ♦",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 78,
+        "latency_s": 1.49
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 84,
+        "latency_s": 1.62
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 73,
+        "latency_s": 1.42
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 70,
+        "latency_s": 1.3
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00683",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

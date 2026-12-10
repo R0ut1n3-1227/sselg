@@ -1,0 +1,87 @@
+{
+  "text_id": "ssee_00368",
+  "issue": "ODQNv23i4",
+  "page": 9,
+  "split": "train",
+  "tags": [
+    "ResponseMeasure"
+  ],
+  "text": "ODPO Homepage A carousel of slides highlights ODPO’s areas of expertise. Includes links to ORDEM 3.0, LEGEND, DAS 3.0 and the Quarterly News. Debris Measurements Four divisions include Radar, Optical, and In situ Measurements and the DebriSat project. Debris Modeling Learn more about ORDEM 3.0 and LEGEND.View the “Debris Growth” video. Debris Protection Includes links to Spacecraft Impact Research and the Hypervelocity ImpactTechnology Facility.View the “Debris in Motion” video. Debris Mitigation",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 55,
+        "latency_s": 0.98
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 68,
+        "latency_s": 1.3
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00368",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

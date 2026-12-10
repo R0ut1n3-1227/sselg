@@ -1,0 +1,180 @@
+{
+  "text_id": "ssee_00291",
+  "issue": "ODQNv22i3",
+  "page": 5,
+  "split": "train",
+  "tags": [
+    "OrbitManeuverEvent",
+    "FragmentationEvent",
+    "DetectionEvent",
+    "ApproachEvent",
+    "DebrisRiskEvent",
+    "ResponseMeasure"
+  ],
+  "text": "The LEO Environment with Large Constellations – PMD Reliability All LC scenarios assume that, in addition to the background (BG) future launch traffic cycle shown in Fig. 1, three LCs operate from 1000to 1325-km altitudes with different inclinations and orbital planes. The first set of scenarios assumes a total of 8300 spacecraft from the 3 constellations. The masses of individual spacecraft are 150 kg for constellations A and B, and 300 kg for constellation C. Each spacecraft is deployed at 500-km altitude, raises its orbit to mission altitude, operates for 5 years, then conducts PMD operations to lower its orbit such that it will naturally decay in 5 years. Then, the spacecraft is replaced by a new one. Furthermore, it is assumed that conjunction assessments and collision avoidance maneuvers are conducted for LC spacecraft that have successful deployment, operations, and PMD through final reentry. Results from the first set of LC scenarios, where LCs maintain full operations with regular spacecraft replenishment for 20 years, are shown in Fig. 4. Accidental explosions are assumed for the LC spacecraft. The accidental explosion probability for each LC spacecraft is 0.001 over a 5-year mission life. The black-dashed curve from Fig. 1 (BG PMD 90% with accidental explosions) is also included for comparison. For the LC PMD 90% scenario, the additional debris population increase with respect to the BG population (the black-dashed curve) is approximately 290% in 200 years. Even with a 95% PMD for the LC spacecraft, the additional population increase is still close to 100%. When the LC spacecraft PMD success rate is increased to 99%, the additional population increase is reduced to 22%.",
+  "link_details": [
+    {
+      "mention": "constellation C",
+      "old_id": "c1_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "(清理未引用占位轨道 ×1)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 6,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 69,
+        "latency_s": 1.26
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 332,
+        "latency_s": 5.85
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 145,
+        "latency_s": 2.68
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 83,
+        "latency_s": 1.65
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 80,
+        "latency_s": 1.57
+      },
+      {
+        "chunk": 5,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 87,
+        "latency_s": 1.73
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00291",
+    "b_v1": {
+      "triples": 19,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Satellite": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 19,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Satellite": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 19,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Satellite": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c1_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "c1_o1",
+            "hasManeuverType": "PMD operations",
+            "affectsObject": "c1_o1",
+            "hasEndTime": "2023-01-01T00:00:00Z",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z",
+            "hasStartTime": "2023-01-01T00:00:00Z",
+            "occursInOrbit": "c1_o1"
+          },
+          "evidence_quote": "conducts PMD operations to lower its orbit such that it w"
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c1_o1",
+          "class": "Satellite",
+          "slots": {
+            "hasLaunchCountry": "",
+            "hasMass": 300,
+            "hasObjectID": "constellation C",
+            "hasObjectName": "spacecraft from constellation C",
+            "hasOperatorName": "",
+            "hasOrbit": "c1_o1",
+            "hasSize": ""
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

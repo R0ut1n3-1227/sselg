@@ -1,0 +1,171 @@
+{
+  "text_id": "ODQNv28i4_p01",
+  "extraction": {
+    "events": [
+      {
+        "local_id": "c0_e1",
+        "class": "FragmentationEvent",
+        "slots": {
+          "affectsObject": "c0_o1",
+          "causesEvent": "c0_e1",
+          "hasEndTime": "2024-06-26T16:32:00Z",
+          "hasEventID": "fragmentation_2013-030A",
+          "hasOccurrenceTime": "2024-06-26T16:32:00Z",
+          "hasStartTime": "2024-06-26T16:32:00Z",
+          "involvesObject": "c0_o1",
+          "occursInOrbit": "c0_o2"
+        },
+        "evidence_quote": "The first breakup was associated with the Russian Resurs P1 spacecraft (International Designator 2013-030A, U.S. Satellite Catalog Number 39186). The breakup occurred at 16:32 GMT on 26 June 2024."
+      },
+      {
+        "local_id": "c0_e2",
+        "class": "FragmentationEvent",
+        "slots": {
+          "affectsObject": "c0_o3",
+          "causesEvent": "c0_e2",
+          "hasEndTime": "2024-07-19T20:41:00Z",
+          "hasEventID": "fragmentation_1987-053A",
+          "hasOccurrenceTime": "2024-07-19T20:41:00Z",
+          "hasStartTime": "2024-07-19T20:41:00Z",
+          "involvesObject": "c0_o3",
+          "occursInOrbit": "c0_o4"
+        },
+        "evidence_quote": "The second breakup was associated with the Defense Meteorological Satellite Program (DMSP) 5D-2 F8 spacecraft (International Designator 1987-053A, U.S. Satellite Catalog Number 18123) at 20:41 GMT on 19 July 2024."
+      },
+      {
+        "local_id": "c0_e3",
+        "class": "FragmentationEvent",
+        "slots": {
+          "affectsObject": "c0_o5",
+          "causesEvent": "c0_e3",
+          "hasEndTime": "2024-08-06T17:15:00Z",
+          "hasEventID": "fragmentation_2024-140U",
+          "hasOccurrenceTime": "2024-08-06T17:15:00Z",
+          "hasStartTime": "2024-08-06T17:15:00Z",
+          "involvesObject": "c0_o5",
+          "occursInOrbit": "c0_o4"
+        },
+        "evidence_quote": "The third breakup was associated with a Long March 6A (CZ-6A) upper stage after its successful deployment of the first 18 spacecraft for China’s Qianfan large constellation. The 18 SDS detected the breakup of this CZ-6A upper stage (International Designator 2024-140U, U.S. Satellite Catalog Number 60397), which had a dry mass of approximately 5800 kg, at 17:15 GMT on 6 August 2024."
+      }
+    ],
+    "entities": [
+      {
+        "local_id": "c0_o1",
+        "class": "Satellite",
+        "slots": {
+          "hasLaunchCountry": "Russia",
+          "hasMass": 6000,
+          "hasObjectID": "2013-030A",
+          "hasObjectName": "Resurs P1",
+          "hasOperatorName": "Russian Space Agency",
+          "hasOrbit": "c0_o2",
+          "hasSize": 10
+        }
+      },
+      {
+        "local_id": "c0_o2",
+        "class": "Orbit",
+        "slots": {
+          "hasOrbitType": "LEO"
+        }
+      },
+      {
+        "local_id": "c0_o3",
+        "class": "Satellite",
+        "slots": {
+          "hasLaunchCountry": "USA",
+          "hasMass": 700,
+          "hasObjectID": "1987-053A",
+          "hasObjectName": "DMSP 5D-2 F8",
+          "hasOperatorName": "US Air Force",
+          "hasOrbit": "c0_o4",
+          "hasSize": 10
+        }
+      },
+      {
+        "local_id": "c0_o4",
+        "class": "Orbit",
+        "slots": {
+          "hasOrbitType": "GEO"
+        }
+      },
+      {
+        "local_id": "c0_o5",
+        "class": "Payload",
+        "slots": {
+          "hasLaunchCountry": "China",
+          "hasMass": 5800,
+          "hasObjectID": "2024-140U",
+          "hasObjectName": "Long March 6A upper stage",
+          "hasOperatorName": "China National Space Administration",
+          "hasOrbit": "c0_o4",
+          "hasSize": 10
+        }
+      }
+    ],
+    "causal_assertions": [
+      {
+        "local_id": "c1",
+        "class": "DirectCausalAssertion",
+        "cause": "c0_e1",
+        "effect": "c0_e2",
+        "slots": {
+          "hasCausalMechanism": "The low altitude of the Resurs P1 orbit led to rapid reentry of fragments, reducing the number of fragments that could potentially collide with other satellites.",
+          "hasCausalConfidence": 0.8
+        },
+        "evidence_quote": "Due to the low altitude of the Resurs P1 orbit, many fragments reentered shortly after the event before being cataloged."
+      },
+      {
+        "local_id": "c2",
+        "class": "DirectCausalAssertion",
+        "cause": "c0_e2",
+        "effect": "c0_e3",
+        "slots": {
+          "hasCausalMechanism": "The higher orbit of the DMSP 5D-2 F8 spacecraft compared to the Resurs P1 resulted in fewer fragments reentering the atmosphere immediately after the breakup.",
+          "hasCausalConfidence": 0.8
+        },
+        "evidence_quote": "The orbit of DMSP 5D-2 F8 at the time of the breakup was approximately 837 km × 818 km, with an inclination of 98.7 degrees."
+      },
+      {
+        "local_id": "c3",
+        "class": "DirectCausalAssertion",
+        "cause": "c0_e3",
+        "effect": "c0_e1",
+        "slots": {
+          "hasCausalMechanism": "The high orbit of the CZ-6A upper stage resulted in a larger number of fragments remaining in orbit compared to the lower orbit of the Resurs P1.",
+          "hasCausalConfidence": 0.8
+        },
+        "evidence_quote": "The orbit of 2024-140U was close to 857 km × 797 km, with an inclination of 89 degrees."
+      }
+    ]
+  },
+  "meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "tok": 1260,
+        "latency_s": 28.19
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "tok": 47,
+        "latency_s": 1.2
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 3,
+      "tok": 456,
+      "latency_s": 9.94
+    }
+  }
+}

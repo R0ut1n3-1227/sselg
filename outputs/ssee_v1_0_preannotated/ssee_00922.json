@@ -1,0 +1,409 @@
+{
+  "text_id": "ssee_00922",
+  "issue": "ODQNv28i2",
+  "page": 10,
+  "split": "train",
+  "tags": [
+    "DebrisRiskEvent"
+  ],
+  "text": "A OBJECT A PRC 484 499 97.4 0 2023-199B OBJECT B PRC 249 399 97.7 2023-199C OBJECT C PRC 123 167 97.7 2023-200A STARLINK-31044 US 487 489 43.0 22 0 0 2023-201A COSMOS 2573 CIS 491 510 97.6 0 1 0 2023-202A TYVAK-1015 (TANTRUM) US 131 163 140.0 0 1 0 2023-203A STARLINK-31119 US 187 213 43.0 22 0 0 2023-204A SRH2 GER NO ELEMS. AVAILABLE 0 0 0 2023-204B SRH1 GER NO ELEMS. AVAILABLE 2023-205A TIANMU-1 11 PRC 514 532 97.4 3 1 0 2023-206A SHIYAN 24C 01 PRC 536 555 97.3 2 1 0 2023-207A BEIDOU-3 M25 PRC 21515 21541 55.0 0 2 0 2023-207B BEIDOU-3 M26 PRC 21512 21544 55.0 2023-208A TIANMU-1 19 PRC 517 533 97.4 3 1 0 2023-209A COSMOS 2574 CIS 334 345 96.8 0 1 1 2023-210A USA 349 US NO ELEMS. AVAILABLE 2023-211A STARLINK-31130 US 185 191 43.0 22 0 0 2023-212A HJS-4A PRC 933 945 50.0 2 0 0 2024-001A XPOSAT IND 638 653 6.0 0 1 0 2024-002A STARLINK-11072 US 359 360 53.2 20 0 0 2024-003A OVZON-3 SWED EN ROUTE TO GEO 0 1 0 2024-004A TIANMU-1 15 PRC 517 533 97.5 3 1 0 2024-005A STARLINK-31155 US 491 495 43.0 22 0 0 2024-006A PEREGRINE US REENTRY FROM LUNAR TRANS.",
+  "link_details": [
+    {
+      "mention": "2023-211A",
+      "old_id": "c2_o1",
+      "method": "cospar",
+      "norad": 58667,
+      "cospar": "2023-211A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=88.25min",
+      "global_id": "obj_norad_58667"
+    },
+    {
+      "mention": "2023-212A",
+      "old_id": "c2_o2",
+      "method": "cospar",
+      "norad": 58691,
+      "cospar": "2023-212A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=107.35min",
+      "global_id": "obj_norad_58691"
+    },
+    {
+      "mention": "2024-001A",
+      "old_id": "c2_o3",
+      "method": "cospar",
+      "norad": 58694,
+      "cospar": "2024-001A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=97.32min",
+      "global_id": "obj_norad_58694"
+    },
+    {
+      "mention": "2024-002A",
+      "old_id": "c2_o4",
+      "method": "cospar",
+      "norad": 58705,
+      "cospar": "2024-002A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=91.49min",
+      "global_id": "obj_norad_58705"
+    },
+    {
+      "mention": "2024-003A",
+      "old_id": "c2_o5",
+      "method": "cospar",
+      "norad": 58698,
+      "cospar": "2024-003A",
+      "class": "Satellite→Payload",
+      "orbit": "GEO/EarthOrbit/T=1436.1min",
+      "global_id": "obj_norad_58698"
+    },
+    {
+      "mention": "2024-004A",
+      "old_id": "c2_o6",
+      "method": "cospar",
+      "norad": 58700,
+      "cospar": "2024-004A",
+      "class": "Satellite→Payload",
+      "orbit": "SSO/LowEarthOrbit/T=94.24min",
+      "global_id": "obj_norad_58700"
+    },
+    {
+      "mention": "2024-005A",
+      "old_id": "c2_o7",
+      "method": "cospar",
+      "norad": 58728,
+      "cospar": "2024-005A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=88.83min",
+      "global_id": "obj_norad_58728"
+    },
+    {
+      "mention": "2024-006A",
+      "old_id": "c2_o8",
+      "method": "cospar",
+      "norad": 58751,
+      "cospar": "2024-006A",
+      "class": "RocketDebris",
+      "orbit": "?/Orbit/T=?min",
+      "global_id": "obj_norad_58751"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 93,
+        "latency_s": 1.75
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 92,
+        "latency_s": 1.83
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 934,
+        "latency_s": 17.37
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00922",
+    "b_v1": {
+      "triples": 78,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 6,
+        "entity_typed:Payload": 7,
+        "entity_typed:EarthOrbit": 1,
+        "entity_typed:Orbit": 1,
+        "entity_typed:RocketDebris": 1
+      }
+    },
+    "c_l1": {
+      "triples": 78,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 6,
+        "entity_typed:Payload": 7,
+        "entity_typed:EarthOrbit": 1,
+        "entity_typed:Orbit": 1,
+        "entity_typed:RocketDebris": 1
+      }
+    },
+    "c_full": {
+      "triples": 78,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 6,
+        "entity_typed:Payload": 7,
+        "entity_typed:EarthOrbit": 1,
+        "entity_typed:Orbit": 1,
+        "entity_typed:RocketDebris": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [
+        {
+          "local_id": "orbit_norad_58667",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 88.25
+          }
+        },
+        {
+          "local_id": "obj_norad_58667",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2023-211A",
+            "hasObjectName": "STARLINK-31130",
+            "hasLaunchCountry": "US",
+            "hasMass": 185,
+            "hasSize": 43.0,
+            "hasOrbit": "orbit_norad_58667"
+          },
+          "_linked": {
+            "norad": 58667,
+            "method": "cospar",
+            "satcat_name": "STARLINK-31130",
+            "object_type": "PAY",
+            "launch_date": "2023-12-29"
+          }
+        },
+        {
+          "local_id": "orbit_norad_58691",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 107.35
+          }
+        },
+        {
+          "local_id": "obj_norad_58691",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2023-212A",
+            "hasObjectName": "HULIANWANG JISHU SHIYAN 4A",
+            "hasLaunchCountry": "PRC",
+            "hasMass": 933,
+            "hasSize": 50.0,
+            "hasOrbit": "orbit_norad_58691"
+          },
+          "_linked": {
+            "norad": 58691,
+            "method": "cospar",
+            "satcat_name": "HULIANWANG JISHU SHIYAN 4A",
+            "object_type": "PAY",
+            "launch_date": "2023-12-30"
+          }
+        },
+        {
+          "local_id": "orbit_norad_58694",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 97.32
+          }
+        },
+        {
+          "local_id": "obj_norad_58694",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2024-001A",
+            "hasObjectName": "XPOSAT",
+            "hasLaunchCountry": "IND",
+            "hasMass": 638,
+            "hasSize": 6.0,
+            "hasOrbit": "orbit_norad_58694"
+          },
+          "_linked": {
+            "norad": 58694,
+            "method": "cospar",
+            "satcat_name": "XPOSAT",
+            "object_type": "PAY",
+            "launch_date": "2024-01-01"
+          }
+        },
+        {
+          "local_id": "orbit_norad_58705",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 91.49
+          }
+        },
+        {
+          "local_id": "obj_norad_58705",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2024-002A",
+            "hasObjectName": "STARLINK-11072 [DTC]",
+            "hasLaunchCountry": "US",
+            "hasMass": 359,
+            "hasSize": 53.2,
+            "hasOrbit": "orbit_norad_58705"
+          },
+          "_linked": {
+            "norad": 58705,
+            "method": "cospar",
+            "satcat_name": "STARLINK-11072 [DTC]",
+            "object_type": "PAY",
+            "launch_date": "2024-01-03"
+          }
+        },
+        {
+          "local_id": "orbit_norad_58698",
+          "class": "EarthOrbit",
+          "slots": {
+            "hasOrbitType": "GEO",
+            "hasOrbitalPeriod": 1436.1
+          }
+        },
+        {
+          "local_id": "obj_norad_58698",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2024-003A",
+            "hasObjectName": "OVZON-3",
+            "hasLaunchCountry": "SWED",
+            "hasMass": 0,
+            "hasSize": 0,
+            "hasOrbit": "orbit_norad_58698"
+          },
+          "_linked": {
+            "norad": 58698,
+            "method": "cospar",
+            "satcat_name": "OVZON-3",
+            "object_type": "PAY",
+            "launch_date": "2024-01-03"
+          }
+        },
+        {
+          "local_id": "orbit_norad_58700",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 94.24
+          }
+        },
+        {
+          "local_id": "obj_norad_58700",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2024-004A",
+            "hasObjectName": "TIANMU-1 15",
+            "hasLaunchCountry": "PRC",
+            "hasMass": 517,
+            "hasSize": 97.5,
+            "hasOrbit": "orbit_norad_58700"
+          },
+          "_linked": {
+            "norad": 58700,
+            "method": "cospar",
+            "satcat_name": "TIANMU-1 15",
+            "object_type": "PAY",
+            "launch_date": "2024-01-05"
+          }
+        },
+        {
+          "local_id": "orbit_norad_58728",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 88.83
+          }
+        },
+        {
+          "local_id": "obj_norad_58728",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2024-005A",
+            "hasObjectName": "STARLINK-31155",
+            "hasLaunchCountry": "US",
+            "hasMass": 491,
+            "hasSize": 43.0,
+            "hasOrbit": "orbit_norad_58728"
+          },
+          "_linked": {
+            "norad": 58728,
+            "method": "cospar",
+            "satcat_name": "STARLINK-31155",
+            "object_type": "PAY",
+            "launch_date": "2024-01-07"
+          }
+        },
+        {
+          "local_id": "orbit_norad_58751",
+          "class": "Orbit",
+          "slots": {}
+        },
+        {
+          "local_id": "obj_norad_58751",
+          "class": "RocketDebris",
+          "slots": {
+            "hasObjectID": "2024-006A",
+            "hasObjectName": "PEREGRINE",
+            "hasLaunchCountry": "US",
+            "hasMass": 0,
+            "hasSize": 0,
+            "hasOrbit": "orbit_norad_58751"
+          },
+          "_linked": {
+            "norad": 58751,
+            "method": "cospar",
+            "satcat_name": "PEREGRINE",
+            "object_type": "PAY",
+            "launch_date": "2024-01-08"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

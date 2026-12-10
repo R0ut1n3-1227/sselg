@@ -1,0 +1,96 @@
+{
+  "text_id": "ssee_00859",
+  "issue": "ODQNv21i2",
+  "page": 4,
+  "split": "train",
+  "tags": [
+    "ResponseMeasure"
+  ],
+  "text": "For a single year, one may examine the general effects of area enhancement versus flux by taking the total derivative of the Poisson probability Pn≥1 and setting the resultant to zero. Since the probability of no collisions P0 is never zero, one sees (after rearrangement) that: \u0004୶ \u0004୶ ൌ\u0003െ  \u0003 To maintain the same probability of one or more collisions in a given year, therefore, an increase in cross-sectional area must be offset by a decrease in the flux. This can pose problems for spacecraft above (and thus decaying through) the high spatial density peaks between approximately 800 and 1000 km altitude, as the condition may not be practically achieved. However, excepting short-life orbits, some relief is offered by the Standard’s requirement that the mission probability be 0.001 or less. While the yearly probability may increase in certain years, offsets by reduced yearly probability and/or shorter mission lifetimes can mitigate one or more years of enhanced probability.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 78,
+        "latency_s": 1.46
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 60,
+        "latency_s": 1.2
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 60,
+        "latency_s": 1.13
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00859",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

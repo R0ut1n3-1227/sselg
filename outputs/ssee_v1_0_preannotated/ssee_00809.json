@@ -1,0 +1,112 @@
+{
+  "text_id": "ssee_00809",
+  "issue": "ODQNv18i4",
+  "page": 10,
+  "split": "train",
+  "tags": [],
+  "text": "The 40th Committee on Space Research (COSPAR) Scientific Assembly 2-10 August 2014, Moscow, Russia The 40th Scientific Assembly of the Committee on Space Research (COSPAR) took placeatthebeautifulcampusof theLomonosov Moscow State University in Moscow, Russia, 2-10 August 2014. Space debris sessions were once again organized under the Potentially Environmentally Detrimental Activities in Space (PEDAS) Panel. The sessions included 31 oral presentations and 6 posters. More than 50 international participants, including Professor Walter Flury, attended the sessions. Highlights of the debris sessions included presentations on recent optical measurements in LEO and GEO, hypervelocity impact testing and protection, and orbit modeling. A PEDAS business meeting was also conducted during COSPAR. Key activities of the meeting included discussions on the topics and format of the debris sessions for the 2016 COSPAR and the election of Professor Thomas Schildknecht to serve a second 4-year term as the main scientific organizer of the PEDAS Panel. There was also a proposal to change the name of the panel to better reflect orbital debris but it did not receive enough votes from the meeting participants to pass. ♦",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 74,
+        "latency_s": 1.39
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.5
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.48
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.42
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 89,
+        "latency_s": 1.66
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00809",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

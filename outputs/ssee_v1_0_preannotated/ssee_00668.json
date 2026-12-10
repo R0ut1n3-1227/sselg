@@ -1,0 +1,373 @@
+{
+  "text_id": "ssee_00668",
+  "issue": "ODQNv25i2",
+  "page": 12,
+  "split": "train",
+  "tags": [
+    "TrackingEvent"
+  ],
+  "text": ".0 0 2 0 2021-005A STARLINK-1952 US 546 549 53.1 59 0 4 2021-006A STARLINK-2199 US 517 529 97.5 134 0 0 2021-007A YAOGAN-31 D PRC 1081 1099 63.4 0 1 2 2021-007B YAOGAN-31 E PRC 1081 1099 63.4 2021-007E YAOGAN-31 F PRC 1081 1099 63.4 2021-008A COSMOS 2549 CIS 901 910 67.2 0 1 0 2021-009A STARLINK-1782 US 389 400 53.1 59 0 4 2021-010A TJS-6 PRC 35782 35791 0.8 0 1 0 2021-011A PROGRESS MS-16 CIS 418 422 51.6 0 1 0 2021-012A STARLINK-1528 US 546 549 53.1 59 0 4 2021-013A CYGNUS NG-15 US 418 422 51.6 0 1 0 2021-014A YAOGAN-31 G PRC 1081 1099 63.4 0 1 0 2021-014C YAOGAN-31 H PRC 1081 1099 63.4 2021-014E YAOGAN-31 J PRC 1081 1099 63.4 2021-015A AMAZONIA 1 BRAZ 755 757 98.5 18 1 0 2021-016A ARKTIKA-M 1 CIS 1106 39249 63.3 0 1 0 (as of 4 April 2021, cataloged by the U.S. SPACE SURVEILLANCE NETWORK)",
+  "link_details": [
+    {
+      "mention": "2021-012A",
+      "old_id": "c1_s16",
+      "method": "cospar",
+      "norad": 47620,
+      "cospar": "2021-012A",
+      "class": "SpaceObject→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=87.24min",
+      "global_id": "obj_norad_47620"
+    },
+    {
+      "mention": "2021-013A",
+      "old_id": "c1_c15",
+      "method": "cospar",
+      "norad": 47689,
+      "cospar": "2021-013A",
+      "class": "SpaceObject→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=94.49min",
+      "global_id": "obj_norad_47689"
+    },
+    {
+      "mention": "2021-014A",
+      "old_id": "c1_y31g",
+      "method": "cospar",
+      "norad": 47691,
+      "cospar": "2021-014A",
+      "class": "SpaceObject→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=107.03min",
+      "global_id": "obj_norad_47691"
+    },
+    {
+      "mention": "2021-014C",
+      "old_id": "c1_y31h",
+      "method": "cospar",
+      "norad": 47693,
+      "cospar": "2021-014C",
+      "class": "SpaceObject→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=107.03min",
+      "global_id": "obj_norad_47693"
+    },
+    {
+      "mention": "2021-014E",
+      "old_id": "c1_y31j",
+      "method": "cospar",
+      "norad": 47695,
+      "cospar": "2021-014E",
+      "class": "SpaceObject→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=107.03min",
+      "global_id": "obj_norad_47695"
+    },
+    {
+      "mention": "2021-015A",
+      "old_id": "c1_a1",
+      "method": "cospar",
+      "norad": 47699,
+      "cospar": "2021-015A",
+      "class": "SpaceObject→Payload",
+      "orbit": "SSO/LowEarthOrbit/T=99.94min",
+      "global_id": "obj_norad_47699"
+    },
+    {
+      "mention": "2021-016A",
+      "old_id": "c1_a2",
+      "method": "cospar",
+      "norad": 47719,
+      "cospar": "2021-016A",
+      "class": "SpaceObject→Payload",
+      "orbit": "HEO/EarthOrbit/T=717.75min",
+      "global_id": "obj_norad_47719"
+    },
+    {
+      "mention": "(清理未引用占位轨道 ×4)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 70,
+        "latency_s": 1.4
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 955,
+        "latency_s": 17.2
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 55,
+        "latency_s": 1.02
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00668",
+    "b_v1": {
+      "triples": 70,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 6,
+        "entity_typed:Payload": 7,
+        "entity_typed:EarthOrbit": 1
+      }
+    },
+    "c_l1": {
+      "triples": 70,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 6,
+        "entity_typed:Payload": 7,
+        "entity_typed:EarthOrbit": 1
+      }
+    },
+    "c_full": {
+      "triples": 70,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 6,
+        "entity_typed:Payload": 7,
+        "entity_typed:EarthOrbit": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [
+        {
+          "local_id": "orbit_norad_47620",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 87.24
+          }
+        },
+        {
+          "local_id": "obj_norad_47620",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2021-012A",
+            "hasObjectName": "STARLINK-1528",
+            "hasLaunchCountry": "US",
+            "hasMass": 418,
+            "hasSize": 51.6,
+            "hasOrbit": "orbit_norad_47620"
+          },
+          "_linked": {
+            "norad": 47620,
+            "method": "cospar",
+            "satcat_name": "STARLINK-1528",
+            "object_type": "PAY",
+            "launch_date": "2021-02-16"
+          }
+        },
+        {
+          "local_id": "orbit_norad_47689",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 94.49
+          }
+        },
+        {
+          "local_id": "obj_norad_47689",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2021-013A",
+            "hasObjectName": "CYGNUS NG-15",
+            "hasLaunchCountry": "US",
+            "hasMass": 418,
+            "hasSize": 51.6,
+            "hasOrbit": "orbit_norad_47689"
+          },
+          "_linked": {
+            "norad": 47689,
+            "method": "cospar",
+            "satcat_name": "CYGNUS NG-15",
+            "object_type": "PAY",
+            "launch_date": "2021-02-20"
+          }
+        },
+        {
+          "local_id": "orbit_norad_47691",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 107.03
+          }
+        },
+        {
+          "local_id": "obj_norad_47691",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2021-014A",
+            "hasObjectName": "YAOGAN-31 03A",
+            "hasLaunchCountry": "PRC",
+            "hasMass": 1081,
+            "hasSize": 63.4,
+            "hasOrbit": "orbit_norad_47691"
+          },
+          "_linked": {
+            "norad": 47691,
+            "method": "cospar",
+            "satcat_name": "YAOGAN-31 03A",
+            "object_type": "PAY",
+            "launch_date": "2021-02-24"
+          }
+        },
+        {
+          "local_id": "orbit_norad_47693",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 107.03
+          }
+        },
+        {
+          "local_id": "obj_norad_47693",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2021-014C",
+            "hasObjectName": "YAOGAN-31 03B",
+            "hasLaunchCountry": "PRC",
+            "hasMass": 1081,
+            "hasSize": 63.4,
+            "hasOrbit": "orbit_norad_47693"
+          },
+          "_linked": {
+            "norad": 47693,
+            "method": "cospar",
+            "satcat_name": "YAOGAN-31 03B",
+            "object_type": "PAY",
+            "launch_date": "2021-02-24"
+          }
+        },
+        {
+          "local_id": "orbit_norad_47695",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 107.03
+          }
+        },
+        {
+          "local_id": "obj_norad_47695",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2021-014E",
+            "hasObjectName": "YAOGAN-31 03C",
+            "hasLaunchCountry": "PRC",
+            "hasMass": 1081,
+            "hasSize": 63.4,
+            "hasOrbit": "orbit_norad_47695"
+          },
+          "_linked": {
+            "norad": 47695,
+            "method": "cospar",
+            "satcat_name": "YAOGAN-31 03C",
+            "object_type": "PAY",
+            "launch_date": "2021-02-24"
+          }
+        },
+        {
+          "local_id": "orbit_norad_47699",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 99.94
+          }
+        },
+        {
+          "local_id": "obj_norad_47699",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2021-015A",
+            "hasObjectName": "AMAZONIA 1",
+            "hasLaunchCountry": "BRAZ",
+            "hasMass": 755,
+            "hasSize": 98.5,
+            "hasOrbit": "orbit_norad_47699"
+          },
+          "_linked": {
+            "norad": 47699,
+            "method": "cospar",
+            "satcat_name": "AMAZONIA 1",
+            "object_type": "PAY",
+            "launch_date": "2021-02-28"
+          }
+        },
+        {
+          "local_id": "orbit_norad_47719",
+          "class": "EarthOrbit",
+          "slots": {
+            "hasOrbitType": "HEO",
+            "hasOrbitalPeriod": 717.75
+          }
+        },
+        {
+          "local_id": "obj_norad_47719",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2021-016A",
+            "hasObjectName": "ARKTIKA-M 1",
+            "hasLaunchCountry": "CIS",
+            "hasMass": 1106,
+            "hasSize": 63.3,
+            "hasOrbit": "orbit_norad_47719"
+          },
+          "_linked": {
+            "norad": 47719,
+            "method": "cospar",
+            "satcat_name": "ARKTIKA-M 1",
+            "object_type": "PAY",
+            "launch_date": "2021-02-28"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

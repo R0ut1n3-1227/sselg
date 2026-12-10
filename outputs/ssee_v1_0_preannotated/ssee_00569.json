@@ -1,0 +1,126 @@
+{
+  "text_id": "ssee_00569",
+  "issue": "ODQNv30i1",
+  "page": 2,
+  "split": "train",
+  "tags": [
+    "DetectionEvent"
+  ],
+  "text": "A 14-week hypervelocity impact test campaign consisting of 168 shots was conducted at NASA White Sands Test Facility (WSTF) between 2021 and 2023 to evaluate the MACS configuration and simulate MMOD impacts. The testing on the MACS prototype focused on assessing layer-to-layer separation distances and measuring acoustic responses across a range of projectile material densities and sizes. Projectiles made of low-, medium-, and high-density materials were used for the tests. They included polymethylmethacrylate(1.2g/cm3 ),glass(2.45g/cm3 ),aluminum (2.80 g/cm3 ), aluminum oxide (3.95 g/cm3 ), titanium (4.45 g/cm3 ), stainless steel (7.67 g/cm3 ), and copper (8.96 g/cm3 ). Sizes of the projectile ranged from 0.2 mm to 1.76 mm in diameter. The impact speeds ranged from 5.27 km/s to 7.19 km/s. Most of the impacts MACS Demonstration continued from page 1 continued on page 3 Figure 1. Illustration of MACS impact detection principles. Figure 2. Impact features on the 4 layers of the MACS prototype unit from one of the hypervelocity impact tests at WSTF (HITF23124, MACS148, 2023) 250 µm Magnification:X100.0 250 µm Magnification:X100.0 250 µm Magnification:X100.0 250 µm Magnification:X100.0 Layer A Layer B BZ-24 SDM",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 342,
+        "latency_s": 6.33
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 85,
+        "latency_s": 1.51
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 63,
+        "latency_s": 1.2
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 90,
+        "latency_s": 1.65
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00569",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "event_unknown_class": 1,
+        "unknown_class:TestEvent": 1
+      }
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "event_unknown_class": 1,
+        "unknown_class:TestEvent": 1
+      }
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "event_unknown_class": 1,
+        "unknown_class:TestEvent": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 悬空对象引用删除: c0_e1.occursInOrbit ['']",
+      "L1 悬空对象引用删除: c0_e1.involvesObject ['MACS']"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "TestEvent",
+          "slots": {
+            "hasOccurrenceTime": "2021-2023"
+          },
+          "evidence_quote": "A 14-week hypervelocity impact test campaign consisting of 168 shots was conducted at NASA White Sands Test Facility (WSTF) between 2021 and 2023 to evaluate the MACS configuration and simulate MMOD impacts."
+        }
+      ],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

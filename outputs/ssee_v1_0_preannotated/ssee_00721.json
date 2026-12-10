@@ -1,0 +1,97 @@
+{
+  "text_id": "ssee_00721",
+  "issue": "ODQNv28i1",
+  "page": 12,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "An Overview of NASA’s Newest Engineering Model, ORDEM 4.0 This paper will present the latest work on NASA's newest orbital debris engineering model, ORDEM 4.0. It will discuss the latest data and new model capabilities, including debris shape. [6026] P. MENDOZA, B. GREENE, AND C. OSTROM Development of a Composite Material Aerodynamic Demise Model for the Object Reentry Survival Analysis Tool (ORSAT) NASA's new material demise model for spacecraft reentry considers FRP composite shredding by aerodynamic forces, verified by analyzing fragments, and will undergo further testing for validation. [6147] CONFERENCE ABSTRACTS FROM THE NASA ORBITAL DEBRIS PROGRAM OFFICE The Second International Orbital Debris Conference (IOC), 04-07 December 2023, Sugar Land, Texas, USA",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 86,
+        "latency_s": 1.56
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 69,
+        "latency_s": 1.31
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 67,
+        "latency_s": 1.25
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00721",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

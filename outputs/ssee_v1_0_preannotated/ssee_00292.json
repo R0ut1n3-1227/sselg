@@ -1,0 +1,106 @@
+{
+  "text_id": "ssee_00292",
+  "issue": "ODQNv21i2",
+  "page": 11,
+  "split": "train",
+  "tags": [
+    "DebrisRiskEvent",
+    "ResponseMeasure"
+  ],
+  "text": "www.orbitaldebris.jsc.nasa.gov 11 UKIRT and NASA ES-MCATTelescopes continued from page 10 Highlights of Recent Research Activities at the NASA Orbital Debris Program Office J.-C. LIOU The NASA Orbital Debris Program Office (ODPO) was established at the NASA Johnson Space Center in 1979. The ODPO has initiated and led major orbital debris research activities over the past 38 years, including developing the first set of the NASA orbital debris mitigation requirements in 1995 and supporting the establishment of the U.S. Government Orbital Debris Mitigation Standard Practices in 2001. This paper is an overview of the recent ODPO research activities, ranging from ground-based and in-situ measurements, to laboratory tests, and to engineering and long-term orbital debris environment modeling. These activities highlight the ODPO’s commitment to continuously improve the orbital debris environment definition to better protect current and future space missions from the low Earth orbit to the geosynchronous Earth orbit regions. ♦",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 69,
+        "latency_s": 1.22
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 85,
+        "latency_s": 1.48
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 77,
+        "latency_s": 1.39
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 95,
+        "latency_s": 1.7
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00292",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

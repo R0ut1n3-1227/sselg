@@ -1,0 +1,350 @@
+{
+  "text_id": "ssee_00477",
+  "issue": "ODQNv18i2",
+  "page": 9,
+  "split": "train",
+  "tags": [
+    "TrackingEvent"
+  ],
+  "text": "08 65.0 2014-009D OPUSAT JAPAN 356 363 65.0 2014-009E TEIKYOSAT 3 JAPAN 367 380 65.0 2014-009F ITF 1 JAPAN 360 372 65.0 2014-009G INVADER JAPAN 337 350 65.0 2014-009H STARS II JAPAN 317 336 65.0 2014-010A EXPRESS AT1 RUSSIA 35790 35867 0.1 1 1 2014-010B EXPRESS AT2 RUSSIA 35781 35792 0.0 2014-011A AMAZONAS 4A SPAIN 35780 35792 0.0 1 1 2014-011B ASTRA 5B LUXEMBOURG 35785 35787 0.1 2014-012A COSMOS 2491 (GLONASS) RUSSIA 19083 19176 64.8 1 0 2014-013A SOYUZ-TMA 12M RUSSIA 413 416 51.6 1 0 2013-014A SJ-11-06 CHINA 687 705 98.3 1 4 *Since these satellites were ejected from the ISS, they carry the ISS International Designator. INTERNATIONAL SPACE MISSIONS 1 January 2014 – 31 March 2014 SATELLITE BOX SCORE (as of 9 April 2014, cataloged by the U.S. SPACE SURVEILLANCE NETWORK) Visit the NASA Orbital Debris Program Office Website www.orbitaldebris.jsc.nasa.gov Technical Editor J.-C. Liou Managing Editor Debi Shoots Correspondence concerning the ODQN can be sent to:",
+  "link_details": [
+    {
+      "mention": "2014-009D",
+      "old_id": "c0_o1",
+      "method": "cospar",
+      "norad": 39575,
+      "cospar": "2014-009D",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=87.42min",
+      "global_id": "obj_norad_39575"
+    },
+    {
+      "mention": "2014-009E",
+      "old_id": "c0_o2",
+      "method": "cospar",
+      "norad": 39576,
+      "cospar": "2014-009E",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=87.35min",
+      "global_id": "obj_norad_39576"
+    },
+    {
+      "mention": "2014-009F",
+      "old_id": "c0_o3",
+      "method": "cospar",
+      "norad": 39577,
+      "cospar": "2014-009F",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=87.62min",
+      "global_id": "obj_norad_39577"
+    },
+    {
+      "mention": "2014-009G",
+      "old_id": "c0_o4",
+      "method": "cospar",
+      "norad": 39578,
+      "cospar": "2014-009G",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=87.91min",
+      "global_id": "obj_norad_39578"
+    },
+    {
+      "mention": "2014-009H",
+      "old_id": "c0_o5",
+      "method": "cospar",
+      "norad": 39579,
+      "cospar": "2014-009H",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=87.56min",
+      "global_id": "obj_norad_39579"
+    },
+    {
+      "mention": "2014-010A",
+      "old_id": "c0_o6",
+      "method": "cospar",
+      "norad": 39612,
+      "cospar": "2014-010A",
+      "class": "Satellite→Payload",
+      "orbit": "GEO/EarthOrbit/T=1435.6min",
+      "global_id": "obj_norad_39612"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 692,
+        "latency_s": 12.58
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 94,
+        "latency_s": 1.7
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 66,
+        "latency_s": 1.22
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 62,
+        "latency_s": 1.16
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 41,
+        "latency_s": 0.74
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00477",
+    "b_v1": {
+      "triples": 58,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 5,
+        "entity_typed:Payload": 6,
+        "entity_typed:EarthOrbit": 1
+      }
+    },
+    "c_l1": {
+      "triples": 58,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 5,
+        "entity_typed:Payload": 6,
+        "entity_typed:EarthOrbit": 1
+      }
+    },
+    "c_full": {
+      "triples": 58,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 5,
+        "entity_typed:Payload": 6,
+        "entity_typed:EarthOrbit": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [
+        {
+          "local_id": "orbit_norad_39575",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 87.42
+          }
+        },
+        {
+          "local_id": "obj_norad_39575",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2014-009D",
+            "hasObjectName": "OPUSAT",
+            "hasLaunchCountry": "JAPAN",
+            "hasMass": 356,
+            "hasSize": 363,
+            "hasOrbit": "orbit_norad_39575"
+          },
+          "_linked": {
+            "norad": 39575,
+            "method": "cospar",
+            "satcat_name": "OPUSAT",
+            "object_type": "PAY",
+            "launch_date": "2014-02-27"
+          }
+        },
+        {
+          "local_id": "orbit_norad_39576",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 87.35
+          }
+        },
+        {
+          "local_id": "obj_norad_39576",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2014-009E",
+            "hasObjectName": "TEIKYOSAT-3",
+            "hasLaunchCountry": "JAPAN",
+            "hasMass": 367,
+            "hasSize": 380,
+            "hasOrbit": "orbit_norad_39576"
+          },
+          "_linked": {
+            "norad": 39576,
+            "method": "cospar",
+            "satcat_name": "TEIKYOSAT-3",
+            "object_type": "PAY",
+            "launch_date": "2014-02-27"
+          }
+        },
+        {
+          "local_id": "orbit_norad_39577",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 87.62
+          }
+        },
+        {
+          "local_id": "obj_norad_39577",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2014-009F",
+            "hasObjectName": "INVADER (CO-77)",
+            "hasLaunchCountry": "JAPAN",
+            "hasMass": 360,
+            "hasSize": 372,
+            "hasOrbit": "orbit_norad_39577"
+          },
+          "_linked": {
+            "norad": 39577,
+            "method": "cospar",
+            "satcat_name": "INVADER (CO-77)",
+            "object_type": "PAY",
+            "launch_date": "2014-02-27"
+          }
+        },
+        {
+          "local_id": "orbit_norad_39578",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 87.91
+          }
+        },
+        {
+          "local_id": "obj_norad_39578",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2014-009G",
+            "hasObjectName": "KSAT-2",
+            "hasLaunchCountry": "JAPAN",
+            "hasMass": 337,
+            "hasSize": 350,
+            "hasOrbit": "orbit_norad_39578"
+          },
+          "_linked": {
+            "norad": 39578,
+            "method": "cospar",
+            "satcat_name": "KSAT-2",
+            "object_type": "PAY",
+            "launch_date": "2014-02-27"
+          }
+        },
+        {
+          "local_id": "orbit_norad_39579",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 87.56
+          }
+        },
+        {
+          "local_id": "obj_norad_39579",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2014-009H",
+            "hasObjectName": "STARS-II (GENNAI)",
+            "hasLaunchCountry": "JAPAN",
+            "hasMass": 317,
+            "hasSize": 336,
+            "hasOrbit": "orbit_norad_39579"
+          },
+          "_linked": {
+            "norad": 39579,
+            "method": "cospar",
+            "satcat_name": "STARS-II (GENNAI)",
+            "object_type": "PAY",
+            "launch_date": "2014-02-27"
+          }
+        },
+        {
+          "local_id": "orbit_norad_39612",
+          "class": "EarthOrbit",
+          "slots": {
+            "hasOrbitType": "GEO",
+            "hasOrbitalPeriod": 1435.6
+          }
+        },
+        {
+          "local_id": "obj_norad_39612",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2014-010A",
+            "hasObjectName": "EXPRESS-AT1",
+            "hasLaunchCountry": "RUSSIA",
+            "hasMass": null,
+            "hasSize": null,
+            "hasOrbit": "orbit_norad_39612"
+          },
+          "_linked": {
+            "norad": 39612,
+            "method": "cospar",
+            "satcat_name": "EXPRESS-AT1",
+            "object_type": "PAY",
+            "launch_date": "2014-03-15"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

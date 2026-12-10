@@ -1,0 +1,85 @@
+{
+  "text_id": "ssee_00072",
+  "issue": "ODQNv22i2",
+  "page": 1,
+  "split": "train",
+  "tags": [],
+  "text": "Technical data consists primarily of acoustic sensor and resistive grid measurements collected at a sampling rate of once per second. In many cases, these demonstrated better signal-to-noise performance on orbit than expected, though selected sensors do indicate signatures that may be indicative of orbitor ISS local environment-related influences. The 1 Hz measurements of grid electrical resistance clearly indicate both orbit day/night cycles but also an asymptotic trend toward a baseline state;this may be due to bake-out or other acclimatization of the grids in their operational environment.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 63,
+        "latency_s": 1.13
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 80,
+        "latency_s": 1.47
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00072",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

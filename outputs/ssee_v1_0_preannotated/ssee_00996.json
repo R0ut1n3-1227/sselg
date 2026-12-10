@@ -1,0 +1,158 @@
+{
+  "text_id": "ssee_00996",
+  "issue": "ODQNv22i2",
+  "page": 6,
+  "split": "train",
+  "tags": [
+    "DebrisRiskEvent"
+  ],
+  "text": "Watts (Science [&] Technology Corporation, S[&]T) presented an overview of a reentry capsule that has on-board data recorders and sensors to capture reentry data that could potentially be used for reentry analysis validation. In addition, several presentations focused on destructive tests and analysis of spacecraft components in reentry environments that provide some insight into the physical response of the components in representative aerothermal environments. The 4th International Space Debris Re-entry Workshop was a valuable opportunity for representatives from many national space organizations to assemble and discuss modeling capabilities and the latest research interests. Stijn Lemmens concluded the meeting by noting the quality of work presented and the general enthusiasm of the industry to minimize uncertainties associated with space debris reentry. ♦",
+  "link_details": [
+    {
+      "mention": "reentry capsule",
+      "old_id": "c0_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 520,
+        "latency_s": 9.09
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 56,
+        "latency_s": 1.05
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 94,
+        "latency_s": 1.68
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 46,
+        "latency_s": 0.82
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00996",
+    "b_v1": {
+      "triples": 17,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 16,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 16,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 重复ID重命名: c0_o1(Orbit) → c0_o1_x1",
+      "L1 悬空对象引用删除: c0_e1.changesOrbit ['reentry orbit']"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "hasManeuverType": "reentry",
+            "affectsObject": "c0_o1",
+            "occursInOrbit": "c0_o1",
+            "hasOccurrenceTime": "2023-10-01T00:00:00Z"
+          },
+          "evidence_quote": "Watts (Science [&] Technology Corporation, S[&]T) presented an overview of a reentry capsule that has on-board data recorders and sensors to capture reentry data that could potentially be used for reentry analysis validation."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectName": "reentry capsule",
+            "hasOrbit": "c0_o1_x1"
+          }
+        },
+        {
+          "local_id": "c0_o1_x1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "reentry orbit"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

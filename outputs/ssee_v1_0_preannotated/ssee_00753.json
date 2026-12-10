@@ -1,0 +1,96 @@
+{
+  "text_id": "ssee_00753",
+  "issue": "ODQNv21i2",
+  "page": 3,
+  "split": "train",
+  "tags": [
+    "ResponseMeasure"
+  ],
+  "text": "The so-called B* parameter is an effective drag parameter for the USSTRATCOM SGP4 propagator, is resident in two line element sets, and provides a ready measure of observed drag. CubeSat Post Mission Disposal by Drag Enhancement: Mission Planning for Compliance with NASA Standards continued on page 4 60 80 100 120 140 160 180 200 1.0E‐05 1.0E‐04 1.0E‐03 1.0E‐02 2009 2010 2011 2012 solar activity [SFU] Two Line Element (TLE) set B* term [ER ‐1 ] time [year] Aerocube 3 CP6 HawkSat 1 solar activity AeroCube 3 drag balloon ejection on 18 Nov. 2009 Figure 1. A time history of the two-line element set’s B* drag coefficient for the AeroCube 3 (test) and CP6 and HawkSat 1 (baseline) payloads compared to concurrent solar activity. Figure 2. A time history of the semimajor axis altitude for the test and baseline CubeSats. 150 200 250 300 350 400 450 500 2009 2010 2011 2012 semimajor axis altitude [km] time [year] SSN35005: AeroCube 3 SSN35003: CP6 SSN35004: HawkSat 1 6 Jan. 2011 1.636 years on‐orbit 4Sept. 2011 2.296 years on‐orbit 6 Oct. 2011 2.384 years on‐orbit PROJECT REVIEW",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 70,
+        "latency_s": 1.37
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 126,
+        "latency_s": 2.32
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 74,
+        "latency_s": 1.42
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00753",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

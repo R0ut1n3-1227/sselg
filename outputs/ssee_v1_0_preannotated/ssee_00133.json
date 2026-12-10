@@ -1,0 +1,239 @@
+{
+  "text_id": "ssee_00133",
+  "issue": "ODQNv27i4",
+  "page": 5,
+  "split": "test",
+  "tags": [
+    "FragmentationEvent",
+    "TrackingEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "at least 1500 debris fragments trackable by the SSN as well as many smaller debris fragments. Within a day of the C1408 fragmentation event, the ODPO initiated a 25-day study to monitor the evolution of the resulting debris cloud [3]. For this study, the HUSIR observation windows were chosen that corresponded to the predicted times when the debris cloud would pass through the radar beam. Due to the timing of the ASAT test late in 2021, the C1408 fragments were not captured in the background CY2021 data.",
+  "link_details": [
+    {
+      "mention": "C1408",
+      "old_id": "c0_o1",
+      "method": "name",
+      "norad": 13552,
+      "cospar": "1982-092A",
+      "class": "SpaceObject→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=87.4min",
+      "global_id": "obj_norad_13552"
+    },
+    {
+      "mention": "C1408",
+      "old_id": "c1_o2",
+      "method": "name",
+      "norad": 13552,
+      "merged_into": "obj_norad_13552"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 517,
+        "latency_s": 9.22
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 398,
+        "latency_s": 7.26
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 1,
+      "tok": 385,
+      "latency_s": 7.11
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00133",
+    "b_v1": {
+      "triples": 60,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 2,
+        "followsEvent": 2,
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 2,
+        "event_typed:DetectionEvent": 2,
+        "event_typed:TrackingEvent": 1,
+        "provenance:ObservationData": 3,
+        "causal_typed:DirectCausalAssertion": 1
+      }
+    },
+    "c_l1": {
+      "triples": 60,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 2,
+        "followsEvent": 2,
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 2,
+        "event_typed:DetectionEvent": 2,
+        "event_typed:TrackingEvent": 1,
+        "provenance:ObservationData": 3,
+        "causal_typed:DirectCausalAssertion": 1
+      }
+    },
+    "c_full": {
+      "triples": 60,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 2,
+        "followsEvent": 2,
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 2,
+        "event_typed:DetectionEvent": 2,
+        "event_typed:TrackingEvent": 1,
+        "provenance:ObservationData": 3,
+        "causal_typed:DirectCausalAssertion": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "affectsObject": "obj_norad_13552",
+            "hasEndTime": "2023-01-01T00:00:00Z",
+            "hasEventID": "fragmentation_event_C1408",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z",
+            "hasStartTime": "2023-01-01T00:00:00Z",
+            "involvesObject": "obj_norad_13552",
+            "occursInOrbit": "c0_o2"
+          },
+          "evidence_quote": "Within a day of the C1408 fragmentation event, the ODPO initiated a 25-day study to monitor the evolution of the resulting debris cloud [3]"
+        },
+        {
+          "local_id": "c0_e2",
+          "class": "TrackingEvent",
+          "slots": {
+            "affectsObject": "obj_norad_13552",
+            "hasEndTime": "2023-01-26T00:00:00Z",
+            "hasEventID": "tracking_event_C1408_debris_cloud",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z",
+            "hasStartTime": "2023-01-01T00:00:00Z",
+            "involvesObject": "obj_norad_13552",
+            "occursInOrbit": "c0_o2"
+          },
+          "evidence_quote": "Within a day of the C1408 fragmentation event, the ODPO initiated a 25-day study to monitor the evolution of the resulting debris cloud [3]"
+        },
+        {
+          "local_id": "c1_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "occursInOrbit": "c1_o1",
+            "involvesObject": "obj_norad_13552",
+            "affectsObject": "obj_norad_13552",
+            "hasOccurrenceTime": "2021-12-31T23:59:59Z"
+          },
+          "evidence_quote": "Due to the timing of the ASAT test late in 2021, the C1408 fragments were not captured in the background CY2021 data."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_13552",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 87.4
+          }
+        },
+        {
+          "local_id": "obj_norad_13552",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "1982-092A",
+            "hasOrbit": "orbit_norad_13552",
+            "hasObjectName": "COSMOS 1408"
+          },
+          "_linked": {
+            "norad": 13552,
+            "method": "name",
+            "satcat_name": "COSMOS 1408",
+            "object_type": "PAY",
+            "launch_date": "1982-09-16"
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c1_o1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": [
+        {
+          "local_id": "c1",
+          "class": "DirectCausalAssertion",
+          "cause": "c1_e1",
+          "effect": "c0_e1",
+          "slots": {
+            "hasCausalMechanism": "The ASAT test timing caused the C1408 fragments to be missed in the background CY2021 data, leading to a detection event for monitoring the debris cloud.",
+            "hasCausalConfidence": 0.9
+          },
+          "evidence_quote": "Due to the timing of the ASAT test late in 2021, the C1408 fragments were not captured in the background CY2021 data."
+        }
+      ]
+    }
+  }
+}

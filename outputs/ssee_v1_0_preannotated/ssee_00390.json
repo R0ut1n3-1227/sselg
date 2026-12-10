@@ -1,0 +1,105 @@
+{
+  "text_id": "ssee_00390",
+  "issue": "ODQNv24i1",
+  "page": 6,
+  "split": "train",
+  "tags": [
+    "ResponseMeasure"
+  ],
+  "text": "For storage between LEO and GEO, the 2001 ODMSP established a 500 km, no-crossing, keep-out zone around the Global Positioning System (GPS). Storage orbits must be between LEO and GPS – 500 km or between GPS + 500 km and GEO. The 2019 update removes this unnecessary restriction and allows a practical, low-risk, eccentric (such as GEO transfer orbit) PMD storage option.The only conditions for this option are to limit the GPS ± 300 km zone crossing dwell time to less than 25 years over 200 years and avoid crossing LEO and GEO for 100 years, which can easily be met with a careful selection of the initial storage orbit.The 2019 update also allows near-circular PMD storage, which has been the historical practice for many Global Navigation Satellite System structures.The only conditions for this near-circular PMD storage option are to avoid crossing the GPS ± 300 km zone for 100 years and limit the risk to other operational constellations.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 69,
+        "latency_s": 1.26
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 93,
+        "latency_s": 1.73
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 70,
+        "latency_s": 1.25
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 45,
+        "latency_s": 0.85
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00390",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "text_id": "ssee_00039",
+  "issue": "ODQNv23i3",
+  "page": 6,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "ResponseMeasure"
+  ],
+  "text": "In Scenario 2b, the probability of explosion for the earliest set of LC spacecraft is 1/250, improving to 1/500 after 5 years,and then 1/1000 for the remainder of the 20-year constellation. In this scenario, the environment has 7.1% more effective number of objects at the end of 200 years than the control. Scenario 3b, in parallel with the PMD Scenario 4b, represents the case in which the first set of LC spacecraft has a probability of explosion 10 times higher than the ideal 1/1000 explosion probability, but the spacecraft design is quickly improved by targeting the accidental onorbit explosion failure mode and the subsequent cohorts meet the target explosion rate. In this scenario,the environment has 13.6% more objects at the end of the simulation relative to the control scenario of 1/1000 probability.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 117,
+        "latency_s": 2.09
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 78,
+        "latency_s": 1.42
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 75,
+        "latency_s": 1.35
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00039",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

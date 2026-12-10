@@ -1,0 +1,96 @@
+{
+  "text_id": "ssee_00910",
+  "issue": "ODQNv22i3",
+  "page": 6,
+  "split": "train",
+  "tags": [
+    "ResponseMeasure"
+  ],
+  "text": "Summary Achieving high PMD reliability for LC spacecraft requires several elements. The first is the quality of the spacecraft’s design and fabrication, especially the key subsystems needed to maintain spacecraft health and operations from Figure 6. Results from LC scenarios where the LCs maintain full operations with spacecraft replenishment for 50 years.The total number of spacecraft in 3 LCs is 6700.The differences between the top four curves and the black-dashed curve in 2215 are +590% (red),+180% (blue),+40% (green),and +27% (purple-dotted),respectively. Figure 7. Results from LC scenarios where the LCs maintain full operations with spacecraft replenishment for 50 years.The total number of spacecraft in 3 LCs is 6700.The total numbers of catastrophic collisions in 200 years for the 4 curves are (top to bottom) 582,158,40,32,and 27,respectively.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 89,
+        "latency_s": 1.71
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 68,
+        "latency_s": 1.27
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 53,
+        "latency_s": 0.98
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00910",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

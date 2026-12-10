@@ -1,0 +1,91 @@
+{
+  "text_id": "ssee_00626",
+  "issue": "ODQNv27i4",
+  "page": 4,
+  "split": "train",
+  "tags": [
+    "DetectionEvent"
+  ],
+  "text": "historically, HUSIR has been able to sample the OD environment down to approximately 5.5 mm to an altitude of up to 1000 km. Figure 1 shows a plot of orbit altitude versus SEM size for objects detected in CY2022 with curves representing the altitudedependent completeness sizes – that is, the lower bounds for which we are able to see 90%, 95%, and 99% of objects larger than those cut-off sizes. For CY2022, the completeness sizes at 1000 km are 6.2 mm, 6.5 mm, and 7.2 mm, for 90%, 95%, and 99% completeness, respectively. These sizes are slightly larger than the nominal historical limit due to a reduction in sensitivity during most of CY2022 as compared to previous years due to hardware-related changes in transmit power.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 261,
+        "latency_s": 4.7
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 80,
+        "latency_s": 1.44
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00626",
+    "b_v1": {
+      "triples": 3,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ObservationSystem": 1
+      }
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 删除无数据观测系统: c0_o1（页面无事件）"
+    ],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

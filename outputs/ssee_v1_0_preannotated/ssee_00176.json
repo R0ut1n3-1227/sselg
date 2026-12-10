@@ -1,0 +1,114 @@
+{
+  "text_id": "ssee_00176",
+  "issue": "ODQNv23i1",
+  "page": 10,
+  "split": "test",
+  "tags": [
+    "ResponseMeasure"
+  ],
+  "text": "Orbital Debris Quarterly News 10 NASA Aerospace Battery Workshop, 27-29 November 2018, Huntsville, AL, USA The NASAAerospace BatteryWorkshop was held from 27 to 29 November 2018 in Huntsville, Alabama, with about 100 participants from the global battery engineering community. This annual workshop is hosted by Marshall Space Flight Center, and sponsored by the NASA Engineering and Safety Center. The workshop consisted of five sessions, covering topics such as on-orbit battery performance, design-for-safety, fast charging, and thermal runaway testing. This meeting report includes highlights of the conference, with emphasis on presentations relevant to ODQN readers.The first day featured presentations on reduced-order modeling of Nickel-Manganese-Cobalt Oxide (NMC) lithium-ion batteries, as well as an update on the replacement of older nickel-hydrogen batteries on the International Space Station with high-performance lithium ion batteries. The day ended with a presentation from Mr. Brad Reed of the American Institute of Aeronautics and Astronautics (AIAA), “Status of Cell-Level AIAA S-144-201X Qualification, the New AIAA Battery-Level Qualification Standard, and Upcoming Changes to US Government Regulatory Requirements for Space Cells/ Batteries,” discussing end-to-end standards for aerospace battery safety qualification. Day Two continued with presentations on fast charging, test and analysis methods, and design-for-safety. New designs for safer batteries and their initial test results were presented by KULR Technology (using wicking material to evaporate water to mitigate thermal runaway) and by ABSL Space Products (reduced mass yet higher thermal conductivity webbing for 18650 cell-based batteries).",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 83,
+        "latency_s": 1.72
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.45
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 83,
+        "latency_s": 1.51
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.4
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 80,
+        "latency_s": 1.42
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00176",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

@@ -1,0 +1,358 @@
+{
+  "text_id": "ssee_01145",
+  "issue": "ODQNv24i3",
+  "page": 1,
+  "split": "dev",
+  "tags": [
+    "OrbitManeuverEvent",
+    "FragmentationEvent",
+    "ApproachEvent"
+  ],
+  "text": "The maneuver in April was triggered by a high-risk conjunction with a breakup fragment generated from the Fengyun-1C (FY-1C) anti-satellite test conducted by China in 2007. That fragment has an International Designator of 1999-025BNN and an SSN Catalog ID of 31280.Because of the conjunction’s timing, the ISS Program used the opportunity of a planned deboost maneuver (to set up the proper orbit configuration for upcoming ISS visiting vehicles) to also avoid the high-risk conjunction with the FY-1C debris.",
+  "link_details": [
+    {
+      "mention": "FY-1C",
+      "old_id": "c0_o2",
+      "method": "alias",
+      "norad": 25730,
+      "cospar": "1999-025A",
+      "class": "SpaceObject→Payload",
+      "orbit": "SSO/LowEarthOrbit/T=100.88min",
+      "global_id": "obj_norad_25730"
+    },
+    {
+      "mention": "FY-1C_fragment",
+      "old_id": "c0_o3",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "ISS",
+      "old_id": "c1_o2",
+      "method": "alias",
+      "norad": 25544,
+      "cospar": "1998-067A",
+      "class": "SpaceObject→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=92.93min",
+      "global_id": "obj_norad_25544"
+    },
+    {
+      "mention": "31280",
+      "old_id": "c1_o3",
+      "method": "norad",
+      "norad": 31280,
+      "cospar": "1999-025BNN",
+      "class": "SpaceDebris",
+      "orbit": "SSO/LowEarthOrbit/T=91.56min",
+      "global_id": "obj_norad_31280"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 722,
+        "latency_s": 12.71
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 385,
+        "latency_s": 6.83
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 1,
+      "tok": 170,
+      "latency_s": 3.21
+    }
+  },
+  "repair": {
+    "text_id": "ssee_01145",
+    "b_v1": {
+      "triples": 89,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 1,
+      "violations_by_shape": {
+        "CauseBeforeEffectShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "CauseBeforeEffectShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_01145/c0_e1",
+          "message": "原因事件的发生时间晚于结果事件",
+          "path": null,
+          "value": "https://w3id.org/tc-sssao/inst/ssee_01145/c0_e1",
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {
+        "precedesEvent": 3,
+        "followsEvent": 3,
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:Orbit": 2,
+        "entity_typed:LowEarthOrbit": 3,
+        "entity_typed:Payload": 2,
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:SpaceDebris": 1,
+        "event_typed:OrbitManeuverEvent": 2,
+        "event_typed:CollisionRiskEvent": 1,
+        "provenance:ObservationData": 3,
+        "provenance:AssessmentData": 1,
+        "causal_typed:InhibitingCausalAssertion": 1
+      }
+    },
+    "c_l1": {
+      "triples": 89,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 1,
+      "violations_by_shape": {
+        "CauseBeforeEffectShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "CauseBeforeEffectShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_01145/c0_e1",
+          "message": "原因事件的发生时间晚于结果事件",
+          "path": null,
+          "value": "https://w3id.org/tc-sssao/inst/ssee_01145/c0_e1",
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {
+        "precedesEvent": 3,
+        "followsEvent": 3,
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:Orbit": 2,
+        "entity_typed:LowEarthOrbit": 3,
+        "entity_typed:Payload": 2,
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:SpaceDebris": 1,
+        "event_typed:OrbitManeuverEvent": 2,
+        "event_typed:CollisionRiskEvent": 1,
+        "provenance:ObservationData": 3,
+        "provenance:AssessmentData": 1,
+        "causal_typed:InhibitingCausalAssertion": 1
+      }
+    },
+    "c_full": {
+      "triples": 79,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 3,
+        "followsEvent": 3
+      },
+      "map_stats": {
+        "entity_typed:Orbit": 2,
+        "entity_typed:LowEarthOrbit": 3,
+        "entity_typed:Payload": 2,
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:SpaceDebris": 1,
+        "event_typed:OrbitManeuverEvent": 2,
+        "event_typed:CollisionRiskEvent": 1,
+        "provenance:ObservationData": 3,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 1,
+        "formal_ran": true,
+        "p_codes": []
+      },
+      {
+        "k": 1,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": [],
+        "n_instructions": 1
+      }
+    ],
+    "repair_log": [
+      "L1 非法数值移除: c0_e2.hasCollisionProbability=None",
+      "L1 非法数值移除: c0_e2.hasPredictedMissDistance=None",
+      "L1 非法数值移除: c0_e2.hasCombinedHardBodyRadius=None",
+      "L2 轮次: targets=['c1'] finish=stop 2.1s patched=OK",
+      "L2 删除不成立因果: c1"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "c0_o1",
+            "hasManeuverType": "avoidance",
+            "affectsObject": "obj_norad_25730",
+            "hasEndTime": "2023-04-30T23:59:59Z",
+            "hasOccurrenceTime": "2023-04-01T00:00:00Z",
+            "hasStartTime": "2023-04-01T00:00:00Z",
+            "occursInOrbit": "c0_o1"
+          },
+          "evidence_quote": "The maneuver in April was triggered by a high-risk conjunction with a breakup fragment generated from the Fengyun-1C (FY-1C) anti-satellite test conducted by China in 2007."
+        },
+        {
+          "local_id": "c0_e2",
+          "class": "CollisionRiskEvent",
+          "slots": {
+            "hasEncounterID": "FY-1C_2007",
+            "hasPrimaryObject": "obj_norad_25730",
+            "hasSecondaryObject": "c0_o3",
+            "hasSpatialRelationship": "conjunction",
+            "affectsObject": "obj_norad_25730",
+            "hasEndTime": "2007-01-11T23:59:59Z",
+            "hasOccurrenceTime": "2007-01-11T00:00:00Z",
+            "hasStartTime": "2007-01-11T00:00:00Z",
+            "occursInOrbit": "c0_o1"
+          },
+          "evidence_quote": "The maneuver in April was triggered by a high-risk conjunction with a breakup fragment generated from the Fengyun-1C (FY-1C) anti-satellite test conducted by China in 2007."
+        },
+        {
+          "local_id": "c1_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "c1_o1",
+            "hasManeuverType": "deboost",
+            "affectsObject": "obj_norad_25544",
+            "hasOccurrenceTime": "2009-01-01T00:00:00Z",
+            "hasStartTime": "2009-01-01T00:00:00Z",
+            "hasEndTime": "2009-01-01T00:00:00Z",
+            "occursInOrbit": "c1_o1"
+          },
+          "evidence_quote": "Because of the conjunction’s timing, the ISS Program used the opportunity of a planned deboost maneuver (to set up the proper orbit configuration for upcoming ISS visiting vehicles) to also avoid the high-risk conjunction with the FY-1C debris."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "orbit_norad_25730",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 100.88
+          }
+        },
+        {
+          "local_id": "obj_norad_25730",
+          "class": "Payload",
+          "slots": {
+            "hasLaunchCountry": "China",
+            "hasMass": null,
+            "hasObjectID": "1999-025A",
+            "hasObjectName": "FENGYUN 1C",
+            "hasOperatorName": null,
+            "hasOrbit": "orbit_norad_25730",
+            "hasSize": null
+          },
+          "_linked": {
+            "norad": 25730,
+            "method": "alias",
+            "satcat_name": "FENGYUN 1C",
+            "object_type": "PAY",
+            "launch_date": "1999-05-10"
+          }
+        },
+        {
+          "local_id": "c0_o3",
+          "class": "SpaceObject",
+          "slots": {
+            "hasLaunchCountry": "China",
+            "hasMass": null,
+            "hasObjectID": "FY-1C_fragment",
+            "hasObjectName": "Fengyun-1C breakup fragment",
+            "hasOperatorName": null,
+            "hasOrbit": "c0_o1",
+            "hasSize": null
+          }
+        },
+        {
+          "local_id": "c1_o1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "orbit_norad_25544",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 92.93
+          }
+        },
+        {
+          "local_id": "obj_norad_25544",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "1998-067A",
+            "hasOrbit": "orbit_norad_25544",
+            "hasObjectName": "ISS (ZARYA)"
+          },
+          "_linked": {
+            "norad": 25544,
+            "method": "alias",
+            "satcat_name": "ISS (ZARYA)",
+            "object_type": "PAY",
+            "launch_date": "1998-11-20"
+          }
+        },
+        {
+          "local_id": "orbit_norad_31280",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 91.56
+          }
+        },
+        {
+          "local_id": "obj_norad_31280",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasObjectID": "1999-025BNN",
+            "hasObjectName": "FENGYUN 1C DEB",
+            "hasOrbit": "orbit_norad_31280"
+          },
+          "_linked": {
+            "norad": 31280,
+            "method": "norad",
+            "satcat_name": "FENGYUN 1C DEB",
+            "object_type": "DEB",
+            "launch_date": "1999-05-10"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

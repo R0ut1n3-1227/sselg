@@ -1,0 +1,87 @@
+{
+  "text_id": "ssee_00156",
+  "issue": "ODQNv18i3",
+  "page": 4,
+  "split": "train",
+  "tags": [
+    "DetectionEvent"
+  ],
+  "text": "To reduce the project cost, a decision was made to emulate the majority of components. The emulated components were based on existing designs of flight hardware, including structure, dimensions, materials, and connection mechanisms. At the end of the assembly, DebriSat was subjected to a standard vibration test to ensure the integrity of the structure. Table 1 is a comparison of DebriSat and Transit. To increase the project’s benefits further, Aerospace designed and built a target resembling a launch vehicle upper stage (“DebrisLV”) for the pre-test shot. DebrisLV had a mass of 17.1 kg with body dimensions of 35 cm (diameter) × 88 cm (length). Figure 2 shows the mounting of DebrisLV inside the target chamber.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 80,
+        "latency_s": 1.52
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 75,
+        "latency_s": 1.53
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00156",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

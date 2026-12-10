@@ -1,0 +1,106 @@
+{
+  "text_id": "ssee_00199",
+  "issue": "ODQNv30i3",
+  "page": 5,
+  "split": "train",
+  "tags": [
+    "DebrisRiskEvent",
+    "ResponseMeasure"
+  ],
+  "text": "objective of passivation: preventing the generation of longlived debris larger than 1 mm that could threaten other space missions. Battery failures can occur through a variety of mechanisms, including internal or external shorts; overcharging or overdischarging; high temperature exposure; or mechanical damage. Internal safety features such as positive-temperature coefficient thermistors (PTC), current interrupt devices (CID), and vents do not eliminate the risk of thermal runaway or debris generation, especially for higher energy density batteries. Participants emphasized that commercial standard testing does not meet flight qualification standards, and that missions must establish the full chain of custody for battery cells to avoid counterfeit components. These realities have complicated efforts by commercial providers to satisfy NASA requirements, especially when their bus architectures were not originally designed to support full passivation.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 75,
+        "latency_s": 1.38
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 75,
+        "latency_s": 1.37
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 81,
+        "latency_s": 1.45
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 84,
+        "latency_s": 1.56
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00199",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

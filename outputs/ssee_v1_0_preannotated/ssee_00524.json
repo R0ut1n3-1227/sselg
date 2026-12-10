@@ -1,0 +1,87 @@
+{
+  "text_id": "ssee_00524",
+  "issue": "ODQNv22i2",
+  "page": 2,
+  "split": "train",
+  "tags": [
+    "ResponseMeasure"
+  ],
+  "text": "Established in 2010, the LTS Working Group (WG) has made significant progress developing consensus-based voluntary bestpractice guidelines that can be implemented by States to help preserve outer space for current and future generations. The LTS WG reached a major milestone in 2016 when it finalized the first set of 12 LTS guidelines at the 59th COPUOS session (ODQN vol. 20, issue 4, October 2016, pp.4-5). Since then,the LTSWG has continued to work on the preamble and the remaining proposed draft guidelines during the subsequent COPUOS, STSC, and special inter-sessional meetings. The LTSWG reached consensus on the preamble text and nine additional guidelines during the 2018 STSC session, a major accomplishment. The nine new guidelines are:",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 86,
+        "latency_s": 1.61
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 37,
+        "latency_s": 0.7
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00524",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

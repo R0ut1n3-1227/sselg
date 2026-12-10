@@ -1,0 +1,106 @@
+{
+  "text_id": "ssee_00750",
+  "issue": "ODQNv22i1",
+  "page": 7,
+  "split": "train",
+  "tags": [
+    "DetectionEvent",
+    "ResponseMeasure"
+  ],
+  "text": "In scenario J1, CubeSats are deployed from the 600 – 1000 km altitude range and have PMD success rates of 60% and 90%, the same PMD rate of regular intacts. Scenario J2 follows the same scheme as scenario J1, except the deployed CubeSats do not follow any post-mission disposal compliance (0% PMD success rate for CubeSats). Figs. 1a and Fig. 1b show the growth of the effective number of objects over the 200-year projection for baseline (solid black line), J1 (blue dash-dot line), J2 (purple dashed line) with PMD compliance rates of 60% and 90%, respectively. Notice how setting the PMD rate to 0% substantially increases the total number of objects in the future environment. All three scenarios exhibit the same sharp rate of growth until 2043, the year when CubeSats launched in 2016 begin to be removed from the environment after their 25-year PMD decay orbit expires. After this point, the rate of object growth slows for scenario J1 to approximately match that of the baseline population. However, scenario J2 exhibits a steady rise in the effective number of objects over the full 200 years due to the lack of PMD for CubeSat intacts. The growth of CubeSats in this case swamps the beneficial effects of other satellites observing the 25-year rule.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 83,
+        "latency_s": 1.63
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 76,
+        "latency_s": 1.48
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 83,
+        "latency_s": 1.55
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 82,
+        "latency_s": 1.48
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00750",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

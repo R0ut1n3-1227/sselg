@@ -1,0 +1,43 @@
+{
+  "text_id": "ODQNv28i1_p08",
+  "group": "B",
+  "extraction": {
+    "events": [],
+    "entities": [
+      {
+        "local_id": "o1",
+        "class": "Orbit",
+        "slots": {
+          "hasObjectName": "Orbit of HST",
+          "hasOperatorName": "NASA"
+        }
+      },
+      {
+        "local_id": "o2",
+        "class": "SpaceDebris",
+        "slots": {
+          "hasObjectName": "HST MLI",
+          "hasObjectID": "HST_MLI"
+        }
+      },
+      {
+        "local_id": "o3",
+        "class": "Orbit",
+        "slots": {
+          "hasObjectName": "Orbit of returned in situ materials",
+          "hasOperatorName": "NASA"
+        }
+      }
+    ],
+    "causal_assertions": []
+  },
+  "meta": {
+    "json_valid": true,
+    "finish_reason": "stop",
+    "error": null,
+    "latency_s": 4.094,
+    "prompt_tokens": 1827,
+    "completion_tokens": 179
+  },
+  "raw_output": "```json\n{\n  \"events\": [],\n  \"entities\": [\n    {\n      \"local_id\": \"o1\",\n      \"class\": \"Orbit\",\n      \"slots\": {\n        \"hasObjectName\": \"Orbit of HST\",\n        \"hasOperatorName\": \"NASA\"\n      }\n    },\n    {\n      \"local_id\": \"o2\",\n      \"class\": \"SpaceDebris\",\n      \"slots\": {\n        \"hasObjectName\": \"HST MLI\",\n        \"hasObjectID\": \"HST_MLI\"\n      }\n    },\n    {\n      \"local_id\": \"o3\",\n      \"class\": \"Orbit\",\n      \"slots\": {\n        \"hasObjectName\": \"Orbit of returned in situ materials\",\n        \"hasOperatorName\": \"NASA\"\n      }\n    }\n  ],\n  \"causal_assertions\": []\n}\n```"
+}

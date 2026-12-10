@@ -1,0 +1,132 @@
+{
+  "text_id": "ssee_00808",
+  "issue": "ODQNv18i4",
+  "page": 11,
+  "split": "train",
+  "tags": [
+    "TrackingEvent",
+    "ApproachEvent"
+  ],
+  "text": "Although there were only six papers in the Debris Session, there were many other orbital debris related talks in other sessions. There was a panel discussion and session on conjunction assessments. During the NonResolved Optical Characterization session, Pat Seitzer presented results from simultaneous observations of GEO satellites and debris from the MODEST telescope in Chile and the U.S. Naval Observatory’s telescope at Flagstaff, AZ. He also briefly discussed simultaneous measurements made with the 4-m Blanco telescope in Chile and the 3.5-m Space Surveillance Telescope in New Mexico.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 65,
+        "latency_s": 1.29
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 328,
+        "latency_s": 5.93
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00808",
+    "b_v1": {
+      "triples": 13,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 1,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00808/c1_o1",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 11,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 11,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 类型错配引用移除: c1_e1.involvesObject c1_o1(Orbit 非 SpaceObject 族)",
+      "L1 类型错配引用移除: c1_e1.affectsObject c1_o1(Orbit 非 SpaceObject 族)"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c1_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "occursInOrbit": "c1_o1",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z"
+          },
+          "evidence_quote": "Pat Seitzer presented results from simultaneous observations of GEO satellites and debris from the MODEST telescope in Chile and the U.S. Naval Observatory’s telescope at Flagstaff, AZ."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c1_o1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "GEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

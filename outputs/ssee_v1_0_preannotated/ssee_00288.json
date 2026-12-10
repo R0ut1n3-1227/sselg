@@ -1,0 +1,210 @@
+{
+  "text_id": "ssee_00288",
+  "issue": "ODQNv25i4",
+  "page": 12,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "TrackingEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "continual basis for monitoring and enabling modeling of the orbital debris environment over time. HUSIR observations from 2019 are the most recent snapshot of the environment that has been measured and analyzed to date. In recent years, HUSIR measurements indicated relatively stable populations for the orbital debris objects that it is able to detect. In 2019, several interesting events happened on-orbit, including the start of large constellation deployments into LEO, as well as the Indian anti-satellite test with Microsat-R (International Designator 2019-006A, U.S. Strategic Command Space Surveillance Network catalog number 43947). Due to these events, coupled with a general increase in the number of missions and participants launching missions in recent years, continual monitoring is necessary to determine the effects of this increased activity on the orbital debris environment.This paper will explore the results of the 2019 HUSIR radar measurements, including above-average flux measurements at lower LEO altitudes and the evolution of the flux during the time of observations. ♦",
+  "link_details": [
+    {
+      "mention": "2019-006A",
+      "old_id": "c2_o1",
+      "method": "cospar",
+      "norad": 43947,
+      "cospar": "2019-006A",
+      "class": "Satellite→Payload",
+      "orbit": "SSO/LowEarthOrbit/T=87.5min",
+      "global_id": "obj_norad_43947"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 67,
+        "latency_s": 1.24
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 197,
+        "latency_s": 3.54
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 347,
+        "latency_s": 6.13
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 87,
+        "latency_s": 1.59
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 84,
+        "latency_s": 1.62
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00288",
+    "b_v1": {
+      "triples": 32,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ObservationSystem": 1,
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DebrisRiskEvent": 1,
+        "provenance:ObservationData": 1,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 32,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ObservationSystem": 1,
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DebrisRiskEvent": 1,
+        "provenance:ObservationData": 1,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "c_full": {
+      "triples": 32,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ObservationSystem": 1,
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DebrisRiskEvent": 1,
+        "provenance:ObservationData": 1,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 观测系统数据挂载: c1_os1.generatesData→data_c2_e1（原值 ['d1']）"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c2_e1",
+          "class": "DebrisRiskEvent",
+          "slots": {
+            "affectsObject": "obj_norad_43947",
+            "hasEndTime": "2019-03-27T00:00:00Z",
+            "hasEventID": "2019-006A",
+            "hasOccurrenceTime": "2019-03-27T00:00:00Z",
+            "hasStartTime": "2019-03-27T00:00:00Z",
+            "involvesObject": "obj_norad_43947",
+            "occursInOrbit": "c2_o2"
+          },
+          "evidence_quote": "the Indian anti-satellite test with Microsat-R (International Designator 2019-006A, U.S. Strategic Command Space Surveillance Network catalog number 43947)"
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c1_os1",
+          "class": "ObservationSystem",
+          "slots": {
+            "generatesData": "data_c2_e1",
+            "hasLocation": "未指定"
+          }
+        },
+        {
+          "local_id": "orbit_norad_43947",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 87.5
+          }
+        },
+        {
+          "local_id": "obj_norad_43947",
+          "class": "Payload",
+          "slots": {
+            "hasLaunchCountry": "India",
+            "hasObjectID": "2019-006A",
+            "hasOperatorName": "Indian Government",
+            "hasOrbit": "orbit_norad_43947",
+            "hasObjectName": "MICROSAT-R"
+          },
+          "_linked": {
+            "norad": 43947,
+            "method": "cospar",
+            "satcat_name": "MICROSAT-R",
+            "object_type": "PAY",
+            "launch_date": "2019-01-24"
+          }
+        },
+        {
+          "local_id": "c2_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

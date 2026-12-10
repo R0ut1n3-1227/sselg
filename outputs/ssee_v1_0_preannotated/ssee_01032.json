@@ -1,0 +1,103 @@
+{
+  "text_id": "ssee_01032",
+  "issue": "ODQNv28i2",
+  "page": 7,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "Two ODPO presentations on radar and optical measurement activities were presented: first, the low Earth orbit debris environment as revealed by recent measurements from the Haystack Ultrawideband Satellite Imaging Radar (HUSIR) and the Goldstone Orbital Debris Radar; then, an update on the Eugene Stansbery Meter Class Autonomous Telescope (ES-MCAT). The ES-MCAT recently completed a re-coating of the primary mirror and began its second survey of the geosynchronous region in January 2023 (ODQN, vol. 27, issue 1, March 2023, pp. 4-5). The final ODPO presentation included updates on reentry analysis activities, including inspection of a recovered fragment of the Dragon 2 trunk that reentered over Australia in July 2022. The DOD personnel with the 18th Space Defense Squadron",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 297,
+        "latency_s": 5.37
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 78,
+        "latency_s": 1.76
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 147,
+        "latency_s": 2.71
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_01032",
+    "b_v1": {
+      "triples": 9,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ObservationSystem": 3
+      }
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 删除无数据观测系统: c0_os1（页面无事件）",
+      "L1 删除无数据观测系统: c0_os2（页面无事件）",
+      "L1 删除无数据观测系统: c0_os3（页面无事件）"
+    ],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

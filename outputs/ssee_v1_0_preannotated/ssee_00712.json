@@ -1,0 +1,167 @@
+{
+  "text_id": "ssee_00712",
+  "issue": "ODQNv30i1",
+  "page": 1,
+  "split": "train",
+  "tags": [
+    "DebrisRiskEvent"
+  ],
+  "text": "HUSIR and Goldstone Measurements of the Orbital Debris Environment: 2024-2025 3 Meeting Reports 7 Upcoming Meetings 8 Monthly Number of Objects in Earth Orbit by Object Type 9 International Space Missions 10 Satellite Box Score 14 Volume 30, Issue 1 & 2 July 2026 N A S A O R B ITAL DEBRIS PROGR A M O F F I C E M E A S U R E MENTS MODELING M I T I G A T I O N continued on page 2 PROJECT REVIEW MACS HTV-X3 Technology Demonstration Mission Preparation NASA AND JAXA MACS TEAM Millimeter-sized orbital debris (OD) represents the highest mission-ending penetration risk to spacecraft operating in low Earth orbit (LEO). This is the result of detailed orbital debris impact risk assessments for many NASA missions and was a conclusion from a NASA Engineering and Safety Center panel study [1]. When a small, millimeter-sized OD hits a critical system of a spacecraft, such as the fuel tank or battery, the outcome may not be the catastrophic destruction of the vehicle, but the impact can be severe enough to penetrate the fuel tank, damage the battery, or disrupt other critical systems resulting in the early termination of the mission.",
+  "link_details": [
+    {
+      "mention": "OD",
+      "old_id": "c2_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "spacecraft",
+      "old_id": "c2_spacecraft1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 72,
+        "latency_s": 1.39
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 83,
+        "latency_s": 1.51
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 392,
+        "latency_s": 6.92
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00712",
+    "b_v1": {
+      "triples": 23,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Satellite": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 23,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Satellite": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 23,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Satellite": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c2_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c2_o1",
+            "hasEndTime": "2023-01-01T00:00:00Z",
+            "hasEventID": "fragmentation_event_1",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z",
+            "hasStartTime": "2023-01-01T00:00:00Z",
+            "occursInOrbit": "c2_orbit1"
+          },
+          "evidence_quote": "When a small, millimeter-sized OD hits a critical system of a spacecraft, such as the fuel tank or battery, the outcome may not be the catastrophic destruction of the vehicle, but the impact can be severe enough to penetrate the fuel tank, damage the battery, or disrupt other critical systems resulting in the early termination of the mission."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c2_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasMass": 1,
+            "hasObjectID": "OD",
+            "hasOrbit": "c2_orbit1"
+          }
+        },
+        {
+          "local_id": "c2_spacecraft1",
+          "class": "Satellite",
+          "slots": {
+            "hasMass": 1,
+            "hasObjectName": "spacecraft",
+            "hasOrbit": "c2_orbit1"
+          }
+        },
+        {
+          "local_id": "c2_orbit1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

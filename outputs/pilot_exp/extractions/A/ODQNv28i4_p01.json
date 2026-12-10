@@ -1,0 +1,92 @@
+{
+  "text_id": "ODQNv28i4_p01",
+  "group": "A",
+  "extraction": {
+    "events": [
+      {
+        "local_id": "e1",
+        "class": "FragmentationEvent",
+        "slots": {
+          "hasOccurrenceTime": "2024-06-26T16:32:00Z",
+          "hasInvolvedObject": [
+            "Resurs P1"
+          ],
+          "hasGeneratedFragment": true,
+          "hasOrbit": {
+            "hasApogee": 388,
+            "hasPerigee": 353,
+            "hasInclination": 97
+          }
+        },
+        "evidence_quote": "The first breakup was associated with the Russian Resurs P1 spacecraft (International Designator 2013-030A, U.S. Satellite Catalog Number 39186). The breakup occurred at 16:32 GMT on 26 June 2024. The orbit of Resurs P1 at the time of the breakup was approximately 388 km × 353 km, with an inclination of 97 degrees."
+      },
+      {
+        "local_id": "e2",
+        "class": "FragmentationEvent",
+        "slots": {
+          "hasOccurrenceTime": "2024-07-19T20:41:00Z",
+          "hasInvolvedObject": [
+            "DMSP 5D-2 F8"
+          ],
+          "hasGeneratedFragment": true,
+          "hasOrbit": {
+            "hasApogee": 837,
+            "hasPerigee": 818,
+            "hasInclination": 98.7
+          }
+        },
+        "evidence_quote": "The second breakup was associated with the Defense Meteorological Satellite Program (DMSP) 5D-2 F8 spacecraft (International Designator 1987-053A, U.S. Satellite Catalog Number 18123) at 20:41 GMT on 19 July 2024. The orbit of DMSP 5D-2 F8 at the time of the breakup was approximately 837 km × 818 km, with an inclination of 98.7 degrees."
+      },
+      {
+        "local_id": "e3",
+        "class": "FragmentationEvent",
+        "slots": {
+          "hasOccurrenceTime": "2024-08-06T17:15:00Z",
+          "hasInvolvedObject": [
+            "Long March 6A (CZ-6A) upper stage"
+          ],
+          "hasGeneratedFragment": true,
+          "hasOrbit": {
+            "hasApogee": 857,
+            "hasPerigee": 797,
+            "hasInclination": 89
+          }
+        },
+        "evidence_quote": "The third breakup was associated with a Long March 6A (CZ-6A) upper stage after its successful deployment of the first 18 spacecraft for China’s Qianfan large constellation. The 18 SDS detected the breakup of this CZ-6A upper stage (International Designator 2024-140U, U.S. Satellite Catalog Number 60397), which had a dry mass of approximately 5800 kg, at 17:15 GMT on 6 August 2024. The orbit of 2024-140U was close to 857 km × 797 km, with an inclination of 89 degrees."
+      }
+    ],
+    "entities": [
+      {
+        "local_id": "o1",
+        "class": "Satellite",
+        "slots": {
+          "hasObjectName": "Resurs P1"
+        }
+      },
+      {
+        "local_id": "o2",
+        "class": "Satellite",
+        "slots": {
+          "hasObjectName": "DMSP 5D-2 F8"
+        }
+      },
+      {
+        "local_id": "o3",
+        "class": "RocketBody",
+        "slots": {
+          "hasObjectName": "Long March 6A (CZ-6A) upper stage"
+        }
+      }
+    ],
+    "causal_assertions": []
+  },
+  "meta": {
+    "json_valid": true,
+    "finish_reason": "stop",
+    "error": null,
+    "latency_s": 20.356,
+    "prompt_tokens": 1563,
+    "completion_tokens": 935
+  },
+  "raw_output": "```json\n{\n  \"events\": [\n    {\n      \"local_id\": \"e1\",\n      \"class\": \"FragmentationEvent\",\n      \"slots\": {\n        \"hasOccurrenceTime\": \"2024-06-26T16:32:00Z\",\n        \"hasInvolvedObject\": [\"Resurs P1\"],\n        \"hasGeneratedFragment\": true,\n        \"hasOrbit\": {\n          \"hasApogee\": 388,\n          \"hasPerigee\": 353,\n          \"hasInclination\": 97\n        }\n      },\n      \"evidence_quote\": \"The first breakup was associated with the Russian Resurs P1 spacecraft (International Designator 2013-030A, U.S. Satellite Catalog Number 39186). The breakup occurred at 16:32 GMT on 26 June 2024. The orbit of Resurs P1 at the time of the breakup was approximately 388 km × 353 km, with an inclination of 97 degrees.\"\n    },\n    {\n      \"local_id\": \"e2\",\n      \"class\": \"FragmentationEvent\",\n      \"slots\": {\n        \"hasOccurrenceTime\": \"2024-07-19T20:41:00Z\",\n        \"hasInvolvedObject\": [\"DMSP 5D-2 F8\"],\n        \"hasGeneratedFragment\": true,\n        \"hasOrbit\": {\n          \"hasApogee\": 837,\n          \"hasPerigee\": 818,\n          \"hasInclination\": 98.7\n        }\n      },\n      \"evidence_quote\": \"The second breakup was associated with the Defense Meteorological Satellite Program (DMSP) 5D-2 F8 spacecraft (International Designator 1987-053A, U.S. Satellite Catalog Number 18123) at 20:41 GMT on 19 July 2024. The orbit of DMSP 5D-2 F8 at the time of the breakup was approximately 837 km × 818 km, with an inclination of 98.7 degrees.\"\n    },\n    {\n      \"local_id\": \"e3\",\n      \"class\": \"FragmentationEvent\",\n      \"slots\": {\n        \"hasOccurrenceTime\": \"2024-08-06T17:15:00Z\",\n        \"hasInvolvedObject\": [\"Long March 6A (CZ-6A) upper stage\"],\n        \"hasGeneratedFragment\": true,\n        \"hasOrbit\": {\n          \"hasApogee\": 857,\n          \"hasPerigee\": 797,\n          \"hasInclination\": 89\n        }\n      },\n      \"evidence_quote\": \"The third breakup was associated with a Long March 6A (CZ-6A) upper stage after its successful deployment of the first 18 spacecraft for China’s Qianfan large constellation. The 18 SDS detected the breakup of this CZ-6A upper stage (International Designator 2024-140U, U.S. Satellite Catalog Number 60397), which had a dry mass of approximately 5800 kg, at 17:15 GMT on 6 August 2024. The orbit of 2024-140U was close to 857 km × 797 km, with an inclination of 89 degrees.\"\n    }\n  ],\n  \"entities\": [\n    {\n      \"local_id\": \"o1\",\n      \"class\": \"Satellite\",\n      \"slots\": {\n        \"hasObjectName\": \"Resurs P1\"\n      }\n    },\n    {\n      \"local_id\": \"o2\",\n      \"class\": \"Satellite\",\n      \"slots\": {\n        \"hasObjectName\": \"DMSP 5D-2 F8\"\n      }\n    },\n    {\n      \"local_id\": \"o3\",\n      \"class\": \"RocketBody\",\n      \"slots\": {\n        \"hasObjectName\": \"Long March 6A (CZ-6A) upper stage\"\n      }\n    }\n  ],\n  \"causal_assertions\": []\n}\n```"
+}

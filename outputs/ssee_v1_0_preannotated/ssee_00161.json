@@ -1,0 +1,111 @@
+{
+  "text_id": "ssee_00161",
+  "issue": "ODQNv19i4",
+  "page": 11,
+  "split": "test",
+  "tags": [
+    "DetectionEvent",
+    "TrackingEvent"
+  ],
+  "text": "Six papers were presented during the Orbital Debris Session; Tim Flohrer (European Space Agency) was the session chair. The first session speaker, Kohei Fujimoto, discussed statistical track-before-detect methods as they apply to faint optical observations of resident space objects using a Bernoulli filter on particle arrays. Thomas Schildknecht then presented work on a new streak detection algorithm for space debris detection using optical imagery based on templates of various lengths and angles. Next, Susan Lederer discussed the deployment and status of the NASA/AFRL Meter Class Autonomous Telescope at Ascension Island. Captain Samantha Howard discussed GEO collisional risk assessment based on analysis from the NASA-WISE data and modeling. Waldemar Bauer presented work based on environment characterization using an innovative debris detector that uses grid technology and solar cells and will be launched on the 12 month mission of TechnoSat 2016. Finally, the last paper in the session by Ronny Kanzler, discussed space debris attitude simulations using in-orbit tumbling analyses.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 88,
+        "latency_s": 1.6
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 329,
+        "latency_s": 6.1
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 185,
+        "latency_s": 3.38
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 92,
+        "latency_s": 1.64
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00161",
+    "b_v1": {
+      "triples": 6,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ObservationSystem": 2
+      }
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 删除无数据观测系统: c1_os1（页面无事件）",
+      "L1 删除无数据观测系统: c1_os2（页面无事件）"
+    ],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "text_id": "ODQNv29i2_p01",
+  "group": "B",
+  "extraction": {
+    "events": [
+      {
+        "local_id": "e1",
+        "class": "OrbitManeuverEvent",
+        "slots": {
+          "affectsObject": "iss",
+          "changesOrbit": "orbit1",
+          "hasEventID": "pdam1",
+          "hasManeuverType": "collision avoidance",
+          "hasOccurrenceTime": "2024-11-19T03:24:00Z",
+          "hasStartTime": "2024-11-19T03:24:00Z",
+          "hasEndTime": "2024-11-19T03:24:00Z",
+          "involvesObject": "fragment1",
+          "occursInOrbit": "orbit1"
+        },
+        "evidence_quote": "The first PDAM took place at 3:24 GMT on 19 November 2024."
+      },
+      {
+        "local_id": "e2",
+        "class": "FragmentationEvent",
+        "slots": {
+          "affectsObject": "fragment1",
+          "hasEventID": "fragmentation1",
+          "hasOccurrenceTime": "2015-01-01T00:00:00Z",
+          "hasStartTime": "2015-01-01T00:00:00Z",
+          "hasEndTime": "2015-01-01T00:00:00Z",
+          "involvesObject": "dmsp_f13",
+          "occursInOrbit": "orbit2"
+        },
+        "evidence_quote": "The avoided object (International Designator 1995-015FU, U.S. Satellite Catalog Number 40680) was a fragment generated from the accidental explosion of a Defense Meteorological Satellite Program (DMSP) 5D-2 F13 spacecraft in 2015"
+      },
+      {
+        "local_id": "e3",
+        "class": "OrbitManeuverEvent",
+        "slots": {
+          "affectsObject": "iss",
+          "changesOrbit": "orbit1",
+          "hasEventID": "pdam2",
+          "hasManeuverType": "collision avoidance",
+          "hasOccurrenceTime": "2024-11-25T03:30:00Z",
+          "hasStartTime": "2024-11-25T03:30:00Z",
+          "hasEndTime": "2024-11-25T03:30:00Z",
+          "involvesObject": "fragment2",
+          "occursInOrbit": "orbit1"
+        },
+        "evidence_quote": "the ISS conducted another PDAM. The target this time was a different fragment (International Designator 1999-025AEN, U.S. Satellite Catalog Number 30423)"
+      },
+      {
+        "local_id": "e4",
+        "class": "FragmentationEvent",
+        "slots": {
+          "affectsObject": "fragment2",
+          "hasEventID": "fragmentation2",
+          "hasOccurrenceTime": "2007-01-01T00:00:00Z",
+          "hasStartTime": "2007-01-01T00:00:00Z",
+          "hasEndTime": "2007-01-01T00:00:00Z",
+          "involvesObject": "fengyun_1c",
+          "occursInOrbit": "orbit3"
+        },
+        "evidence_quote": "which was generated from the Fengyun-1C (FY-1C) anti-satellite test conducted by China in 2007"
+      }
+    ],
+    "entities": [
+      {
+        "local_id": "iss",
+        "class": "Satellite",
+        "slots": {
+          "hasObjectName": "International Space Station (ISS)",
+          "hasObjectID": "iss"
+        }
+      },
+      {
+        "local_id": "fragment1",
+        "class": "SpaceDebris",
+        "slots": {
+          "hasObjectName": "fragment generated from the accidental explosion of a Defense Meteorological Satellite Program (DMSP) 5D-2 F13 spacecraft",
+          "hasObjectID": "fragment1"
+        }
+      },
+      {
+        "local_id": "fragment2",
+        "class": "SpaceDebris",
+        "slots": {
+          "hasObjectName": "fragment generated from the Fengyun-1C (FY-1C) anti-satellite test",
+          "hasObjectID": "fragment2"
+        }
+      },
+      {
+        "local_id": "orbit1",
+        "class": "Orbit",
+        "slots": {
+          "hasObjectName": "ISS orbit",
+          "hasObjectID": "orbit1"
+        }
+      },
+      {
+        "local_id": "orbit2",
+        "class": "Orbit",
+        "slots": {
+          "hasObjectName": "orbit of DMSP 5D-2 F13",
+          "hasObjectID": "orbit2"
+        }
+      },
+      {
+        "local_id": "orbit3",
+        "class": "Orbit",
+        "slots": {
+          "hasObjectName": "orbit of Fengyun-1C (FY-1C)",
+          "hasObjectID": "orbit3"
+        }
+      }
+    ],
+    "causal_assertions": []
+  },
+  "meta": {
+    "json_valid": true,
+    "finish_reason": "stop",
+    "error": null,
+    "latency_s": 27.338,
+    "prompt_tokens": 1944,
+    "completion_tokens": 1244
+  },
+  "raw_output": "{\n  \"events\": [\n    {\n      \"local_id\": \"e1\",\n      \"class\": \"OrbitManeuverEvent\",\n      \"slots\": {\n        \"affectsObject\": \"iss\",\n        \"changesOrbit\": \"orbit1\",\n        \"hasEventID\": \"pdam1\",\n        \"hasManeuverType\": \"collision avoidance\",\n        \"hasOccurrenceTime\": \"2024-11-19T03:24:00Z\",\n        \"hasStartTime\": \"2024-11-19T03:24:00Z\",\n        \"hasEndTime\": \"2024-11-19T03:24:00Z\",\n        \"involvesObject\": \"fragment1\",\n        \"occursInOrbit\": \"orbit1\"\n      },\n      \"evidence_quote\": \"The first PDAM took place at 3:24 GMT on 19 November 2024.\"\n    },\n    {\n      \"local_id\": \"e2\",\n      \"class\": \"FragmentationEvent\",\n      \"slots\": {\n        \"affectsObject\": \"fragment1\",\n        \"hasEventID\": \"fragmentation1\",\n        \"hasOccurrenceTime\": \"2015-01-01T00:00:00Z\",\n        \"hasStartTime\": \"2015-01-01T00:00:00Z\",\n        \"hasEndTime\": \"2015-01-01T00:00:00Z\",\n        \"involvesObject\": \"dmsp_f13\",\n        \"occursInOrbit\": \"orbit2\"\n      },\n      \"evidence_quote\": \"The avoided object (International Designator 1995-015FU, U.S. Satellite Catalog Number 40680) was a fragment generated from the accidental explosion of a Defense Meteorological Satellite Program (DMSP) 5D-2 F13 spacecraft in 2015\"\n    },\n    {\n      \"local_id\": \"e3\",\n      \"class\": \"OrbitManeuverEvent\",\n      \"slots\": {\n        \"affectsObject\": \"iss\",\n        \"changesOrbit\": \"orbit1\",\n        \"hasEventID\": \"pdam2\",\n        \"hasManeuverType\": \"collision avoidance\",\n        \"hasOccurrenceTime\": \"2024-11-25T03:30:00Z\",\n        \"hasStartTime\": \"2024-11-25T03:30:00Z\",\n        \"hasEndTime\": \"2024-11-25T03:30:00Z\",\n        \"involvesObject\": \"fragment2\",\n        \"occursInOrbit\": \"orbit1\"\n      },\n      \"evidence_quote\": \"the ISS conducted another PDAM. The target this time was a different fragment (International Designator 1999-025AEN, U.S. Satellite Catalog Number 30423)\"\n    },\n    {\n      \"local_id\": \"e4\",\n      \"class\": \"FragmentationEvent\",\n      \"slots\": {\n        \"affectsObject\": \"fragment2\",\n        \"hasEventID\": \"fragmentation2\",\n        \"hasOccurrenceTime\": \"2007-01-01T00:00:00Z\",\n        \"hasStartTime\": \"2007-01-01T00:00:00Z\",\n        \"hasEndTime\": \"2007-01-01T00:00:00Z\",\n        \"involvesObject\": \"fengyun_1c\",\n        \"occursInOrbit\": \"orbit3\"\n      },\n      \"evidence_quote\": \"which was generated from the Fengyun-1C (FY-1C) anti-satellite test conducted by China in 2007\"\n    }\n  ],\n  \"entities\": [\n    {\n      \"local_id\": \"iss\",\n      \"class\": \"Satellite\",\n      \"slots\": {\n        \"hasObjectName\": \"International Space Station (ISS)\",\n        \"hasObjectID\": \"iss\"\n      }\n    },\n    {\n      \"local_id\": \"fragment1\",\n      \"class\": \"SpaceDebris\",\n      \"slots\": {\n        \"hasObjectName\": \"fragment generated from the accidental explosion of a Defense Meteorological Satellite Program (DMSP) 5D-2 F13 spacecraft\",\n        \"hasObjectID\": \"fragment1\"\n      }\n    },\n    {\n      \"local_id\": \"fragment2\",\n      \"class\": \"SpaceDebris\",\n      \"slots\": {\n        \"hasObjectName\": \"fragment generated from the Fengyun-1C (FY-1C) anti-satellite test\",\n        \"hasObjectID\": \"fragment2\"\n      }\n    },\n    {\n      \"local_id\": \"orbit1\",\n      \"class\": \"Orbit\",\n      \"slots\": {\n        \"hasObjectName\": \"ISS orbit\",\n        \"hasObjectID\": \"orbit1\"\n      }\n    },\n    {\n      \"local_id\": \"orbit2\",\n      \"class\": \"Orbit\",\n      \"slots\": {\n        \"hasObjectName\": \"orbit of DMSP 5D-2 F13\",\n        \"hasObjectID\": \"orbit2\"\n      }\n    },\n    {\n      \"local_id\": \"orbit3\",\n      \"class\": \"Orbit\",\n      \"slots\": {\n        \"hasObjectName\": \"orbit of Fengyun-1C (FY-1C)\",\n        \"hasObjectID\": \"orbit3\"\n      }\n    }\n  ],\n  \"causal_assertions\": []\n}"
+}

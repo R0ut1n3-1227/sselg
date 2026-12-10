@@ -1,0 +1,115 @@
+{
+  "text_id": "ssee_00243",
+  "issue": "ODQNv19i1",
+  "page": 8,
+  "split": "train",
+  "tags": [
+    "DetectionEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "The 6th International Association for the Advancement of Space Safety (IAASS) Workshop on Public Safety of Launch & Reentry Operations, 23-24 October 2014, Stuttgart, Germany, The 6th International Association for the Advancement of Space Safety (IAASS) Workshop on Public Safety of Launch & Reentry Operations was held 23-24 October in Stuttgart, Germany. The launch reentry workshop serves as the official meeting of the IAASS Launch and Reentry Safety Committee and was attended by representatives from the U.S. Federal Aviation Administration (FAA), NASA, the European Space Agency (ESA), and the space agencies of France (CNES), Germany (DLR), Japan (JAXA), and South Korea (KARI). The focus of this meeting was defining the terms of reference and structure of the committee as well as determining a roadmap for topics of collaboration including policy, analysis methods, and technical issues associated with launch and reentry safety. ♦",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 80,
+        "latency_s": 1.49
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 75,
+        "latency_s": 1.33
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 76,
+        "latency_s": 1.37
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.48
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 46,
+        "latency_s": 0.84
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00243",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

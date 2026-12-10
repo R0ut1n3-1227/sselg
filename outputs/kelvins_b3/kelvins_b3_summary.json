@@ -1,0 +1,22 @@
+{
+  "n_events": 100,
+  "formal_pass": 100,
+  "formal_refused": 0,
+  "zero_violations": 100,
+  "converged_within_max_iter": 100,
+  "total_b3_transitsTo": 176,
+  "total_b3_degradesTo": 0,
+  "total_b3_recoversTo": 94,
+  "derived_state_totals": {
+    "NormalSituationState": 740,
+    "AttentionSituationState": 614,
+    "WarningSituationState": 75,
+    "DangerousSituationState": 0
+  },
+  "mean_seconds": 241.15,
+  "strata": {
+    "degrade": 40,
+    "recover": 40,
+    "warning": 20
+  }
+}

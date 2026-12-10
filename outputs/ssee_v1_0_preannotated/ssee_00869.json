@@ -1,0 +1,97 @@
+{
+  "text_id": "ssee_00869",
+  "issue": "ODQNv19i4",
+  "page": 11,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "TrackingEvent"
+  ],
+  "text": "There were also four technical short courses available at the conference. Of these, Thomas Schildknecht presented on observing and characterizing orbital debris. Following the AMOS conference, the Non-Imaging Space Object Identification Workshop, hosted by Paul Kervin, was held over a two-day span. Four presentations from ODPO were delivered including preliminary results from UKIRT spectra data by Sue Lederer; optical observation planning to observe in an orbit scan mode focused on GEO break-up events by James Frith; and initial assessment of the Space Surveillance Telescope data set by Brent Buckalew. Lastly, Heather Cowardin presented plans and status updates for characterization of orbital debris using hypervelocity groundbased tests, specifically DebriSat. ♦",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 82,
+        "latency_s": 1.49
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 67,
+        "latency_s": 1.19
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 78,
+        "latency_s": 1.39
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00869",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

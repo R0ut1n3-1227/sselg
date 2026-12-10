@@ -1,0 +1,171 @@
+{
+  "text_id": "ssee_00086",
+  "issue": "ODQNv18i1",
+  "page": 2,
+  "split": "dev",
+  "tags": [
+    "TrackingEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "To date, the U.S. Space Surveillance Network has cataloged nearly 3400 distinct debris from the former meteorological satellite. These debris range in size from 5 cm to nearly a meter. The accompanying graphic indicates that the rate of reentry of these debris has been very slow, due in part to the high altitude of Fengyun-1C at the time of the ill-advised test, i.e., 860 km, and in part to the recent lower-than-normal level of solar activity. Fifty percent of the debris could still be in orbit 20 years after the event [1].",
+  "link_details": [
+    {
+      "mention": "former meteorological satellite debris",
+      "old_id": "c0_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "Fengyun-1C debris",
+      "old_id": "c1_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 280,
+        "latency_s": 5.04
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 585,
+        "latency_s": 10.5
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00086",
+    "b_v1": {
+      "triples": 31,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceDebris": 2,
+        "entity_typed:Orbit": 2,
+        "event_typed:DebrisRiskEvent": 1,
+        "provenance:ObservationData": 1,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 31,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceDebris": 2,
+        "entity_typed:Orbit": 2,
+        "event_typed:DebrisRiskEvent": 1,
+        "provenance:ObservationData": 1,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "c_full": {
+      "triples": 31,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceDebris": 2,
+        "entity_typed:Orbit": 2,
+        "event_typed:DebrisRiskEvent": 1,
+        "provenance:ObservationData": 1,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c1_e1",
+          "class": "DebrisRiskEvent",
+          "slots": {
+            "affectsObject": "c1_o1",
+            "hasEndTime": "2029-01-01T00:00:00Z",
+            "hasEventID": "reentry-rate-slow",
+            "hasOccurrenceTime": "2007-01-11T00:00:00Z",
+            "hasStartTime": "2007-01-11T00:00:00Z",
+            "involvesObject": "c1_o1",
+            "occursInOrbit": "c1_o2"
+          },
+          "evidence_quote": "Fifty percent of the debris could still be in orbit 20 years after the event [1]"
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasObjectID": "former meteorological satellite debris",
+            "hasSize": 0.05,
+            "hasOrbit": "c0_o2"
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c1_o1",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasLaunchCountry": "China",
+            "hasMass": null,
+            "hasObjectID": "Fengyun-1C debris",
+            "hasObjectName": "Fengyun-1C debris",
+            "hasOperatorName": null,
+            "hasOrbit": "c1_o2",
+            "hasSize": null
+          }
+        },
+        {
+          "local_id": "c1_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

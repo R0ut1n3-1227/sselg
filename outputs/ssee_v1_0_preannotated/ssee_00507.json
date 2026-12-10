@@ -1,0 +1,162 @@
+{
+  "text_id": "ssee_00507",
+  "issue": "ODQNv29i3",
+  "page": 8,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "TrackingEvent",
+    "DebrisRiskEvent",
+    "ResponseMeasure"
+  ],
+  "text": "followed by a series of presentations from members representing NASA and the DOD. The ODPO opened with a presentation on recent updates to the Debris Assessment Software (DAS) and Object Reentry Survival Analysis Tool (ORSAT). Second, the ODPO presented on NASA’s recent efforts in establishing a common understanding of the requirements levied on spacecraft designers and operators for battery passivation at the end of mission and methods for verifying compliance. This presentation was succeeded by an update on the DebriSat project and the fusion of measurements and analysis from the project into the next generation NASA Orbital Debris Engineering Model (ORDEM) 4.0 and NASA Standard Satellite Breakup Model (SSBM). Following this, the ODPO presented on Haystack Ultrawideband Satellite Imaging Radar (HUSIR) and Goldstone Orbital Debris Radar observations of the orbital debris environment.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 85,
+        "latency_s": 1.52
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 102,
+        "latency_s": 1.86
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 68,
+        "latency_s": 1.3
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 382,
+        "latency_s": 6.87
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00507",
+    "b_v1": {
+      "triples": 16,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 1,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00507/c3_o1",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ObservationSystem": 2,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 15,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ObservationSystem": 2,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 15,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ObservationSystem": 2,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 类型错配引用移除: c3_e1.involvesObject c3_o1(ObservationSystem 非 SpaceObject 族)",
+      "L1 观测系统数据挂载: c3_o1.generatesData→data_c3_e1（原值 ['d1']）",
+      "L1 观测系统数据挂载: c3_o2.generatesData→data_c3_e1（原值 ['d2']）"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c3_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "occursInOrbit": "c3_o2",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z"
+          },
+          "evidence_quote": "ODPO presented on Haystack Ultrawideband Satellite Imaging Radar (HUSIR) and Goldstone Orbital Debris Radar observations of the orbital debris environment."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c3_o1",
+          "class": "ObservationSystem",
+          "slots": {
+            "generatesData": "data_c3_e1",
+            "hasLocation": "Haystack Ultrawideband Satellite Imaging Radar"
+          }
+        },
+        {
+          "local_id": "c3_o2",
+          "class": "ObservationSystem",
+          "slots": {
+            "generatesData": "data_c3_e1",
+            "hasLocation": "Goldstone Orbital Debris Radar"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

@@ -1,0 +1,212 @@
+{
+  "text_id": "ssee_00098",
+  "issue": "ODQNv23i4",
+  "page": 2,
+  "split": "dev",
+  "tags": [
+    "FragmentationEvent",
+    "TrackingEvent"
+  ],
+  "text": "The motor was in a highly elliptical 18907 × 541 km-altitude orbit at an inclination of 65° at the timeofthebreakup.Duetodifficulties in tracking objects in deep space elliptical orbits, this event may have produced many more fragmentation debris than have been observed to date.This event represents another SOZ unit fragmentation predicted by analysts of the Air Force Space Command 18th Space Control Squadron [2]. Their analysis indicates that SOZ units experience outgassing prior to the fragmentation event; the main body of the SOZ can then exhibit the effects of outgassing for several days after the event. This technique is useful in prompting additional surveillance of a SOZ unit prior to and post-fragmentation and assessing event time for modeling and risk assessment purposes.",
+  "link_details": [
+    {
+      "mention": "unknown",
+      "old_id": "c0_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "SOZ",
+      "old_id": "c1_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 389,
+        "latency_s": 6.8
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 294,
+        "latency_s": 5.45
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 61,
+        "latency_s": 1.13
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 1,
+      "tok": 301,
+      "latency_s": 5.42
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00098",
+    "b_v1": {
+      "triples": 49,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 2,
+        "entity_typed:Orbit": 2,
+        "unknown_slot:hasPerigeeAltitude": 1,
+        "unknown_slot:hasApogeeAltitude": 1,
+        "unknown_slot:hasInclination": 1,
+        "event_typed:FragmentationEvent": 2,
+        "provenance:ObservationData": 2,
+        "causal_typed:DirectCausalAssertion": 1
+      }
+    },
+    "c_l1": {
+      "triples": 39,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 2,
+        "entity_typed:Orbit": 2,
+        "unknown_slot:hasPerigeeAltitude": 1,
+        "unknown_slot:hasApogeeAltitude": 1,
+        "unknown_slot:hasInclination": 1,
+        "event_typed:FragmentationEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_full": {
+      "triples": 39,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 2,
+        "entity_typed:Orbit": 2,
+        "unknown_slot:hasPerigeeAltitude": 1,
+        "unknown_slot:hasApogeeAltitude": 1,
+        "unknown_slot:hasInclination": 1,
+        "event_typed:FragmentationEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 因果证据无机制词支撑删除: c1 quote='Their analysis indicates that SOZ units experience outgassin'"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c0_o1",
+            "hasEndTime": "2023-01-01T00:00:00Z",
+            "hasEventID": "fragmentation_event_1",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z",
+            "hasStartTime": "2023-01-01T00:00:00Z",
+            "involvesObject": "c0_o1",
+            "occursInOrbit": "c0_o2"
+          },
+          "evidence_quote": "The motor was in a highly elliptical 18907 × 541 km-altitude orbit at an inclination of 65° at the time of the breakup."
+        },
+        {
+          "local_id": "c1_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c1_o1",
+            "hasEndTime": "2023-01-01T00:00:00Z",
+            "hasEventID": "fragmentation-of-soz",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z",
+            "hasStartTime": "2023-01-01T00:00:00Z",
+            "involvesObject": "c1_o1",
+            "occursInOrbit": "c1_orbit1"
+          },
+          "evidence_quote": "SOZ unit fragmentation predicted by analysts of the Air Force Space Command 18th Space Control Squadron"
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasLaunchCountry": "",
+            "hasMass": null,
+            "hasObjectID": "unknown",
+            "hasObjectName": "motor",
+            "hasOperatorName": "",
+            "hasOrbit": "c0_o2",
+            "hasSize": null
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "highly elliptical",
+            "hasPerigeeAltitude": 541,
+            "hasApogeeAltitude": 18907,
+            "hasInclination": 65
+          }
+        },
+        {
+          "local_id": "c1_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "SOZ",
+            "hasOrbit": "c1_orbit1"
+          }
+        },
+        {
+          "local_id": "c1_orbit1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

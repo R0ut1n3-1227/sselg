@@ -1,0 +1,53 @@
+{
+  "text_id": "ODQNv27i4_p05",
+  "group": "B",
+  "extraction": {
+    "events": [
+      {
+        "local_id": "e1",
+        "class": "FragmentationEvent",
+        "slots": {
+          "affectsObject": "o1",
+          "causesEvent": null,
+          "hasEndTime": "2021-11-15T00:00:00Z",
+          "hasEventID": "C1408 ASAT test",
+          "hasOccurrenceTime": "2021-11-15T00:00:00Z",
+          "hasStartTime": "2021-11-15T00:00:00Z",
+          "involvesObject": "o1",
+          "occursInOrbit": "o2"
+        },
+        "evidence_quote": "On 15 November 2021, the C1408 ASAT test generated at least 1500 debris fragments trackable by the SSN as well as many smaller debris fragments."
+      }
+    ],
+    "entities": [
+      {
+        "local_id": "o1",
+        "class": "RocketBody",
+        "slots": {
+          "hasObjectName": "C1408",
+          "hasObjectID": "C1408",
+          "hasOperatorName": "Unknown"
+        }
+      },
+      {
+        "local_id": "o2",
+        "class": "Orbit",
+        "slots": {
+          "hasObjectName": "Sun-synchronous orbit",
+          "hasObjectID": "sun_synchronous_orbit",
+          "hasOperatorName": "NASA"
+        }
+      }
+    ],
+    "causal_assertions": []
+  },
+  "meta": {
+    "json_valid": true,
+    "finish_reason": "stop",
+    "error": null,
+    "latency_s": 8.699,
+    "prompt_tokens": 2174,
+    "completion_tokens": 372
+  },
+  "raw_output": "```json\n{\n  \"events\": [\n    {\n      \"local_id\": \"e1\",\n      \"class\": \"FragmentationEvent\",\n      \"slots\": {\n        \"affectsObject\": \"o1\",\n        \"causesEvent\": null,\n        \"hasEndTime\": \"2021-11-15T00:00:00Z\",\n        \"hasEventID\": \"C1408 ASAT test\",\n        \"hasOccurrenceTime\": \"2021-11-15T00:00:00Z\",\n        \"hasStartTime\": \"2021-11-15T00:00:00Z\",\n        \"involvesObject\": \"o1\",\n        \"occursInOrbit\": \"o2\"\n      },\n      \"evidence_quote\": \"On 15 November 2021, the C1408 ASAT test generated at least 1500 debris fragments trackable by the SSN as well as many smaller debris fragments.\"\n    }\n  ],\n  \"entities\": [\n    {\n      \"local_id\": \"o1\",\n      \"class\": \"RocketBody\",\n      \"slots\": {\n        \"hasObjectName\": \"C1408\",\n        \"hasObjectID\": \"C1408\",\n        \"hasOperatorName\": \"Unknown\"\n      }\n    },\n    {\n      \"local_id\": \"o2\",\n      \"class\": \"Orbit\",\n      \"slots\": {\n        \"hasObjectName\": \"Sun-synchronous orbit\",\n        \"hasObjectID\": \"sun_synchronous_orbit\",\n        \"hasOperatorName\": \"NASA\"\n      }\n    }\n  ],\n  \"causal_assertions\": []\n}\n```"
+}

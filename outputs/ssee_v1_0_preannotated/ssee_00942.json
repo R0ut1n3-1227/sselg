@@ -1,0 +1,412 @@
+{
+  "text_id": "ssee_00942",
+  "issue": "ODQNv28i2",
+  "page": 10,
+  "split": "train",
+  "tags": [
+    "TrackingEvent"
+  ],
+  "text": "0 0 0 2024-007A EINSTEIN PROBE PRC 579 595 29.0 0 1 0 2024-008A TIANXING-1 02 PRC 314 317 95.1 0 1 0 2024-009A YUNYAO-1 18 PRC 471 489 50.0 2 1 0 2024-010A IGS O-8 JPN NO ELEMS. AVAILABLE 0 1 1 2024-011A STARLINK-31127 US 548 550 53.2 21 0 0 2024-012A STARLINK-31189 US 488 488 43.0 22 0 0 2024-013A TIANZHOU 7 PRC 375 386 41.5 0 1 2 2023-063C DALIAN-1 LIANLI PRC 331 351 41.5 2024-014A AXIOM-3 US 212 400 51.6 0 0 1 2024-015A SORAYA IRAN 744 760 64.5 0 1 1 2024-016A OBJECT A PRC 519 540 97.5 2024-016B OBJECT B PRC 520 541 97.5 2024-016C OBJECT C PRC 520 541 97.5 2024-016D OBJECT D PRC 520 541 97.5 2024-016E OBJECT E PRC 279 517 97.7 2024-016F OBJECT F PRC 520 540 97.5 2024-017A STARLINK-31233 US 480 483 53.2 21 0 0 2024-018A OBJECT A IRAN 456 1108 58.7 2024-018B OBJECT B IRAN 456 1103 58.7 2024-018C OBJECT C IRAN 457 1099 58.7 2024-018D OBJECT D IRAN 456 1099 58.7 2024-019A STARLINK-31238 US 430 431 43.0 22 0 0 2024-020A STARLINK-31306 US 481 483 53.2 21 0 0 2024-021A CYGNUS NG-20 US 415 423 51.6 0 0 0 2021-102N DRUMS TARGET-2 JPN 527 552 97.5 2024-022A LEMUR 2 NIMBUS2000 US 519 540 97.5 3 2 0 (as of 04 March 2024, cataloged by the U.S. SPACE SURVEILLANCE NETWORK)",
+  "link_details": [
+    {
+      "mention": "2024-016B",
+      "old_id": "c2_o1",
+      "method": "cospar",
+      "norad": 58821,
+      "cospar": "2024-016B",
+      "class": "Satellite→Payload",
+      "orbit": "SSO/LowEarthOrbit/T=87.65min",
+      "global_id": "obj_norad_58821"
+    },
+    {
+      "mention": "2024-016C",
+      "old_id": "c2_o2",
+      "method": "cospar",
+      "norad": 58822,
+      "cospar": "2024-016C",
+      "class": "Satellite→Payload",
+      "orbit": "SSO/LowEarthOrbit/T=94.49min",
+      "global_id": "obj_norad_58822"
+    },
+    {
+      "mention": "2024-016D",
+      "old_id": "c2_o3",
+      "method": "cospar",
+      "norad": 58823,
+      "cospar": "2024-016D",
+      "class": "Satellite→Payload",
+      "orbit": "SSO/LowEarthOrbit/T=91.83min",
+      "global_id": "obj_norad_58823"
+    },
+    {
+      "mention": "2024-016E",
+      "old_id": "c2_o4",
+      "method": "cospar",
+      "norad": 58824,
+      "cospar": "2024-016E",
+      "class": "Satellite→RocketBody",
+      "orbit": "SSO/LowEarthOrbit/T=87.46min",
+      "global_id": "obj_norad_58824"
+    },
+    {
+      "mention": "2024-016F",
+      "old_id": "c2_o5",
+      "method": "cospar",
+      "norad": 58825,
+      "cospar": "2024-016F",
+      "class": "Satellite→Payload",
+      "orbit": "SSO/LowEarthOrbit/T=87.71min",
+      "global_id": "obj_norad_58825"
+    },
+    {
+      "mention": "STARLINK-31233",
+      "old_id": "c2_o6",
+      "method": "name",
+      "norad": 58826,
+      "cospar": "2024-017A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=93.85min",
+      "global_id": "obj_norad_58826"
+    },
+    {
+      "mention": "2024-021A",
+      "old_id": "c4_o1",
+      "method": "cospar",
+      "norad": 58898,
+      "cospar": "2024-021A",
+      "class": "SpaceObject→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=92.96min",
+      "global_id": "obj_norad_58898"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 113,
+        "latency_s": 2.18
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 89,
+        "latency_s": 1.7
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 736,
+        "latency_s": 13.22
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 69,
+        "latency_s": 1.45
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 496,
+        "latency_s": 8.98
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00942",
+    "b_v1": {
+      "triples": 80,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 7,
+        "entity_typed:Payload": 6,
+        "entity_typed:RocketBody": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 80,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 7,
+        "entity_typed:Payload": 6,
+        "entity_typed:RocketBody": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 80,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 7,
+        "entity_typed:Payload": 6,
+        "entity_typed:RocketBody": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c4_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "affectsObject": "obj_norad_58898",
+            "hasOccurrenceTime": "2024-03-04T00:00:00Z",
+            "occursInOrbit": "c4_o2"
+          },
+          "evidence_quote": "2024-021A CYGNUS NG-20 US 415 423 51.6 0 0 0 2021-102N DRUMS TARGET-2 JPN 527 552 97.5 2024-022A LEMUR 2 NIMBUS2000 US 519 540 97.5 3 2 0 (as of 04 March 2024, cataloged by the U.S. SPACE SURVEILLANCE NETWORK)"
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_58821",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 87.65
+          }
+        },
+        {
+          "local_id": "obj_norad_58821",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2024-016B",
+            "hasObjectName": "TAIJING-1 03",
+            "hasLaunchCountry": "PRC",
+            "hasMass": 520,
+            "hasSize": 541,
+            "hasOrbit": "orbit_norad_58821"
+          },
+          "_linked": {
+            "norad": 58821,
+            "method": "cospar",
+            "satcat_name": "TAIJING-1 03",
+            "object_type": "PAY",
+            "launch_date": "2024-01-23"
+          }
+        },
+        {
+          "local_id": "orbit_norad_58822",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 94.49
+          }
+        },
+        {
+          "local_id": "obj_norad_58822",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2024-016C",
+            "hasObjectName": "TAIJING-3 02",
+            "hasLaunchCountry": "PRC",
+            "hasMass": 520,
+            "hasSize": 541,
+            "hasOrbit": "orbit_norad_58822"
+          },
+          "_linked": {
+            "norad": 58822,
+            "method": "cospar",
+            "satcat_name": "TAIJING-3 02",
+            "object_type": "PAY",
+            "launch_date": "2024-01-23"
+          }
+        },
+        {
+          "local_id": "orbit_norad_58823",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 91.83
+          }
+        },
+        {
+          "local_id": "obj_norad_58823",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2024-016D",
+            "hasObjectName": "TAIJING-4 03",
+            "hasLaunchCountry": "PRC",
+            "hasMass": 520,
+            "hasSize": 541,
+            "hasOrbit": "orbit_norad_58823"
+          },
+          "_linked": {
+            "norad": 58823,
+            "method": "cospar",
+            "satcat_name": "TAIJING-4 03",
+            "object_type": "PAY",
+            "launch_date": "2024-01-23"
+          }
+        },
+        {
+          "local_id": "orbit_norad_58824",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 87.46
+          }
+        },
+        {
+          "local_id": "obj_norad_58824",
+          "class": "RocketBody",
+          "slots": {
+            "hasObjectID": "2024-016E",
+            "hasObjectName": "LIJIAN-1A R/B",
+            "hasLaunchCountry": "PRC",
+            "hasMass": 279,
+            "hasSize": 517,
+            "hasOrbit": "orbit_norad_58824"
+          },
+          "_linked": {
+            "norad": 58824,
+            "method": "cospar",
+            "satcat_name": "LIJIAN-1A R/B",
+            "object_type": "R/B",
+            "launch_date": "2024-01-23"
+          }
+        },
+        {
+          "local_id": "orbit_norad_58825",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 87.71
+          }
+        },
+        {
+          "local_id": "obj_norad_58825",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2024-016F",
+            "hasObjectName": "TAIJING-2 02",
+            "hasLaunchCountry": "PRC",
+            "hasMass": 520,
+            "hasSize": 540,
+            "hasOrbit": "orbit_norad_58825"
+          },
+          "_linked": {
+            "norad": 58825,
+            "method": "cospar",
+            "satcat_name": "TAIJING-2 02",
+            "object_type": "PAY",
+            "launch_date": "2024-01-23"
+          }
+        },
+        {
+          "local_id": "orbit_norad_58826",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 93.85
+          }
+        },
+        {
+          "local_id": "obj_norad_58826",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2024-017A",
+            "hasObjectName": "STARLINK-31233",
+            "hasLaunchCountry": "US",
+            "hasMass": 480,
+            "hasSize": 483,
+            "hasOrbit": "orbit_norad_58826"
+          },
+          "_linked": {
+            "norad": 58826,
+            "method": "name",
+            "satcat_name": "STARLINK-31233",
+            "object_type": "PAY",
+            "launch_date": "2024-01-24"
+          }
+        },
+        {
+          "local_id": "orbit_norad_58898",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 92.96
+          }
+        },
+        {
+          "local_id": "obj_norad_58898",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2024-021A",
+            "hasObjectName": "CYGNUS NG-20",
+            "hasLaunchCountry": "US",
+            "hasOrbit": "orbit_norad_58898"
+          },
+          "_linked": {
+            "norad": 58898,
+            "method": "cospar",
+            "satcat_name": "CYGNUS NG-20",
+            "object_type": "PAY",
+            "launch_date": "2024-01-30"
+          }
+        },
+        {
+          "local_id": "c4_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

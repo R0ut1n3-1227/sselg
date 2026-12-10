@@ -1,0 +1,480 @@
+{
+  "text_id": "ssee_01084",
+  "issue": "ODQNv18i3",
+  "page": 1,
+  "split": "test",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent",
+    "TrackingEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "National Aeronautics and Space Administration Volume 18, Issue 3 July 2014 Seven small suspected and confirmed breakups have occurred in low Earth orbit since late March. The first was Cosmos 1867 (International Designator 1987-060A, U.S. Strategic Command [USSTRATCOM] Space Surveillance Network [SSN] catalog number 18187), a Plazma-A-class spacecraft launched by the former Soviet Union to test a new, advanced nuclear power supply. Cosmos 1867 is a sister to Cosmos 1818, which created a similar debris cloud in July 2008 (see ODQN, January 2009, p. 1 and Figure 1). As with Cosmos 1818, the cause of the breakup is unknown, although six objects identified as “coolant” were added to the SSN catalog of orbiting objects. It is suspected that the debris are leaked sodium potassium coolant released either through a hypervelocity impact of a small particle or some other breach in a coolant tube through thermal cycling. Cosmos 1867 was in a 775 x 800 km orbit at a 65° inclination at the time of the breakup. A Delta 2 second-stage rocket body (International Designator 1999-008D, SSN# 25637) experienced a possible breakup on 30 April that resulted in six additional objects entering the SSN catalog. The Delta 2 launched from Vandenberg Air Force Base in February 1999 and carried the Advanced Research and Global Observation Satellite (ARGOS) and two secondary payloads; ØRSTED, the first Danish satellite, and SUNSAT, a South African satellite, into orbit. The rocket body was in a 96.5° inclined 635 x 840 km orbit.",
+  "link_details": [
+    {
+      "mention": "1987-060A",
+      "old_id": "c1_o1",
+      "method": "cospar",
+      "norad": 18187,
+      "cospar": "1987-060A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=100.59min",
+      "global_id": "obj_norad_18187"
+    },
+    {
+      "mention": "unknown",
+      "old_id": "c3_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "1999-008D",
+      "old_id": "c4_o2",
+      "method": "cospar",
+      "norad": 25637,
+      "cospar": "1999-008D",
+      "class": "RocketBody",
+      "orbit": "SSO/LowEarthOrbit/T=99.35min",
+      "global_id": "obj_norad_25637"
+    },
+    {
+      "mention": "ARGOS",
+      "old_id": "c5_o1",
+      "method": "name",
+      "norad": 25634,
+      "cospar": "1999-008A",
+      "class": "Satellite→Payload",
+      "orbit": "SSO/LowEarthOrbit/T=101.41min",
+      "global_id": "obj_norad_25634"
+    },
+    {
+      "mention": "ØRSTED",
+      "old_id": "c5_o3",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "SUNSAT",
+      "old_id": "c5_o4",
+      "method": "name",
+      "norad": 25636,
+      "cospar": "1999-008C",
+      "class": "Satellite→Payload",
+      "orbit": "SSO/LowEarthOrbit/T=99.55min",
+      "global_id": "obj_norad_25636"
+    },
+    {
+      "mention": "Delta 2",
+      "old_id": "c5_o5",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "(清理未引用占位轨道 ×2)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 6,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 238,
+        "latency_s": 4.22
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 255,
+        "latency_s": 4.47
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 335,
+        "latency_s": 5.98
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 302,
+        "latency_s": 5.47
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 376,
+        "latency_s": 6.68
+      },
+      {
+        "chunk": 5,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 335,
+        "latency_s": 5.85
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 2,
+      "tok": 708,
+      "latency_s": 12.92
+    }
+  },
+  "repair": {
+    "text_id": "ssee_01084",
+    "b_v1": {
+      "triples": 130,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 6,
+        "followsEvent": 6,
+        "causesEvent": 2
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 4,
+        "entity_typed:Payload": 4,
+        "entity_typed:Orbit": 4,
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:RocketBody": 1,
+        "entity_typed:Satellite": 1,
+        "event_typed:FragmentationEvent": 4,
+        "provenance:ObservationData": 4,
+        "causal_typed:DirectCausalAssertion": 1,
+        "causal_typed:IndirectCausalAssertion": 1
+      }
+    },
+    "c_l1": {
+      "triples": 129,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 6,
+        "followsEvent": 6,
+        "causesEvent": 2
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 4,
+        "entity_typed:Payload": 4,
+        "entity_typed:Orbit": 4,
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:RocketBody": 1,
+        "entity_typed:Satellite": 1,
+        "event_typed:FragmentationEvent": 4,
+        "provenance:ObservationData": 4,
+        "causal_typed:DirectCausalAssertion": 1,
+        "causal_typed:IndirectCausalAssertion": 1
+      }
+    },
+    "c_full": {
+      "triples": 129,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 6,
+        "followsEvent": 6,
+        "causesEvent": 2
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 4,
+        "entity_typed:Payload": 4,
+        "entity_typed:Orbit": 4,
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:RocketBody": 1,
+        "entity_typed:Satellite": 1,
+        "event_typed:FragmentationEvent": 4,
+        "provenance:ObservationData": 4,
+        "causal_typed:DirectCausalAssertion": 1,
+        "causal_typed:IndirectCausalAssertion": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 悬空对象引用删除: c0_e1.affectsObject ['']",
+      "L1 悬空对象引用删除: c0_e1.involvesObject ['']",
+      "L1 悬空对象引用删除: c0_e1.occursInOrbit ['leo']"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "hasEndTime": "2014-07-01T00:00:00Z",
+            "hasEventID": "fragmentation_event_2014",
+            "hasOccurrenceTime": "2014-03-31T00:00:00Z",
+            "hasStartTime": "2014-03-31T00:00:00Z"
+          },
+          "evidence_quote": "Seven small suspected and confirmed breakups have occurred in low Earth orbit since late March."
+        },
+        {
+          "local_id": "c2_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_18187",
+            "hasEndTime": "2008-07-31T23:59:59Z",
+            "hasEventID": "Cosmos 1867 fragmentation event",
+            "hasOccurrenceTime": "2008-07-01T00:00:00Z",
+            "hasStartTime": "2008-07-01T00:00:00Z",
+            "involvesObject": "obj_norad_18187",
+            "occursInOrbit": "c2_o2"
+          },
+          "evidence_quote": "Cosmos 1867 is a sister to Cosmos 1818, which created a similar debris cloud in July 2008 (see ODQN, January 2009, p. 1 and Figure 1)."
+        },
+        {
+          "local_id": "c3_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c3_o1",
+            "hasEndTime": "2023-01-01T00:00:00Z",
+            "hasEventID": "fragmentation_event_1",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z",
+            "hasStartTime": "2023-01-01T00:00:00Z",
+            "occursInOrbit": "c3_o_orbit"
+          },
+          "evidence_quote": "As with Cosmos 1818, the cause of the breakup is unknown, although six objects identified as “coolant” were added to the SSN catalog of orbiting objects."
+        },
+        {
+          "local_id": "c4_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_25637",
+            "hasEndTime": "1999-04-30T00:00:00Z",
+            "hasEventID": "FragmentationEvent_1999_008D",
+            "hasOccurrenceTime": "1999-04-30T00:00:00Z",
+            "hasStartTime": "1999-04-30T00:00:00Z",
+            "involvesObject": "obj_norad_25637",
+            "occursInOrbit": "c4_o3"
+          },
+          "evidence_quote": "A Delta 2 second-stage rocket body (International Designator 1999-008D, SSN# 25637) experienced a possible breakup on 30 April that resulted in six additional objects entering the SSN catalog."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_18187",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 100.59
+          }
+        },
+        {
+          "local_id": "obj_norad_18187",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "1987-060A",
+            "hasObjectName": "COSMOS 1867",
+            "hasOperatorName": "former Soviet Union",
+            "hasLaunchCountry": "Soviet Union",
+            "hasOrbit": "orbit_norad_18187"
+          },
+          "_linked": {
+            "norad": 18187,
+            "method": "cospar",
+            "satcat_name": "COSMOS 1867",
+            "object_type": "PAY",
+            "launch_date": "1987-07-10"
+          }
+        },
+        {
+          "local_id": "c2_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c3_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "unknown",
+            "hasOrbit": "c3_o_orbit"
+          }
+        },
+        {
+          "local_id": "c3_o_orbit",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "orbit_norad_25637",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 99.35
+          }
+        },
+        {
+          "local_id": "obj_norad_25637",
+          "class": "RocketBody",
+          "slots": {
+            "hasLaunchCountry": "USA",
+            "hasObjectID": "1999-008D",
+            "hasOperatorName": "unknown",
+            "hasOrbit": "orbit_norad_25637",
+            "hasSize": 0,
+            "hasMass": 0,
+            "hasObjectName": "DELTA 2 R/B"
+          },
+          "_linked": {
+            "norad": 25637,
+            "method": "cospar",
+            "satcat_name": "DELTA 2 R/B",
+            "object_type": "R/B",
+            "launch_date": "1999-02-23"
+          }
+        },
+        {
+          "local_id": "c4_o3",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "orbit_norad_25634",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 101.41
+          }
+        },
+        {
+          "local_id": "obj_norad_25634",
+          "class": "Payload",
+          "slots": {
+            "hasLaunchCountry": "USA",
+            "hasObjectID": "1999-008A",
+            "hasObjectName": "ARGOS",
+            "hasOrbit": "orbit_norad_25634"
+          },
+          "_linked": {
+            "norad": 25634,
+            "method": "name",
+            "satcat_name": "ARGOS",
+            "object_type": "PAY",
+            "launch_date": "1999-02-23"
+          }
+        },
+        {
+          "local_id": "c5_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c5_o3",
+          "class": "Satellite",
+          "slots": {
+            "hasLaunchCountry": "Denmark",
+            "hasObjectID": "ØRSTED",
+            "hasObjectName": "ØRSTED",
+            "hasOrbit": "c5_o2"
+          }
+        },
+        {
+          "local_id": "orbit_norad_25636",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 99.55
+          }
+        },
+        {
+          "local_id": "obj_norad_25636",
+          "class": "Payload",
+          "slots": {
+            "hasLaunchCountry": "South Africa",
+            "hasObjectID": "1999-008C",
+            "hasObjectName": "SUNSAT (SO-35)",
+            "hasOrbit": "orbit_norad_25636"
+          },
+          "_linked": {
+            "norad": 25636,
+            "method": "name",
+            "satcat_name": "SUNSAT (SO-35)",
+            "object_type": "PAY",
+            "launch_date": "1999-02-23"
+          }
+        },
+        {
+          "local_id": "c5_o5",
+          "class": "Payload",
+          "slots": {
+            "hasLaunchCountry": "USA",
+            "hasObjectID": "Delta 2",
+            "hasObjectName": "Delta 2",
+            "hasOrbit": "c5_o2"
+          }
+        }
+      ],
+      "causal_assertions": [
+        {
+          "local_id": "c1",
+          "class": "DirectCausalAssertion",
+          "cause": "c2_e1",
+          "effect": "c3_e1",
+          "slots": {
+            "hasCausalMechanism": "The cause of the breakup is unknown, but it is suspected that the debris are leaked sodium potassium coolant released either through a hypervelocity impact of a small particle or some other breach in a coolant tube through thermal cycling.",
+            "hasCausalConfidence": 0.8
+          },
+          "evidence_quote": "As with Cosmos 1818, the cause of the breakup is unknown, although six objects identified as “coolant” were added to the SSN catalog of orbiting objects."
+        },
+        {
+          "local_id": "c2",
+          "class": "IndirectCausalAssertion",
+          "cause": "c4_e1",
+          "effect": "c0_e1",
+          "slots": {
+            "hasCausalMechanism": "The Delta 2 second-stage rocket body experienced a possible breakup on 30 April that resulted in six additional objects entering the SSN catalog.",
+            "hasCausalConfidence": 0.7
+          },
+          "evidence_quote": "A Delta 2 second-stage rocket body (International Designator 1999-008D, SSN# 25637) experienced a possible breakup on 30 April that resulted in six additional objects entering the SSN catalog."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "text_id": "ssee_00603",
+  "issue": "ODQNv25i3",
+  "page": 2,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "TrackingEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "geosynchronous Earth orbit (GEO). Both models are based on the U.S. Space Surveillance Network (SSN) catalog, which provides coverage of objects down to approximately 10 cm in LEO and 1 m in GEO, and both include historical and statistically projected future breakup events. The models are tuned using available datasets from in situ and ground-based sensors.Additional details on development and validation of ORDEM 3.1 can be found in [4], and details on MASTER-8 are provided in [2]. One of the primary distinctions between the two models is in their underlying sub-populations. ORDEM 3.1 uses a breakdown by source type to build the underlying populations: intact objects (mission-related debris, spacecraft, and upper stages), fragmentation debris, degradation debris, and Sodium-Potassium (NaK) coolant droplets from the Radar OceanReconnaissanceSatellite(RORSAT)classofspacecraft.However,as originally implemented in ORDEM 3.0 [5], the ORDEM 3.1 output flux includes a breakdown of debris into material density categories to better characterize the potential debris risk posed to upper stages and spacecraft. Five density categories are modeled, including intact objects; low-density (LD, 1.4 g/cm³) fragments; medium-density (MD, 2.8 g/cm³) fragments and degradation debris; high-density (HD, 7.9 g/cm³) fragments and degradation debris; and NaK droplets (0.9 g/cm³). Note while these material density categories represent a range of values, the specific values indicated here are those used for risk assessments.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 65,
+        "latency_s": 1.17
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 68,
+        "latency_s": 1.22
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 80,
+        "latency_s": 1.43
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 77,
+        "latency_s": 1.39
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 52,
+        "latency_s": 0.92
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00603",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

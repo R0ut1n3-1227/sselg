@@ -1,0 +1,1096 @@
+{
+  "text_id": "ssee_00081",
+  "issue": "ODQNv27i1",
+  "page": 2,
+  "split": "dev",
+  "tags": [
+    "OrbitManeuverEvent",
+    "FragmentationEvent",
+    "TrackingEvent",
+    "ResponseMeasure"
+  ],
+  "text": "More 2022 Fragmentations The Top-10 Worst Historical Breakup Events Based on Catalog Data as of 31 January 2023 continued from page 1 Rank International Designator Common Name Year of Breakup Apogee Altitude (km) Perigee Altitude (km) Debris Cataloged Debris in Orbit Assessed Cause of Breakup 1 1999-025A Fengyun-1C 2007 865 845 3532 2793 Anti-satellite (ASAT) test 2 1982-092A Cosmos 1408 2021 490 465 1785 364 ASAT test 3 1993-036A Cosmos 2251 2009 800 775 1715 1021 Accidental collision (with Iridium 33) 4 1994-029B STEP II upper stage 1996 820 585 754 76 Accidental explosion 5 1997-051C Iridium 33 2009 780 775 657 300 Accidental collision (with Cosmos 2251) 6 2022-151B CZ-6A upper stage 2022 847 813 533 529 Accidental explosion 7 2006-026A Cosmos 2421 2008 420 400 509 0 Unknown 8 1986-019C SPOT 1 upper stage 1986 835 805 498 30 Accidental explosion 9 1981-053A Cosmos 1275 1981 1015 960 479 418 Accidental explosion 10 1965-082DM Titan 3C-4 transtage 1965 790 710 473 32 Accidental explosion International Space Station Maneuvers to Avoid Debris for the Third Time in 2022 The International Space Station (ISS) maneuvered to avoid a high-probability collision with a cataloged object for the third time in 2022. The avoided object (International Designator 2011037PP, Catalog Number 52960) was a piece of fragmentation debris generated from the 2020 breakup of a Russian Fregat upper stage tank (ODQN, vol. 24, issue 3, August 2020, pp. 2-3). This collision avoidance maneuver took place at 13:42 GMT on 21 December 2022, and it raised the apogee and perigee altitudes of the ISS by 2.9 and 0.7 km, respectively. The number of ISS collision avoidance maneuvers against large, tracked objects since 1999 has now reached a total of 33. ♦",
+  "link_details": [
+    {
+      "mention": "1999-025A",
+      "old_id": "c1_o1",
+      "method": "cospar",
+      "norad": 25730,
+      "cospar": "1999-025A",
+      "class": "Satellite→Payload",
+      "orbit": "SSO/LowEarthOrbit/T=100.88min",
+      "global_id": "obj_norad_25730"
+    },
+    {
+      "mention": "1982-092A",
+      "old_id": "c1_o3",
+      "method": "cospar",
+      "norad": 13552,
+      "cospar": "1982-092A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=87.4min",
+      "global_id": "obj_norad_13552"
+    },
+    {
+      "mention": "1982-092A",
+      "old_id": "c1_o4",
+      "method": "cospar",
+      "norad": 13552,
+      "merged_into": "obj_norad_13552"
+    },
+    {
+      "mention": "1993-036A",
+      "old_id": "c1_o6",
+      "method": "cospar",
+      "norad": 22675,
+      "cospar": "1993-036A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=100.47min",
+      "global_id": "obj_norad_22675"
+    },
+    {
+      "mention": "1994-029B",
+      "old_id": "c2_o1",
+      "method": "cospar",
+      "norad": 23106,
+      "cospar": "1994-029B",
+      "class": "SpaceObject→RocketBody",
+      "orbit": "LEO/LowEarthOrbit/T=97.5min",
+      "global_id": "obj_norad_23106"
+    },
+    {
+      "mention": "STEP II upper stage",
+      "old_id": "c2_o2",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "1997-051C",
+      "old_id": "c2_o4",
+      "method": "cospar",
+      "norad": 24946,
+      "cospar": "1997-051C",
+      "class": "SpaceObject→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=100.33min",
+      "global_id": "obj_norad_24946"
+    },
+    {
+      "mention": "Iridium 33",
+      "old_id": "c2_o5",
+      "method": "name",
+      "norad": 24946,
+      "merged_into": "obj_norad_24946"
+    },
+    {
+      "mention": "2022-151B",
+      "old_id": "c2_o7",
+      "method": "cospar",
+      "norad": 54236,
+      "cospar": "2022-151B",
+      "class": "SpaceObject→RocketBody",
+      "orbit": "SSO/LowEarthOrbit/T=102.18min",
+      "global_id": "obj_norad_54236"
+    },
+    {
+      "mention": "CZ-6A upper stage",
+      "old_id": "c2_o8",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "1986-019C",
+      "old_id": "c3_o1",
+      "method": "cospar",
+      "norad": 16615,
+      "cospar": "1986-019C",
+      "class": "SpaceObject→RocketBody",
+      "orbit": "SSO/LowEarthOrbit/T=100.46min",
+      "global_id": "obj_norad_16615"
+    },
+    {
+      "mention": "1986-019C",
+      "old_id": "c3_o3",
+      "method": "cospar",
+      "norad": 16615,
+      "merged_into": "obj_norad_16615"
+    },
+    {
+      "mention": "1981-053A",
+      "old_id": "c3_o5",
+      "method": "cospar",
+      "norad": 12504,
+      "cospar": "1981-053A",
+      "class": "SpaceObject→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=104.76min",
+      "global_id": "obj_norad_12504"
+    },
+    {
+      "mention": "1965-082DM",
+      "old_id": "c3_o7",
+      "method": "cospar",
+      "norad": 1822,
+      "cospar": "1965-082DM",
+      "class": "SpaceObject→RocketBody",
+      "orbit": "LEO/LowEarthOrbit/T=87.75min",
+      "global_id": "obj_norad_1822"
+    },
+    {
+      "mention": "ISS",
+      "old_id": "c4_iss",
+      "method": "alias",
+      "norad": 25544,
+      "cospar": "1998-067A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=92.93min",
+      "global_id": "obj_norad_25544"
+    },
+    {
+      "mention": "未指定",
+      "old_id": "c4_object",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "2011037PP",
+      "old_id": "c5_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "ISS",
+      "old_id": "c6_o1",
+      "method": "alias",
+      "norad": 25544,
+      "merged_into": "obj_norad_25544"
+    },
+    {
+      "mention": "(清理未引用占位轨道 ×1)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 8,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 76,
+        "latency_s": 1.49
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 1416,
+        "latency_s": 26.25
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 1097,
+        "latency_s": 19.98
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 1214,
+        "latency_s": 21.83
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 605,
+        "latency_s": 11.15
+      },
+      {
+        "chunk": 5,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 368,
+        "latency_s": 6.4
+      },
+      {
+        "chunk": 6,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 328,
+        "latency_s": 6.13
+      },
+      {
+        "chunk": 7,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 46,
+        "latency_s": 0.85
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 2,
+      "tok": 283,
+      "latency_s": 5.51
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00081",
+    "b_v1": {
+      "triples": 376,
+      "formal_ran": false,
+      "p_codes": [
+        "P18"
+      ],
+      "formal_error": "Formal RDF input refused: P18: 3 events have primary == secondary",
+      "n_violations": 4,
+      "violations_by_shape": {
+        "CollisionRiskEventSpatialPairShape": 3,
+        "EventDataEvidenceShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "EventDataEvidenceShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00081/e2",
+          "message": "空间事件缺少数据证据（detectedFromData 或 supportedByData）",
+          "path": null,
+          "value": "https://w3id.org/tc-sssao/inst/ssee_00081/e2",
+          "severity": "Violation"
+        },
+        {
+          "shape": "CollisionRiskEventSpatialPairShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00081/c1_e2",
+          "message": "碰撞风险事件的主要目标与次要目标不能相同",
+          "path": null,
+          "value": "https://w3id.org/tc-sssao/inst/ssee_00081/c1_e2",
+          "severity": "Violation"
+        },
+        {
+          "shape": "CollisionRiskEventSpatialPairShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00081/c1_e3",
+          "message": "碰撞风险事件的主要目标与次要目标不能相同",
+          "path": null,
+          "value": "https://w3id.org/tc-sssao/inst/ssee_00081/c1_e3",
+          "severity": "Violation"
+        },
+        {
+          "shape": "CollisionRiskEventSpatialPairShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00081/c2_e2",
+          "message": "碰撞风险事件的主要目标与次要目标不能相同",
+          "path": null,
+          "value": "https://w3id.org/tc-sssao/inst/ssee_00081/c2_e2",
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {
+        "precedesEvent": 44,
+        "followsEvent": 44,
+        "leadsToState": 2,
+        "overlapsWithEvent": 2,
+        "causesEvent": 2
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 10,
+        "entity_typed:Payload": 6,
+        "entity_typed:Orbit": 12,
+        "entity_typed:RocketBody": 4,
+        "entity_typed:SpaceObject": 3,
+        "entity_typed:SpaceDebris": 1,
+        "unknown_slot:hasCatalogNumber": 1,
+        "event_typed:FragmentationEvent": 5,
+        "event_typed:CollisionRiskEvent": 6,
+        "event_typed:OrbitManeuverEvent": 2,
+        "event_typed:AvoidanceMeasure": 1,
+        "provenance:ObservationData": 14,
+        "provenance:AssessmentData": 6,
+        "causal_typed:DirectCausalAssertion": 1,
+        "causal_typed:InhibitingCausalAssertion": 1
+      }
+    },
+    "c_l1": {
+      "triples": 377,
+      "formal_ran": false,
+      "p_codes": [
+        "P18"
+      ],
+      "formal_error": "Formal RDF input refused: P18: 3 events have primary == secondary",
+      "n_violations": 4,
+      "violations_by_shape": {
+        "CollisionRiskEventSpatialPairShape": 3,
+        "ResponseMeasureEventShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "CollisionRiskEventSpatialPairShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00081/c1_e2",
+          "message": "碰撞风险事件的主要目标与次要目标不能相同",
+          "path": null,
+          "value": "https://w3id.org/tc-sssao/inst/ssee_00081/c1_e2",
+          "severity": "Violation"
+        },
+        {
+          "shape": "CollisionRiskEventSpatialPairShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00081/c1_e3",
+          "message": "碰撞风险事件的主要目标与次要目标不能相同",
+          "path": null,
+          "value": "https://w3id.org/tc-sssao/inst/ssee_00081/c1_e3",
+          "severity": "Violation"
+        },
+        {
+          "shape": "CollisionRiskEventSpatialPairShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00081/c2_e2",
+          "message": "碰撞风险事件的主要目标与次要目标不能相同",
+          "path": null,
+          "value": "https://w3id.org/tc-sssao/inst/ssee_00081/c2_e2",
+          "severity": "Violation"
+        },
+        {
+          "shape": "ResponseMeasureEventShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00081/c5_e1",
+          "message": "响应措施未响应任何空间事件（respondsToEvent）",
+          "path": "respondsToEvent",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {
+        "precedesEvent": 44,
+        "followsEvent": 44,
+        "leadsToState": 2,
+        "overlapsWithEvent": 2,
+        "causesEvent": 2
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 10,
+        "entity_typed:Payload": 6,
+        "entity_typed:Orbit": 12,
+        "entity_typed:RocketBody": 4,
+        "entity_typed:SpaceObject": 3,
+        "entity_typed:SpaceDebris": 1,
+        "unknown_slot:hasCatalogNumber": 1,
+        "event_typed:FragmentationEvent": 5,
+        "event_typed:CollisionRiskEvent": 6,
+        "event_typed:OrbitManeuverEvent": 2,
+        "event_typed:AvoidanceMeasure": 1,
+        "provenance:ObservationData": 14,
+        "provenance:AssessmentData": 6,
+        "causal_typed:DirectCausalAssertion": 1,
+        "causal_typed:InhibitingCausalAssertion": 1
+      }
+    },
+    "c_full": {
+      "triples": 378,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 44,
+        "followsEvent": 44,
+        "leadsToState": 2,
+        "overlapsWithEvent": 2,
+        "causesEvent": 2
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 10,
+        "entity_typed:Payload": 6,
+        "entity_typed:Orbit": 12,
+        "entity_typed:RocketBody": 4,
+        "entity_typed:SpaceObject": 3,
+        "entity_typed:SpaceDebris": 1,
+        "unknown_slot:hasCatalogNumber": 1,
+        "event_typed:FragmentationEvent": 5,
+        "event_typed:CollisionRiskEvent": 6,
+        "event_typed:OrbitManeuverEvent": 2,
+        "event_typed:AvoidanceMeasure": 1,
+        "provenance:ObservationData": 14,
+        "provenance:AssessmentData": 6,
+        "causal_typed:DirectCausalAssertion": 1,
+        "causal_typed:InhibitingCausalAssertion": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 4,
+        "formal_ran": false,
+        "p_codes": [
+          "P18"
+        ]
+      },
+      {
+        "k": 1,
+        "n_violations": 3,
+        "formal_ran": false,
+        "p_codes": [
+          "P16",
+          "P18"
+        ],
+        "n_instructions": 5
+      },
+      {
+        "k": 2,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": [],
+        "n_instructions": 4
+      }
+    ],
+    "repair_log": [
+      "L1 悬空对象引用删除: c5_e1.respondsToEvent ['e2']",
+      "L1 补齐 affectsObject: c4_e2",
+      "L1 补齐 affectsObject: c6_e1",
+      "L1 非法数值移除: c2_e1.hasCollisionProbability=None",
+      "L1 非法数值移除: c2_e1.hasPredictedMissDistance=None",
+      "L1 非法数值移除: c2_e1.hasCombinedHardBodyRadius=None",
+      "L1 非法数值移除: c2_e2.hasCollisionProbability=None",
+      "L1 非法数值移除: c2_e2.hasPredictedMissDistance=None",
+      "L1 非法数值移除: c2_e2.hasCombinedHardBodyRadius=None",
+      "L1 非法数值移除: c2_e3.hasCollisionProbability=None",
+      "L1 非法数值移除: c2_e3.hasPredictedMissDistance=None",
+      "L1 非法数值移除: c2_e3.hasCombinedHardBodyRadius=None",
+      "L2 轮次: targets=['c1_e2', 'c1_e3', 'c2_e2', 'c5_e1'] finish=stop 16.6s patched=OK",
+      "L1 悬空对象引用删除: c1_e2.hasSecondaryObject ['obj_norad_13553']",
+      "L1 悬空对象引用删除: c1_e3.hasSecondaryObject ['obj_norad_22676']",
+      "L1 悬空对象引用删除: c2_e2.hasSecondaryObject ['obj_norad_24947']",
+      "L2 轮次: targets=['c1_e2', 'c1_e3', 'c2_e2'] finish=stop 14.2s patched=OK"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c1_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_25730",
+            "hasEndTime": "2007-01-11T00:00:00Z",
+            "hasEventID": "1999-025A",
+            "hasOccurrenceTime": "1999-01-11T00:00:00Z",
+            "hasStartTime": "1999-01-11T00:00:00Z",
+            "involvesObject": "obj_norad_25730",
+            "occursInOrbit": "c1_o2"
+          },
+          "evidence_quote": "Cataloged Debris in Orbit Assessed Cause of Breakup 1 1999-025A Fengyun-1C 2007"
+        },
+        {
+          "local_id": "c1_e2",
+          "class": "CollisionRiskEvent",
+          "slots": {
+            "affectsObject": "obj_norad_13552",
+            "hasCollisionProbability": 1.0,
+            "hasCombinedHardBodyRadius": 490,
+            "hasEndTime": "2021-11-15T00:00:00Z",
+            "hasEventID": "1982-092A",
+            "hasOccurrenceTime": "2021-11-15T00:00:00Z",
+            "hasPredictedMissDistance": 0,
+            "hasPrimaryObject": "obj_norad_13552",
+            "hasStartTime": "2021-11-15T00:00:00Z",
+            "involvesObject": "obj_norad_13552",
+            "occursInOrbit": "c1_o5",
+            "hasSecondaryObject": "obj_norad_22675"
+          },
+          "evidence_quote": "2 1982-092A Cosmos 1408 2021 490 465 1785 364 ASAT test"
+        },
+        {
+          "local_id": "c1_e3",
+          "class": "CollisionRiskEvent",
+          "slots": {
+            "affectsObject": "obj_norad_22675",
+            "hasCollisionProbability": 1.0,
+            "hasCombinedHardBodyRadius": 800,
+            "hasEndTime": "2009-02-11T00:00:00Z",
+            "hasEventID": "1993-036A",
+            "hasOccurrenceTime": "2009-02-11T00:00:00Z",
+            "hasPredictedMissDistance": 0,
+            "hasPrimaryObject": "obj_norad_22675",
+            "hasStartTime": "2009-02-11T00:00:00Z",
+            "involvesObject": "obj_norad_22675",
+            "occursInOrbit": "c1_o8",
+            "hasSecondaryObject": "obj_norad_24946"
+          },
+          "evidence_quote": "3 1993-036A Cosmos 2251 2009 800 775 1715 1021 Accidental"
+        },
+        {
+          "local_id": "c2_e1",
+          "class": "CollisionRiskEvent",
+          "slots": {
+            "hasEncounterID": "1994-029B",
+            "hasPrimaryObject": "obj_norad_23106",
+            "hasSecondaryObject": "c2_o2",
+            "hasSpatialRelationship": "collision",
+            "occursInOrbit": "c2_o3",
+            "affectsObject": "obj_norad_23106"
+          },
+          "evidence_quote": "1994-029B STEP II upper stage 1996 820 585 754 76 Accidental explosion"
+        },
+        {
+          "local_id": "c2_e2",
+          "class": "CollisionRiskEvent",
+          "slots": {
+            "hasEncounterID": "1997-051C",
+            "hasPrimaryObject": "obj_norad_24946",
+            "hasSpatialRelationship": "collision",
+            "occursInOrbit": "c2_o6",
+            "affectsObject": "obj_norad_24946",
+            "hasSecondaryObject": "obj_norad_22675"
+          },
+          "evidence_quote": "1997-051C Iridium 33 2009 780 775 657 300 Accidental collision (with Cosmos 2251)"
+        },
+        {
+          "local_id": "c2_e3",
+          "class": "CollisionRiskEvent",
+          "slots": {
+            "hasEncounterID": "2022-151B",
+            "hasPrimaryObject": "obj_norad_54236",
+            "hasSecondaryObject": "c2_o8",
+            "hasSpatialRelationship": "collision",
+            "occursInOrbit": "c2_o9",
+            "affectsObject": "obj_norad_54236"
+          },
+          "evidence_quote": "2022-151B CZ-6A upper stage 2022 847 813 533 529 Accide"
+        },
+        {
+          "local_id": "c3_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_16615",
+            "hasEndTime": "2008-01-01T00:00:00Z",
+            "hasEventID": "2008 420",
+            "hasOccurrenceTime": "2006-02-06T00:00:00Z",
+            "hasStartTime": "2006-02-06T00:00:00Z",
+            "involvesObject": "obj_norad_16615",
+            "occursInOrbit": "c3_o2"
+          },
+          "evidence_quote": "Cosmos 2421 2008 420 400"
+        },
+        {
+          "local_id": "c3_e2",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_16615",
+            "hasEndTime": "1986-01-01T00:00:00Z",
+            "hasEventID": "1986 835",
+            "hasOccurrenceTime": "1986-01-01T00:00:00Z",
+            "hasStartTime": "1986-01-01T00:00:00Z",
+            "involvesObject": "obj_norad_16615",
+            "occursInOrbit": "c3_o4"
+          },
+          "evidence_quote": "SPOT 1 upper stage 1986 835 805 498 30"
+        },
+        {
+          "local_id": "c3_e3",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_12504",
+            "hasEndTime": "1981-01-01T00:00:00Z",
+            "hasEventID": "1981 1015",
+            "hasOccurrenceTime": "1981-01-01T00:00:00Z",
+            "hasStartTime": "1981-01-01T00:00:00Z",
+            "involvesObject": "obj_norad_12504",
+            "occursInOrbit": "c3_o6"
+          },
+          "evidence_quote": "Cosmos 1275 1981 1015 960 479 418"
+        },
+        {
+          "local_id": "c3_e4",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_1822",
+            "hasEndTime": "1965-01-01T00:00:00Z",
+            "hasEventID": "1965 082DM",
+            "hasOccurrenceTime": "1965-01-01T00:00:00Z",
+            "hasStartTime": "1965-01-01T00:00:00Z",
+            "involvesObject": "obj_norad_1822",
+            "occursInOrbit": "c3_o8"
+          },
+          "evidence_quote": "Titan 3C-4 transtage"
+        },
+        {
+          "local_id": "c4_e1",
+          "class": "CollisionRiskEvent",
+          "slots": {
+            "hasCollisionProbability": 1.0,
+            "hasPredictedMissDistance": 0.0,
+            "hasEncounterID": "2022第三次规避",
+            "hasPrimaryObject": "obj_norad_25544",
+            "hasSecondaryObject": "c4_object",
+            "hasSpatialRelationship": "collision",
+            "occursInOrbit": "c4_leo",
+            "hasOccurrenceTime": "2022-01-01T00:00:00Z",
+            "hasStartTime": "2022-01-01T00:00:00Z",
+            "hasEndTime": "2022-01-01T00:00:00Z",
+            "involvesObject": "obj_norad_25544"
+          },
+          "evidence_quote": "The International Space Station (ISS) maneuvered to avoid a high-probability collision with a cataloged object for the third time in 2022."
+        },
+        {
+          "local_id": "c4_e2",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "c4_leo",
+            "hasManeuverType": "avoidance",
+            "occursInOrbit": "c4_leo",
+            "hasOccurrenceTime": "2022-01-01T00:00:00Z",
+            "hasStartTime": "2022-01-01T00:00:00Z",
+            "hasEndTime": "2022-01-01T00:00:00Z",
+            "involvesObject": "obj_norad_25544",
+            "affectsObject": "obj_norad_25544"
+          },
+          "evidence_quote": "The International Space Station (ISS) maneuvered to avoid a high-probability collision with a cataloged object for the third time in 2022."
+        },
+        {
+          "local_id": "c5_e1",
+          "class": "AvoidanceMeasure",
+          "slots": {
+            "respondsToEvent": "c1_e3",
+            "hasMeasureType": "avoidance"
+          },
+          "evidence_quote": "The avoided object (International Designator 2011037PP, Catalog Number 52960) was a piece of fragmentation debris generated from the 2020 breakup of a Russian Fregat upper stage tank (ODQN, vol. 24, issue 3, August 2020, pp. 2-3)."
+        },
+        {
+          "local_id": "c6_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "obj_norad_25544",
+            "hasManeuverType": "collision avoidance",
+            "hasOccurrenceTime": "2022-12-21T13:42:00Z",
+            "hasStartTime": "2022-12-21T13:42:00Z",
+            "hasEndTime": "2022-12-21T13:42:00Z",
+            "involvesObject": "obj_norad_25544",
+            "occursInOrbit": "obj_norad_25544",
+            "affectsObject": "obj_norad_25544"
+          },
+          "evidence_quote": "This collision avoidance maneuver took place at 13:42 GMT on 21 December 2022, and it raised the apogee and perigee altitudes of the ISS by 2.9 and 0.7 km, respectively."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_25730",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 100.88
+          }
+        },
+        {
+          "local_id": "obj_norad_25730",
+          "class": "Payload",
+          "slots": {
+            "hasLaunchCountry": "China",
+            "hasMass": 3532,
+            "hasObjectID": "1999-025A",
+            "hasObjectName": "FENGYUN 1C",
+            "hasOperatorName": "China",
+            "hasOrbit": "orbit_norad_25730",
+            "hasSize": 2793
+          },
+          "_linked": {
+            "norad": 25730,
+            "method": "cospar",
+            "satcat_name": "FENGYUN 1C",
+            "object_type": "PAY",
+            "launch_date": "1999-05-10"
+          }
+        },
+        {
+          "local_id": "c1_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "orbit_norad_13552",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 87.4
+          }
+        },
+        {
+          "local_id": "obj_norad_13552",
+          "class": "Payload",
+          "slots": {
+            "hasLaunchCountry": "Russia",
+            "hasMass": 1785,
+            "hasObjectID": "1982-092A",
+            "hasObjectName": "COSMOS 1408",
+            "hasOperatorName": "Russia",
+            "hasOrbit": "orbit_norad_13552",
+            "hasSize": 364
+          },
+          "_linked": {
+            "norad": 13552,
+            "method": "cospar",
+            "satcat_name": "COSMOS 1408",
+            "object_type": "PAY",
+            "launch_date": "1982-09-16"
+          }
+        },
+        {
+          "local_id": "c1_o5",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "orbit_norad_22675",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 100.47
+          }
+        },
+        {
+          "local_id": "obj_norad_22675",
+          "class": "Payload",
+          "slots": {
+            "hasLaunchCountry": "Russia",
+            "hasMass": 1715,
+            "hasObjectID": "1993-036A",
+            "hasObjectName": "COSMOS 2251",
+            "hasOperatorName": "Russia",
+            "hasOrbit": "orbit_norad_22675",
+            "hasSize": 1021
+          },
+          "_linked": {
+            "norad": 22675,
+            "method": "cospar",
+            "satcat_name": "COSMOS 2251",
+            "object_type": "PAY",
+            "launch_date": "1993-06-16"
+          }
+        },
+        {
+          "local_id": "c1_o8",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "orbit_norad_23106",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 97.5
+          }
+        },
+        {
+          "local_id": "obj_norad_23106",
+          "class": "RocketBody",
+          "slots": {
+            "hasObjectID": "1994-029B",
+            "hasOrbit": "orbit_norad_23106",
+            "hasSize": 754,
+            "hasMass": 76,
+            "hasObjectName": "PEGASUS R/B"
+          },
+          "_linked": {
+            "norad": 23106,
+            "method": "cospar",
+            "satcat_name": "PEGASUS R/B",
+            "object_type": "R/B",
+            "launch_date": "1994-05-19"
+          }
+        },
+        {
+          "local_id": "c2_o2",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectName": "STEP II upper stage",
+            "hasOrbit": "c2_o3",
+            "hasSize": 820,
+            "hasMass": 585
+          }
+        },
+        {
+          "local_id": "c2_o3",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "orbit_norad_24946",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 100.33
+          }
+        },
+        {
+          "local_id": "obj_norad_24946",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "1997-051C",
+            "hasOrbit": "orbit_norad_24946",
+            "hasSize": 657,
+            "hasMass": 300,
+            "hasObjectName": "IRIDIUM 33"
+          },
+          "_linked": {
+            "norad": 24946,
+            "method": "cospar",
+            "satcat_name": "IRIDIUM 33",
+            "object_type": "PAY",
+            "launch_date": "1997-09-14"
+          }
+        },
+        {
+          "local_id": "c2_o6",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "orbit_norad_54236",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 102.18
+          }
+        },
+        {
+          "local_id": "obj_norad_54236",
+          "class": "RocketBody",
+          "slots": {
+            "hasObjectID": "2022-151B",
+            "hasOrbit": "orbit_norad_54236",
+            "hasSize": 533,
+            "hasMass": 529,
+            "hasObjectName": "CZ-6A R/B"
+          },
+          "_linked": {
+            "norad": 54236,
+            "method": "cospar",
+            "satcat_name": "CZ-6A R/B",
+            "object_type": "R/B",
+            "launch_date": "2022-11-11"
+          }
+        },
+        {
+          "local_id": "c2_o8",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectName": "CZ-6A upper stage",
+            "hasOrbit": "c2_o9",
+            "hasSize": 847,
+            "hasMass": 813
+          }
+        },
+        {
+          "local_id": "c2_o9",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "orbit_norad_16615",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 100.46
+          }
+        },
+        {
+          "local_id": "obj_norad_16615",
+          "class": "RocketBody",
+          "slots": {
+            "hasObjectID": "1986-019C",
+            "hasObjectName": "ARIANE 1 R/B",
+            "hasOrbit": "orbit_norad_16615"
+          },
+          "_linked": {
+            "norad": 16615,
+            "method": "cospar",
+            "satcat_name": "ARIANE 1 R/B",
+            "object_type": "R/B",
+            "launch_date": "1986-02-22"
+          }
+        },
+        {
+          "local_id": "c3_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c3_o4",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "orbit_norad_12504",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 104.76
+          }
+        },
+        {
+          "local_id": "obj_norad_12504",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "1981-053A",
+            "hasObjectName": "COSMOS 1275",
+            "hasOrbit": "orbit_norad_12504"
+          },
+          "_linked": {
+            "norad": 12504,
+            "method": "cospar",
+            "satcat_name": "COSMOS 1275",
+            "object_type": "PAY",
+            "launch_date": "1981-06-04"
+          }
+        },
+        {
+          "local_id": "c3_o6",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "orbit_norad_1822",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 87.75
+          }
+        },
+        {
+          "local_id": "obj_norad_1822",
+          "class": "RocketBody",
+          "slots": {
+            "hasObjectID": "1965-082DM",
+            "hasObjectName": "TITAN 3C TRANSTAGE R/B",
+            "hasOrbit": "orbit_norad_1822"
+          },
+          "_linked": {
+            "norad": 1822,
+            "method": "cospar",
+            "satcat_name": "TITAN 3C TRANSTAGE R/B",
+            "object_type": "R/B",
+            "launch_date": "1965-10-15"
+          }
+        },
+        {
+          "local_id": "c3_o8",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "orbit_norad_25544",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 92.93
+          }
+        },
+        {
+          "local_id": "obj_norad_25544",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "1998-067A",
+            "hasObjectName": "ISS (ZARYA)",
+            "hasOrbit": "orbit_norad_25544"
+          },
+          "_linked": {
+            "norad": 25544,
+            "method": "alias",
+            "satcat_name": "ISS (ZARYA)",
+            "object_type": "PAY",
+            "launch_date": "1998-11-20"
+          }
+        },
+        {
+          "local_id": "c4_object",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "未指定",
+            "hasObjectName": "未指定",
+            "hasOrbit": "c4_leo"
+          }
+        },
+        {
+          "local_id": "c4_leo",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c5_o1",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasObjectID": "2011037PP",
+            "hasCatalogNumber": "52960",
+            "hasLaunchCountry": "Russia",
+            "hasOperatorName": "Russian Fregat upper stage tank",
+            "hasOrbit": "c5_o2"
+          },
+          "evidence_quote": "The avoided object (International Designator 2011037PP, Catalog Number 52960) was a piece of fragmentation debris generated from the 2020 breakup of a Russian Fregat upper stage tank (ODQN, vol. 24, issue 3, August 2020, pp. 2-3)."
+        },
+        {
+          "local_id": "c5_o2",
+          "class": "Orbit",
+          "slots": {},
+          "evidence_quote": ""
+        }
+      ],
+      "causal_assertions": [
+        {
+          "local_id": "c1_cause_effect",
+          "class": "DirectCausalAssertion",
+          "cause": "c1_e1",
+          "effect": "c1_e2",
+          "slots": {
+            "hasCausalMechanism": "The fragmentation event caused an increase in space debris, which increased the risk of collisions.",
+            "hasCausalConfidence": 0.9
+          },
+          "evidence_quote": "Cataloged Debris in Orbit Assessed Cause of Breakup 1 1999-025A Fengyun-1C 2007"
+        },
+        {
+          "local_id": "c2_cause_effect",
+          "class": "InhibitingCausalAssertion",
+          "cause": "c4_e2",
+          "effect": "c4_e1",
+          "slots": {
+            "hasCausalMechanism": "The orbit maneuver event lowered the probability of collision with a cataloged object.",
+            "hasCausalConfidence": 0.9
+          },
+          "evidence_quote": "The International Space Station (ISS) maneuvered to avoid a high-probability collision with a cataloged object for the third time in 2022."
+        }
+      ]
+    }
+  }
+}

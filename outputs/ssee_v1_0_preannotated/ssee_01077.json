@@ -1,0 +1,111 @@
+{
+  "text_id": "ssee_01077",
+  "issue": "ODQNv28i4",
+  "page": 11,
+  "split": "train",
+  "tags": [
+    "DebrisRiskEvent"
+  ],
+  "text": "NASA’s Orbital Debris Program Office (ODPO) develops and maintains a number of modeling tools to analyze and simulate the orbital debris environment. One of the most important products produced by the NASA ODPO is the Orbital Debris Engineering Model (ORDEM). This model can be used by satellite designers and operators to design missions for better protection against the debris environment. The ODPO is currently working on the next generation, designated ORDEM 4.0. ORDEM 4.0 will include many known features from previous models, such as the ability to input a spacecraft orbit and time and the ability to compute the flux as a function of debris size, impact speed, impact direction, and debris material densities, as well as uncertainty information on the flux. A new addition will be a parameterized debris shape model based on laboratory hypervelocity impact tests, including DebriSat. ORDEM is primarily based on dedicated debris measurements, such as by the Haystack Ultrawideband Satellite Imaging Radar (HUSIR), NASA’s Goldstone radar, and observations of geosynchronous orbits (GEO) using the Eugene Stansbery-Meter Class Autonomous Telescope (ES-MCAT).",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 45,
+        "latency_s": 0.84
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 69,
+        "latency_s": 1.21
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 109,
+        "latency_s": 2.0
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 330,
+        "latency_s": 5.83
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_01077",
+    "b_v1": {
+      "triples": 9,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ObservationSystem": 3
+      }
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 删除无数据观测系统: c3_obs1（页面无事件）",
+      "L1 删除无数据观测系统: c3_obs2（页面无事件）",
+      "L1 删除无数据观测系统: c3_obs3（页面无事件）"
+    ],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

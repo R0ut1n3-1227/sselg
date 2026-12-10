@@ -1,0 +1,88 @@
+{
+  "text_id": "ssee_00776",
+  "issue": "ODQNv18i2",
+  "page": 2,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "TrackingEvent"
+  ],
+  "text": "During his career, Mr. Johnson served in the Air Force as an aviation electronics technician and had one tour of duty in Vietnam. Later, as an officer in the U.S. Navy, Mr. Johnson was an instructor and served as Director of the Heat Transfer and Fluid Flow Division at the Navy’s Nuclear Power School. Mr. Johnson worked in industry from 1979 to 1996, first at Teledyne Brown Engineering and later at Kaman Sciences. He became an expert on space surveillance and the Soviet space program. He also worked on the Strategic Defense Initiative and the F-15 AntiSatellite (ASAT) missile program. From these experiences, he became a strong advocate for limiting the growth of orbital debris.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 60,
+        "latency_s": 1.13
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 61,
+        "latency_s": 1.22
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00776",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

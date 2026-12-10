@@ -1,0 +1,96 @@
+{
+  "text_id": "ssee_00840",
+  "issue": "ODQNv30i3",
+  "page": 5,
+  "split": "train",
+  "tags": [
+    "ResponseMeasure"
+  ],
+  "text": "Commercial bus providers presented their own approaches to passivation, revealing significant variation across industry. Some companies described strategies involving permanent disconnects through relays or MOSFETs, while others relied on spacecraft tumbling to limit solar input or on natural orbital decay to mitigate risk. Several providers noted that their designs drain batteries to undervoltage lockout or disable DC-DC converters to cut off charging paths. Others emphasized inherent battery safety features or containment, though NASA notes such approaches require more evidence before they can be accepted as sole passivation mechanisms. These presentations underscored the gap between industry practice and NASA’s technical expectations and reinforced the need for more consistent communication and clearer documentation requirements.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 85,
+        "latency_s": 1.51
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 82,
+        "latency_s": 1.45
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 74,
+        "latency_s": 1.33
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00840",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "text_id": "ssee_00265",
+  "issue": "ODQNv28i2",
+  "page": 4,
+  "split": "test",
+  "tags": [
+    "FragmentationEvent",
+    "TrackingEvent"
+  ],
+  "text": "because fragments that reentered quickly were not adequately tracked and were thus not cataloged – the first Cosmos 1408 breakup debris entered the public catalog approximately 2 weeks after the event. Cataloging fragments from new breakups is generally challenging, and many new fragments may",
+  "link_details": [
+    {
+      "mention": "Cosmos 1408",
+      "old_id": "o1",
+      "method": "name",
+      "norad": 13552,
+      "cospar": "1982-092A",
+      "class": "SpaceObject→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=87.4min",
+      "global_id": "obj_norad_13552"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 1,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 301,
+        "latency_s": 5.71
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00265",
+    "b_v1": {
+      "triples": 23,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 1,
+      "violations_by_shape": {
+        "EventStartEndTimeShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "EventStartEndTimeShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00265/e1",
+          "message": "事件开始时间晚于结束时间",
+          "path": null,
+          "value": "https://w3id.org/tc-sssao/inst/ssee_00265/e1",
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 23,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 1,
+      "violations_by_shape": {
+        "EventStartEndTimeShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "EventStartEndTimeShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00265/e1",
+          "message": "事件开始时间晚于结束时间",
+          "path": null,
+          "value": "https://w3id.org/tc-sssao/inst/ssee_00265/e1",
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 23,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 1,
+        "formal_ran": true,
+        "p_codes": []
+      },
+      {
+        "k": 1,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": [],
+        "n_instructions": 1
+      }
+    ],
+    "repair_log": [
+      "L2 轮次: targets=['e1'] finish=stop 3.0s patched=OK"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "affectsObject": "obj_norad_13552",
+            "hasEndTime": "2022-01-15T00:00:00Z",
+            "hasEventID": "cosmos1408_detection",
+            "hasOccurrenceTime": "2022-01-15T00:00:00Z",
+            "hasStartTime": "2022-01-01T00:00:00Z",
+            "involvesObject": "obj_norad_13552",
+            "occursInOrbit": "orbit1"
+          },
+          "evidence_quote": "the first Cosmos 1408 breakup debris entered the public catalog approximately 2 weeks after the event."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_13552",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 87.4
+          }
+        },
+        {
+          "local_id": "obj_norad_13552",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "1982-092A",
+            "hasOrbit": "orbit_norad_13552",
+            "hasObjectName": "COSMOS 1408"
+          },
+          "_linked": {
+            "norad": 13552,
+            "method": "name",
+            "satcat_name": "COSMOS 1408",
+            "object_type": "PAY",
+            "launch_date": "1982-09-16"
+          }
+        },
+        {
+          "local_id": "orbit1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "text_id": "ssee_00765",
+  "issue": "ODQNv19i2",
+  "page": 4,
+  "split": "test",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent",
+    "DebrisRiskEvent",
+    "ResponseMeasure"
+  ],
+  "text": "Without reliable detection the modeling of these populations has always coupled theoretical origins with supporting observational data in different degrees. This report offers the initial cooperative comparison of the two models. Previous formal and informal orbital debris comparison studies have been made. The only other publically published report includes early versions of MASTER, ORDEM, and the Roscosmos Space Debris Prediction and Analysis model (SDPA) in a 2002 study [1]. Neither the previous nor the current study attempts to review model internal populations or compare subsystems or supporting data sets (e.g., propagation of fragments, A/m and ΔV distributions). The models are simply run for four test cases representing four orbital regimes: continued from page 3 IADC Meeting continued on page 5 recounting the many successes of national and international debris measurement, modeling, and mitigation activities (Fig. 2). He challenged delegates to identify debris sources with an expanded measurements program, determine criteria for an acceptable debris environment, and establish a long-term management strategy that maintains the acceptable environment. Heads of Delegations presented 2014-2015 summaries of achievements and current activities. Following this session, delegates assembled for a group photo (Fig. 3), then dispersed into their working groups to begin deliberations, either in their working group or in joint sessions, the latter to review topics of interdisciplinary interest or concern. A closing plenary on Thursday, 02 April, identified both substantial progress on several activities and key future activities during presentations by working group chairs. ♦",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 7,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 47,
+        "latency_s": 0.89
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 107,
+        "latency_s": 1.93
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 65,
+        "latency_s": 1.45
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 73,
+        "latency_s": 1.36
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 83,
+        "latency_s": 1.5
+      },
+      {
+        "chunk": 5,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 34,
+        "latency_s": 0.63
+      },
+      {
+        "chunk": 6,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 33,
+        "latency_s": 0.67
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00765",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

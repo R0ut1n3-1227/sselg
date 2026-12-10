@@ -1,0 +1,168 @@
+{
+  "text_id": "ssee_01034",
+  "issue": "ODQNv29i1",
+  "page": 10,
+  "split": "test",
+  "tags": [
+    "TrackingEvent"
+  ],
+  "text": "AVAILABLE 0 1 2 2024-177A SJ-19 PRC 333 342 41.6 0 1 2 2024-178A DRAGON FREEDOM-2 US 407 418 51.6 0 0 0 2024-179A VULCAN CENTAUR R/B US 492 498 30.0 0 0 0 2024-180A HERA ESA HELIOCENTRIC 2024-181A HG-03 PRC 35778 35795 0.1 0 1 0 2024-182A EUROPA CLIPPER US HELIOCENTRIC 2024-183A STARLINK-32174 US 418 419 53.2 22 0 0 2024-184A STARLINK-11354 US 339 341 53.2 19 0 0 2024-185A QIANFAN-19 PRC 837 853 89.0 17 1 0 2024-186A GAOFEN 12-05 PRC 627 629 97.9 0 1 0 2024-187A STARLINK-11356 US 340 340 53.2 19 0 0 2024-188A ONEWEB-0015 US 615 624 86.6 19 0 0 2024-189A OBJECT A PRC 556 570 97.6 2 0 0 2024-190A OBJECT A PRC 494 500 35.0 2 1 0 2024-191A STARLINK-32302 US 391 393 43.0 22 0 0 2024-192A USA 421 US 480 485 70.0 16 0 0 2024-193A STARLINK-32238 US 384 386 53.2 21 0 0 2024-194A SZ-19 PRC 377 393 41.5 0 1 2 2024-195A STARLINK-11335 US 324 325 53.2 19 0 0 2024-196A STARLINK-32376 US 308 309 53.2 22 0 0 2024-197A COSMOS 2579 CIS 497 506 97.6 0 1 0 (as of 4 December 2024, cataloged by the U.S. SPACE SURVEILLANCE NETWORK) continued from page 9",
+  "link_details": [
+    {
+      "mention": "c4_o1",
+      "old_id": "c4_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 69,
+        "latency_s": 1.3
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 83,
+        "latency_s": 1.58
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 68,
+        "latency_s": 1.61
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 73,
+        "latency_s": 1.34
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 396,
+        "latency_s": 6.96
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_01034",
+    "b_v1": {
+      "triples": 14,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "coercion_failure": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 14,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "coercion_failure": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 14,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "coercion_failure": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c4_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "affectsObject": "c4_o1",
+            "hasOccurrenceTime": "2024",
+            "involvesObject": "c4_o1"
+          },
+          "evidence_quote": "ember 2024, cataloged by the U.S. SPACE SURVEILLANCE NETWORK)"
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c4_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasOrbit": "c4_orbit1"
+          }
+        },
+        {
+          "local_id": "c4_orbit1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

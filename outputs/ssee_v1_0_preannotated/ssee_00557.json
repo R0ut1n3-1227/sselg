@@ -1,0 +1,228 @@
+{
+  "text_id": "ssee_00557",
+  "issue": "ODQNv22i1",
+  "page": 1,
+  "split": "train",
+  "tags": [
+    "TrackingEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "The GEO communications spacecraft AMC-9 (International Designator 2003-024A, U.S. Strategic Command [USSTRATCOM] Space Surveillance Network[SSN]catalognumber27820),formerlyknown as GE-12, experienced an energetic event estimated to have occurred at approximately 07:10 GMT on 17 June 2017, after approximately 14 years on-orbit. Fig. 1 depicts the orbital evolution of the spacecraft in 2017. SES, the spacecraft owneroperator, described this event as a“serious anomaly.” Following this event, the spacecraftbeganawestward drift in the GEO belt.",
+  "link_details": [
+    {
+      "mention": "2003-024A",
+      "old_id": "c0_o1",
+      "method": "cospar",
+      "norad": 27820,
+      "cospar": "2003-024A",
+      "class": "Satellite→Payload",
+      "orbit": "GEO/EarthOrbit/T=1454.06min",
+      "global_id": "obj_norad_27820"
+    },
+    {
+      "mention": "c1_o1",
+      "old_id": "c1_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 306,
+        "latency_s": 5.48
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 260,
+        "latency_s": 4.88
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 1,
+      "tok": 321,
+      "latency_s": 5.77
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00557",
+    "b_v1": {
+      "triples": 46,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 1,
+      "violations_by_shape": {
+        "EventDataEvidenceShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "EventDataEvidenceShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00557/c1_o1",
+          "message": "空间事件缺少数据证据（detectedFromData 或 supportedByData）",
+          "path": null,
+          "value": "https://w3id.org/tc-sssao/inst/ssee_00557/c1_o1",
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {
+        "precedesEvent": 2,
+        "followsEvent": 2,
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:EarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 2,
+        "entity_typed:Satellite": 1,
+        "event_typed:DetectionEvent": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 2,
+        "causal_typed:DirectCausalAssertion": 1
+      }
+    },
+    "c_l1": {
+      "triples": 35,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:EarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 2,
+        "entity_typed:Satellite": 1,
+        "event_typed:DetectionEvent": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_full": {
+      "triples": 35,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:EarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 2,
+        "entity_typed:Satellite": 1,
+        "event_typed:DetectionEvent": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 2
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 因果证据无机制词支撑删除: c1 quote='SES, the spacecraft owneroperator, described this event as a'",
+      "L1 实体剥离事件槽位: c1_o1.hasOccurrenceTime=2017-06-17T00:00:00Z"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "affectsObject": "obj_norad_27820",
+            "hasOccurrenceTime": "2023-01-01T07:10:00Z",
+            "occursInOrbit": "c0_o2"
+          },
+          "evidence_quote": "The GEO communications spacecraft AMC-9 (International Designator 2003-024A, U.S. Strategic Command [USSTRATCOM] Space Surveillance Network[SSN]catalognumber27820), formerly known as GE-12, experienced an energetic event estimated to have occurred at approximately 07:10 GMT"
+        },
+        {
+          "local_id": "c1_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "c1_o1",
+            "hasManeuverType": "westward drift",
+            "affectsObject": "c1_o1",
+            "hasOccurrenceTime": "2017-06-17T00:00:00Z"
+          },
+          "evidence_quote": "SES, the spacecraft owneroperator, described this event as a“serious anomaly.” Following this event, the spacecraft began a westward drift in the GEO belt."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_27820",
+          "class": "EarthOrbit",
+          "slots": {
+            "hasOrbitType": "GEO",
+            "hasOrbitalPeriod": 1454.06
+          }
+        },
+        {
+          "local_id": "obj_norad_27820",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2003-024A",
+            "hasObjectName": "AMC-9 (GE-12)",
+            "hasOperatorName": "U.S. Strategic Command [USSTRATCOM]",
+            "hasOrbit": "orbit_norad_27820"
+          },
+          "_linked": {
+            "norad": 27820,
+            "method": "cospar",
+            "satcat_name": "AMC-9 (GE-12)",
+            "object_type": "PAY",
+            "launch_date": "2003-06-06"
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "GEO"
+          }
+        },
+        {
+          "local_id": "c1_o1",
+          "class": "Satellite",
+          "slots": {
+            "hasOrbit": "c1_o2"
+          }
+        },
+        {
+          "local_id": "c1_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "GEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

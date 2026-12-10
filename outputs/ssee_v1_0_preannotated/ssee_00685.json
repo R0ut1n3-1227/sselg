@@ -1,0 +1,105 @@
+{
+  "text_id": "ssee_00685",
+  "issue": "ODQNv22i1",
+  "page": 7,
+  "split": "train",
+  "tags": [
+    "ResponseMeasure"
+  ],
+  "text": "The effectiveness of PMD applied to CubeSats in addition to other payloads is evidenced by the significant difference in effective number of objects and cumulative catastrophic collisions seen between scenarios J1 (CubeSat PMD success rates of 60% and 90%) and J2 (0% PMD for CubeSats). continued from page 6 CubeSat Study 2 0 0 3 0 0 4 0 0 5 0 0 6 0 0 7 0 0 8 0 0 9 0 0 1 0 0 0 1 1 0 0 1 2 0 0 1 3 0 0 1 4 0 0 1 5 0 0 1 6 0 0 1 7 0 0 1 8 0 0 1 9 0 0 2 0 0 0 Altitude (km) 0 5 10 15 20 25 Catastrophic Collisions, Cumulative Increase from Baseline Baseline Total (Regular I-I, I-F, F-F) 2 0 0 3 0 0 4 0 0 5 0 0 6 0 0 7 0 0 8 0 0 9 0 0 1 0 0 0 1 1 0 0 1 2 0 0 1 3 0 0 1 4 0 0 1 5 0 0 1 6 0 0 1 7 0 0 1 8 0 0 1 9 0 0 2 0 0 0 Altitude (km) 0 5 10 15 20 25 Catastrophic Collisions, Cumulative Increase from Baseline Baseline Total (Regular I-I, I-F, F-F) Figure 3. Increase in cumulative number of collisions from baseline population, by altitude (200 – 2000 km, 50 km bins) at the end of 200-year projection for Scenario J2 with (2a, top) PMD compliance rate of 60% and (2b, bottom) PMD compliance rate of 90% (0% PMD for CubeSats in both cases).Note that the number of collisions in each altitude bin is an average over 100 Monte Carlo runs.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 88,
+        "latency_s": 1.74
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 92,
+        "latency_s": 1.74
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 65,
+        "latency_s": 1.28
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 72,
+        "latency_s": 1.35
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00685",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "text_id": "ssee_00108",
+  "issue": "ODQNv18i4",
+  "page": 9,
+  "split": "train",
+  "tags": [
+    "ResponseMeasure"
+  ],
+  "text": "Analyzing the distribution of technologies utilized for different subsystems, the team included instruments that were common in most mass categories. For example, in the attitude determination and control subsystem, sun sensors and magnetometers were common across most satellites while gyroscopes and inertial measurement units were more prevalent with increasing satellite mass. Star trackers were also widely used technologies in the mid-range satellites. These instruments are represented in DebriSat based on these findings. A similar instrument identification approach was used for the payload, propulsion, command and data handling, and other subsystems within DebriSat. Common materials found in modern satellites and utilized in the fabrication of DebriSat include aluminum 6061-T6, stainless steel 316, titanium, aluminum 5052 honeycomb, M55J composite, and multi-layer insulation. The DebriSat design is intended to be representative of the materials, instruments, and assembly processes involved in modern satellite construction. Throughout the design and assembly phases, subject matter experts from NASA, DoD, and The Aerospace Corporation were consulted for guidance and recommendations. As with any flight hardware, strict guidelines were followed to ensure that the final product met all the qualifications of a flight ready satellite (sans software). DebriSat was also subjected to appropriate environmental testing including vibration, thermal, and bakeout, to ensure flight readiness. This paper describes the design, fabrication, and hypervelocity impact test of DebriSat, and test results obtained to date. ♦",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 6,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 80,
+        "latency_s": 1.43
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 64,
+        "latency_s": 1.27
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 76,
+        "latency_s": 1.38
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 75,
+        "latency_s": 1.38
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 74,
+        "latency_s": 1.3
+      },
+      {
+        "chunk": 5,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 78,
+        "latency_s": 1.41
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00108",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

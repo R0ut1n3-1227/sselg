@@ -1,0 +1,189 @@
+{
+  "text_id": "ssee_01090",
+  "issue": "ODQNv24i4",
+  "page": 8,
+  "split": "train",
+  "tags": [
+    "TrackingEvent",
+    "DebrisRiskEvent",
+    "ResponseMeasure"
+  ],
+  "text": "The NASA Orbital Debris Program Office (ODPO) has conducted radar observations of the orbital debris environment since the early 1990’s to provide measurement data that supports orbital debris models and risk mitigation activities in support of NASA mission objectives.Orbital debris radar observations are a unique mode for radar operation, employing a fixed beam configuration to statistically sample the environment. An advantage of conducting operations in this fashion is that it enables observations of smaller classes of orbital debris than would otherwise be available from the same sensor operating in a traditional tracking mode. Orbital debris-mode radar observations are used to fill in the gaps, which exist in the currently available data from the Space Surveillance Network (SSN), on small size orbital debris populations that represent significant risk to NASA programs. These gaps have typically covered orbital debris with characteristic sizes less than approximately 10 cm down to approximately 3 mm in low Earth orbit (LEO) – depending upon the altitude and sensor configuration.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 90,
+        "latency_s": 1.75
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 66,
+        "latency_s": 1.15
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 63,
+        "latency_s": 1.11
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 506,
+        "latency_s": 8.98
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 73,
+        "latency_s": 1.26
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_01090",
+    "b_v1": {
+      "triples": 14,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 3,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 2,
+        "ObservationSystemDataShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "ObservationSystemDataShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_01090/c3_os1",
+          "message": "观测系统未生成任何观测数据（generatesData）",
+          "path": null,
+          "value": "https://w3id.org/tc-sssao/inst/ssee_01090/c3_os1",
+          "severity": "Violation"
+        },
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_01090/c3_os1",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        },
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_01090/c3_o1",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ObservationSystem": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 13,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ObservationSystem": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 13,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ObservationSystem": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 类型错配引用移除: c3_e1.involvesObject c3_os1(ObservationSystem 非 SpaceObject 族)",
+      "L1 类型错配引用移除: c3_e1.affectsObject c3_o1(Orbit 非 SpaceObject 族)",
+      "L1 观测系统数据挂载: c3_os1.generatesData→data_c3_e1（原值 缺失）"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c3_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "occursInOrbit": "c3_o1",
+            "hasOccurrenceTime": null
+          },
+          "evidence_quote": "Orbital debris-mode radar observations are used to fill in the gaps, which exist in the currently available data from the Space Surveillance Network (SSN), on small size orbital debris populations that represent significant risk to NASA programs."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c3_os1",
+          "class": "ObservationSystem",
+          "slots": {
+            "generatesData": "data_c3_e1",
+            "hasLocation": "Orbital debris-mode radar"
+          }
+        },
+        {
+          "local_id": "c3_o1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

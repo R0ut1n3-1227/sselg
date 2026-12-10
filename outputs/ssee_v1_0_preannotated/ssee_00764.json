@@ -1,0 +1,193 @@
+{
+  "text_id": "ssee_00764",
+  "issue": "ODQNv22i4",
+  "page": 7,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent",
+    "TrackingEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "Six papers were presented during the Orbital Debris Session; James Frith, from the NASA Orbital Debris Program Office (ODPO) was the session co-chair. The first session speaker, Aaron J. Rosengren (University of Arizona), explored using orbital resonances caused by lunisolar perturbations for passive orbital debris removal. Benjamin BastidaVirgili (ESA/ESOC Space Debris Office) presented work on the effectiveness of combining multiple data sources to improve timing and location re-entry predictions.He was followed by Emilano Cordelli (Astronomisches Institut Universität Bern), who spoke about his work collecting simultaneous multi-filter observations of various space debris objects. Next, Gouri Radhakrishnan (The Aerospace Corporation) outlined the use and possible advantages of using laser ablation to simulate how materials are affected during hyper-velocity impacts. Weston Faber (L3Applied Defense Solutions) spoke about determining the blast point for detected breakup events. Finally, Zachary Slatton (Air Force Space Command) described the methods used by the 18th Space Control Squadron to characterize detected GEO breakup events.",
+  "link_details": [
+    {
+      "mention": "detected breakup event",
+      "old_id": "c3_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "detected GEO breakup event",
+      "old_id": "c3_o3",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 68,
+        "latency_s": 1.24
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 89,
+        "latency_s": 1.83
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 70,
+        "latency_s": 1.27
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 583,
+        "latency_s": 10.79
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 0,
+      "tok": 121,
+      "latency_s": 2.33
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00764",
+    "b_v1": {
+      "triples": 30,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 2,
+        "entity_typed:Orbit": 2,
+        "event_typed:DetectionEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_l1": {
+      "triples": 30,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 2,
+        "entity_typed:Orbit": 2,
+        "event_typed:DetectionEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_full": {
+      "triples": 30,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 2,
+        "entity_typed:Orbit": 2,
+        "event_typed:DetectionEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c3_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "involvesObject": "c3_o1",
+            "occursInOrbit": "c3_o2",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z"
+          },
+          "evidence_quote": "Weston Faber (L3Applied Defense Solutions) spoke about determining the blast point for detected breakup events."
+        },
+        {
+          "local_id": "c3_e2",
+          "class": "DetectionEvent",
+          "slots": {
+            "involvesObject": "c3_o3",
+            "occursInOrbit": "c3_o4",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z"
+          },
+          "evidence_quote": "Finally, Zachary Slatton (Air Force Space Command) described the methods used by the 18th Space Control Squadron to characterize detected GEO breakup events."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c3_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectName": "detected breakup event",
+            "hasOrbit": "c3_o2"
+          }
+        },
+        {
+          "local_id": "c3_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "unknown"
+          }
+        },
+        {
+          "local_id": "c3_o3",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectName": "detected GEO breakup event",
+            "hasOrbit": "c3_o4"
+          }
+        },
+        {
+          "local_id": "c3_o4",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "GEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "text_id": "ssee_00198",
+  "issue": "ODQNv25i4",
+  "page": 11,
+  "split": "train",
+  "tags": [
+    "DebrisRiskEvent"
+  ],
+  "text": "at the University of Texas at Austin. Because the ICP facility operates in a shirt-sleeve environment, test samples can be changed within seconds or minutes, allowing many samples to be tested in a short period. Two heat flux rates, 20W/m2 and 30W/m2, and two oxygen concentration conditions, 0% and 2% of atmospheric, were applied to all five types of material.To measure both the char rate and the effect of pyrolysis on the ultimate material strength, two types of test were carried out for each material: a char rate test on a ~10 mm thick sample of material and an insitu bending stress test of a ~2 mm thick sample of material. Measurements of the char rate showed very similar average pyrolysis front velocity in epoxy resin CFRP as in G10 at 3.6 mm/min and 3.4 mm/min, respectively. However, the total mass loss rate in the G10 was nearly double that of the CFRP at 3.8 g/min and 2.2 g/min, respectively.This result represented a slow ablation rate of carbon fibers in the CFRP at the temperatures encountered in low Earth orbit reentry and a comparatively rapid removal of the glass fibers in G10 due to melting and spallation. Pyrolysis front velocity was more significantly affected by the type of plastic than the type of fiber, with the cyanate ester CFRP samples displaying an average pyrolysis front velocity of only 1.9 mm/min. Similarly, the effect of thermal exposure on the ultimate strength of the material depended heavily on the type of plastic and very little on the type of fiber in the material. Epoxy, vinyl ester, and polyester resins all behaved very similarly, with complete structural failure at between 400 J/g and 600 J/g of specific absorbed heat. Phenolic and cyanate ester resins, on the other hand, displayed a change in structural properties that was only barely measurable with the current apparatus even after the maximum exposure time tested.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 7,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 56,
+        "latency_s": 1.03
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.45
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 59,
+        "latency_s": 1.1
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 80,
+        "latency_s": 1.43
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 60,
+        "latency_s": 1.06
+      },
+      {
+        "chunk": 5,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 71,
+        "latency_s": 1.3
+      },
+      {
+        "chunk": 6,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 56,
+        "latency_s": 1.09
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00198",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "text_id": "ODQNv27i4_p04",
+  "group": "A",
+  "extraction": {
+    "events": [
+      {
+        "local_id": "e1",
+        "class": "DetectionEvent",
+        "slots": {
+          "hasOccurrenceTime": "2022"
+        },
+        "evidence_quote": "Figure 1 shows a plot of orbit altitude versus SEM size for objects detected in CY2022 with curves representing the altitude-dependent completeness sizes – that is, the lower bounds for which we are able to see 90%, 95%, and 99% of objects larger than those cut-off sizes."
+      }
+    ],
+    "entities": [
+      {
+        "local_id": "o1",
+        "class": "Satellite",
+        "slots": {
+          "hasObjectName": "HUSIR"
+        }
+      }
+    ],
+    "causal_assertions": []
+  },
+  "meta": {
+    "json_valid": true,
+    "finish_reason": "stop",
+    "error": null,
+    "latency_s": 4.166,
+    "prompt_tokens": 1257,
+    "completion_tokens": 180
+  },
+  "raw_output": "```json\n{\n  \"events\": [\n    {\n      \"local_id\": \"e1\",\n      \"class\": \"DetectionEvent\",\n      \"slots\": {\n        \"hasOccurrenceTime\": \"2022\"\n      },\n      \"evidence_quote\": \"Figure 1 shows a plot of orbit altitude versus SEM size for objects detected in CY2022 with curves representing the altitude-dependent completeness sizes – that is, the lower bounds for which we are able to see 90%, 95%, and 99% of objects larger than those cut-off sizes.\"\n    }\n  ],\n  \"entities\": [\n    {\n      \"local_id\": \"o1\",\n      \"class\": \"Satellite\",\n      \"slots\": {\n        \"hasObjectName\": \"HUSIR\"\n      }\n    }\n  ],\n  \"causal_assertions\": []\n}\n```"
+}

@@ -1,0 +1,245 @@
+{
+  "text_id": "ssee_00006",
+  "issue": "ODQNv26i1",
+  "page": 6,
+  "split": "dev",
+  "tags": [
+    "OrbitManeuverEvent"
+  ],
+  "text": "Presently, the ISS has conducted 30 collision avoidance maneuvers since 1999. Included among the avoided objects were three FY-1C debris and five debris from the 2009 collision between Cosmos 2251 and Iridium 33, which resulted in two and three maneuvers respectively. ♦",
+  "link_details": [
+    {
+      "mention": "Cosmos 2251",
+      "old_id": "o2",
+      "method": "name",
+      "norad": 22675,
+      "cospar": "1993-036A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=100.47min",
+      "global_id": "obj_norad_22675"
+    },
+    {
+      "mention": "Iridium 33",
+      "old_id": "o3",
+      "method": "name",
+      "norad": 24946,
+      "cospar": "1997-051C",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=100.33min",
+      "global_id": "obj_norad_24946"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 1,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 597,
+        "latency_s": 10.57
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 0,
+      "tok": 180,
+      "latency_s": 3.27
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00006",
+    "b_v1": {
+      "triples": 51,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 1,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00006/o1",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:Orbit": 2,
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:Payload": 2,
+        "event_typed:OrbitManeuverEvent": 1,
+        "event_typed:CollisionRiskEvent": 1,
+        "provenance:ObservationData": 2,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 50,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:Orbit": 2,
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:Payload": 2,
+        "event_typed:OrbitManeuverEvent": 1,
+        "event_typed:CollisionRiskEvent": 1,
+        "provenance:ObservationData": 2,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "c_full": {
+      "triples": 50,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:Orbit": 2,
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:Payload": 2,
+        "event_typed:OrbitManeuverEvent": 1,
+        "event_typed:CollisionRiskEvent": 1,
+        "provenance:ObservationData": 2,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 类型错配引用移除: e1.affectsObject o1(Orbit 非 SpaceObject 族)",
+      "L1 非法数值移除: e2.hasCollisionProbability=None",
+      "L1 非法数值移除: e2.hasPredictedMissDistance=None",
+      "L1 非法数值移除: e2.hasCombinedHardBodyRadius=None"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "o1",
+            "hasManeuverType": "collision avoidance",
+            "hasOccurrenceTime": "1999-01-01T00:00:00Z",
+            "hasStartTime": "1999-01-01T00:00:00Z",
+            "hasEndTime": "1999-01-01T00:00:00Z",
+            "occursInOrbit": "o1"
+          },
+          "evidence_quote": "Presently, the ISS has conducted 30 collision avoidance maneuvers since 1999."
+        },
+        {
+          "local_id": "e2",
+          "class": "CollisionRiskEvent",
+          "slots": {
+            "hasOccurrenceTime": "2009-02-10T00:00:00Z",
+            "hasPrimaryObject": "obj_norad_22675",
+            "hasSecondaryObject": "obj_norad_24946",
+            "hasSpatialRelationship": "collision",
+            "affectsObject": "obj_norad_22675",
+            "hasStartTime": "2009-02-10T00:00:00Z",
+            "hasEndTime": "2009-02-10T00:00:00Z",
+            "occursInOrbit": "o4"
+          },
+          "evidence_quote": "which resulted in two and three maneuvers respectively."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "o1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "orbit_norad_22675",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 100.47
+          }
+        },
+        {
+          "local_id": "obj_norad_22675",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "1993-036A",
+            "hasOrbit": "orbit_norad_22675",
+            "hasObjectName": "COSMOS 2251"
+          },
+          "_linked": {
+            "norad": 22675,
+            "method": "name",
+            "satcat_name": "COSMOS 2251",
+            "object_type": "PAY",
+            "launch_date": "1993-06-16"
+          }
+        },
+        {
+          "local_id": "orbit_norad_24946",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 100.33
+          }
+        },
+        {
+          "local_id": "obj_norad_24946",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "1997-051C",
+            "hasOrbit": "orbit_norad_24946",
+            "hasObjectName": "IRIDIUM 33"
+          },
+          "_linked": {
+            "norad": 24946,
+            "method": "name",
+            "satcat_name": "IRIDIUM 33",
+            "object_type": "PAY",
+            "launch_date": "1997-09-14"
+          }
+        },
+        {
+          "local_id": "o4",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

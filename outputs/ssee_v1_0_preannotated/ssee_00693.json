@@ -1,0 +1,194 @@
+{
+  "text_id": "ssee_00693",
+  "issue": "ODQNv21i4",
+  "page": 1,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent",
+    "TrackingEvent"
+  ],
+  "text": "Ullage motors, used to provide three-axis control to the Block DM during coast and to settle propellants prior to an engine restart, are routinely ejected after the Block DM stage ignites for the final time. This SOZ unit (International Designator 2010-041G, U.S. Strategic Command [USSTRATCOM] Space Surveillance Network [SSN] catalog number 37143) is associated with the launch of the Cosmos 2464-2466 spacecraft, members of the Russian global positioning navigation system (GLONASS) constellation. The unit fragmented into multiple pieces, though none have entered the SSN catalog as of 5 October Projected GEO Survey Capabilities of the Meter Class Eugene Stansbery Orbital Debris Telescope 2 Abstracts from the NASA Orbital Debris Program Office 5 Abstracts from the HVIT Group 7 Conference and Meeting Reports 8 ODQNVol. 21 Updates and Errata 11 Space Missions and Satellite Box Score 12 Orbital Debris Quarterly News Volume 21, Issue 4 November 2017 National Aeronautics and Space Administration A publication of the NASA Orbital Debris Program Office Inside...",
+  "link_details": [
+    {
+      "mention": "2010-041G",
+      "old_id": "c0_o1",
+      "method": "cospar",
+      "norad": 37143,
+      "cospar": "2010-041G",
+      "class": "SpaceObject→RocketBody",
+      "orbit": "HEO/EarthOrbit/T=158.44min",
+      "global_id": "obj_norad_37143"
+    },
+    {
+      "mention": "37143",
+      "old_id": "c1_o1",
+      "method": "norad",
+      "norad": 37143,
+      "merged_into": "obj_norad_37143"
+    },
+    {
+      "mention": "(清理未引用占位轨道 ×1)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 523,
+        "latency_s": 9.42
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 260,
+        "latency_s": 4.92
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 71,
+        "latency_s": 1.38
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 62,
+        "latency_s": 1.12
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00693",
+    "b_v1": {
+      "triples": 20,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:EarthOrbit": 1,
+        "entity_typed:RocketBody": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 20,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:EarthOrbit": 1,
+        "entity_typed:RocketBody": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 20,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:EarthOrbit": 1,
+        "entity_typed:RocketBody": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 悬空对象引用删除: c0_e1.changesOrbit ['']"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "hasManeuverType": "ejection of ullage motors",
+            "affectsObject": "obj_norad_37143",
+            "occursInOrbit": "c0_o2",
+            "hasOccurrenceTime": ""
+          },
+          "evidence_quote": "Ullage motors, used to provide three-axis control to the Block DM during coast and to settle propellants prior to an engine restart, are routinely ejected after the Block DM stage ignites for the final time."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_37143",
+          "class": "EarthOrbit",
+          "slots": {
+            "hasOrbitType": "HEO",
+            "hasOrbitalPeriod": 158.44
+          }
+        },
+        {
+          "local_id": "obj_norad_37143",
+          "class": "RocketBody",
+          "slots": {
+            "hasObjectID": "2010-041G",
+            "hasLaunchCountry": "U.S.",
+            "hasOrbit": "orbit_norad_37143",
+            "hasObjectName": "SL-12 R/B(AUX MOTOR)"
+          },
+          "_linked": {
+            "norad": 37143,
+            "method": "cospar",
+            "satcat_name": "SL-12 R/B(AUX MOTOR)",
+            "object_type": "R/B",
+            "launch_date": "2010-09-02"
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

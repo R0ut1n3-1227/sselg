@@ -1,0 +1,166 @@
+{
+  "text_id": "ssee_00794",
+  "issue": "ODQNv29i1",
+  "page": 1,
+  "split": "train",
+  "tags": [
+    "DebrisRiskEvent"
+  ],
+  "text": "Radar Measurements of the Orbital Debris Environment from HUSIR and Goldstone: 2023 4 Meeting Reports 7 Monthly Number of Objects in Earth Orbit by Object Type 8 Upcoming Meetings 9 Space Missions and Satellite Box Score 9 Volume 29, Issue 1 February 2025 N A S A O R B ITAL DEBRIS PROGR A M O F F I C E M E A S U R E MENTS MODELING M I T I G A T I O N Two New On-orbit Fragmentations continued on page 2 A. MANIS, B. BUCKALEW, M. LAMBERT, J. MELO, C. CRUZ, AND H. COWARDIN The NASA Orbital Debris Program Office (ODPO) is investigating the feasibility of machine learning (ML) to process large data sets for efficiency and minimize human-inthe-loop processes. Several projects and data products used by the NASA ODPO involve large amounts of complex data and are prime candidates for ML applications, including imagery and numerical data from DebriSat, optical images from the Eugene StansberyPROJECT REVIEW The U.S. Space Forces Space (S4S) identified two new on-orbit fragmentations and made the announcements via the space-track website over the past quarter.",
+  "link_details": [
+    {
+      "mention": "c4_o1",
+      "old_id": "c4_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 70,
+        "latency_s": 1.45
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 38,
+        "latency_s": 0.88
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 91,
+        "latency_s": 1.68
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 85,
+        "latency_s": 1.55
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 302,
+        "latency_s": 5.35
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00794",
+    "b_v1": {
+      "triples": 18,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 18,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 18,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c4_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c4_o1",
+            "hasEndTime": "2022-03-31T23:59:59Z",
+            "hasEventID": "fragmentation_2022Q1_1",
+            "hasOccurrenceTime": "2022-01-01T00:00:00Z",
+            "hasStartTime": "2022-01-01T00:00:00Z",
+            "involvesObject": "c4_o1",
+            "occursInOrbit": "c4_o_orbit"
+          },
+          "evidence_quote": "Space Forces Space (S4S) identified two new on-orbit fragmentations and made the announcements via the space-track website over the past quarter."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c4_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasOrbit": "c4_o_orbit"
+          }
+        },
+        {
+          "local_id": "c4_o_orbit",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

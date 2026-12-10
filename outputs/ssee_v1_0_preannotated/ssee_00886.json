@@ -1,0 +1,91 @@
+{
+  "text_id": "ssee_00886",
+  "issue": "ODQNv24i4",
+  "page": 2,
+  "split": "train",
+  "tags": [
+    "DebrisRiskEvent"
+  ],
+  "text": "regular observations of the orbital debris environment using the Haystack Ultra-wideband Satellite Imaging Radar (HUSIR). A summary of these measurements and analyses are published annually, with the most recent publication being the HUSIR CalendarYear (CY) 2018 orbital debris radar measurements report [1] and the HUSIR CY2019 orbital debris radar measurements report, in review for publication.The data collected is used in the development and validation of populations for the Orbital Debris Engineering Model (ORDEM).An overview of the radar data collected by HUSIR is given in this review article,which highlights recent developments from measurements taken in CY2018–2019.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 201,
+        "latency_s": 3.81
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.45
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00886",
+    "b_v1": {
+      "triples": 3,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ObservationSystem": 1
+      }
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 删除无数据观测系统: c0_os1（页面无事件）"
+    ],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

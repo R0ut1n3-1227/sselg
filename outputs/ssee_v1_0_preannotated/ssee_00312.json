@@ -1,0 +1,204 @@
+{
+  "text_id": "ssee_00312",
+  "issue": "ODQNv19i1",
+  "page": 2,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent",
+    "TrackingEvent"
+  ],
+  "text": "The second breakup was of Iridium 91 (2002-005A, #27372, launched 11 February 2002). On 30 November 2014, the spacecraft produced four pieces of debris that are currently tracked and catalogued by JSpOC. Like Iridium 47, the operators of the spacecraft report that the spacecraft continues to function normally, and did not show any obvious changes in its orbit at the breakup time. In contrast to the previous Iridium breakup, however, these pieces were produced with minimal delta velocity and remained in the vicinity to the parent spacecraft for some time.",
+  "link_details": [
+    {
+      "mention": "2002-005A",
+      "old_id": "c0_o1",
+      "method": "cospar",
+      "norad": 27372,
+      "cospar": "2002-005A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=87.43min",
+      "global_id": "obj_norad_27372"
+    },
+    {
+      "mention": "Iridium 47",
+      "old_id": "c1_o1",
+      "method": "name",
+      "norad": 25106,
+      "cospar": "1997-082C",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=86.98min",
+      "global_id": "obj_norad_25106"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 359,
+        "latency_s": 6.23
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 201,
+        "latency_s": 3.56
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00312",
+    "b_v1": {
+      "triples": 32,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:Payload": 2,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 32,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:Payload": 2,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 32,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:Payload": 2,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_27372",
+            "hasEndTime": "2014-11-30T00:00:00Z",
+            "hasEventID": "fragmentation-of-iridium-91",
+            "hasOccurrenceTime": "2014-11-30T00:00:00Z",
+            "hasStartTime": "2014-11-30T00:00:00Z",
+            "involvesObject": "obj_norad_27372",
+            "occursInOrbit": "c0_o2"
+          },
+          "evidence_quote": "On 30 November 2014, the spacecraft produced four pieces of debris that are currently tracked and catalogued by JSpOC."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_27372",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 87.43
+          }
+        },
+        {
+          "local_id": "obj_norad_27372",
+          "class": "Payload",
+          "slots": {
+            "hasLaunchCountry": "USA",
+            "hasMass": null,
+            "hasObjectID": "2002-005A",
+            "hasObjectName": "IRIDIUM 91",
+            "hasOperatorName": null,
+            "hasOrbit": "orbit_norad_27372",
+            "hasSize": null
+          },
+          "_linked": {
+            "norad": 27372,
+            "method": "cospar",
+            "satcat_name": "IRIDIUM 91",
+            "object_type": "PAY",
+            "launch_date": "2002-02-11"
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "orbit_norad_25106",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 86.98
+          }
+        },
+        {
+          "local_id": "obj_norad_25106",
+          "class": "Payload",
+          "slots": {
+            "hasObjectName": "IRIDIUM 47",
+            "hasOperatorName": "operators of the spacecraft",
+            "hasObjectID": "1997-082C",
+            "hasOrbit": "orbit_norad_25106"
+          },
+          "_linked": {
+            "norad": 25106,
+            "method": "name",
+            "satcat_name": "IRIDIUM 47",
+            "object_type": "PAY",
+            "launch_date": "1997-12-20"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

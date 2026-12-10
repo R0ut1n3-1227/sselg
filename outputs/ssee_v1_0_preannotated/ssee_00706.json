@@ -1,0 +1,272 @@
+{
+  "text_id": "ssee_00706",
+  "issue": "ODQNv23i4",
+  "page": 2,
+  "split": "dev",
+  "tags": [
+    "FragmentationEvent",
+    "ResponseMeasure"
+  ],
+  "text": "Orbital Debris Quarterly News 2 after the breakup of the V-16 SPOT-1/Viking mission’s third stage in 1986, and before the general implementation of debris mitigation with mission V-60, this stage was passivated at end of mission. In addition to the rocket body, eight additional debris (piece tags “E” through “M” inclusive) have entered the public satellite catalog. A Gabbard diagram illustrates the breakup in the figure. A maximum change in period of 1.19 minutes, and in inclination of 0.3°, was observed.At this time, the breakup mechanism is not understood. The third event was the breakup of a SOZ (Sistema Obespecheniya Zapuska) ullage motor, or SL-12 auxiliary motor, from a Proton Block DM fourth stage fragmented at 1358 GMT on 19 August 2019. These motors have a long history of fragmentations, this event being the 50th breakup of this class of object over its program history. A total of 380 SL-12 Auxiliary Motors were cataloged between 1970 and 2012, of which 64 remain on orbit as of 1 October 2019.Of these 64,34 are now believed to be intact.The remaining 30 have fragmented and remain on-orbit while an additional 20 fragmented parent bodies are no longer on-orbit.",
+  "link_details": [
+    {
+      "mention": "V-16 SPOT-1/Viking mission’s third stage",
+      "old_id": "c0_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "SOZ fragmentation",
+      "old_id": "c3_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "SL-12 Auxiliary Motors",
+      "old_id": "c4_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "(清理未引用占位轨道 ×1)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 320,
+        "latency_s": 5.96
+      },
+      {
+        "chunk": 1,
+        "json_valid": false,
+        "finish": "stop",
+        "err": null,
+        "retried": true,
+        "tok": 527,
+        "latency_s": 9.55
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 318,
+        "latency_s": 5.72
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 333,
+        "latency_s": 6.06
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 264,
+        "latency_s": 4.75
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 3,
+      "tok": 472,
+      "latency_s": 8.63
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00706",
+    "b_v1": {
+      "triples": 94,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 3,
+        "followsEvent": 3,
+        "causesEvent": 3
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 3,
+        "entity_typed:Orbit": 3,
+        "event_typed:FragmentationEvent": 3,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 4,
+        "causal_typed:DirectCausalAssertion": 3
+      }
+    },
+    "c_l1": {
+      "triples": 63,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 3,
+        "followsEvent": 3
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 3,
+        "entity_typed:Orbit": 3,
+        "event_typed:FragmentationEvent": 3,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 4
+      }
+    },
+    "c_full": {
+      "triples": 63,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 3,
+        "followsEvent": 3
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 3,
+        "entity_typed:Orbit": 3,
+        "event_typed:FragmentationEvent": 3,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 4
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 因果证据无机制词支撑删除: c1 quote='The third event was the breakup of a SOZ (Sistema Obespechen'",
+      "L1 因果证据无机制词支撑删除: c2 quote='Of these 64,34 are now believed to be intact.The remaining 3'",
+      "L1 因果证据无机制词支撑删除: c3 quote='Of these 64,34 are now believed to be intact.The remaining 3'",
+      "L1 悬空对象引用删除: c2_e1.changesOrbit ['c2_o1']"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c0_o1",
+            "hasEndTime": "1986-01-01T00:00:00Z",
+            "hasEventID": "fragmentation-of-v-16-spot-1-viking-third-stage",
+            "hasOccurrenceTime": "1986-01-01T00:00:00Z",
+            "hasStartTime": "1986-01-01T00:00:00Z",
+            "involvesObject": "c0_o1",
+            "occursInOrbit": "c0_o2"
+          },
+          "evidence_quote": "after the breakup of the V-16 SPOT-1/Viking mission’s third stage in 1986"
+        },
+        {
+          "local_id": "c2_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "hasManeuverType": "orbit adjustment"
+          },
+          "evidence_quote": "A maximum change in period of 1.19 minutes, and in inclination of 0.3°, was observed."
+        },
+        {
+          "local_id": "c3_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c3_o1",
+            "hasEndTime": "2019-08-19T13:58:00Z",
+            "hasEventID": "SOZ fragmentation",
+            "hasOccurrenceTime": "2019-08-19T13:58:00Z",
+            "hasStartTime": "2019-08-19T13:58:00Z",
+            "involvesObject": "c3_o1",
+            "occursInOrbit": "c3_o2"
+          },
+          "evidence_quote": "The third event was the breakup of a SOZ (Sistema Obespecheniya Zapuska) ullage motor, or SL-12 auxiliary motor, from a Proton Block DM fourth stage fragmented at 1358 GMT on 19 August 2019."
+        },
+        {
+          "local_id": "c4_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c4_o1",
+            "hasEndTime": "2019-10-01T00:00:00Z",
+            "hasOccurrenceTime": "2019-10-01T00:00:00Z",
+            "involvesObject": "c4_o1",
+            "occursInOrbit": "c4_o2"
+          },
+          "evidence_quote": "Of these 64,34 are now believed to be intact.The remaining 30 have fragmented and remain on-orbit"
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "V-16 SPOT-1/Viking mission’s third stage",
+            "hasOrbit": "c0_o2"
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c3_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "SOZ fragmentation",
+            "hasOrbit": "c3_o2"
+          }
+        },
+        {
+          "local_id": "c3_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c4_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "SL-12 Auxiliary Motors",
+            "hasOrbit": "c4_o2"
+          }
+        },
+        {
+          "local_id": "c4_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

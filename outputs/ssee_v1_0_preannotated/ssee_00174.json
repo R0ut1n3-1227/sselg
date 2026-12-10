@@ -1,0 +1,285 @@
+{
+  "text_id": "ssee_00174",
+  "issue": "ODQNv20i3",
+  "page": 1,
+  "split": "test",
+  "tags": [
+    "FragmentationEvent",
+    "TrackingEvent"
+  ],
+  "text": "The motor was in a highly elliptical 18786 x 709 km orbit at an inclination of 65.27° at the time the NASA Orbital Debris Program Office was notified of the possible breakup on 1 June 2016. Due to difficulties in tracking objects in deep space elliptical orbits, this event may have produced many fragmentation debris. The second event was the aerodynamic breakup of the Molniya 1-93 spacecraft (International Designator 2004-005A, SSN #28163) on 15 April 2016. The estimated breakup time was 1300 GMT ± one hour. At the time of the event the spacecraft was in a 2145 x 77 km altitude orbit at an inclination of 62.96°; Molniya 1-93 decayed from orbit on 16 April 2016. Thirteen pieces were tracked by the SSN, but none entered the SSN catalog. Due to the parent spacecraft’s very low perigee altitude, the orbital lifetime of all pieces was short and the risk presented to other resident space objects minimal. ♦",
+  "link_details": [
+    {
+      "mention": "unknown",
+      "old_id": "c0_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "2004-005A",
+      "old_id": "c1_o1",
+      "method": "cospar",
+      "norad": 28163,
+      "cospar": "2004-005A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=88.28min",
+      "global_id": "obj_norad_28163"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 411,
+        "latency_s": 7.2
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 390,
+        "latency_s": 7.38
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 400,
+        "latency_s": 7.05
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 46,
+        "latency_s": 0.86
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 1,
+      "tok": 267,
+      "latency_s": 5.1
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00174",
+    "b_v1": {
+      "triples": 71,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 3,
+        "followsEvent": 3,
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 3,
+        "unknown_slot:hasPerigee": 1,
+        "unknown_slot:hasApogee": 1,
+        "unknown_slot:hasInclination": 2,
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "unknown_slot:hasPerigeeAltitude": 1,
+        "unknown_slot:hasApogeeAltitude": 1,
+        "event_typed:FragmentationEvent": 3,
+        "provenance:ObservationData": 3,
+        "causal_typed:IndirectCausalAssertion": 1
+      }
+    },
+    "c_l1": {
+      "triples": 61,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 3,
+        "followsEvent": 3
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 3,
+        "unknown_slot:hasPerigee": 1,
+        "unknown_slot:hasApogee": 1,
+        "unknown_slot:hasInclination": 2,
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "unknown_slot:hasPerigeeAltitude": 1,
+        "unknown_slot:hasApogeeAltitude": 1,
+        "event_typed:FragmentationEvent": 3,
+        "provenance:ObservationData": 3
+      }
+    },
+    "c_full": {
+      "triples": 61,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 3,
+        "followsEvent": 3
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 3,
+        "unknown_slot:hasPerigee": 1,
+        "unknown_slot:hasApogee": 1,
+        "unknown_slot:hasInclination": 2,
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "unknown_slot:hasPerigeeAltitude": 1,
+        "unknown_slot:hasApogeeAltitude": 1,
+        "event_typed:FragmentationEvent": 3,
+        "provenance:ObservationData": 3
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 因果证据无机制词支撑删除: c1 quote='The second event was the aerodynamic breakup of the Molniya '"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c0_o1",
+            "hasEndTime": "2016-06-01T00:00:00Z",
+            "hasEventID": "fragmentation_event_2016_06_01",
+            "hasOccurrenceTime": "2016-06-01T00:00:00Z",
+            "hasStartTime": "2016-06-01T00:00:00Z",
+            "occursInOrbit": "c0_o2"
+          },
+          "evidence_quote": "The motor was in a highly elliptical 18786 x 709 km orbit at an inclination of 65.27° at the time the NASA Orbital Debris Program Office was notified of the possible breakup on 1 June 2016."
+        },
+        {
+          "local_id": "c1_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_28163",
+            "hasEndTime": "2016-04-15T14:00:00Z",
+            "hasEventID": "2016-04-15-Molniya-1-93-breakup",
+            "hasOccurrenceTime": "2016-04-15T13:00:00Z",
+            "hasStartTime": "2016-04-15T13:00:00Z",
+            "occursInOrbit": "c1_o2"
+          },
+          "evidence_quote": "The second event was the aerodynamic breakup of the Molniya 1-93 spacecraft (International Designator 2004-005A, SSN #28163) on 15 April 2016. The estimated breakup time was 1300 GMT ± one hour."
+        },
+        {
+          "local_id": "c2_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_28163",
+            "hasEndTime": "2016-04-16T00:00:00Z",
+            "hasEventID": "Molniya 1-93 decay",
+            "hasOccurrenceTime": "2016-04-16T00:00:00Z",
+            "hasStartTime": "2016-04-16T00:00:00Z",
+            "involvesObject": "obj_norad_28163",
+            "occursInOrbit": "c2_o2"
+          },
+          "evidence_quote": "Molniya 1-93 decayed from orbit on 16 April 2016."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasLaunchCountry": "Unknown",
+            "hasMass": null,
+            "hasObjectID": "unknown",
+            "hasObjectName": "motor",
+            "hasOperatorName": "Unknown",
+            "hasOrbit": "c0_o2",
+            "hasSize": null
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "highly elliptical",
+            "hasPerigee": 709,
+            "hasApogee": 18786,
+            "hasInclination": 65.27
+          }
+        },
+        {
+          "local_id": "orbit_norad_28163",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 88.28
+          }
+        },
+        {
+          "local_id": "obj_norad_28163",
+          "class": "Payload",
+          "slots": {
+            "hasLaunchCountry": "Russia",
+            "hasObjectID": "2004-005A",
+            "hasObjectName": "MOLNIYA 1-93",
+            "hasOperatorName": "Russian Space Agency",
+            "hasOrbit": "orbit_norad_28163"
+          },
+          "_linked": {
+            "norad": 28163,
+            "method": "cospar",
+            "satcat_name": "MOLNIYA 1-93",
+            "object_type": "PAY",
+            "launch_date": "2004-02-18"
+          }
+        },
+        {
+          "local_id": "c1_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c2_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "Molniya",
+            "hasPerigeeAltitude": 77,
+            "hasApogeeAltitude": 2145,
+            "hasInclination": 62.96
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

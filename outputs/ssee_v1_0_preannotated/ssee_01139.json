@@ -1,0 +1,187 @@
+{
+  "text_id": "ssee_01139",
+  "issue": "ODQNv24i1",
+  "page": 2,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent",
+    "TrackingEvent"
+  ],
+  "text": "This recently fragmented SOZ unit (International Designator 2006062H, U.S. Strategic Command [USSTRATCOM] Space Surveillance Network [SSN] catalog number 29682), is associated with the launch of the Cosmos 2424-2426 spacecraft triplet, members of the Russian global positioning navigation system (GLONASS) constellation. Its sister unit, International Designator 2006-062G, SSN# 29680, had previously fragmented on 27 July 2016 [1], producing eight cataloged debris in addition to the parent body.",
+  "link_details": [
+    {
+      "mention": "2006062H",
+      "old_id": "c0_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "International Designator 2006-062G",
+      "old_id": "c1_o1",
+      "method": "cospar",
+      "norad": 29680,
+      "cospar": "2006-062G",
+      "class": "SpaceObject→RocketBody",
+      "orbit": "HEO/EarthOrbit/T=338.04min",
+      "global_id": "obj_norad_29680"
+    },
+    {
+      "mention": "Russian global positioning navigation system (GLONASS) constellation",
+      "old_id": "c1_o2",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 261,
+        "latency_s": 4.7
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 261,
+        "latency_s": 4.75
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_01139",
+    "b_v1": {
+      "triples": 14,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 1,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_01139/c1_o2",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 2,
+        "entity_typed:Orbit": 1,
+        "entity_typed:EarthOrbit": 1,
+        "entity_typed:RocketBody": 1
+      }
+    },
+    "c_l1": {
+      "triples": 15,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 2,
+        "entity_typed:Orbit": 1,
+        "entity_typed:EarthOrbit": 1,
+        "entity_typed:RocketBody": 1
+      }
+    },
+    "c_full": {
+      "triples": 15,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 2,
+        "entity_typed:Orbit": 1,
+        "entity_typed:EarthOrbit": 1,
+        "entity_typed:RocketBody": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 R16 补轨道链接: c1_o2→c0_o2"
+    ],
+    "final_extraction": {
+      "events": [],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "2006062H",
+            "hasOperatorName": "U.S. Strategic Command [USSTRATCOM]",
+            "hasOrbit": "c0_o2"
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "Orbit",
+          "slots": {}
+        },
+        {
+          "local_id": "orbit_norad_29680",
+          "class": "EarthOrbit",
+          "slots": {
+            "hasOrbitType": "HEO",
+            "hasOrbitalPeriod": 338.04
+          }
+        },
+        {
+          "local_id": "obj_norad_29680",
+          "class": "RocketBody",
+          "slots": {
+            "hasObjectName": "SL-12 R/B(AUX MOTOR)",
+            "hasObjectID": "2006-062G",
+            "hasOrbit": "orbit_norad_29680"
+          },
+          "_linked": {
+            "norad": 29680,
+            "method": "cospar",
+            "satcat_name": "SL-12 R/B(AUX MOTOR)",
+            "object_type": "R/B",
+            "launch_date": "2006-12-25"
+          }
+        },
+        {
+          "local_id": "c1_o2",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectName": "Russian global positioning navigation system (GLONASS) constellation",
+            "hasOrbit": "c0_o2"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

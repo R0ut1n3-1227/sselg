@@ -1,0 +1,282 @@
+{
+  "text_id": "ssee_00984",
+  "issue": "ODQNv27i4",
+  "page": 2,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent"
+  ],
+  "text": "Orbital Debris Quarterly News 2 was a payload of a sextuple launch (colloquially referred to as a “six pack”) aboard an SL14/F-2/Tsyklon-3 launch vehicle. The eponymous Strela-3 bus is believed to be identical to that of the Cosmos 1691 (U.S. Satellite Catalog) or Cosmos 1695 (Russian cataloging nomenclature) spacecraft that fragmented on 22 November 1985 after only 43 days on-orbit [1]. A joint Russian and American investigation identified the high-pressure (100 atm) NiH2 battery as the likely root cause of that breakup event [2]. Other batteryrelated breakup events in low Earth orbit occurred after less than one year on-orbit, so the attribution of the inactive Cosmos 2143 event to a battery-related fragmentation would be unique but provided the limited inventory of stored energy aboard these small spacecraft, the highpressure battery assembly cannot be excluded as a possible root cause in this case.",
+  "link_details": [
+    {
+      "mention": "Orbital Debris Quarterly News 2",
+      "old_id": "c0_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "Cosmos 1695",
+      "old_id": "c1_o1",
+      "method": "name",
+      "norad": 16143,
+      "cospar": "1985-094F",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=114.02min",
+      "global_id": "obj_norad_16143"
+    },
+    {
+      "mention": "Cosmos 2143",
+      "old_id": "c2_o1",
+      "method": "name",
+      "norad": 21299,
+      "cospar": "1991-033A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=113.93min",
+      "global_id": "obj_norad_21299"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 218,
+        "latency_s": 4.06
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 325,
+        "latency_s": 5.84
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 350,
+        "latency_s": 6.37
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 1,
+      "tok": 398,
+      "latency_s": 7.29
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00984",
+    "b_v1": {
+      "triples": 62,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1,
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:Payload": 3,
+        "entity_typed:Orbit": 3,
+        "entity_typed:LowEarthOrbit": 2,
+        "event_typed:FragmentationEvent": 2,
+        "provenance:ObservationData": 2,
+        "causal_typed:IndirectCausalAssertion": 1
+      }
+    },
+    "c_l1": {
+      "triples": 62,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1,
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:Payload": 3,
+        "entity_typed:Orbit": 3,
+        "entity_typed:LowEarthOrbit": 2,
+        "event_typed:FragmentationEvent": 2,
+        "provenance:ObservationData": 2,
+        "causal_typed:IndirectCausalAssertion": 1
+      }
+    },
+    "c_full": {
+      "triples": 62,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1,
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:Payload": 3,
+        "entity_typed:Orbit": 3,
+        "entity_typed:LowEarthOrbit": 2,
+        "event_typed:FragmentationEvent": 2,
+        "provenance:ObservationData": 2,
+        "causal_typed:IndirectCausalAssertion": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c1_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_16143",
+            "hasEndTime": "1985-11-22T00:00:00Z",
+            "hasEventID": "fragmentation_event_1985",
+            "hasOccurrenceTime": "1985-11-22T00:00:00Z",
+            "hasStartTime": "1985-11-22T00:00:00Z",
+            "involvesObject": "obj_norad_16143",
+            "occursInOrbit": "c1_o2"
+          },
+          "evidence_quote": "Satellite Catalog) or Cosmos 1695 (Russian cataloging nomenclature) spacecraft that fragmented on 22 November 1985 after only 43 days on-orbit [1]"
+        },
+        {
+          "local_id": "c2_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_21299",
+            "hasEndTime": "2023-01-01T00:00:00Z",
+            "hasEventID": "inactive Cosmos 2143",
+            "hasOccurrenceTime": "2022-01-01T00:00:00Z",
+            "hasStartTime": "2022-01-01T00:00:00Z",
+            "involvesObject": "obj_norad_21299",
+            "occursInOrbit": "c2_o2"
+          },
+          "evidence_quote": "Other batteryrelated breakup events in low Earth orbit occurred after less than one year on-orbit, so the attribution of the inactive Cosmos 2143 event to a battery-related fragmentation would be unique but provided the limited inventory of stored energy aboard these small spacecraft, the highpressure battery assembly cannot be excluded as a possible root cause in this case."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "Orbital Debris Quarterly News 2",
+            "hasOperatorName": "U.S.",
+            "hasOrbit": "c0_o2"
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "orbit_norad_16143",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 114.02
+          }
+        },
+        {
+          "local_id": "obj_norad_16143",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "1985-094F",
+            "hasOrbit": "orbit_norad_16143",
+            "hasObjectName": "COSMOS 1695"
+          },
+          "_linked": {
+            "norad": 16143,
+            "method": "name",
+            "satcat_name": "COSMOS 1695",
+            "object_type": "PAY",
+            "launch_date": "1985-10-09"
+          }
+        },
+        {
+          "local_id": "c1_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "orbit_norad_21299",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 113.93
+          }
+        },
+        {
+          "local_id": "obj_norad_21299",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "1991-033A",
+            "hasOrbit": "orbit_norad_21299",
+            "hasObjectName": "COSMOS 2143"
+          },
+          "_linked": {
+            "norad": 21299,
+            "method": "name",
+            "satcat_name": "COSMOS 2143",
+            "object_type": "PAY",
+            "launch_date": "1991-05-16"
+          }
+        },
+        {
+          "local_id": "c2_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": [
+        {
+          "local_id": "c1",
+          "class": "IndirectCausalAssertion",
+          "cause": "c1_e1",
+          "effect": "c2_e1",
+          "slots": {
+            "hasCausalMechanism": "The high-pressure NiH2 battery is believed to be the root cause of the fragmentation event on 22 November 1985, which suggests a similar mechanism could be responsible for other battery-related breakup events.",
+            "hasCausalConfidence": 0.8
+          },
+          "evidence_quote": "A joint Russian and American investigation identified the high-pressure (100 atm) NiH2 battery as the likely root cause of that breakup event [2]. Other batteryrelated breakup events in low Earth orbit occurred after less than one year on-orbit, so the attribution of the inactive Cosmos 2143 event to a battery-related fragmentation would be unique but provided the limited inventory of stored energy aboard these small spacecraft, the highpressure battery assembly cannot be excluded as a possible root cause in this case."
+        }
+      ]
+    }
+  }
+}

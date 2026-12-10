@@ -1,0 +1,105 @@
+{
+  "text_id": "ssee_00822",
+  "issue": "ODQNv24i2",
+  "page": 5,
+  "split": "train",
+  "tags": [
+    "TrackingEvent"
+  ],
+  "text": "The charring and ablation rate tests were designed to determine the rate of char penetration into a sample of composite material and,together with thermal gravimetric analysis (TGA) of each material, to estimate the rate of density change as the char layer penetrates the material depth. Two off-the-shelf materials—G10 and DragonPlate Economy Plate carbon fiber/epoxy resin composite panel—were exposed to all four test conditions for four different lengths of time: 5, 10, 40, and 80 seconds. A photograph of one of the char samples under test is shown in Figure 2. Select samples also were exposed to the plasma for up to 3 minutes. A carbon fiber/cyanate ester resin composite and a carbon fiber/phenolic resin composite also were tested at the low heat flux oxidizing gas condition (#2) only, due to limited supply of the material. During each test, the stagnation point and backside temperature of the sample was monitored using infrared thermometry.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 77,
+        "latency_s": 1.39
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 83,
+        "latency_s": 1.52
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 75,
+        "latency_s": 1.38
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.45
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00822",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

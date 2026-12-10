@@ -1,0 +1,75 @@
+{
+  "text_id": "ODQNv27i4_p11",
+  "group": "A",
+  "extraction": {
+    "events": [
+      {
+        "local_id": "e1",
+        "class": "FragmentationEvent",
+        "slots": {
+          "hasOccurrenceTime": "2007",
+          "hasObjectType": "SpaceDebris",
+          "hasCausedObject": "Fengyun-1C",
+          "hasGeneratedObject": "SpaceDebris"
+        },
+        "evidence_quote": "The increase from 2000 to 2010 was dominated by fragments generated from the Fengyun-1C antisatellite test conducted by China in 2007"
+      },
+      {
+        "local_id": "e2",
+        "class": "CollisionRiskEvent",
+        "slots": {
+          "hasOccurrenceTime": "2009",
+          "hasPrimaryObject": "Cosmos 2251",
+          "hasSecondaryObject": "Iridium 33",
+          "hasCollisionProbability": 1,
+          "hasClosestApproachDistance": 0
+        },
+        "evidence_quote": "The increase from 2000 to 2010 was dominated by fragments generated from the Fengyun-1C antisatellite test conducted by China in 2007 and the accidental collision between Cosmos 2251 and the operational Iridium 33 spacecraft in 2009"
+      }
+    ],
+    "entities": [
+      {
+        "local_id": "o1",
+        "class": "SpaceDebris",
+        "slots": {
+          "hasObjectName": "SpaceDebris from Fengyun-1C"
+        }
+      },
+      {
+        "local_id": "o2",
+        "class": "Satellite",
+        "slots": {
+          "hasObjectName": "Cosmos 2251"
+        }
+      },
+      {
+        "local_id": "o3",
+        "class": "Satellite",
+        "slots": {
+          "hasObjectName": "Iridium 33"
+        }
+      }
+    ],
+    "causal_assertions": [
+      {
+        "local_id": "c1",
+        "class": "DirectCausalAssertion",
+        "cause": "e1",
+        "effect": "e2",
+        "slots": {
+          "hasMechanism": "The increase in space debris from fragmentation events increases the risk of collisions with operational satellites."
+        },
+        "evidence_quote": "The increase from 2000 to 2010 was dominated by fragments generated from the Fengyun-1C antisatellite test conducted by China in 2007 and the accidental collision between Cosmos 2251 and the operational Iridium 33 spacecraft in 2009"
+      }
+    ]
+  },
+  "meta": {
+    "json_valid": true,
+    "finish_reason": "stop",
+    "error": null,
+    "latency_s": 12.552,
+    "prompt_tokens": 886,
+    "completion_tokens": 594
+  },
+  "raw_output": "```json\n{\n  \"events\": [\n    {\n      \"local_id\": \"e1\",\n      \"class\": \"FragmentationEvent\",\n      \"slots\": {\n        \"hasOccurrenceTime\": \"2007\",\n        \"hasObjectType\": \"SpaceDebris\",\n        \"hasCausedObject\": \"Fengyun-1C\",\n        \"hasGeneratedObject\": \"SpaceDebris\"\n      },\n      \"evidence_quote\": \"The increase from 2000 to 2010 was dominated by fragments generated from the Fengyun-1C antisatellite test conducted by China in 2007\"\n    },\n    {\n      \"local_id\": \"e2\",\n      \"class\": \"CollisionRiskEvent\",\n      \"slots\": {\n        \"hasOccurrenceTime\": \"2009\",\n        \"hasPrimaryObject\": \"Cosmos 2251\",\n        \"hasSecondaryObject\": \"Iridium 33\",\n        \"hasCollisionProbability\": 1,\n        \"hasClosestApproachDistance\": 0\n      },\n      \"evidence_quote\": \"The increase from 2000 to 2010 was dominated by fragments generated from the Fengyun-1C antisatellite test conducted by China in 2007 and the accidental collision between Cosmos 2251 and the operational Iridium 33 spacecraft in 2009\"\n    }\n  ],\n  \"entities\": [\n    {\n      \"local_id\": \"o1\",\n      \"class\": \"SpaceDebris\",\n      \"slots\": {\n        \"hasObjectName\": \"SpaceDebris from Fengyun-1C\"\n      }\n    },\n    {\n      \"local_id\": \"o2\",\n      \"class\": \"Satellite\",\n      \"slots\": {\n        \"hasObjectName\": \"Cosmos 2251\"\n      }\n    },\n    {\n      \"local_id\": \"o3\",\n      \"class\": \"Satellite\",\n      \"slots\": {\n        \"hasObjectName\": \"Iridium 33\"\n      }\n    }\n  ],\n  \"causal_assertions\": [\n    {\n      \"local_id\": \"c1\",\n      \"class\": \"DirectCausalAssertion\",\n      \"cause\": \"e1\",\n      \"effect\": \"e2\",\n      \"slots\": {\n        \"hasMechanism\": \"The increase in space debris from fragmentation events increases the risk of collisions with operational satellites.\"\n      },\n      \"evidence_quote\": \"The increase from 2000 to 2010 was dominated by fragments generated from the Fengyun-1C antisatellite test conducted by China in 2007 and the accidental collision between Cosmos 2251 and the operational Iridium 33 spacecraft in 2009\"\n    }\n  ]\n}\n```"
+}

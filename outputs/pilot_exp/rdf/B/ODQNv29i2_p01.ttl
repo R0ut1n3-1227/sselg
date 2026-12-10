@@ -1,0 +1,96 @@
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix tc: <https://w3id.org/tc-sssao#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv29i2_p01/e1> a tc:OrbitManeuverEvent ;
+    tc:affectsObject <https://w3id.org/tc-sssao/inst/ODQNv29i2_p01/iss> ;
+    tc:changesOrbit <https://w3id.org/tc-sssao/inst/ODQNv29i2_p01/orbit1> ;
+    tc:detectedFromData <https://w3id.org/tc-sssao/inst/ODQNv29i2_p01/data_e1> ;
+    tc:hasEndTime "2024-11-19T03:24:00+00:00"^^xsd:dateTime ;
+    tc:hasEventID "pdam1"^^xsd:string ;
+    tc:hasManeuverType "collision avoidance"^^xsd:string ;
+    tc:hasOccurrenceTime "2024-11-19T03:24:00+00:00"^^xsd:dateTime ;
+    tc:hasStartTime "2024-11-19T03:24:00+00:00"^^xsd:dateTime ;
+    tc:involvesObject <https://w3id.org/tc-sssao/inst/ODQNv29i2_p01/fragment1> ;
+    tc:occursInOrbit <https://w3id.org/tc-sssao/inst/ODQNv29i2_p01/orbit1> ;
+    tc:supportedByData <https://w3id.org/tc-sssao/inst/ODQNv29i2_p01/data_e1> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv29i2_p01/e2> a tc:FragmentationEvent ;
+    tc:affectsObject <https://w3id.org/tc-sssao/inst/ODQNv29i2_p01/fragment1> ;
+    tc:detectedFromData <https://w3id.org/tc-sssao/inst/ODQNv29i2_p01/data_e2> ;
+    tc:hasEndTime "2015-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    tc:hasEventID "fragmentation1"^^xsd:string ;
+    tc:hasOccurrenceTime "2015-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    tc:hasStartTime "2015-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    tc:involvesObject <https://w3id.org/tc-sssao/inst/ODQNv29i2_p01/dmsp_f13> ;
+    tc:occursInOrbit <https://w3id.org/tc-sssao/inst/ODQNv29i2_p01/orbit2> ;
+    tc:supportedByData <https://w3id.org/tc-sssao/inst/ODQNv29i2_p01/data_e2> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv29i2_p01/e3> a tc:OrbitManeuverEvent ;
+    tc:affectsObject <https://w3id.org/tc-sssao/inst/ODQNv29i2_p01/iss> ;
+    tc:changesOrbit <https://w3id.org/tc-sssao/inst/ODQNv29i2_p01/orbit1> ;
+    tc:detectedFromData <https://w3id.org/tc-sssao/inst/ODQNv29i2_p01/data_e3> ;
+    tc:hasEndTime "2024-11-25T03:30:00+00:00"^^xsd:dateTime ;
+    tc:hasEventID "pdam2"^^xsd:string ;
+    tc:hasManeuverType "collision avoidance"^^xsd:string ;
+    tc:hasOccurrenceTime "2024-11-25T03:30:00+00:00"^^xsd:dateTime ;
+    tc:hasStartTime "2024-11-25T03:30:00+00:00"^^xsd:dateTime ;
+    tc:involvesObject <https://w3id.org/tc-sssao/inst/ODQNv29i2_p01/fragment2> ;
+    tc:occursInOrbit <https://w3id.org/tc-sssao/inst/ODQNv29i2_p01/orbit1> ;
+    tc:supportedByData <https://w3id.org/tc-sssao/inst/ODQNv29i2_p01/data_e3> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv29i2_p01/e4> a tc:FragmentationEvent ;
+    tc:affectsObject <https://w3id.org/tc-sssao/inst/ODQNv29i2_p01/fragment2> ;
+    tc:detectedFromData <https://w3id.org/tc-sssao/inst/ODQNv29i2_p01/data_e4> ;
+    tc:hasEndTime "2007-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    tc:hasEventID "fragmentation2"^^xsd:string ;
+    tc:hasOccurrenceTime "2007-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    tc:hasStartTime "2007-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    tc:involvesObject <https://w3id.org/tc-sssao/inst/ODQNv29i2_p01/fengyun_1c> ;
+    tc:occursInOrbit <https://w3id.org/tc-sssao/inst/ODQNv29i2_p01/orbit3> ;
+    tc:supportedByData <https://w3id.org/tc-sssao/inst/ODQNv29i2_p01/data_e4> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv29i2_p01/orbit2> a tc:Orbit ;
+    tc:hasObjectID "orbit2"^^xsd:string ;
+    tc:hasObjectName "orbit of DMSP 5D-2 F13"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv29i2_p01/orbit3> a tc:Orbit ;
+    tc:hasObjectID "orbit3"^^xsd:string ;
+    tc:hasObjectName "orbit of Fengyun-1C (FY-1C)"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv29i2_p01/data_e1> a tc:ObservationData ;
+    rdfs:comment "The first PDAM took place at 3:24 GMT on 19 November 2024."^^xsd:string ;
+    tc:hasDataID "ODQNv29i2_p01/e1/provenance"^^xsd:string ;
+    tc:hasDataSource "ODQNv29i2_p01"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv29i2_p01/data_e2> a tc:ObservationData ;
+    rdfs:comment "The avoided object (International Designator 1995-015FU, U.S. Satellite Catalog Number 40680) was a fragment generated from the accidental explosion of a Defense Meteorological Satellite Program (DMSP) 5D-2 F13 spacecraft in 2015"^^xsd:string ;
+    tc:hasDataID "ODQNv29i2_p01/e2/provenance"^^xsd:string ;
+    tc:hasDataSource "ODQNv29i2_p01"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv29i2_p01/data_e3> a tc:ObservationData ;
+    rdfs:comment "the ISS conducted another PDAM. The target this time was a different fragment (International Designator 1999-025AEN, U.S. Satellite Catalog Number 30423)"^^xsd:string ;
+    tc:hasDataID "ODQNv29i2_p01/e3/provenance"^^xsd:string ;
+    tc:hasDataSource "ODQNv29i2_p01"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv29i2_p01/data_e4> a tc:ObservationData ;
+    rdfs:comment "which was generated from the Fengyun-1C (FY-1C) anti-satellite test conducted by China in 2007"^^xsd:string ;
+    tc:hasDataID "ODQNv29i2_p01/e4/provenance"^^xsd:string ;
+    tc:hasDataSource "ODQNv29i2_p01"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv29i2_p01/fragment1> a tc:SpaceDebris ;
+    tc:hasObjectID "fragment1"^^xsd:string ;
+    tc:hasObjectName "fragment generated from the accidental explosion of a Defense Meteorological Satellite Program (DMSP) 5D-2 F13 spacecraft"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv29i2_p01/fragment2> a tc:SpaceDebris ;
+    tc:hasObjectID "fragment2"^^xsd:string ;
+    tc:hasObjectName "fragment generated from the Fengyun-1C (FY-1C) anti-satellite test"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv29i2_p01/iss> a tc:Satellite ;
+    tc:hasObjectID "iss"^^xsd:string ;
+    tc:hasObjectName "International Space Station (ISS)"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv29i2_p01/orbit1> a tc:Orbit ;
+    tc:hasObjectID "orbit1"^^xsd:string ;
+    tc:hasObjectName "ISS orbit"^^xsd:string .
+

@@ -1,0 +1,52 @@
+{
+  "text_id": "ODQNv27i4_p06",
+  "group": "A",
+  "extraction": {
+    "events": [
+      {
+        "local_id": "e1",
+        "class": "FragmentationEvent",
+        "slots": {
+          "hasOccurrenceTime": "2022",
+          "hasInvolvedObject": [
+            "C1408"
+          ],
+          "hasProducedObject": [
+            "space debris"
+          ]
+        },
+        "evidence_quote": "C1408 ASAT test that occurred just prior to the start of CY2022."
+      }
+    ],
+    "entities": [
+      {
+        "local_id": "o1",
+        "class": "Satellite",
+        "slots": {
+          "hasObjectName": "C1408"
+        }
+      }
+    ],
+    "causal_assertions": [
+      {
+        "local_id": "c1",
+        "class": "DirectCausalAssertion",
+        "cause": "e1",
+        "effect": "e2",
+        "slots": {
+          "hasMechanism": "changes to the debris environment"
+        },
+        "evidence_quote": "The subsequent changes to the debris environment are readily noticeable when comparing HUSIR data from CY2022 versus CY2021 and highlight the need for continued observations to capture the dynamic effects of such events and provide timely data for updating OD environment models."
+      }
+    ]
+  },
+  "meta": {
+    "json_valid": true,
+    "finish_reason": "stop",
+    "error": null,
+    "latency_s": 6.389,
+    "prompt_tokens": 1220,
+    "completion_tokens": 286
+  },
+  "raw_output": "```json\n{\n  \"events\": [\n    {\n      \"local_id\": \"e1\",\n      \"class\": \"FragmentationEvent\",\n      \"slots\": {\n        \"hasOccurrenceTime\": \"2022\",\n        \"hasInvolvedObject\": [\"C1408\"],\n        \"hasProducedObject\": [\"space debris\"]\n      },\n      \"evidence_quote\": \"C1408 ASAT test that occurred just prior to the start of CY2022.\"\n    }\n  ],\n  \"entities\": [\n    {\n      \"local_id\": \"o1\",\n      \"class\": \"Satellite\",\n      \"slots\": {\n        \"hasObjectName\": \"C1408\"\n      }\n    }\n  ],\n  \"causal_assertions\": [\n    {\n      \"local_id\": \"c1\",\n      \"class\": \"DirectCausalAssertion\",\n      \"cause\": \"e1\",\n      \"effect\": \"e2\",\n      \"slots\": {\n        \"hasMechanism\": \"changes to the debris environment\"\n      },\n      \"evidence_quote\": \"The subsequent changes to the debris environment are readily noticeable when comparing HUSIR data from CY2022 versus CY2021 and highlight the need for continued observations to capture the dynamic effects of such events and provide timely data for updating OD environment models.\"\n    }\n  ]\n}\n```"
+}

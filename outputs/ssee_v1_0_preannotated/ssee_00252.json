@@ -1,0 +1,164 @@
+{
+  "text_id": "ssee_00252",
+  "issue": "ODQNv30i3",
+  "page": 5,
+  "split": "train",
+  "tags": [
+    "DebrisRiskEvent",
+    "ResponseMeasure"
+  ],
+  "text": "strategies, where spacecraft structure prevents debris from escaping during a failure event, were also discussed as possible mitigation measures but require testing to validate effectiveness. Workshop participants reviewed recent on-orbit anomalies to better understand real-world risks. A notable example involved a commercial spacecraft in 2023, whose battery experienced arcinduced thermal runaway propagation traced to a foreign object inside the pack. Diagnostics, including video and telemetry, showed clear signs of cell-to-cell propagation, and ground testing successfully reproduced the failure. This incident highlighted the importance of rigorous cleanliness standards, proper insulation, and appropriately coordinated safety devices. It also served as a cautionary example of the risks associated with cost-optimized, mass-produced batteries.",
+  "link_details": [
+    {
+      "mention": "商业航天器",
+      "old_id": "c1_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 80,
+        "latency_s": 1.42
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 345,
+        "latency_s": 5.9
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.59
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 74,
+        "latency_s": 1.38
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00252",
+    "b_v1": {
+      "triples": 22,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Satellite": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 22,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Satellite": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 22,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Satellite": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c1_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "affectsObject": "c1_o1",
+            "hasEndTime": "2023-12-31T23:59:59Z",
+            "hasEventID": "thermal_runaway_propagation",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z",
+            "hasStartTime": "2023-01-01T00:00:00Z",
+            "involvesObject": "c1_o1",
+            "occursInOrbit": "c1_orbit1"
+          },
+          "evidence_quote": "A notable example involved a commercial spacecraft in 2023, whose battery experienced arc-induced thermal runaway propagation traced to a foreign object inside the pack."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c1_o1",
+          "class": "Satellite",
+          "slots": {
+            "hasLaunchCountry": "未知",
+            "hasMass": null,
+            "hasObjectID": "商业航天器",
+            "hasObjectName": "商业航天器",
+            "hasOperatorName": "未知",
+            "hasOrbit": "c1_orbit1",
+            "hasSize": null
+          }
+        },
+        {
+          "local_id": "c1_orbit1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "未知"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

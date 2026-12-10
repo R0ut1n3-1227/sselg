@@ -1,0 +1,96 @@
+{
+  "text_id": "ssee_00638",
+  "issue": "ODQNv18i1",
+  "page": 6,
+  "split": "test",
+  "tags": [
+    "DebrisRiskEvent"
+  ],
+  "text": "The new model is the first to tag small debris (< 10 cm) by material density. After several years of studies of spacecraft and rocket body materials from the open literature, returned surfaces, and impact ground tests, the NASA ODPO determined that the percentages of medium-versushigh-density(e.g.,aluminum/ paint versus steel) small debris are about 90% versus 10%, with low-density material (e.g., plastics) as a very minor constituent in the current orbital debris environment [3, 4]. While the relative population of high-density impactors is small, it is on average, more lethal to spacecraft than mediumor low-density impactors. Higher density equates to lower area-to-mass for the same sized debris, which leads to longer time on-orbit. Ballistic Limit Equations (BLE) derived from ground impact testing by HVIT have generally shown a positive correlation between impactor density and penetration depth (separate risk models must be used to determine probability of penetration of any particular satellite.) [5].",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 80,
+        "latency_s": 1.45
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 73,
+        "latency_s": 1.46
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 76,
+        "latency_s": 1.38
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00638",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

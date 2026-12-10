@@ -1,0 +1,134 @@
+{
+  "text_id": "ssee_00413",
+  "issue": "ODQNv21i4",
+  "page": 9,
+  "split": "train",
+  "tags": [
+    "DetectionEvent",
+    "TrackingEvent"
+  ],
+  "text": "Mr. Doug Moffitt, HQ AFSPC/A2/3/6SZ, followed up with a presentation dedicated to current status and plans for the Space Surveillance Telescope (SST). Developed by the Defense Advanced Research Projects Agency (DARPA) and transferred to AFSPC in 2016, the SST program demonstrated the fusion of advanced technologies for ground-based detection and follow-up tracking of small objects in deep space. The 3.5-meter telescope is optimized for synoptic space surveillance using short-duration/highfrequency search paradigms. Among the advanced technologies are a curved CCD focal plane camera and large telescope control technologies yielding the most dynamically agile telescope of its size. Last light at theWhite Sands Missile Range was in March 2017 and the SST is being disassembled for shipment and reinstallation in Western Australia. Australian first light is anticipated in late 2018 with an initial operational capability in 2020. Mr. Tim Payne, AFSPC/A2/3/6Z, completed the workshop’s presentations with a current status and plans for the Space Fence. The first element of the Space Fence is currently under construction on Kwajalein Atoll in the Pacific Ocean. The Space Fence is designed to discover and track objects as small as 2 cm at International Space Station altitudes. ♦",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 214,
+        "latency_s": 4.02
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 68,
+        "latency_s": 1.31
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.39
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 65,
+        "latency_s": 1.22
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00413",
+    "b_v1": {
+      "triples": 3,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ObservationSystem": 1,
+        "entity_unknown_class": 1,
+        "unknown_class:Data": 1
+      }
+    },
+    "c_l1": {
+      "triples": 1,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_unknown_class": 1,
+        "unknown_class:Data": 1,
+        "entity_typed:Orbit": 1
+      }
+    },
+    "c_full": {
+      "triples": 1,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_unknown_class": 1,
+        "unknown_class:Data": 1,
+        "entity_typed:Orbit": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 R16 造占位轨道: c0_d1→orbit_c0_d1",
+      "L1 删除无数据观测系统: c0_o1（页面无事件）"
+    ],
+    "final_extraction": {
+      "events": [],
+      "entities": [
+        {
+          "local_id": "c0_d1",
+          "class": "Data",
+          "slots": {
+            "hasOrbit": "orbit_c0_d1"
+          }
+        },
+        {
+          "local_id": "orbit_c0_d1",
+          "class": "Orbit",
+          "slots": {}
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

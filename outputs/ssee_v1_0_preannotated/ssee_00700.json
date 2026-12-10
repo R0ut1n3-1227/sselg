@@ -1,0 +1,97 @@
+{
+  "text_id": "ssee_00700",
+  "issue": "ODQNv23i1",
+  "page": 10,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "The 2018 Spacecraft Anomalies and Failures Workshop, 11-12 December 2018, Chantilly, Virginia, USA ABSTRACT FROM THE NASA ODPO 2019 Hypervelocity Impact Symposium (HVIS 2019), 14-19 April 2019, Destin, Florida, USA Using the DebriSat fragments to update the NASA Standard Satellite Breakup Model and shape effects on ballistic limit equations continued on page11 H.COWARDIN,P.ANZ-MEADOR,J.MURRAY, J.-C. LIOU, E. CHRISTIANSEN, M. SORGE, N. FITZ-COY,ANDT. HUYNH Existing DOD and NASA satellite breakup models are based on a key laboratory test, the 1992 Satellite Orbital debris Characterization Impact Test (SOCIT), which has supported many applications and matched on-orbit events involving older satellite designs reasonably well over the years. To update and improve these models, the NASA Orbital Debris Program Office, in collaboration with the Air Force Space and Missile Systems Center, The Aerospace",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 59,
+        "latency_s": 1.14
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 66,
+        "latency_s": 1.29
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 68,
+        "latency_s": 1.32
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00700",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

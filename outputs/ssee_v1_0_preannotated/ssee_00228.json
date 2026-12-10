@@ -1,0 +1,135 @@
+{
+  "text_id": "ssee_00228",
+  "issue": "ODQNv21i1",
+  "page": 9,
+  "split": "train",
+  "tags": [
+    "DetectionEvent"
+  ],
+  "text": "The SDS particle impact detection sensor is composed of two thin films located 15 cm apart with a solid back plate placed a short distance below the second thin film. Multiple acoustic impact sensors are attached to both the thin films and the back plate; however, both film surfaces also are coated with long and thin resistive lines. When a hypervelocity MMOD particle of sufficient size hits the first film, it will cut several resistive lines, travel through the film, impact the second film, pass through it, and then hit the back plate. At that point, the impact kinetic energy can be estimated from the acoustic signals received by the sensors attached to the plate.",
+  "link_details": [
+    {
+      "mention": "c1_o1",
+      "old_id": "c1_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 88,
+        "latency_s": 1.6
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 396,
+        "latency_s": 7.28
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00228",
+    "b_v1": {
+      "triples": 14,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 14,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 14,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c1_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "occursInOrbit": "c1_o1",
+            "involvesObject": "c1_o1",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z"
+          },
+          "evidence_quote": "When a hypervelocity MMOD particle of sufficient size hits the first film, it will cut several resistive lines, travel through the film, impact the second film, pass through it, and then hit the back plate."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c1_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasOrbit": "c1_o1_orbit"
+          }
+        },
+        {
+          "local_id": "c1_o1_orbit",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

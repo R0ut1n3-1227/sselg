@@ -1,0 +1,122 @@
+{
+  "text_id": "ssee_00740",
+  "issue": "ODQNv21i2",
+  "page": 11,
+  "split": "train",
+  "tags": [
+    "TrackingEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "The Small Size Debris Population at GEO from Optical Observations P. SEITZER, E. BARKER, B. BUCKALEW, A. BURKHARDT, H. COWARDIN, J. FRITH, C. KALEIDA, S. LEDERER,AND C. LEE We have observed the geosynchronous orbit (GEO) debris population at sizes smaller than 10 cm using optical observations with the 6.5-m Magellan telescope ‘Walter Baade’ at the Las Campanas Observatory in Chile. The IMACS f/2 imaging camera with a 0.5-degree diameter field of view has been used in small area surveys of the GEO regime to study the population of optically faint GEO debris. The goal is to estimate the population of GEO debris that is fainter than can be studied with 1-meter class telescopes. A significant population of objects fainter than R = 19th magnitude has been found. These objects have observed with angular rates consistent with circular orbits and orbital inclinations up to 15 degrees at GEO. A sizeable number of these objects have significant brightness variations (“flashes”) during the 5-second exposure, which suggest rapid changes in the albedo-projected size product. ♦",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 88,
+        "latency_s": 1.65
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 234,
+        "latency_s": 4.38
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 100,
+        "latency_s": 1.81
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 56,
+        "latency_s": 1.1
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00740",
+    "b_v1": {
+      "triples": 1,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 1,
+      "violations_by_shape": {
+        "ObservationSystemDataShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "ObservationSystemDataShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00740/c1_os1",
+          "message": "观测系统未生成任何观测数据（generatesData）",
+          "path": null,
+          "value": "https://w3id.org/tc-sssao/inst/ssee_00740/c1_os1",
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ObservationSystem": 1,
+        "unknown_slot:hasMechanismType": 1
+      }
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 删除无数据观测系统: c1_os1（页面无事件）"
+    ],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

@@ -1,0 +1,477 @@
+{
+  "text_id": "ssee_00521",
+  "issue": "ODQNv22i4",
+  "page": 10,
+  "split": "train",
+  "tags": [],
+  "text": "10 INTERNATIONAL SPACE MISSIONS 01 July – 30 September 2018 International Designator Payloads Country/ Organization Perigee Altitude (KM) Apogee Altitude (KM) Inclination (DEG) Earth Orbital Rocket Bodies Other Cataloged Debris 2018-056A PAKTES 1A PAKISTAN 588 625 98.0 1 6 2018-056B PRSS 1 PAKISTAN 639 641 98.1 2018-057A BEIDOU IGSO-7 CHINA 35699 35879 55.0 1 0 2018-058A PROGRESS MS-09 RUSSIA 403 408 51.6 1 0 1998-067NU CUBERRT USA 395 402 51.6 0 0 1998-067NV TEMPEST-D USA 397 405 51.6 1998-067NW RAINCUBE USA 396 403 51.6 1998-067NX HALOSAT USA 396 403 51.6 1998-067NY OBJECT NY TBD 395 400 51.6 1998-067NZ OBJECT NZ TBD 395 402 51.6 1998-067PA EQUISAT USA 395 403 51.6 1998-067PB OBJECT PB TBD 395 403 51.6 1998-067PC OBJECT PC TBD 394 402 51.6 2018-046C AEROCUBE 12A USA 477 487 51.6 0 0 2018-046D AEROCUBE 12B USA 477 488 51.6 2018-046E LEMUR 2VU USA 477 486 51.6 2018-046F LEMUR 2 ALEXANDER USA 477 486 51.6 2018-046G LEMUR 2TOMHENDERSON USA 476 487 51.6 2018-046H LEMUR 2YUASA USA 476 487 51.6 2018-059A TELSTAR 19V CANADA 35774 35800 0.0 1 0 2018-060A GALILEO 25 (2C1) ESA 22971 22984 56.4 1 0 2018-060B GALILEO 26 (2C2) ESA 23019 23051 56.4 2018-060C GALILEO 23 (2C9) ESA 23215 23229 56.4",
+  "link_details": [
+    {
+      "mention": "2018-056B",
+      "old_id": "c1_o1",
+      "method": "cospar",
+      "norad": 43530,
+      "cospar": "2018-056B",
+      "class": "Satellite→Payload",
+      "orbit": "SSO/LowEarthOrbit/T=97.15min",
+      "global_id": "obj_norad_43530"
+    },
+    {
+      "mention": "2018-057A",
+      "old_id": "c1_o2",
+      "method": "cospar",
+      "norad": 43539,
+      "cospar": "2018-057A",
+      "class": "Satellite→Payload",
+      "orbit": "GEO/EarthOrbit/T=1436.33min",
+      "global_id": "obj_norad_43539"
+    },
+    {
+      "mention": "PROGRESS MS-09",
+      "old_id": "c1_o3",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "1998-067NU",
+      "old_id": "c1_o4",
+      "method": "cospar",
+      "norad": 43546,
+      "cospar": "1998-067NU",
+      "class": "Payload",
+      "orbit": "LEO/LowEarthOrbit/T=87.69min",
+      "global_id": "obj_norad_43546"
+    },
+    {
+      "mention": "1998-067NV",
+      "old_id": "c1_o5",
+      "method": "cospar",
+      "norad": 43547,
+      "cospar": "1998-067NV",
+      "class": "Payload",
+      "orbit": "LEO/LowEarthOrbit/T=87.59min",
+      "global_id": "obj_norad_43547"
+    },
+    {
+      "mention": "2018-046H",
+      "old_id": "c4_o1",
+      "method": "cospar",
+      "norad": 43561,
+      "cospar": "2018-046H",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=88.37min",
+      "global_id": "obj_norad_43561"
+    },
+    {
+      "mention": "2018-059A",
+      "old_id": "c4_o3",
+      "method": "cospar",
+      "norad": 43562,
+      "cospar": "2018-059A",
+      "class": "Satellite→Payload",
+      "orbit": "GEO/EarthOrbit/T=1436.13min",
+      "global_id": "obj_norad_43562"
+    },
+    {
+      "mention": "2018-060A",
+      "old_id": "c4_o5",
+      "method": "cospar",
+      "norad": 43564,
+      "cospar": "2018-060A",
+      "class": "Satellite→Payload",
+      "orbit": "MEO/EarthOrbit/T=844.7min",
+      "global_id": "obj_norad_43564"
+    },
+    {
+      "mention": "2018-060B",
+      "old_id": "c4_o7",
+      "method": "cospar",
+      "norad": 43565,
+      "cospar": "2018-060B",
+      "class": "Satellite→Payload",
+      "orbit": "MEO/EarthOrbit/T=844.7min",
+      "global_id": "obj_norad_43565"
+    },
+    {
+      "mention": "2018-060C",
+      "old_id": "c4_o8",
+      "method": "cospar",
+      "norad": 43566,
+      "cospar": "2018-060C",
+      "class": "Satellite→Payload",
+      "orbit": "MEO/EarthOrbit/T=844.7min",
+      "global_id": "obj_norad_43566"
+    },
+    {
+      "mention": "(清理未引用占位轨道 ×3)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 95,
+        "latency_s": 1.74
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 518,
+        "latency_s": 9.48
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 93,
+        "latency_s": 1.77
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 155,
+        "latency_s": 2.95
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 776,
+        "latency_s": 14.36
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00521",
+    "b_v1": {
+      "triples": 87,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 4,
+        "entity_typed:Payload": 9,
+        "entity_typed:EarthOrbit": 5,
+        "entity_typed:Satellite": 1
+      }
+    },
+    "c_l1": {
+      "triples": 87,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 4,
+        "entity_typed:Payload": 9,
+        "entity_typed:EarthOrbit": 5,
+        "entity_typed:Satellite": 1
+      }
+    },
+    "c_full": {
+      "triples": 87,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 4,
+        "entity_typed:Payload": 9,
+        "entity_typed:EarthOrbit": 5,
+        "entity_typed:Satellite": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 悬空对象引用删除: c1_o3.hasOrbit ['o3_orbit']",
+      "L1 R16 补轨道链接: c1_o3→orbit_norad_43530"
+    ],
+    "final_extraction": {
+      "events": [],
+      "entities": [
+        {
+          "local_id": "orbit_norad_43530",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 97.15
+          }
+        },
+        {
+          "local_id": "obj_norad_43530",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2018-056B",
+            "hasObjectName": "PRSS-1",
+            "hasLaunchCountry": "PAKISTAN",
+            "hasOrbit": "orbit_norad_43530"
+          },
+          "_linked": {
+            "norad": 43530,
+            "method": "cospar",
+            "satcat_name": "PRSS-1",
+            "object_type": "PAY",
+            "launch_date": "2018-07-09"
+          }
+        },
+        {
+          "local_id": "orbit_norad_43539",
+          "class": "EarthOrbit",
+          "slots": {
+            "hasOrbitType": "GEO",
+            "hasOrbitalPeriod": 1436.33
+          }
+        },
+        {
+          "local_id": "obj_norad_43539",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2018-057A",
+            "hasObjectName": "BEIDOU-2 IGSO-7",
+            "hasLaunchCountry": "CHINA",
+            "hasOrbit": "orbit_norad_43539"
+          },
+          "_linked": {
+            "norad": 43539,
+            "method": "cospar",
+            "satcat_name": "BEIDOU-2 IGSO-7",
+            "object_type": "PAY",
+            "launch_date": "2018-07-09"
+          }
+        },
+        {
+          "local_id": "c1_o3",
+          "class": "Satellite",
+          "slots": {
+            "hasObjectID": "PROGRESS MS-09",
+            "hasObjectName": "PROGRESS MS-09",
+            "hasLaunchCountry": "RUSSIA",
+            "hasOrbit": "orbit_norad_43530"
+          }
+        },
+        {
+          "local_id": "orbit_norad_43546",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 87.69
+          }
+        },
+        {
+          "local_id": "obj_norad_43546",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "1998-067NU",
+            "hasObjectName": "CUBERRT",
+            "hasLaunchCountry": "USA",
+            "hasOrbit": "orbit_norad_43546"
+          },
+          "_linked": {
+            "norad": 43546,
+            "method": "cospar",
+            "satcat_name": "CUBERRT",
+            "object_type": "PAY",
+            "launch_date": "1998-11-20"
+          }
+        },
+        {
+          "local_id": "orbit_norad_43547",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 87.59
+          }
+        },
+        {
+          "local_id": "obj_norad_43547",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "1998-067NV",
+            "hasObjectName": "TEMPEST-D",
+            "hasLaunchCountry": "USA",
+            "hasOrbit": "orbit_norad_43547"
+          },
+          "_linked": {
+            "norad": 43547,
+            "method": "cospar",
+            "satcat_name": "TEMPEST-D",
+            "object_type": "PAY",
+            "launch_date": "1998-11-20"
+          }
+        },
+        {
+          "local_id": "orbit_norad_43561",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 88.37
+          }
+        },
+        {
+          "local_id": "obj_norad_43561",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2018-046H",
+            "hasObjectName": "LEMUR-2-TOMHENDERSON",
+            "hasLaunchCountry": "USA",
+            "hasMass": 476,
+            "hasSize": 487,
+            "hasOrbit": "orbit_norad_43561"
+          },
+          "_linked": {
+            "norad": 43561,
+            "method": "cospar",
+            "satcat_name": "LEMUR-2-TOMHENDERSON",
+            "object_type": "PAY",
+            "launch_date": "2018-05-21"
+          }
+        },
+        {
+          "local_id": "orbit_norad_43562",
+          "class": "EarthOrbit",
+          "slots": {
+            "hasOrbitType": "GEO",
+            "hasOrbitalPeriod": 1436.13
+          }
+        },
+        {
+          "local_id": "obj_norad_43562",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2018-059A",
+            "hasObjectName": "TELSTAR 19V",
+            "hasLaunchCountry": "CANADA",
+            "hasMass": 35774,
+            "hasSize": 35800,
+            "hasOrbit": "orbit_norad_43562"
+          },
+          "_linked": {
+            "norad": 43562,
+            "method": "cospar",
+            "satcat_name": "TELSTAR 19V",
+            "object_type": "PAY",
+            "launch_date": "2018-07-22"
+          }
+        },
+        {
+          "local_id": "orbit_norad_43564",
+          "class": "EarthOrbit",
+          "slots": {
+            "hasOrbitType": "MEO",
+            "hasOrbitalPeriod": 844.7
+          }
+        },
+        {
+          "local_id": "obj_norad_43564",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2018-060A",
+            "hasObjectName": "GSAT0221 (GALILEO 25)",
+            "hasLaunchCountry": "ESA",
+            "hasMass": 22971,
+            "hasSize": 22984,
+            "hasOrbit": "orbit_norad_43564"
+          },
+          "_linked": {
+            "norad": 43564,
+            "method": "cospar",
+            "satcat_name": "GSAT0221 (GALILEO 25)",
+            "object_type": "PAY",
+            "launch_date": "2018-07-25"
+          }
+        },
+        {
+          "local_id": "orbit_norad_43565",
+          "class": "EarthOrbit",
+          "slots": {
+            "hasOrbitType": "MEO",
+            "hasOrbitalPeriod": 844.7
+          }
+        },
+        {
+          "local_id": "obj_norad_43565",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2018-060B",
+            "hasObjectName": "GSAT0222 (GALILEO 26)",
+            "hasLaunchCountry": "ESA",
+            "hasMass": 23019,
+            "hasSize": 23051,
+            "hasOrbit": "orbit_norad_43565"
+          },
+          "_linked": {
+            "norad": 43565,
+            "method": "cospar",
+            "satcat_name": "GSAT0222 (GALILEO 26)",
+            "object_type": "PAY",
+            "launch_date": "2018-07-25"
+          }
+        },
+        {
+          "local_id": "orbit_norad_43566",
+          "class": "EarthOrbit",
+          "slots": {
+            "hasOrbitType": "MEO",
+            "hasOrbitalPeriod": 844.7
+          }
+        },
+        {
+          "local_id": "obj_norad_43566",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2018-060C",
+            "hasObjectName": "GSAT0219 (GALILEO 23)",
+            "hasLaunchCountry": "ESA",
+            "hasMass": 23215,
+            "hasSize": 23229,
+            "hasOrbit": "orbit_norad_43566"
+          },
+          "_linked": {
+            "norad": 43566,
+            "method": "cospar",
+            "satcat_name": "GSAT0219 (GALILEO 23)",
+            "object_type": "PAY",
+            "launch_date": "2018-07-25"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

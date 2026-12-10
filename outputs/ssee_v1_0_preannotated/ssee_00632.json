@@ -1,0 +1,87 @@
+{
+  "text_id": "ssee_00632",
+  "issue": "ODQNv18i4",
+  "page": 5,
+  "split": "train",
+  "tags": [
+    "CollisionRiskEvent"
+  ],
+  "text": "This coma radius was comparable to that resulting from early computer simulations of the comet produced by Paul Wiegert and Jeremie Vaubaillon [2], [3]. These early measurements predicted a significant risk to spacecraft; roughly every 10 square meters of vehicle area would be hit by a potentially hazardous meteoroid ( a p p r o x i m a t e l y 0.1 mm or larger). In the 90 minutes it would take for Martian spacecraft to pass through the comet’s coma, they would be exposed to 300 times the equivalent risk from spending a year in low Earth orbit. The event at Mars would also have been significant; the resulting meteor shower on Mars would be orders of magnitude stronger than any seen from Earth and was dubbed a “meteor hurricane” [3].",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 95,
+        "latency_s": 1.68
+      },
+      {
+        "chunk": 1,
+        "json_valid": false,
+        "finish": "stop",
+        "err": null,
+        "retried": true,
+        "tok": 363,
+        "latency_s": 6.58
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00632",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

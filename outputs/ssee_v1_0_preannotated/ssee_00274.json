@@ -1,0 +1,96 @@
+{
+  "text_id": "ssee_00274",
+  "issue": "ODQNv18i1",
+  "page": 1,
+  "split": "test",
+  "tags": [
+    "DebrisRiskEvent"
+  ],
+  "text": "ORDEM 3.0 incorporates significant improvements over its predecessor, ORDEM2000, which was released in 2002. For the first time, ORDEM includes uncertainties in the flux estimates. The model includes material density classes. It has also been extended to describe the orbital debris environment from low Earth orbit past geosynchronous orbit (200 to 38,000 km altitude). ORDEM 3.0 is based on a large set of observational data (both in-situ and ground-based) that reflect the current debris environment. These data cover the object size range from 10 µm to 1 m. Analytical techniques (such as maximum likelihood estimation and Bayesian statistics) are employed to determine the orbit populations used to calculate population fluxes and their uncertainties. The model output lists fluxes of debris in half-decade size bins by distinct material characteristics (i.e., intact objects, high-, medium-, or low-material density objects, and NaK droplets) either by direction and velocity for an encompassing ‘igloo’ (for spacecraft) or by range bins (for a sensor beam on the Earth’s surface), depending on the user’s chosen operational mode.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 69,
+        "latency_s": 1.31
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 67,
+        "latency_s": 1.2
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 68,
+        "latency_s": 1.4
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00274",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

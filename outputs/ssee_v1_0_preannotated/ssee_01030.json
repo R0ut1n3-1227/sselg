@@ -1,0 +1,106 @@
+{
+  "text_id": "ssee_01030",
+  "issue": "ODQNv18i1",
+  "page": 2,
+  "split": "test",
+  "tags": [
+    "TrackingEvent",
+    "ApproachEvent"
+  ],
+  "text": "Space objects in circular orbits intersecting the ISS altitude normally drop below the ISS orbit very quickly (days or weeks), although they intersect the ISS orbital plane up to 30 times per day. Objects in moderately or highly elliptical orbits (i.e., eccentricities greater than 0.1) typically present threats over much longer periods (years), but they pose potential collision threats much less often, typically passing through the ISS altitude only a few times per day. More than 80% of the cataloged objects transiting the ISS altitude belong to the latter category. Unfortunately, the accuracies with which these orbits are maintained by the U.S. Space Surveillance Network (SSN) are normally less conducive to high quality conjunction assessments due to fewer tracking opportunities and additional perturbation forces.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 78,
+        "latency_s": 1.43
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 58,
+        "latency_s": 1.12
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 80,
+        "latency_s": 1.51
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 59,
+        "latency_s": 1.04
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_01030",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

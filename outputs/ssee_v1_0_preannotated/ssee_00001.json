@@ -1,0 +1,168 @@
+{
+  "text_id": "ssee_00001",
+  "issue": "ODQNv24i2",
+  "page": 2,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent"
+  ],
+  "text": "The 1.4 metric ton (dry) S5M stage uses storable hypergolic fuel, unsymmetrical dimethyl hydrazine, and a nitrogen tetroxide oxidizer. Five Tsyklon third stages have previously fragmented up to two decades after launch (Cosmos 1703 rocket body; International Designator 1985108B, SSN# 8751), resulting in a total of 266 cataloged debris [2].Those events were attributed to propulsion, likely caused by residual hypergolic propellants.The cause of this event, however, is unknown. References",
+  "link_details": [
+    {
+      "mention": "Cosmos 1703",
+      "old_id": "c1_o1",
+      "method": "name",
+      "norad": 16262,
+      "cospar": "1985-108A",
+      "class": "SpaceObject→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=92.08min",
+      "global_id": "obj_norad_16262"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.97
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 378,
+        "latency_s": 6.68
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00001",
+    "b_v1": {
+      "triples": 24,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 24,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 24,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c1_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_16262",
+            "hasEndTime": "2005-01-01T00:00:00Z",
+            "hasEventID": "fragmentation_event_1",
+            "hasOccurrenceTime": "1985-01-01T00:00:00Z",
+            "hasStartTime": "1985-01-01T00:00:00Z",
+            "involvesObject": "obj_norad_16262",
+            "occursInOrbit": "c1_o_orbit"
+          },
+          "evidence_quote": "Five Tsyklon third stages have previously fragmented up to two decades after launch (Cosmos 1703 rocket body; International Designator 1985108B, SSN# 8751)"
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_16262",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 92.08
+          }
+        },
+        {
+          "local_id": "obj_norad_16262",
+          "class": "Payload",
+          "slots": {
+            "hasLaunchCountry": "USSR",
+            "hasMass": null,
+            "hasObjectID": "1985-108A",
+            "hasObjectName": "COSMOS 1703",
+            "hasOperatorName": null,
+            "hasOrbit": "orbit_norad_16262",
+            "hasSize": null
+          },
+          "_linked": {
+            "norad": 16262,
+            "method": "name",
+            "satcat_name": "COSMOS 1703",
+            "object_type": "PAY",
+            "launch_date": "1985-11-22"
+          }
+        },
+        {
+          "local_id": "c1_o_orbit",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "text_id": "ssee_00950",
+  "issue": "ODQNv18i3",
+  "page": 2,
+  "split": "test",
+  "tags": [],
+  "text": "Dr. Liou has been a member of the NASA ODPO at the NASA Johnson Space Center (JSC) in Houston, Texas, since 2008. In 1994, Dr. Liou came to NASA JSC as a National Research Council post-doctoral research fellow working with the late Herbert Zook on interplanetary dust, asteroids, and the Kuiper Belt dust disk. He began his orbital debris career as a GB Tech contractor supporting the NASA ODPO in 1997, later serving as the Lockheed Martin project manager for the orbital debris contractor team, and then as the Jacobs/ ESCG/ERC section manager for the orbital debris and hypervelocity impact contractor teams prior to joining the NASA ODPO.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 75,
+        "latency_s": 1.54
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 78,
+        "latency_s": 1.44
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00950",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

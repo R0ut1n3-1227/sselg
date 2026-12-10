@@ -1,0 +1,83 @@
+{
+ "track_p00722": {
+  "events": [
+   [
+    "DetectionEvent",
+    "Within a day of the C1408 fragmentation event, the ODPO initiated a 25"
+   ],
+   [
+    "TrackingEvent",
+    "Within a day of the C1408 fragmentation event, the ODPO initiated a 25"
+   ],
+   [
+    "DetectionEvent",
+    "Due to the timing of the ASAT test late in 2021, the C1408 fragments w"
+   ]
+  ],
+  "causals": [
+   [
+    "DirectCausalAssertion",
+    "c1_e1",
+    "c0_e1",
+    "Due to the timing of the ASAT test late in 2021, the C1408 f"
+   ]
+  ],
+  "viol": [
+   0,
+   0,
+   0
+  ]
+ },
+ "p01_v28i4": {
+  "events": [
+   [
+    "FragmentationEvent",
+    "The 18th Space Defense Squadron (18 SDS) of the U.S. Space Force ident"
+   ],
+   [
+    "FragmentationEvent",
+    "The breakup occurred at 16:32 GMT on 26 June 2024."
+   ],
+   [
+    "DetectionEvent",
+    "As of 26 August 2024, 18 fragments have been added to the U.S. Satelli"
+   ],
+   [
+    "FragmentationEvent",
+    "Satellite Catalog Number 18123) at 20:41 GMT on 19 July 2024. The orbi"
+   ],
+   [
+    "FragmentationEvent",
+    "The SDS detected the breakup of this CZ-6A upper stage (International "
+   ],
+   [
+    "DetectionEvent",
+    "fragments, based on their cataloged elements dated 15 September 2024."
+   ]
+  ],
+  "causals": [],
+  "viol": [
+   1,
+   0,
+   0
+  ]
+ },
+ "neg_ODQNv29i1_pg07_p00960": {
+  "events": [],
+  "causals": [],
+  "viol": [
+   0,
+   0,
+   0
+  ]
+ },
+ "neg_ODQNv23i1_pg14_p00026": {
+  "events": [],
+  "causals": [],
+  "viol": [
+   0,
+   0,
+   0
+  ]
+ }
+}

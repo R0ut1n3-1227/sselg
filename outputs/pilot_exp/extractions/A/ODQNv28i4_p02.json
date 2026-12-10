@@ -1,0 +1,68 @@
+{
+  "text_id": "ODQNv28i4_p02",
+  "group": "A",
+  "extraction": {
+    "events": [
+      {
+        "local_id": "e1",
+        "class": "FragmentationEvent",
+        "slots": {
+          "hasOccurrenceTime": "2022",
+          "hasAffectedObject": "2022-151B",
+          "hasGeneratedFragments": "793 large fragments"
+        },
+        "evidence_quote": "To date, 793 large fragments from the breakup of 2022-151B have been cataloged, making it the fourth worst historical breakup event and the number one worst breakup of an upper stage in history."
+      },
+      {
+        "local_id": "e2",
+        "class": "FragmentationEvent",
+        "slots": {
+          "hasOccurrenceTime": "2022",
+          "hasAffectedObject": "CZ-6A upper stage",
+          "hasGeneratedFragments": "hundreds of thousands of fragments too small to be tracked but large enough to threaten missions"
+        },
+        "evidence_quote": "It is likely that hundreds of thousands of fragments too small to be tracked but large enough to threaten missions were also generated from the breakups of the two CZ-6A upper stages."
+      }
+    ],
+    "entities": [
+      {
+        "local_id": "o1",
+        "class": "SpaceDebris",
+        "slots": {
+          "hasObjectName": "793 large fragments"
+        }
+      },
+      {
+        "local_id": "o2",
+        "class": "SpaceDebris",
+        "slots": {
+          "hasObjectName": "hundreds of thousands of fragments too small to be tracked but large enough to threaten missions"
+        }
+      },
+      {
+        "local_id": "o3",
+        "class": "Satellite",
+        "slots": {
+          "hasObjectName": "2022-151B"
+        }
+      },
+      {
+        "local_id": "o4",
+        "class": "Satellite",
+        "slots": {
+          "hasObjectName": "CZ-6A upper stage"
+        }
+      }
+    ],
+    "causal_assertions": []
+  },
+  "meta": {
+    "json_valid": true,
+    "finish_reason": "stop",
+    "error": null,
+    "latency_s": 10.412,
+    "prompt_tokens": 1450,
+    "completion_tokens": 465
+  },
+  "raw_output": "```json\n{\n  \"events\": [\n    {\n      \"local_id\": \"e1\",\n      \"class\": \"FragmentationEvent\",\n      \"slots\": {\n        \"hasOccurrenceTime\": \"2022\",\n        \"hasAffectedObject\": \"2022-151B\",\n        \"hasGeneratedFragments\": \"793 large fragments\"\n      },\n      \"evidence_quote\": \"To date, 793 large fragments from the breakup of 2022-151B have been cataloged, making it the fourth worst historical breakup event and the number one worst breakup of an upper stage in history.\"\n    },\n    {\n      \"local_id\": \"e2\",\n      \"class\": \"FragmentationEvent\",\n      \"slots\": {\n        \"hasOccurrenceTime\": \"2022\",\n        \"hasAffectedObject\": \"CZ-6A upper stage\",\n        \"hasGeneratedFragments\": \"hundreds of thousands of fragments too small to be tracked but large enough to threaten missions\"\n      },\n      \"evidence_quote\": \"It is likely that hundreds of thousands of fragments too small to be tracked but large enough to threaten missions were also generated from the breakups of the two CZ-6A upper stages.\"\n    }\n  ],\n  \"entities\": [\n    {\n      \"local_id\": \"o1\",\n      \"class\": \"SpaceDebris\",\n      \"slots\": {\n        \"hasObjectName\": \"793 large fragments\"\n      }\n    },\n    {\n      \"local_id\": \"o2\",\n      \"class\": \"SpaceDebris\",\n      \"slots\": {\n        \"hasObjectName\": \"hundreds of thousands of fragments too small to be tracked but large enough to threaten missions\"\n      }\n    },\n    {\n      \"local_id\": \"o3\",\n      \"class\": \"Satellite\",\n      \"slots\": {\n        \"hasObjectName\": \"2022-151B\"\n      }\n    },\n    {\n      \"local_id\": \"o4\",\n      \"class\": \"Satellite\",\n      \"slots\": {\n        \"hasObjectName\": \"CZ-6A upper stage\"\n      }\n    }\n  ],\n  \"causal_assertions\": []\n}\n```"
+}

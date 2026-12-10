@@ -1,0 +1,61 @@
+{
+  "text_id": "ODQNv28i1_p06",
+  "extraction": {
+    "events": [
+      {
+        "local_id": "c1_e1",
+        "class": "FragmentationEvent",
+        "slots": {
+          "involvesObject": "c1_o1",
+          "occursInOrbit": "c1_o2",
+          "hasOccurrenceTime": "2014-01-01T00:00:00Z"
+        },
+        "evidence_quote": "In 2014, a successful laboratory hypervelocity impact test was conducted at AEDC using DebriSat as the target to simulate a catastrophic fragmentation event."
+      }
+    ],
+    "entities": [
+      {
+        "local_id": "c1_o1",
+        "class": "SpaceObject",
+        "slots": {
+          "hasObjectID": "DebriSat",
+          "hasObjectName": "DebriSat",
+          "hasMass": 56,
+          "hasOrbit": "c1_o2"
+        }
+      },
+      {
+        "local_id": "c1_o2",
+        "class": "Orbit",
+        "slots": {
+          "hasOrbitType": "LEO"
+        }
+      }
+    ],
+    "causal_assertions": []
+  },
+  "meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "tok": 45,
+        "latency_s": 1.22
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "tok": 393,
+        "latency_s": 8.5
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  }
+}

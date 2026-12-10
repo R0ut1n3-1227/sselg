@@ -1,0 +1,97 @@
+{
+  "text_id": "ssee_00183",
+  "issue": "ODQNv26i4",
+  "page": 2,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "ResponseMeasure"
+  ],
+  "text": "DebriSat database updates are provided by the University of Florida to the project’s stakeholders on a quarterly basis. These regular deliverables allow for further analysis and for stakeholders to determine if the priorities for fragment characterization need to be reassessed for a dynamic dataset. Recently, the team focused on characterizing fragments larger than 10 mm to mitigate the overwhelming contribution of small needle-like fragments generated from carbon fiber reinforced polymers (CFRP) as was shown in (ODQN, vol. 25, issue 2, June 2021, pp. 7-10). To date, the project continues to fully characterize fragments 10 mm and larger and increase the verification of recorded fragments in the database. The number of larger fragments has continued to increase in recent database updates; for example, the number of fragments with a characteristic length (Lc",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.46
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 116,
+        "latency_s": 2.1
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 108,
+        "latency_s": 1.96
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00183",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

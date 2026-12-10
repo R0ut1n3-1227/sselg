@@ -1,0 +1,27 @@
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix tc: <https://w3id.org/tc-sssao#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv27i4_p06/c1> a tc:DirectCausalAssertion ;
+    tc:hasCausalEvidence <https://w3id.org/tc-sssao/inst/ODQNv27i4_p06/data_c1> ;
+    tc:hasCause <https://w3id.org/tc-sssao/inst/ODQNv27i4_p06/e1> ;
+    tc:hasEffect <https://w3id.org/tc-sssao/inst/ODQNv27i4_p06/e2> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv27i4_p06/o1> a tc:Satellite ;
+    tc:hasObjectName "C1408"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv27i4_p06/data_c1> a tc:AssessmentData ;
+    rdfs:comment "The subsequent changes to the debris environment are readily noticeable when comparing HUSIR data from CY2022 versus CY2021 and highlight the need for continued observations to capture the dynamic effects of such events and provide timely data for updating OD environment models."^^xsd:string ;
+    tc:hasDataID "ODQNv27i4_p06/c1/evidence"^^xsd:string ;
+    tc:hasDataSource "ODQNv27i4_p06"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv27i4_p06/e1> a tc:FragmentationEvent ;
+    tc:detectedFromData <https://w3id.org/tc-sssao/inst/ODQNv27i4_p06/data_e1> ;
+    tc:hasOccurrenceTime "2022" ;
+    tc:supportedByData <https://w3id.org/tc-sssao/inst/ODQNv27i4_p06/data_e1> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv27i4_p06/data_e1> a tc:ObservationData ;
+    rdfs:comment "C1408 ASAT test that occurred just prior to the start of CY2022."^^xsd:string ;
+    tc:hasDataID "ODQNv27i4_p06/e1/provenance"^^xsd:string ;
+    tc:hasDataSource "ODQNv27i4_p06"^^xsd:string .
+

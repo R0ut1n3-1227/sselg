@@ -1,0 +1,215 @@
+{
+  "text_id": "ssee_00855",
+  "issue": "ODQNv28i4",
+  "page": 1,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "The 18th Space Defense Squadron (18 SDS) of the U.S. Space Force identified three on-orbit fragmentation events during the past quarter. The first breakup was associated with the Russian Resurs P1 spacecraft (International Designator 2013-030A, U.S. Satellite Catalog Number 39186). The 6-metric-ton, remotesensing spacecraft was launched in 2013 and decommissioned in 2022. The breakup occurred at 16:32 GMT on 26 June 2024. The orbit of Resurs P1 at the time of the breakup was approximately 388 km × 353 km, with an inclination of 97 degrees. Due to the low altitude of the Resurs P1 orbit, many fragments reentered shortly after the event before being cataloged. As of 26 August 2024, 18 fragments have been added to the U.S. Satellite Catalog and 17 of them have reentered.",
+  "link_details": [
+    {
+      "mention": "2013-030A",
+      "old_id": "c0_o1",
+      "method": "cospar",
+      "norad": 39186,
+      "cospar": "2013-030A",
+      "class": "Satellite→Payload",
+      "orbit": "SSO/LowEarthOrbit/T=87.15min",
+      "global_id": "obj_norad_39186"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 400,
+        "latency_s": 7.01
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 352,
+        "latency_s": 6.39
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 0,
+      "tok": 131,
+      "latency_s": 2.61
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00855",
+    "b_v1": {
+      "triples": 42,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 2,
+        "unknown_slot:hasPerigee": 1,
+        "unknown_slot:hasApogee": 1,
+        "unknown_slot:hasInclination": 1,
+        "event_typed:FragmentationEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_l1": {
+      "triples": 42,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 2,
+        "unknown_slot:hasPerigee": 1,
+        "unknown_slot:hasApogee": 1,
+        "unknown_slot:hasInclination": 1,
+        "event_typed:FragmentationEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_full": {
+      "triples": 42,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 2,
+        "unknown_slot:hasPerigee": 1,
+        "unknown_slot:hasApogee": 1,
+        "unknown_slot:hasInclination": 1,
+        "event_typed:FragmentationEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_39186",
+            "hasEndTime": "2022-12-31T23:59:59Z",
+            "hasEventID": "2013-030A",
+            "hasOccurrenceTime": "2022-01-01T00:00:00Z",
+            "hasStartTime": "2022-01-01T00:00:00Z",
+            "involvesObject": "obj_norad_39186",
+            "occursInOrbit": "c0_o_orbit"
+          },
+          "evidence_quote": "The first breakup was associated with the Russian Resurs P1 spacecraft (International Designator 2013-030A, U.S. Satellite Catalog Number 39186). The 6-metric-ton, remotesensing spacecraft was launched in 2013 and decommissioned in 2022."
+        },
+        {
+          "local_id": "c1_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_39186",
+            "hasEndTime": "2024-06-26T16:32:00Z",
+            "hasEventID": "Resurs P1 breakup",
+            "hasOccurrenceTime": "2024-06-26T16:32:00Z",
+            "hasStartTime": "2024-06-26T16:32:00Z",
+            "involvesObject": "obj_norad_39186",
+            "occursInOrbit": "c1_o2"
+          },
+          "evidence_quote": "The breakup occurred at 16:32 GMT on 26 June 2024."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_39186",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 87.15
+          }
+        },
+        {
+          "local_id": "obj_norad_39186",
+          "class": "Payload",
+          "slots": {
+            "hasLaunchCountry": "Russia",
+            "hasMass": 6000,
+            "hasObjectID": "2013-030A",
+            "hasObjectName": "RESURS-P 1",
+            "hasOperatorName": "Russian Space Agency",
+            "hasOrbit": "orbit_norad_39186"
+          },
+          "_linked": {
+            "norad": 39186,
+            "method": "cospar",
+            "satcat_name": "RESURS-P 1",
+            "object_type": "PAY",
+            "launch_date": "2013-06-25"
+          }
+        },
+        {
+          "local_id": "c0_o_orbit",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c1_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasPerigee": 353,
+            "hasApogee": 388,
+            "hasInclination": 97
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

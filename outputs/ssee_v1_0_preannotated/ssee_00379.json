@@ -1,0 +1,89 @@
+{
+  "text_id": "ssee_00379",
+  "issue": "ODQNv24i3",
+  "page": 2,
+  "split": "train",
+  "tags": [
+    "OrbitManeuverEvent",
+    "FragmentationEvent",
+    "TrackingEvent"
+  ],
+  "text": "* Note: The ODQN article’s second reference,“Propulsion System for Delivering “Phobos-Grunt” Spacecraft on Phobos Surface,” is now identified as having been authored byYu.G. Stekolshchikov, S.S. Stepanov, L.G.Alexandrov, andV.P. Makarov of the LavochkinAssociation. ISS Maneuvers continued from page 2 see figure on page 3 Second Fragmentation of Fregat Upper Stage Debris Number of the ISS-orbit-crossing objects tracked by the SSN (blue circles), the solar F10.7 daily flux (black dots), and the history of the ISS collision avoidance maneuvers (orange histogram).",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 56,
+        "latency_s": 1.07
+      },
+      {
+        "chunk": 1,
+        "json_valid": false,
+        "finish": "stop",
+        "err": null,
+        "retried": true,
+        "tok": 459,
+        "latency_s": 8.08
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00379",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

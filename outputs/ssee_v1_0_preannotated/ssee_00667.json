@@ -1,0 +1,185 @@
+{
+  "text_id": "ssee_00667",
+  "issue": "ODQNv29i3",
+  "page": 4,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "ResponseMeasure"
+  ],
+  "text": "Implementing this new methodology for a LEGEND 200-year future projection simulation yields an average of 3 explosions per year. This is an increase over the previous explosion model’s 1 explosion per year and agrees well with the historical record of explosions. It is important to note that this model does not differentiate between objects that perform PMD and passivate following orbital debris mitigation standards, e.g., the United States Government Orbital Debris Mitigation Standard Practices (ODMSP) [5], and those that do not. This methodology also does not account for different phases of mission operations, which can be difficult to discern in practice. However, analysis of the explosion rates over nominal mission lifetimes can provide some important insights. Assuming a nominal 8-year mission duration forS/C,theintegratedexplosionprobabilityfromEquation(3)over those 8 years is 0.0045, approximately 10% of the total infinite probability of explosion for S/C. Interestingly, the probability of explosion for R/B over a single day is similar at 0.004. Assuming an R/B mission duration of one day, the explosion probabilities for S/C and R/B over their respective mission lifetimes are effectively the same.",
+  "link_details": [
+    {
+      "mention": "R/B",
+      "old_id": "c4_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 73,
+        "latency_s": 1.27
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 71,
+        "latency_s": 1.42
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 75,
+        "latency_s": 1.6
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 71,
+        "latency_s": 1.27
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 399,
+        "latency_s": 6.93
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00667",
+    "b_v1": {
+      "triples": 16,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 1,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00667/c4_o1",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:RocketBody": 1,
+        "event_typed:DebrisRiskEvent": 1,
+        "provenance:ObservationData": 1,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 18,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:RocketBody": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DebrisRiskEvent": 1,
+        "provenance:ObservationData": 1,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "c_full": {
+      "triples": 18,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:RocketBody": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DebrisRiskEvent": 1,
+        "provenance:ObservationData": 1,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 悬空对象引用删除: c4_e1.occursInOrbit ['']",
+      "L1 悬空对象引用删除: c4_o1.hasOrbit ['']",
+      "L1 R16 造占位轨道: c4_o1→orbit_c4_o1"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c4_e1",
+          "class": "DebrisRiskEvent",
+          "slots": {
+            "affectsObject": "c4_o1",
+            "hasEndTime": "",
+            "hasEventID": "explosion-risk-assessment",
+            "hasOccurrenceTime": "",
+            "hasStartTime": "",
+            "involvesObject": "c4_o1"
+          },
+          "evidence_quote": "Interestingly, the probability of explosion for R/B over a single day is similar at 0.004."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c4_o1",
+          "class": "RocketBody",
+          "slots": {
+            "hasObjectID": "",
+            "hasObjectName": "R/B",
+            "hasSize": "",
+            "hasMass": "",
+            "hasOrbit": "orbit_c4_o1"
+          }
+        },
+        {
+          "local_id": "orbit_c4_o1",
+          "class": "Orbit",
+          "slots": {}
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

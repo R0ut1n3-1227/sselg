@@ -1,0 +1,713 @@
+{
+  "A": {
+    "json_valid": 26,
+    "n_texts": 28,
+    "n_events": 31,
+    "event_dist": {
+      "FragmentationEvent": 21,
+      "OrbitManeuverEvent": 6,
+      "DetectionEvent": 2,
+      "CollisionRiskEvent": 2
+    },
+    "n_entities": 46,
+    "n_causals": 10,
+    "causal_dist": {
+      "DirectCausalAssertion": 10
+    },
+    "fabricated": 92,
+    "coercion": 13,
+    "triples": 428,
+    "formal_pass": 26,
+    "violations": 54,
+    "rule_tracked": {
+      "causesEvent": 8,
+      "followsEvent": 18,
+      "precedesEvent": 18
+    },
+    "per_text": {
+      "ODQNv27i4_p01": {
+        "violations": 4,
+        "triples": 50
+      },
+      "ODQNv27i4_p02": {
+        "violations": 4,
+        "triples": 34
+      },
+      "ODQNv27i4_p04": {
+        "violations": 1,
+        "triples": 10
+      },
+      "ODQNv27i4_p05": {
+        "violations": 2,
+        "triples": 29
+      },
+      "ODQNv27i4_p06": {
+        "violations": 2,
+        "triples": 18
+      },
+      "ODQNv27i4_p08": {
+        "violations": 0,
+        "triples": 0
+      },
+      "ODQNv27i4_p10": {
+        "violations": 4,
+        "triples": 8
+      },
+      "ODQNv27i4_p11": {
+        "violations": 6,
+        "triples": 33
+      },
+      "ODQNv28i1_p01": {
+        "violations": 3,
+        "triples": 19
+      },
+      "ODQNv28i1_p02": {
+        "violations": 3,
+        "triples": 19
+      },
+      "ODQNv28i1_p04": {
+        "violations": 9,
+        "triples": 54
+      },
+      "ODQNv28i1_p05": {
+        "violations": 0,
+        "triples": 0
+      },
+      "ODQNv28i1_p06": {
+        "violations": 1,
+        "triples": 10
+      },
+      "ODQNv28i1_p07": {
+        "violations": 0,
+        "triples": 0
+      },
+      "ODQNv28i1_p08": {
+        "violations": 0,
+        "triples": 0
+      },
+      "ODQNv28i1_p11": {
+        "violations": 0,
+        "triples": 0
+      },
+      "ODQNv28i4_p01": {
+        "violations": 3,
+        "triples": 30
+      },
+      "ODQNv28i4_p02": {
+        "violations": 4,
+        "triples": 24
+      },
+      "ODQNv28i4_p04": {
+        "violations": 0,
+        "triples": 0
+      },
+      "ODQNv28i4_p06": {
+        "violations": 1,
+        "triples": 10
+      },
+      "ODQNv28i4_p07": {
+        "violations": 0,
+        "triples": 0
+      },
+      "ODQNv29i1_p01": {
+        "violations": 2,
+        "triples": 22
+      },
+      "ODQNv29i1_p08": {
+        "violations": 0,
+        "triples": 0
+      },
+      "ODQNv29i1_p09": {
+        "violations": 0,
+        "triples": 0
+      },
+      "ODQNv29i1_p10": {
+        "violations": 0,
+        "triples": 0
+      },
+      "ODQNv29i2_p01": {
+        "violations": 5,
+        "triples": 58
+      },
+      "ODQNv29i2_p05": {
+        "violations": 0,
+        "triples": 0
+      },
+      "ODQNv29i2_p09": {
+        "violations": 0,
+        "triples": 0
+      }
+    }
+  },
+  "B-v0": {
+    "json_valid": 25,
+    "n_texts": 28,
+    "n_events": 24,
+    "event_dist": {
+      "FragmentationEvent": 16,
+      "CollisionRiskEvent": 4,
+      "OrbitManeuverEvent": 4
+    },
+    "n_entities": 93,
+    "n_causals": 1,
+    "causal_dist": {
+      "DirectCausalAssertion": 1
+    },
+    "fabricated": 4,
+    "coercion": 0,
+    "triples": 670,
+    "formal_pass": 26,
+    "violations": 98,
+    "rule_tracked": {
+      "leadsToState": 2,
+      "followsEvent": 21,
+      "precedesEvent": 22,
+      "causesEvent": 2
+    },
+    "per_text": {
+      "ODQNv27i4_p01": {
+        "violations": 0,
+        "triples": 0
+      },
+      "ODQNv27i4_p02": {
+        "violations": 2,
+        "triples": 19
+      },
+      "ODQNv27i4_p04": {
+        "violations": 0,
+        "triples": 0
+      },
+      "ODQNv27i4_p05": {
+        "violations": 2,
+        "triples": 22
+      },
+      "ODQNv27i4_p06": {
+        "violations": 4,
+        "triples": 32
+      },
+      "ODQNv27i4_p08": {
+        "violations": 0,
+        "triples": 0
+      },
+      "ODQNv27i4_p10": {
+        "violations": 0,
+        "triples": 0
+      },
+      "ODQNv27i4_p11": {
+        "violations": 6,
+        "triples": 54
+      },
+      "ODQNv28i1_p01": {
+        "violations": 0,
+        "triples": 0
+      },
+      "ODQNv28i1_p02": {
+        "violations": 5,
+        "triples": 54
+      },
+      "ODQNv28i1_p04": {
+        "violations": 13,
+        "triples": 109
+      },
+      "ODQNv28i1_p05": {
+        "violations": 2,
+        "triples": 8
+      },
+      "ODQNv28i1_p06": {
+        "violations": 2,
+        "triples": 7
+      },
+      "ODQNv28i1_p07": {
+        "violations": 5,
+        "triples": 15
+      },
+      "ODQNv28i1_p08": {
+        "violations": 3,
+        "triples": 9
+      },
+      "ODQNv28i1_p11": {
+        "violations": 0,
+        "triples": 0
+      },
+      "ODQNv28i4_p01": {
+        "violations": 6,
+        "triples": 66
+      },
+      "ODQNv28i4_p02": {
+        "violations": 4,
+        "triples": 42
+      },
+      "ODQNv28i4_p04": {
+        "violations": 0,
+        "triples": 0
+      },
+      "ODQNv28i4_p06": {
+        "violations": 3,
+        "triples": 9
+      },
+      "ODQNv28i4_p07": {
+        "violations": 0,
+        "triples": 0
+      },
+      "ODQNv29i1_p01": {
+        "violations": 5,
+        "triples": 65
+      },
+      "ODQNv29i1_p08": {
+        "violations": 3,
+        "triples": 6
+      },
+      "ODQNv29i1_p09": {
+        "violations": 23,
+        "triples": 69
+      },
+      "ODQNv29i1_p10": {
+        "violations": 0,
+        "triples": 0
+      },
+      "ODQNv29i2_p01": {
+        "violations": 8,
+        "triples": 78
+      },
+      "ODQNv29i2_p05": {
+        "violations": 2,
+        "triples": 6
+      },
+      "ODQNv29i2_p09": {
+        "violations": 0,
+        "triples": 0
+      }
+    }
+  },
+  "B-v1": {
+    "n_texts": 28,
+    "json_valid": 28,
+    "n_events": 22,
+    "event_dist": {
+      "FragmentationEvent": 14,
+      "DetectionEvent": 1,
+      "OrbitManeuverEvent": 6,
+      "CollisionRiskEvent": 1
+    },
+    "n_entities": 36,
+    "n_causals": 8,
+    "causal_dist": {
+      "DirectCausalAssertion": 8
+    },
+    "fabricated": 0,
+    "coercion": 0,
+    "triples": 512,
+    "formal_pass": 27,
+    "violations": 14,
+    "rule_tracked": {
+      "precedesEvent": 14,
+      "causesEvent": 16,
+      "followsEvent": 12,
+      "leadsToState": 1
+    },
+    "per_text": {
+      "ODQNv27i4_p04": {
+        "violations": 0,
+        "triples": 0
+      },
+      "ODQNv27i4_p06": {
+        "violations": 0,
+        "triples": 0
+      },
+      "ODQNv27i4_p02": {
+        "violations": 0,
+        "triples": 0
+      },
+      "ODQNv27i4_p05": {
+        "violations": 7,
+        "triples": 60
+      },
+      "ODQNv27i4_p01": {
+        "violations": 3,
+        "triples": 112
+      },
+      "ODQNv27i4_p10": {
+        "violations": 0,
+        "triples": 0
+      },
+      "ODQNv27i4_p08": {
+        "violations": 0,
+        "triples": 0
+      },
+      "ODQNv27i4_p11": {
+        "violations": 0,
+        "triples": 59
+      },
+      "ODQNv28i1_p01": {
+        "violations": 0,
+        "triples": 0
+      },
+      "ODQNv28i1_p02": {
+        "violations": 0,
+        "triples": 20
+      },
+      "ODQNv28i1_p05": {
+        "violations": 0,
+        "triples": 0
+      },
+      "ODQNv28i1_p04": {
+        "violations": 0,
+        "triples": 14
+      },
+      "ODQNv28i1_p06": {
+        "violations": 0,
+        "triples": 17
+      },
+      "ODQNv28i1_p07": {
+        "violations": 0,
+        "triples": 0
+      },
+      "ODQNv28i1_p08": {
+        "violations": 0,
+        "triples": 0
+      },
+      "ODQNv28i1_p11": {
+        "violations": 0,
+        "triples": 0
+      },
+      "ODQNv28i4_p02": {
+        "violations": 0,
+        "triples": 15
+      },
+      "ODQNv28i4_p04": {
+        "violations": 0,
+        "triples": 0
+      },
+      "ODQNv28i4_p06": {
+        "violations": 0,
+        "triples": 18
+      },
+      "ODQNv28i4_p07": {
+        "violations": 0,
+        "triples": 0
+      },
+      "ODQNv29i1_p08": {
+        "violations": 0,
+        "triples": 0
+      },
+      "ODQNv29i1_p01": {
+        "violations": 0,
+        "triples": 35
+      },
+      "ODQNv28i4_p01": {
+        "violations": 4,
+        "triples": 103
+      },
+      "ODQNv29i1_p09": {
+        "violations": 0,
+        "triples": 0
+      },
+      "ODQNv29i1_p10": {
+        "violations": 0,
+        "triples": 0
+      },
+      "ODQNv29i2_p05": {
+        "violations": 0,
+        "triples": 0
+      },
+      "ODQNv29i2_p01": {
+        "violations": 0,
+        "triples": 59
+      },
+      "ODQNv29i2_p09": {
+        "violations": 0,
+        "triples": 0
+      }
+    }
+  },
+  "C-L1": {
+    "n_texts": 28,
+    "json_valid": 28,
+    "n_events": 22,
+    "event_dist": {
+      "FragmentationEvent": 14,
+      "DetectionEvent": 1,
+      "OrbitManeuverEvent": 6,
+      "CollisionRiskEvent": 1
+    },
+    "n_entities": 36,
+    "n_causals": 8,
+    "causal_dist": {
+      "DirectCausalAssertion": 8
+    },
+    "fabricated": 0,
+    "coercion": 0,
+    "triples": 502,
+    "formal_pass": 28,
+    "violations": 4,
+    "rule_tracked": {
+      "precedesEvent": 12,
+      "causesEvent": 8,
+      "followsEvent": 12
+    },
+    "per_text": {
+      "ODQNv27i4_p04": {
+        "violations": 0,
+        "triples": 0
+      },
+      "ODQNv27i4_p06": {
+        "violations": 0,
+        "triples": 0
+      },
+      "ODQNv27i4_p02": {
+        "violations": 0,
+        "triples": 0
+      },
+      "ODQNv27i4_p05": {
+        "violations": 0,
+        "triples": 57
+      },
+      "ODQNv27i4_p01": {
+        "violations": 0,
+        "triples": 108
+      },
+      "ODQNv27i4_p10": {
+        "violations": 0,
+        "triples": 0
+      },
+      "ODQNv27i4_p08": {
+        "violations": 0,
+        "triples": 0
+      },
+      "ODQNv27i4_p11": {
+        "violations": 0,
+        "triples": 58
+      },
+      "ODQNv28i1_p01": {
+        "violations": 0,
+        "triples": 0
+      },
+      "ODQNv28i1_p02": {
+        "violations": 0,
+        "triples": 21
+      },
+      "ODQNv28i1_p05": {
+        "violations": 0,
+        "triples": 0
+      },
+      "ODQNv28i1_p04": {
+        "violations": 0,
+        "triples": 14
+      },
+      "ODQNv28i1_p06": {
+        "violations": 0,
+        "triples": 17
+      },
+      "ODQNv28i1_p07": {
+        "violations": 0,
+        "triples": 0
+      },
+      "ODQNv28i1_p08": {
+        "violations": 0,
+        "triples": 0
+      },
+      "ODQNv28i1_p11": {
+        "violations": 0,
+        "triples": 0
+      },
+      "ODQNv28i4_p02": {
+        "violations": 0,
+        "triples": 15
+      },
+      "ODQNv28i4_p04": {
+        "violations": 0,
+        "triples": 0
+      },
+      "ODQNv28i4_p06": {
+        "violations": 0,
+        "triples": 18
+      },
+      "ODQNv28i4_p07": {
+        "violations": 0,
+        "triples": 0
+      },
+      "ODQNv29i1_p08": {
+        "violations": 0,
+        "triples": 0
+      },
+      "ODQNv29i1_p01": {
+        "violations": 0,
+        "triples": 35
+      },
+      "ODQNv28i4_p01": {
+        "violations": 4,
+        "triples": 100
+      },
+      "ODQNv29i1_p09": {
+        "violations": 0,
+        "triples": 0
+      },
+      "ODQNv29i1_p10": {
+        "violations": 0,
+        "triples": 0
+      },
+      "ODQNv29i2_p05": {
+        "violations": 0,
+        "triples": 0
+      },
+      "ODQNv29i2_p01": {
+        "violations": 0,
+        "triples": 59
+      },
+      "ODQNv29i2_p09": {
+        "violations": 0,
+        "triples": 0
+      }
+    }
+  },
+  "C-Full": {
+    "n_texts": 28,
+    "json_valid": 28,
+    "n_events": 22,
+    "event_dist": {
+      "FragmentationEvent": 14,
+      "DetectionEvent": 1,
+      "OrbitManeuverEvent": 6,
+      "CollisionRiskEvent": 1
+    },
+    "n_entities": 36,
+    "n_causals": 7,
+    "causal_dist": {
+      "DirectCausalAssertion": 7
+    },
+    "fabricated": 0,
+    "coercion": 0,
+    "triples": 492,
+    "formal_pass": 28,
+    "violations": 0,
+    "rule_tracked": {
+      "precedesEvent": 12,
+      "causesEvent": 7,
+      "followsEvent": 12
+    },
+    "per_text": {
+      "ODQNv27i4_p04": {
+        "violations": 0,
+        "triples": 0
+      },
+      "ODQNv27i4_p06": {
+        "violations": 0,
+        "triples": 0
+      },
+      "ODQNv27i4_p02": {
+        "violations": 0,
+        "triples": 0
+      },
+      "ODQNv27i4_p05": {
+        "violations": 0,
+        "triples": 57
+      },
+      "ODQNv27i4_p01": {
+        "violations": 0,
+        "triples": 108
+      },
+      "ODQNv27i4_p10": {
+        "violations": 0,
+        "triples": 0
+      },
+      "ODQNv27i4_p08": {
+        "violations": 0,
+        "triples": 0
+      },
+      "ODQNv27i4_p11": {
+        "violations": 0,
+        "triples": 58
+      },
+      "ODQNv28i1_p01": {
+        "violations": 0,
+        "triples": 0
+      },
+      "ODQNv28i1_p02": {
+        "violations": 0,
+        "triples": 21
+      },
+      "ODQNv28i1_p05": {
+        "violations": 0,
+        "triples": 0
+      },
+      "ODQNv28i1_p04": {
+        "violations": 0,
+        "triples": 14
+      },
+      "ODQNv28i1_p06": {
+        "violations": 0,
+        "triples": 17
+      },
+      "ODQNv28i1_p07": {
+        "violations": 0,
+        "triples": 0
+      },
+      "ODQNv28i1_p08": {
+        "violations": 0,
+        "triples": 0
+      },
+      "ODQNv28i1_p11": {
+        "violations": 0,
+        "triples": 0
+      },
+      "ODQNv28i4_p02": {
+        "violations": 0,
+        "triples": 15
+      },
+      "ODQNv28i4_p04": {
+        "violations": 0,
+        "triples": 0
+      },
+      "ODQNv28i4_p06": {
+        "violations": 0,
+        "triples": 18
+      },
+      "ODQNv28i4_p07": {
+        "violations": 0,
+        "triples": 0
+      },
+      "ODQNv29i1_p08": {
+        "violations": 0,
+        "triples": 0
+      },
+      "ODQNv29i1_p01": {
+        "violations": 0,
+        "triples": 35
+      },
+      "ODQNv28i4_p01": {
+        "violations": 0,
+        "triples": 90
+      },
+      "ODQNv29i1_p09": {
+        "violations": 0,
+        "triples": 0
+      },
+      "ODQNv29i1_p10": {
+        "violations": 0,
+        "triples": 0
+      },
+      "ODQNv29i2_p05": {
+        "violations": 0,
+        "triples": 0
+      },
+      "ODQNv29i2_p01": {
+        "violations": 0,
+        "triples": 59
+      },
+      "ODQNv29i2_p09": {
+        "violations": 0,
+        "triples": 0
+      }
+    }
+  },
+  "l2_curve": {
+    "0": {
+      "violations": 4,
+      "pages": 28
+    },
+    "1": {
+      "violations": 0,
+      "pages": 1
+    }
+  }
+}

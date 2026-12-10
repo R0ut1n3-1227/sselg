@@ -1,0 +1,386 @@
+{
+  "text_id": "ssee_00192",
+  "issue": "ODQNv28i4",
+  "page": 1,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "The second breakup was associated with the Defense Meteorological Satellite Program (DMSP) 5D-2 F8 spacecraft (International Designator 1987-053A, U.S. Satellite Catalog Number 18123) at 20:41 GMT on 19 July 2024. The orbit of DMSP 5D-2 F8 at the time of the breakup was approximately 837 km × 818 km, with an inclination of 98.7 degrees. The 700-kg spacecraft was launched in 1987 and decommissioned in 2006. Four fragments associated with the event were identified by the 18 SDS and added to the U.S. Satellite Catalog as of the end of July. DMSP 5D-2 F8 is one of the “Block 5D-2 Family” of spacecraft, similar in design to other Block 5D-2 and Block 5D-3 families of DMSP and NOAA spacecraft. DMSP 5D-2 F11, DMSP 5D-2 F13, NOAA-16 (5D-3), and NOAA-17 (5D-3) experienced major breakups between 2004 and 2021, and the root cause of those events was likely battery related (ODQN vol. 25, issue 4, December 2021, pp. 5-7).",
+  "link_details": [
+    {
+      "mention": "1987-053A",
+      "old_id": "c0_o1",
+      "method": "cospar",
+      "norad": 18123,
+      "cospar": "1987-053A",
+      "class": "Satellite→Payload",
+      "orbit": "SSO/LowEarthOrbit/T=101.44min",
+      "global_id": "obj_norad_18123"
+    },
+    {
+      "mention": "fragment_2022_07",
+      "old_id": "c1_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "DMSP 5D-2 F11",
+      "old_id": "c2_o1",
+      "method": "name",
+      "norad": 21798,
+      "cospar": "1991-082A",
+      "class": "Satellite→Payload",
+      "orbit": "SSO/LowEarthOrbit/T=101.59min",
+      "global_id": "obj_norad_21798"
+    },
+    {
+      "mention": "NOAA-16",
+      "old_id": "c2_o3",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "NOAA-17",
+      "old_id": "c2_o4",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 458,
+        "latency_s": 8.17
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 318,
+        "latency_s": 5.63
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 1137,
+        "latency_s": 20.32
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 46,
+        "latency_s": 0.83
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 0,
+      "tok": 71,
+      "latency_s": 1.73
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00192",
+    "b_v1": {
+      "triples": 108,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 7,
+        "followsEvent": 7,
+        "overlapsWithEvent": 6
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:Payload": 2,
+        "entity_typed:Orbit": 3,
+        "unknown_slot:hasPerigee": 1,
+        "unknown_slot:hasApogee": 1,
+        "unknown_slot:hasInclination": 1,
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:Satellite": 2,
+        "event_typed:FragmentationEvent": 4,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 5
+      }
+    },
+    "c_l1": {
+      "triples": 108,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 7,
+        "followsEvent": 7,
+        "overlapsWithEvent": 6
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:Payload": 2,
+        "entity_typed:Orbit": 3,
+        "unknown_slot:hasPerigee": 1,
+        "unknown_slot:hasApogee": 1,
+        "unknown_slot:hasInclination": 1,
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:Satellite": 2,
+        "event_typed:FragmentationEvent": 4,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 5
+      }
+    },
+    "c_full": {
+      "triples": 108,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 7,
+        "followsEvent": 7,
+        "overlapsWithEvent": 6
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:Payload": 2,
+        "entity_typed:Orbit": 3,
+        "unknown_slot:hasPerigee": 1,
+        "unknown_slot:hasApogee": 1,
+        "unknown_slot:hasInclination": 1,
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:Satellite": 2,
+        "event_typed:FragmentationEvent": 4,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 5
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_18123",
+            "hasEndTime": "2024-07-19T20:41:00Z",
+            "hasEventID": "1987-053A",
+            "hasOccurrenceTime": "2024-07-19T20:41:00Z",
+            "hasStartTime": "2024-07-19T20:41:00Z",
+            "involvesObject": "obj_norad_18123",
+            "occursInOrbit": "c0_o2"
+          },
+          "evidence_quote": "The second breakup was associated with the Defense Meteorological Satellite Program (DMSP) 5D-2 F8 spacecraft (International Designator 1987-053A, U.S. Satellite Catalog Number 18123) at 20:41 GMT on 19 July 2024."
+        },
+        {
+          "local_id": "c1_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "affectsObject": "c1_o1",
+            "hasEndTime": "2022-07-31T23:59:59Z",
+            "hasEventID": "fragment_detection_2022_07",
+            "hasOccurrenceTime": "2022-07-31T23:59:59Z",
+            "hasStartTime": "2022-07-31T23:59:59Z",
+            "involvesObject": "c1_o1",
+            "occursInOrbit": "c1_o_orbit"
+          },
+          "evidence_quote": "Four fragments associated with the event were identified by the 18 SDS and added to the U.S. Satellite Catalog as of the end of July."
+        },
+        {
+          "local_id": "c2_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_21798",
+            "hasEndTime": "2021-12-31T23:59:59Z",
+            "hasEventID": "DMSP 5D-2 F11 breakup",
+            "hasOccurrenceTime": "2021-01-01T00:00:00Z",
+            "hasStartTime": "2021-01-01T00:00:00Z",
+            "involvesObject": "obj_norad_21798",
+            "occursInOrbit": "c2_o2"
+          },
+          "evidence_quote": "DMSP 5D-2 F11, DMSP 5D-2 F13, NOAA-16 (5D-3), and NOAA-17 (5D-3) experienced major breakups between 2004 and 2021, and the root cause of those events was likely battery related (ODQN vol. 25, issue 4, December 2021, pp.)"
+        },
+        {
+          "local_id": "c2_e2",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c2_o3",
+            "hasEndTime": "2021-12-31T23:59:59Z",
+            "hasEventID": "NOAA-16 breakup",
+            "hasOccurrenceTime": "2021-01-01T00:00:00Z",
+            "hasStartTime": "2021-01-01T00:00:00Z",
+            "involvesObject": "c2_o3",
+            "occursInOrbit": "c2_o2"
+          },
+          "evidence_quote": "DMSP 5D-2 F11, DMSP 5D-2 F13, NOAA-16 (5D-3), and NOAA-17 (5D-3) experienced major breakups between 2004 and 2021, and the root cause of those events was likely battery related (ODQN vol. 25, issue 4, December 2021, pp.)"
+        },
+        {
+          "local_id": "c2_e3",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c2_o4",
+            "hasEndTime": "2021-12-31T23:59:59Z",
+            "hasEventID": "NOAA-17 breakup",
+            "hasOccurrenceTime": "2021-01-01T00:00:00Z",
+            "hasStartTime": "2021-01-01T00:00:00Z",
+            "involvesObject": "c2_o4",
+            "occursInOrbit": "c2_o2"
+          },
+          "evidence_quote": "DMSP 5D-2 F11, DMSP 5D-2 F13, NOAA-16 (5D-3), and NOAA-17 (5D-3) experienced major breakups between 2004 and 2021, and the root cause of those events was likely battery related (ODQN vol. 25, issue 4, December 2021, pp.)"
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_18123",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 101.44
+          }
+        },
+        {
+          "local_id": "obj_norad_18123",
+          "class": "Payload",
+          "slots": {
+            "hasLaunchCountry": "United States",
+            "hasMass": 700,
+            "hasObjectID": "1987-053A",
+            "hasObjectName": "DMSP 5D-2 F8 (USA 26)",
+            "hasOperatorName": "Defense Meteorological Satellite Program",
+            "hasOrbit": "orbit_norad_18123",
+            "hasSize": null,
+            "hasMissionType": "Meteorological"
+          },
+          "_linked": {
+            "norad": 18123,
+            "method": "cospar",
+            "satcat_name": "DMSP 5D-2 F8 (USA 26)",
+            "object_type": "PAY",
+            "launch_date": "1987-06-20"
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasPerigee": 818,
+            "hasApogee": 837,
+            "hasInclination": 98.7
+          }
+        },
+        {
+          "local_id": "c1_o1",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasObjectID": "fragment_2022_07",
+            "hasOrbit": "c1_o_orbit"
+          }
+        },
+        {
+          "local_id": "c1_o_orbit",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "orbit_norad_21798",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 101.59
+          }
+        },
+        {
+          "local_id": "obj_norad_21798",
+          "class": "Payload",
+          "slots": {
+            "hasLaunchCountry": "USA",
+            "hasMass": null,
+            "hasObjectID": "1991-082A",
+            "hasObjectName": "DMSP 5D-2 F11 (USA 73)",
+            "hasOperatorName": null,
+            "hasOrbit": "orbit_norad_21798",
+            "hasSize": null
+          },
+          "_linked": {
+            "norad": 21798,
+            "method": "name",
+            "satcat_name": "DMSP 5D-2 F11 (USA 73)",
+            "object_type": "PAY",
+            "launch_date": "1991-11-28"
+          }
+        },
+        {
+          "local_id": "c2_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c2_o3",
+          "class": "Satellite",
+          "slots": {
+            "hasLaunchCountry": "USA",
+            "hasMass": null,
+            "hasObjectID": "NOAA-16",
+            "hasObjectName": "NOAA-16",
+            "hasOperatorName": null,
+            "hasOrbit": "c2_o2",
+            "hasSize": null
+          }
+        },
+        {
+          "local_id": "c2_o4",
+          "class": "Satellite",
+          "slots": {
+            "hasLaunchCountry": "USA",
+            "hasMass": null,
+            "hasObjectID": "NOAA-17",
+            "hasObjectName": "NOAA-17",
+            "hasOperatorName": null,
+            "hasOrbit": "c2_o2",
+            "hasSize": null
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

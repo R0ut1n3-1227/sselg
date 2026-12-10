@@ -1,0 +1,439 @@
+{
+  "text_id": "ssee_00154",
+  "issue": "ODQNv29i3",
+  "page": 10,
+  "split": "train",
+  "tags": [
+    "TrackingEvent"
+  ],
+  "text": "02 PRC 451 789 43 0 0 0 2025-069A STARLINK-33682 US 446 448 53.16 26 0 0 2025-070A STARLINK-33679 US 482 485 43 27 0 0 2025-071A STARLINK-33828 US 456 456 53.16 26 0 0 2025-072A SOYUZ MS-27 CIS 415 417 51.64 0 1 1 2025-073A TJS-17 PRC 35778 35794 0.12 0 2 0 2025-074A USA 499 US 281 325 69.9 21 0 0 2025-075A STARLINK-11669 US 335 338 43 20 0 0 2025-076A STARLINK-32959 US 482 484 43 26 0 0 2025-077A USA 521 US NO INITIAL ELEMENTS 0 1 0 2025-077B USA 522 US NO INITIAL ELEMENTS 2025-078A SHIYAN 27A PRC 1045 1047 99.69 5 1 0 2025-079A USA 523 US 276 292 69.99 21 0 0 2025-080A DRAGON CRS-32 US 404 409 51.64 0 0 0 2025-081A KORSAT-3 SKOR 566 574 45.4 0 0 0 2025-081B OBJECT B TBD 573 575 45.39 2025-082A SZ-20 PRC 389 394 41.46 0 1 0 2025-083A STARLINK-33879 US 481 485 43 27 0 0 2025-084A TIANLIAN-2 05 PRC 35777 35794 5.38 0 1 0 2025-085A STARLINK-11651 US 335 337 43 22 0 0 2025-086A HULIANWANG DIGUI-20 PRC 1166 1169 86.5 9 0 0 2025-087A STARLINK-33894 US 447 448 53.16 26 0 0 2025-088A KUIPER-00008 US 486 499 51.87 26 0 0 2025-089A STARLINK-11677 US 335 338 43 22 0 0 2025-090A BIOMASS ESA 668 670 98.08 0 0 0 (as of 4 June 2025, cataloged by the U.S. SPACE SURVEILLANCE NETWORK)",
+  "link_details": [
+    {
+      "mention": "5-078A",
+      "old_id": "c2_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "2025-079A",
+      "old_id": "c2_o2",
+      "method": "cospar",
+      "norad": 63606,
+      "cospar": "2025-079A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=96.21min",
+      "global_id": "obj_norad_63606"
+    },
+    {
+      "mention": "2025-080A",
+      "old_id": "c2_o3",
+      "method": "cospar",
+      "norad": 63628,
+      "cospar": "2025-080A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=92.69min",
+      "global_id": "obj_norad_63628"
+    },
+    {
+      "mention": "2025-081A",
+      "old_id": "c2_o4",
+      "method": "cospar",
+      "norad": 63630,
+      "cospar": "2025-081A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=96.02min",
+      "global_id": "obj_norad_63630"
+    },
+    {
+      "mention": "2025-081B",
+      "old_id": "c2_o5",
+      "method": "cospar",
+      "norad": 63631,
+      "cospar": "2025-081B",
+      "class": "SpaceObject→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=95.99min",
+      "global_id": "obj_norad_63631"
+    },
+    {
+      "mention": "2025-082A",
+      "old_id": "c2_o6",
+      "method": "cospar",
+      "norad": 63632,
+      "cospar": "2025-082A",
+      "class": "SpaceObject→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=92.22min",
+      "global_id": "obj_norad_63632"
+    },
+    {
+      "mention": "2025-088A",
+      "old_id": "c4_o1",
+      "method": "cospar",
+      "norad": 63724,
+      "cospar": "2025-088A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=97.3min",
+      "global_id": "obj_norad_63724"
+    },
+    {
+      "mention": "2025-089A",
+      "old_id": "c4_o2",
+      "method": "cospar",
+      "norad": 63751,
+      "cospar": "2025-089A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=91.58min",
+      "global_id": "obj_norad_63751"
+    },
+    {
+      "mention": "2025-090A",
+      "old_id": "c4_o3",
+      "method": "cospar",
+      "norad": 63772,
+      "cospar": "2025-090A",
+      "class": "Satellite→Payload",
+      "orbit": "SSO/LowEarthOrbit/T=98.16min",
+      "global_id": "obj_norad_63772"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 114,
+        "latency_s": 2.15
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 117,
+        "latency_s": 2.34
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 734,
+        "latency_s": 13.39
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 87,
+        "latency_s": 1.63
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 344,
+        "latency_s": 5.93
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00154",
+    "b_v1": {
+      "triples": 81,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Satellite": 1,
+        "entity_typed:LowEarthOrbit": 8,
+        "entity_typed:Payload": 8
+      }
+    },
+    "c_l1": {
+      "triples": 81,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Satellite": 1,
+        "entity_typed:LowEarthOrbit": 8,
+        "entity_typed:Payload": 8
+      }
+    },
+    "c_full": {
+      "triples": 81,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Satellite": 1,
+        "entity_typed:LowEarthOrbit": 8,
+        "entity_typed:Payload": 8
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 悬空对象引用删除: c2_o1.hasOrbit ['o1_orbit']",
+      "L1 R16 补轨道链接: c2_o1→orbit_norad_63606"
+    ],
+    "final_extraction": {
+      "events": [],
+      "entities": [
+        {
+          "local_id": "c2_o1",
+          "class": "Satellite",
+          "slots": {
+            "hasObjectID": "5-078A",
+            "hasObjectName": "SHIYAN 27A",
+            "hasLaunchCountry": "PRC",
+            "hasMass": 1045,
+            "hasSize": 99.69,
+            "hasOrbit": "orbit_norad_63606"
+          }
+        },
+        {
+          "local_id": "orbit_norad_63606",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 96.21
+          }
+        },
+        {
+          "local_id": "obj_norad_63606",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2025-079A",
+            "hasObjectName": "USA 523",
+            "hasLaunchCountry": "US",
+            "hasMass": 523,
+            "hasSize": 69.99,
+            "hasOrbit": "orbit_norad_63606"
+          },
+          "_linked": {
+            "norad": 63606,
+            "method": "cospar",
+            "satcat_name": "USA 523",
+            "object_type": "PAY",
+            "launch_date": "2025-04-20"
+          }
+        },
+        {
+          "local_id": "orbit_norad_63628",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 92.69
+          }
+        },
+        {
+          "local_id": "obj_norad_63628",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2025-080A",
+            "hasObjectName": "DRAGON CRS-32",
+            "hasLaunchCountry": "US",
+            "hasMass": 404,
+            "hasSize": 51.64,
+            "hasOrbit": "orbit_norad_63628"
+          },
+          "_linked": {
+            "norad": 63628,
+            "method": "cospar",
+            "satcat_name": "DRAGON CRS-32",
+            "object_type": "PAY",
+            "launch_date": "2025-04-21"
+          }
+        },
+        {
+          "local_id": "orbit_norad_63630",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 96.02
+          }
+        },
+        {
+          "local_id": "obj_norad_63630",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2025-081A",
+            "hasObjectName": "KORSAT-3",
+            "hasLaunchCountry": "SKOR",
+            "hasMass": 566,
+            "hasSize": 45.4,
+            "hasOrbit": "orbit_norad_63630"
+          },
+          "_linked": {
+            "norad": 63630,
+            "method": "cospar",
+            "satcat_name": "KORSAT-3",
+            "object_type": "PAY",
+            "launch_date": "2025-04-22"
+          }
+        },
+        {
+          "local_id": "orbit_norad_63631",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 95.99
+          }
+        },
+        {
+          "local_id": "obj_norad_63631",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2025-081B",
+            "hasObjectName": "TOMORROW-S7",
+            "hasLaunchCountry": "TBD",
+            "hasMass": 573,
+            "hasSize": 45.39,
+            "hasOrbit": "orbit_norad_63631"
+          },
+          "_linked": {
+            "norad": 63631,
+            "method": "cospar",
+            "satcat_name": "TOMORROW-S7",
+            "object_type": "PAY",
+            "launch_date": "2025-04-22"
+          }
+        },
+        {
+          "local_id": "orbit_norad_63632",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 92.22
+          }
+        },
+        {
+          "local_id": "obj_norad_63632",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2025-082A",
+            "hasObjectName": "SHENZHOU-20 (SZ-20)",
+            "hasLaunchCountry": "PRC",
+            "hasMass": 389,
+            "hasSize": 394,
+            "hasOrbit": "orbit_norad_63632"
+          },
+          "_linked": {
+            "norad": 63632,
+            "method": "cospar",
+            "satcat_name": "SHENZHOU-20 (SZ-20)",
+            "object_type": "PAY",
+            "launch_date": "2025-04-24"
+          }
+        },
+        {
+          "local_id": "orbit_norad_63724",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 97.3
+          }
+        },
+        {
+          "local_id": "obj_norad_63724",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2025-088A",
+            "hasObjectName": "KUIPER-00008",
+            "hasLaunchCountry": "US",
+            "hasOrbit": "orbit_norad_63724"
+          },
+          "_linked": {
+            "norad": 63724,
+            "method": "cospar",
+            "satcat_name": "KUIPER-00008",
+            "object_type": "PAY",
+            "launch_date": "2025-04-28"
+          }
+        },
+        {
+          "local_id": "orbit_norad_63751",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 91.58
+          }
+        },
+        {
+          "local_id": "obj_norad_63751",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2025-089A",
+            "hasObjectName": "STARLINK-11677 [DTC]",
+            "hasLaunchCountry": "US",
+            "hasOrbit": "orbit_norad_63751"
+          },
+          "_linked": {
+            "norad": 63751,
+            "method": "cospar",
+            "satcat_name": "STARLINK-11677 [DTC]",
+            "object_type": "PAY",
+            "launch_date": "2025-04-29"
+          }
+        },
+        {
+          "local_id": "orbit_norad_63772",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 98.16
+          }
+        },
+        {
+          "local_id": "obj_norad_63772",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2025-090A",
+            "hasObjectName": "BIOMASS",
+            "hasLaunchCountry": "ESA",
+            "hasOrbit": "orbit_norad_63772"
+          },
+          "_linked": {
+            "norad": 63772,
+            "method": "cospar",
+            "satcat_name": "BIOMASS",
+            "object_type": "PAY",
+            "launch_date": "2025-04-29"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

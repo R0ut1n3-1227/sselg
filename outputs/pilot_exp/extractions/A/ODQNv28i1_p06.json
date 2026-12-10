@@ -1,0 +1,39 @@
+{
+  "text_id": "ODQNv28i1_p06",
+  "group": "A",
+  "extraction": {
+    "events": [
+      {
+        "local_id": "e1",
+        "class": "FragmentationEvent",
+        "slots": {
+          "hasOccurrenceTime": "2014",
+          "hasObjectType": "SpaceDebris",
+          "hasObject": "DebriSat",
+          "hasFragmentType": "SpaceDebris",
+          "hasFragments": "275,000"
+        },
+        "evidence_quote": "In 2014, a successful laboratory hypervelocity impact test was conducted at AEDC using DebriSat as the target to simulate a catastrophic fragmentation event."
+      }
+    ],
+    "entities": [
+      {
+        "local_id": "o1",
+        "class": "SpaceDebris",
+        "slots": {
+          "hasObjectName": "DebriSat"
+        }
+      }
+    ],
+    "causal_assertions": []
+  },
+  "meta": {
+    "json_valid": true,
+    "finish_reason": "stop",
+    "error": null,
+    "latency_s": 4.697,
+    "prompt_tokens": 1355,
+    "completion_tokens": 200
+  },
+  "raw_output": "```json\n{\n  \"events\": [\n    {\n      \"local_id\": \"e1\",\n      \"class\": \"FragmentationEvent\",\n      \"slots\": {\n        \"hasOccurrenceTime\": \"2014\",\n        \"hasObjectType\": \"SpaceDebris\",\n        \"hasObject\": \"DebriSat\",\n        \"hasFragmentType\": \"SpaceDebris\",\n        \"hasFragments\": \"275,000\"\n      },\n      \"evidence_quote\": \"In 2014, a successful laboratory hypervelocity impact test was conducted at AEDC using DebriSat as the target to simulate a catastrophic fragmentation event.\"\n    }\n  ],\n  \"entities\": [\n    {\n      \"local_id\": \"o1\",\n      \"class\": \"SpaceDebris\",\n      \"slots\": {\n        \"hasObjectName\": \"DebriSat\"\n      }\n    }\n  ],\n  \"causal_assertions\": []\n}\n```"
+}

@@ -1,0 +1,87 @@
+{
+  "text_id": "ssee_01033",
+  "issue": "ODQNv22i1",
+  "page": 7,
+  "split": "train",
+  "tags": [
+    "ResponseMeasure"
+  ],
+  "text": "The cumulative number of catastrophic collisions (i.e., projectile energy-to-target mass ratio exceeds 40 J/g) in scenarios J1 and J2 over the 200-year projection with a PMD compliance rate of 60% is shown in Fig. 2a, while Fig. 2b illustrates the PMD 90% case. As realized with the effective number of objects, increasing the PMD compliance rate from 60% to 90% for spacecraft and rocket bodies, while setting PMD rate for CubeSats to zero as in scenario J2, still yields a significant increase in the overall number of catastrophic collisions over the 200-year projection.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 55,
+        "latency_s": 0.99
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 70,
+        "latency_s": 1.25
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_01033",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

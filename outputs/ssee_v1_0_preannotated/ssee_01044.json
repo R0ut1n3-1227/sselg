@@ -1,0 +1,129 @@
+{
+  "text_id": "ssee_01044",
+  "issue": "ODQNv21i1",
+  "page": 3,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "TrackingEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "Both facilities are co-located on Ascension Island and will utilize various modes of operations to characterize the orbital debris environment. Data produced from the observatory instruments will be used to update and maintain the environmental models used by NASA’s Orbital Debris Program Office (ODPO). ODPO’s primary goal for optical measurements is to provide a distribution function for debris orbits and sizes dependent on the number of detections, brightnesses, and types of detections for the geosynchronous orbit and geostationary transfer orbit. Secondary goals of the observatory include characterization of low inclination low Earth orbits, surface material characterization via multi-band photometry, rapid response to break-up events, and the distribution functions for medium Earth orbit. Tertiary goals include supporting space situational awareness as a contributing sensor and coordination with other ground-based facilities (both radar and optical) to better define orbits and/ or further investigate debris properties. ODPO will operate both telescopes autonomously by providing specific input program files that direct the telescope(s) to specific modes of operations and how to implement those requested observations. The MCAT building was officially named in June 2015 to recognize Mr. John Africano (see Figures 2 and 3). Beginning in 1998, John worked directly with ODPO, first with the 3.0-meter Liquid Meter Telescope followed by the CCD Figure 1.Overhead view of JANAODO;MCAT on left,JRBT on right. Figure 3. Plaque on MCAT Building.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 6,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 122,
+        "latency_s": 2.15
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 70,
+        "latency_s": 1.28
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 76,
+        "latency_s": 1.43
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 162,
+        "latency_s": 3.12
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 75,
+        "latency_s": 1.35
+      },
+      {
+        "chunk": 5,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 58,
+        "latency_s": 1.2
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_01044",
+    "b_v1": {
+      "triples": 3,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ObservationSystem": 1
+      }
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 删除无数据观测系统: c3_os1（页面无事件）"
+    ],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

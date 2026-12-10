@@ -1,0 +1,106 @@
+{
+  "text_id": "ssee_01141",
+  "issue": "ODQNv23i3",
+  "page": 11,
+  "split": "train",
+  "tags": [
+    "DetectionEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "In addition, the original study assumed the number of constellation objects was fixed over the constellation lifetime, i.e., the same number of constellation objects was assumed to be replenished after the operational lifetime of the originals expired. For this study, the number of objects per constellation is allowed to vary; this represents a deviation from the planned number of constellation objects as companies adjust replenishment schedules based on successes and failures in the original constellation and allows for the possibility that new companies will deploy constellations. For each of these scenarios and subsequent cohorts we generated the projected debris population as the average of 100 Monte Carlo (MC) simulations of the ODPO’s LEO-toGEO Environment Debris (LEGEND) numerical simulation model. ♦ (for full article, see pg. 5) 32nd International Symposium on Space Technology and Science (ISTS), 15-21 June 2019, Fukui, Japan A Parametric Study of the Effects of Large Constellations on the Future Debris Environment IAASS Conference continued continued from page 10",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 74,
+        "latency_s": 1.39
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 73,
+        "latency_s": 1.34
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 85,
+        "latency_s": 1.53
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 80,
+        "latency_s": 1.45
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_01141",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

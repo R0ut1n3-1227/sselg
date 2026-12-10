@@ -1,0 +1,151 @@
+{
+  "text_id": "ssee_01037",
+  "issue": "ODQNv26i1",
+  "page": 4,
+  "split": "test",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "A significant increase in detection density within specific regions of range and range-rate can be observed in the left-most plot. These same detections are also clustered in both range and time, as well as range-rate and time, with an overall detection rate significantly higher than the background orbital debris population. This cluster of detections also correlates well to the expected timing of the highest rates of detection from the modeled cloud in range and range-rate as the ring of debris passes through the HUSIR radar beam. Similar analysis is applied to the other debris cloud passes measured by HUSIR and Goldstone to identify all detections correlated with the Cosmos 1408 fragment cloud. The size of each detected fragment was calculated from its radar cross section (RCS), based on the NASA radar Size Estimation Model (SEM) [7].",
+  "link_details": [
+    {
+      "mention": "Cosmos 1408 fragment cloud",
+      "old_id": "c1_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 70,
+        "latency_s": 1.23
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 467,
+        "latency_s": 8.3
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 78,
+        "latency_s": 1.41
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_01037",
+    "b_v1": {
+      "triples": 19,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 19,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 19,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c1_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "affectsObject": "c1_o1",
+            "hasEndTime": "2022-01-01T00:00:00Z",
+            "hasEventID": "DE1",
+            "hasOccurrenceTime": "2022-01-01T00:00:00Z",
+            "hasStartTime": "2022-01-01T00:00:00Z",
+            "involvesObject": "c1_o1",
+            "occursInOrbit": "c1_o1_orbit"
+          },
+          "evidence_quote": "This cluster of detections also correlates well to the expected timing of the highest rates of detection from the modeled cloud in range and range-rate as the ring of debris passes through the HUSIR radar beam."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c1_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "Cosmos 1408 fragment cloud",
+            "hasOrbit": "c1_o1_orbit"
+          }
+        },
+        {
+          "local_id": "c1_o1_orbit",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "text_id": "ssee_00214",
+  "issue": "ODQNv28i2",
+  "page": 3,
+  "split": "test",
+  "tags": [
+    "FragmentationEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "Comparing the current distribution of fragments to modeled predictions shows the Cosmos 1408 fragments have decayed faster than originally modeled. This is attributed to increased solar activity over the past few years; the actual solar flux activity of Solar Cycle 25 has been substantially higher than the original NOAA prediction released in December 2019, prompting NOAA to release an update [1]. Figure 2 shows the observed F10.7 solar flux through 20 December 2023 compared to the solar flux prediction for Solar Cycle 25 from December 2021. The ODPO uses monthly predicted fluxes provided by NOAA, interpolated to daily values, and 27-day NOAA forecasts extending from the end of the observed record to propagate objects into the future (see ODQN vol. 24, issue 4, November 2020, pp. 4-6 for more details). The December 2021 prediction was the most recent prediction available after the Cosmos 1408 ASAT and was used to propagate the Cosmos 1408 debris cloud for updating ORDEM 3.2.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 78,
+        "latency_s": 1.56
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.54
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 472,
+        "latency_s": 8.55
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00214",
+    "b_v1": {
+      "triples": 13,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 1,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00214/c2_o1",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 11,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 11,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 类型错配引用移除: c2_e1.involvesObject c2_o1(Orbit 非 SpaceObject 族)",
+      "L1 类型错配引用移除: c2_e1.affectsObject c2_o1(Orbit 非 SpaceObject 族)"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c2_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "occursInOrbit": "c2_o1",
+            "hasOccurrenceTime": "2021-12-01T00:00:00Z"
+          },
+          "evidence_quote": "The December 2021 prediction was the most recent prediction available after the Cosmos 1408 ASAT and was used to propagate the Cosmos 1408 debris cloud for updating ORDEM 3.2."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c2_o1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

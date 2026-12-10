@@ -1,0 +1,114 @@
+{
+  "text_id": "ssee_00624",
+  "issue": "ODQNv18i4",
+  "page": 5,
+  "split": "train",
+  "tags": [
+    "ResponseMeasure"
+  ],
+  "text": "Now that the potential impact risk posed to spacecraft has been substantially reduced and mitigation strategies selected, the community is turning its attention to the science opportunity this comet encounter offers. At the Comet Ison Observing Campaign (CIOC) workshop on 11 August, Mars Program scientists reported that all four of its operational spacecraft, including MAVEN, will attempt to observe Comet Siding Spring. The combination of these Mars-based observations with Earth-based and space-based observations will produce a wealth of information on the comet. The result will be a valuable, detailed characterization of an Oort-cloud comet and its meteoroid tail and the validation or refutation of model predictions. This composite image of Comet Siding Spring was produced from observations taken with the T30 telescope (part of the iTelescope network) at Siding Spring Observatory, New South Wales, Australia, over the course of two nights. The large star cluster in the top-left corner of this image is the globular cluster NGC 362, in the constellation Tucana. continued on page 6 continued from page 4 Comet Shift",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 51,
+        "latency_s": 0.89
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 89,
+        "latency_s": 1.59
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 63,
+        "latency_s": 1.15
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.47
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 34,
+        "latency_s": 0.67
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00624",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

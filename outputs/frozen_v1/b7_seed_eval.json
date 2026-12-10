@@ -1,0 +1,151 @@
+{
+ "per_seed": {
+  "42": {
+   "event_micro_f1": 0.4621,
+   "event_macro_f1": 0.3238,
+   "arg_c_f1": 0.1444,
+   "arg_i_f1": 0.3504,
+   "causal_pair_f1": 0.069,
+   "temporal_inversion": 0.0,
+   "per_class": {
+    "OrbitManeuverEvent": 0.5652,
+    "FragmentationEvent": 0.4918,
+    "DetectionEvent": 0.4667,
+    "TrackingEvent": 0.0,
+    "ApproachEvent": 0.0,
+    "CollisionRiskEvent": 0.6,
+    "DebrisRiskEvent": 0.1429
+   }
+  },
+  "43": {
+   "event_micro_f1": 0.45,
+   "event_macro_f1": 0.3203,
+   "arg_c_f1": 0.1494,
+   "arg_i_f1": 0.391,
+   "causal_pair_f1": 0.0667,
+   "temporal_inversion": 0.0,
+   "per_class": {
+    "OrbitManeuverEvent": 0.6222,
+    "FragmentationEvent": 0.4839,
+    "DetectionEvent": 0.4138,
+    "TrackingEvent": 0.0,
+    "ApproachEvent": 0.0,
+    "CollisionRiskEvent": 0.5,
+    "DebrisRiskEvent": 0.2222
+   }
+  },
+  "44": {
+   "event_micro_f1": 0.4735,
+   "event_macro_f1": 0.3279,
+   "arg_c_f1": 0.1675,
+   "arg_i_f1": 0.3662,
+   "causal_pair_f1": 0.0714,
+   "temporal_inversion": 0.0,
+   "per_class": {
+    "OrbitManeuverEvent": 0.5333,
+    "FragmentationEvent": 0.5039,
+    "DetectionEvent": 0.5246,
+    "TrackingEvent": 0.0,
+    "ApproachEvent": 0.0,
+    "CollisionRiskEvent": 0.6,
+    "DebrisRiskEvent": 0.1333
+   }
+  },
+  "45": {
+   "event_micro_f1": 0.4599,
+   "event_macro_f1": 0.3243,
+   "arg_c_f1": 0.1436,
+   "arg_i_f1": 0.3453,
+   "causal_pair_f1": 0.0,
+   "temporal_inversion": 0.0,
+   "per_class": {
+    "OrbitManeuverEvent": 0.6047,
+    "FragmentationEvent": 0.4409,
+    "DetectionEvent": 0.5538,
+    "TrackingEvent": 0.0,
+    "ApproachEvent": 0.0,
+    "CollisionRiskEvent": 0.5455,
+    "DebrisRiskEvent": 0.125
+   }
+  },
+  "46": {
+   "event_micro_f1": 0.4301,
+   "event_macro_f1": 0.3193,
+   "arg_c_f1": 0.1618,
+   "arg_i_f1": 0.3538,
+   "causal_pair_f1": 0.0645,
+   "temporal_inversion": 0.0,
+   "per_class": {
+    "OrbitManeuverEvent": 0.5,
+    "FragmentationEvent": 0.4516,
+    "DetectionEvent": 0.4333,
+    "TrackingEvent": 0.0,
+    "ApproachEvent": 0.0,
+    "CollisionRiskEvent": 0.6,
+    "DebrisRiskEvent": 0.25
+   }
+  }
+ },
+ "raw_per_seed": {
+  "42": {
+   "event_micro_f1": 0.4748,
+   "arg_c_f1": 0.1183
+  },
+  "43": {
+   "event_micro_f1": 0.4382,
+   "arg_c_f1": 0.1287
+  },
+  "44": {
+   "event_micro_f1": 0.4632,
+   "arg_c_f1": 0.1604
+  },
+  "45": {
+   "event_micro_f1": 0.4561,
+   "arg_c_f1": 0.1117
+  },
+  "46": {
+   "event_micro_f1": 0.4429,
+   "arg_c_f1": 0.1547
+  }
+ },
+ "baselines": {
+  "qwen7b_zeroshot": {
+   "OrbitManeuverEvent": 0.4118,
+   "FragmentationEvent": 0.4615,
+   "DetectionEvent": 0.0606,
+   "TrackingEvent": 0.0,
+   "ApproachEvent": 0.0,
+   "CollisionRiskEvent": 0.4167,
+   "DebrisRiskEvent": 0.1429,
+   "_micro": 0.3393
+  },
+  "qwen14b_zeroshot": {
+   "OrbitManeuverEvent": 0.4898,
+   "FragmentationEvent": 0.4274,
+   "DetectionEvent": 0.4194,
+   "TrackingEvent": 0.2727,
+   "ApproachEvent": 0.0,
+   "CollisionRiskEvent": 0.5,
+   "DebrisRiskEvent": 0.3333,
+   "_micro": 0.4189
+  },
+  "llama3_zeroshot": {
+   "OrbitManeuverEvent": 0.1176,
+   "FragmentationEvent": 0.2737,
+   "DetectionEvent": 0.0583,
+   "TrackingEvent": 0.1667,
+   "ApproachEvent": 0.0,
+   "CollisionRiskEvent": 0.3529,
+   "DebrisRiskEvent": 0.0851,
+   "_micro": 0.1601
+  }
+ },
+ "loop_mean": 0.4551,
+ "loop_std": 0.0163,
+ "raw_mean": 0.455,
+ "raw_std": 0.0149,
+ "loop_vs_raw_paired": {
+  "t": 0.015,
+  "p": 0.9889
+ }
+}

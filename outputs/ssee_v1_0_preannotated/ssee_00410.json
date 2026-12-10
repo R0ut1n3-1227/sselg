@@ -1,0 +1,153 @@
+{
+  "text_id": "ssee_00410",
+  "issue": "ODQNv21i1",
+  "page": 1,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent"
+  ],
+  "text": "Indian RISAT-1 Spacecraft Fragments in Late September – Update The Space Debris Sensor (SDS) has completed functional testing and been delivered to the Kennedy Space Center for final integration checkout with the International Space Station (ISS). From there it will go into storage until a SpaceX launch vehicle is ready to deliver it to the ISS. Launch is currently scheduled for late 2017.",
+  "link_details": [
+    {
+      "mention": "RISAT-1",
+      "old_id": "o1",
+      "method": "name",
+      "norad": 38248,
+      "cospar": "2012-017A",
+      "class": "SpaceObject→Payload",
+      "orbit": "SSO/LowEarthOrbit/T=89.47min",
+      "global_id": "obj_norad_38248"
+    },
+    {
+      "mention": "Space Debris Sensor (SDS)",
+      "old_id": "o2",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 1,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 264,
+        "latency_s": 4.96
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00410",
+    "b_v1": {
+      "triples": 11,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 1,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00410/o2",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 2
+      }
+    },
+    "c_l1": {
+      "triples": 12,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 2
+      }
+    },
+    "c_full": {
+      "triples": 12,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 2
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 R16 补轨道链接: o2→orbit_norad_38248"
+    ],
+    "final_extraction": {
+      "events": [],
+      "entities": [
+        {
+          "local_id": "orbit_norad_38248",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 89.47
+          }
+        },
+        {
+          "local_id": "obj_norad_38248",
+          "class": "Payload",
+          "slots": {
+            "hasObjectName": "RISAT-1",
+            "hasLaunchCountry": "India",
+            "hasObjectID": "2012-017A",
+            "hasOrbit": "orbit_norad_38248"
+          },
+          "_linked": {
+            "norad": 38248,
+            "method": "name",
+            "satcat_name": "RISAT-1",
+            "object_type": "PAY",
+            "launch_date": "2012-04-26"
+          }
+        },
+        {
+          "local_id": "o2",
+          "class": "Payload",
+          "slots": {
+            "hasObjectName": "Space Debris Sensor (SDS)",
+            "hasLaunchCountry": "USA",
+            "hasOrbit": "orbit_norad_38248"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

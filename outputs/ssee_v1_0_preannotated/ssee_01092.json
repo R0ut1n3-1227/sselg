@@ -1,0 +1,89 @@
+{
+  "text_id": "ssee_01092",
+  "issue": "ODQNv27i3",
+  "page": 2,
+  "split": "dev",
+  "tags": [
+    "DetectionEvent",
+    "TrackingEvent",
+    "ResponseMeasure"
+  ],
+  "text": "ISO published its top-level orbital debris mitigation standard, “ISO Standard 24113, Space systems – Space debris mitigation requirements,” for the first time in 2010, quickly followed by a minor revision in 2011. The goal of the standard is to reduce the growth of orbital debris in near-Earth space by applying mitigation requirements to robotic spacecraft and launch vehicle orbital stages from design through operations and disposal. This standard is supplemented by several lower-level implementation standards and technical reports.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 60,
+        "latency_s": 1.1
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 84,
+        "latency_s": 1.5
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_01092",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

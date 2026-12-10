@@ -1,0 +1,259 @@
+{
+  "text_id": "ssee_01061",
+  "issue": "ODQNv27i4",
+  "page": 1,
+  "split": "dev",
+  "tags": [
+    "OrbitManeuverEvent",
+    "FragmentationEvent",
+    "DetectionEvent",
+    "ApproachEvent"
+  ],
+  "text": "A second PDAM was conducted on 24 August 2023 at 15:00 GMT to avoid a highrisk conjunction with Fengyun-1C (FY-1C) debris (1999-025DPV, Catalog Number 35213). This debris was created by the January 2007 antisatellite test on FY-1C by the People’s Republic of China (ODQN vol. 11, issue 2, April 2007, pp. 2-3). The Zvezda Service Module’s main engines were used to perform a standard -0.3 m/s (retrograde) maneuver. ISS apogee and perigee altitudes were lowered by 0.18 km and 1.34 km, respectively. Both the timing of the PDAM and its retrograde direction were chosen to minimize the impact of the PDAM upon Progress 85P, the SpaceX Crew-7 vehicle, and the Soyuz 69S departure and 70S launch operations.",
+  "link_details": [
+    {
+      "mention": "1999-025DPV",
+      "old_id": "c0_o2",
+      "method": "cospar",
+      "norad": 35213,
+      "cospar": "1999-025DPV",
+      "class": "SpaceObject→SpaceDebris",
+      "orbit": "SSO/LowEarthOrbit/T=89.75min",
+      "global_id": "obj_norad_35213"
+    },
+    {
+      "mention": "unknown",
+      "old_id": "c0_o3",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 717,
+        "latency_s": 12.93
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 255,
+        "latency_s": 4.88
+      }
+    ],
+    "stage2": {
+      "json_valid": false,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 0,
+      "tok": 596,
+      "latency_s": 11.3
+    }
+  },
+  "repair": {
+    "text_id": "ssee_01061",
+    "b_v1": {
+      "triples": 69,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 1,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_01061/c1_o1",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {
+        "precedesEvent": 2,
+        "followsEvent": 2
+      },
+      "map_stats": {
+        "entity_typed:Orbit": 2,
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:SpaceObject": 1,
+        "event_typed:OrbitManeuverEvent": 2,
+        "event_typed:CollisionRiskEvent": 1,
+        "provenance:ObservationData": 3,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 68,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 2,
+        "followsEvent": 2
+      },
+      "map_stats": {
+        "entity_typed:Orbit": 2,
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:SpaceObject": 1,
+        "event_typed:OrbitManeuverEvent": 2,
+        "event_typed:CollisionRiskEvent": 1,
+        "provenance:ObservationData": 3,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "c_full": {
+      "triples": 68,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 2,
+        "followsEvent": 2
+      },
+      "map_stats": {
+        "entity_typed:Orbit": 2,
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:SpaceObject": 1,
+        "event_typed:OrbitManeuverEvent": 2,
+        "event_typed:CollisionRiskEvent": 1,
+        "provenance:ObservationData": 3,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 类型错配引用移除: c1_e1.affectsObject c1_o1(Orbit 非 SpaceObject 族)"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "c0_o1",
+            "hasManeuverType": "PDAM",
+            "hasOccurrenceTime": "2023-08-24T15:00:00Z",
+            "hasStartTime": "2023-08-24T15:00:00Z",
+            "hasEndTime": "2023-08-24T15:00:00Z",
+            "involvesObject": "obj_norad_35213",
+            "occursInOrbit": "c0_o1",
+            "affectsObject": "obj_norad_35213"
+          },
+          "evidence_quote": "A second PDAM was conducted on 24 August 2023 at 15:00 GMT to avoid a highrisk conjunction with Fengyun-1C (FY-1C) debris (1999-025DPV, Catalog Number 35213)"
+        },
+        {
+          "local_id": "c0_e2",
+          "class": "CollisionRiskEvent",
+          "slots": {
+            "hasOccurrenceTime": "2023-08-24T15:00:00Z",
+            "hasStartTime": "2023-08-24T15:00:00Z",
+            "hasEndTime": "2023-08-24T15:00:00Z",
+            "hasPrimaryObject": "obj_norad_35213",
+            "hasSecondaryObject": "c0_o3",
+            "hasSpatialRelationship": "highrisk conjunction",
+            "involvesObject": "obj_norad_35213",
+            "occursInOrbit": "c0_o1"
+          },
+          "evidence_quote": "A second PDAM was conducted on 24 August 2023 at 15:00 GMT to avoid a highrisk conjunction with Fengyun-1C (FY-1C) debris (1999-025DPV, Catalog Number 35213)"
+        },
+        {
+          "local_id": "c1_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "c1_o1",
+            "hasManeuverType": "retrograde",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z",
+            "hasStartTime": "2023-01-01T00:00:00Z",
+            "hasEndTime": "2023-01-01T00:00:00Z",
+            "occursInOrbit": "c1_o1"
+          },
+          "evidence_quote": "The Zvezda Service Module’s main engines were used to perform a standard -0.3 m/s (retrograde) maneuver."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "orbit_norad_35213",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 89.75
+          }
+        },
+        {
+          "local_id": "obj_norad_35213",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasObjectID": "1999-025DPV",
+            "hasObjectName": "FENGYUN 1C DEB",
+            "hasOperatorName": "People’s Republic of China",
+            "hasOrbit": "orbit_norad_35213",
+            "hasSize": 0,
+            "hasMass": 0
+          },
+          "_linked": {
+            "norad": 35213,
+            "method": "cospar",
+            "satcat_name": "FENGYUN 1C DEB",
+            "object_type": "DEB",
+            "launch_date": "1999-05-10"
+          }
+        },
+        {
+          "local_id": "c0_o3",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "unknown",
+            "hasObjectName": "unknown",
+            "hasOperatorName": "unknown",
+            "hasOrbit": "c0_o1",
+            "hasSize": 0,
+            "hasMass": 0
+          }
+        },
+        {
+          "local_id": "c1_o1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

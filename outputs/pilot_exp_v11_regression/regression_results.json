@@ -1,0 +1,503 @@
+{
+  "ODQNv28i4_p01": {
+    "extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c0_o1",
+            "hasEndTime": "2024-06-26T16:32:00Z",
+            "hasEventID": "2013-030A",
+            "hasOccurrenceTime": "2024-06-26T16:32:00Z",
+            "hasStartTime": "2024-06-26T16:32:00Z",
+            "involvesObject": "c0_o1",
+            "occursInOrbit": "c0_o2"
+          },
+          "evidence_quote": "The first breakup was associated with the Russian Resurs P1 spacecraft (International Designator 2013-030A, U.S. Satellite Catalog Number 39186). The breakup occurred at 16:32 GMT on 26 June 2024."
+        },
+        {
+          "local_id": "c1_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c1_o1",
+            "hasEndTime": "2024-07-19T20:41:00Z",
+            "hasEventID": "1987-053A",
+            "hasOccurrenceTime": "2024-07-19T20:41:00Z",
+            "hasStartTime": "2024-07-19T20:41:00Z",
+            "involvesObject": "c1_o1",
+            "occursInOrbit": "c1_o2"
+          },
+          "evidence_quote": "The second breakup was associated with the Defense Meteorological Satellite Program (DMSP) 5D-2 F8 spacecraft (International Designator 1987-053A, U.S. Satellite Catalog Number 18123) at 20:41 GMT on 19 July 2024."
+        },
+        {
+          "local_id": "c3_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c3_o1",
+            "hasEndTime": "2024-08-06T17:15:00Z",
+            "hasEventID": "2024-140U",
+            "hasOccurrenceTime": "2024-08-06T17:15:00Z",
+            "hasStartTime": "2024-08-06T17:15:00Z",
+            "involvesObject": "c3_o1",
+            "occursInOrbit": "c3_o2"
+          },
+          "evidence_quote": "The SDS detected the breakup of this CZ-6A upper stage (International Designator 2024-140U, U.S. Satellite Catalog Number 60397), which had a dry mass of approximately 5800 kg, at 17:15 GMT on 6 August 2024."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "Satellite",
+          "slots": {
+            "hasLaunchCountry": "Russia",
+            "hasMass": 6000,
+            "hasObjectID": "2013-030A",
+            "hasObjectName": "Resurs P1",
+            "hasOperatorName": "Russian Space Agency",
+            "hasOrbit": "c0_o2",
+            "hasSize": null
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasPerigee": 353,
+            "hasApogee": 388,
+            "hasInclination": 97
+          }
+        },
+        {
+          "local_id": "c1_o1",
+          "class": "Satellite",
+          "slots": {
+            "hasLaunchCountry": "United States",
+            "hasMass": 700,
+            "hasObjectID": "18123",
+            "hasObjectName": "DMSP 5D-2 F8",
+            "hasOperatorName": "Defense Meteorological Satellite Program",
+            "hasOrbit": "c1_o2",
+            "hasSize": null,
+            "hasLaunchDate": "1987"
+          }
+        },
+        {
+          "local_id": "c1_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasPerigee": 818,
+            "hasApogee": 837,
+            "hasInclination": 98.7
+          }
+        },
+        {
+          "local_id": "c2_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "DMSP 5D-2 F8",
+            "hasOperatorName": "未知",
+            "hasOrbit": "o1_orbit"
+          }
+        },
+        {
+          "local_id": "c2_o2",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "DMSP 5D-2 F11",
+            "hasOperatorName": "未知",
+            "hasOrbit": "o2_orbit"
+          }
+        },
+        {
+          "local_id": "c2_o3",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "DMSP 5D-2 F13",
+            "hasOperatorName": "未知",
+            "hasOrbit": "o3_orbit"
+          }
+        },
+        {
+          "local_id": "c2_o4",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "NOAA-16",
+            "hasOperatorName": "未知",
+            "hasOrbit": "o4_orbit"
+          }
+        },
+        {
+          "local_id": "c2_o5",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "NOAA-17",
+            "hasOperatorName": "未知",
+            "hasOrbit": "o5_orbit"
+          }
+        },
+        {
+          "local_id": "c3_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasLaunchCountry": "China",
+            "hasMass": 5800,
+            "hasObjectID": "2024-140U",
+            "hasObjectName": "CZ-6A upper stage",
+            "hasOperatorName": "未提供",
+            "hasOrbit": "c3_o2",
+            "hasSize": null
+          }
+        },
+        {
+          "local_id": "c3_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c5_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "2024-140U",
+            "hasOrbit": "c5_o2"
+          }
+        },
+        {
+          "local_id": "c5_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    },
+    "b_v1": {
+      "n_violations": 0,
+      "formal_ran": true,
+      "violations_by_shape": {},
+      "map_stats": {
+        "entity_typed:Satellite": 2,
+        "entity_typed:Orbit": 4,
+        "unknown_slot:hasPerigee": 2,
+        "unknown_slot:hasApogee": 2,
+        "unknown_slot:hasInclination": 2,
+        "coercion_failure": 1,
+        "coercion_failure:hasLaunchDate": 1,
+        "entity_typed:SpaceObject": 7,
+        "event_typed:FragmentationEvent": 3,
+        "provenance:ObservationData": 3
+      }
+    },
+    "c_l1": {
+      "n_violations": 0,
+      "formal_ran": true,
+      "violations_by_shape": {}
+    },
+    "l1_log": [
+      "L1 悬空对象引用删除: c2_o1.hasOrbit ['o1_orbit']",
+      "L1 悬空对象引用删除: c2_o2.hasOrbit ['o2_orbit']",
+      "L1 悬空对象引用删除: c2_o3.hasOrbit ['o3_orbit']",
+      "L1 悬空对象引用删除: c2_o4.hasOrbit ['o4_orbit']",
+      "L1 悬空对象引用删除: c2_o5.hasOrbit ['o5_orbit']",
+      "L1 R16 补轨道链接: c2_o1→c0_o2",
+      "L1 R16 补轨道链接: c2_o2→c0_o2",
+      "L1 R16 补轨道链接: c2_o3→c0_o2",
+      "L1 R16 补轨道链接: c2_o4→c0_o2",
+      "L1 R16 补轨道链接: c2_o5→c0_o2"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c0_o1",
+            "hasEndTime": "2024-06-26T16:32:00Z",
+            "hasEventID": "2013-030A",
+            "hasOccurrenceTime": "2024-06-26T16:32:00Z",
+            "hasStartTime": "2024-06-26T16:32:00Z",
+            "involvesObject": "c0_o1",
+            "occursInOrbit": "c0_o2"
+          },
+          "evidence_quote": "The first breakup was associated with the Russian Resurs P1 spacecraft (International Designator 2013-030A, U.S. Satellite Catalog Number 39186). The breakup occurred at 16:32 GMT on 26 June 2024."
+        },
+        {
+          "local_id": "c1_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c1_o1",
+            "hasEndTime": "2024-07-19T20:41:00Z",
+            "hasEventID": "1987-053A",
+            "hasOccurrenceTime": "2024-07-19T20:41:00Z",
+            "hasStartTime": "2024-07-19T20:41:00Z",
+            "involvesObject": "c1_o1",
+            "occursInOrbit": "c1_o2"
+          },
+          "evidence_quote": "The second breakup was associated with the Defense Meteorological Satellite Program (DMSP) 5D-2 F8 spacecraft (International Designator 1987-053A, U.S. Satellite Catalog Number 18123) at 20:41 GMT on 19 July 2024."
+        },
+        {
+          "local_id": "c3_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c3_o1",
+            "hasEndTime": "2024-08-06T17:15:00Z",
+            "hasEventID": "2024-140U",
+            "hasOccurrenceTime": "2024-08-06T17:15:00Z",
+            "hasStartTime": "2024-08-06T17:15:00Z",
+            "involvesObject": "c3_o1",
+            "occursInOrbit": "c3_o2"
+          },
+          "evidence_quote": "The SDS detected the breakup of this CZ-6A upper stage (International Designator 2024-140U, U.S. Satellite Catalog Number 60397), which had a dry mass of approximately 5800 kg, at 17:15 GMT on 6 August 2024."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "Satellite",
+          "slots": {
+            "hasLaunchCountry": "Russia",
+            "hasMass": 6000,
+            "hasObjectID": "2013-030A",
+            "hasObjectName": "Resurs P1",
+            "hasOperatorName": "Russian Space Agency",
+            "hasOrbit": "c0_o2",
+            "hasSize": null
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasPerigee": 353,
+            "hasApogee": 388,
+            "hasInclination": 97
+          }
+        },
+        {
+          "local_id": "c1_o1",
+          "class": "Satellite",
+          "slots": {
+            "hasLaunchCountry": "United States",
+            "hasMass": 700,
+            "hasObjectID": "18123",
+            "hasObjectName": "DMSP 5D-2 F8",
+            "hasOperatorName": "Defense Meteorological Satellite Program",
+            "hasOrbit": "c1_o2",
+            "hasSize": null,
+            "hasLaunchDate": "1987"
+          }
+        },
+        {
+          "local_id": "c1_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasPerigee": 818,
+            "hasApogee": 837,
+            "hasInclination": 98.7
+          }
+        },
+        {
+          "local_id": "c2_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "DMSP 5D-2 F8",
+            "hasOperatorName": "未知",
+            "hasOrbit": "c0_o2"
+          }
+        },
+        {
+          "local_id": "c2_o2",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "DMSP 5D-2 F11",
+            "hasOperatorName": "未知",
+            "hasOrbit": "c0_o2"
+          }
+        },
+        {
+          "local_id": "c2_o3",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "DMSP 5D-2 F13",
+            "hasOperatorName": "未知",
+            "hasOrbit": "c0_o2"
+          }
+        },
+        {
+          "local_id": "c2_o4",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "NOAA-16",
+            "hasOperatorName": "未知",
+            "hasOrbit": "c0_o2"
+          }
+        },
+        {
+          "local_id": "c2_o5",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "NOAA-17",
+            "hasOperatorName": "未知",
+            "hasOrbit": "c0_o2"
+          }
+        },
+        {
+          "local_id": "c3_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasLaunchCountry": "China",
+            "hasMass": 5800,
+            "hasObjectID": "2024-140U",
+            "hasObjectName": "CZ-6A upper stage",
+            "hasOperatorName": "未提供",
+            "hasOrbit": "c3_o2",
+            "hasSize": null
+          }
+        },
+        {
+          "local_id": "c3_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c5_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "2024-140U",
+            "hasOrbit": "c5_o2"
+          }
+        },
+        {
+          "local_id": "c5_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  },
+  "ODQNv27i4_p11": {
+    "extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "CollisionRiskEvent",
+          "slots": {
+            "hasCollisionProbability": null,
+            "hasCombinedHardBodyRadius": null,
+            "hasEncounterID": "Cosmos2251-Iridium33",
+            "hasPredictedMissDistance": null,
+            "hasPrimaryObject": "c0_o1",
+            "hasSecondaryObject": "c0_o2",
+            "hasSpatialRelationship": "collision",
+            "occursInOrbit": "c0_o3",
+            "hasOccurrenceTime": "2009-02-10T00:00:00Z"
+          },
+          "evidence_quote": "the accidental collision between Cosmos 2251 and the operational Iridium 33"
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "Satellite",
+          "slots": {
+            "hasObjectID": "Cosmos2251",
+            "hasOperatorName": "unknown",
+            "hasOrbit": "c0_o3",
+            "hasSize": null,
+            "hasMass": null
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "Satellite",
+          "slots": {
+            "hasObjectID": "Iridium33",
+            "hasOperatorName": "unknown",
+            "hasOrbit": "c0_o3",
+            "hasSize": null,
+            "hasMass": null
+          }
+        },
+        {
+          "local_id": "c0_o3",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    },
+    "l1_log": [
+      "L1 非法数值移除: c0_e1.hasCollisionProbability=None",
+      "L1 非法数值移除: c0_e1.hasPredictedMissDistance=None",
+      "L1 非法数值移除: c0_e1.hasCombinedHardBodyRadius=None"
+    ],
+    "c_l1": {
+      "n_violations": 0,
+      "formal_ran": true
+    },
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "CollisionRiskEvent",
+          "slots": {
+            "hasEncounterID": "Cosmos2251-Iridium33",
+            "hasPrimaryObject": "c0_o1",
+            "hasSecondaryObject": "c0_o2",
+            "hasSpatialRelationship": "collision",
+            "occursInOrbit": "c0_o3",
+            "hasOccurrenceTime": "2009-02-10T00:00:00Z"
+          },
+          "evidence_quote": "the accidental collision between Cosmos 2251 and the operational Iridium 33"
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "Satellite",
+          "slots": {
+            "hasObjectID": "Cosmos2251",
+            "hasOperatorName": "unknown",
+            "hasOrbit": "c0_o3",
+            "hasSize": null,
+            "hasMass": null
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "Satellite",
+          "slots": {
+            "hasObjectID": "Iridium33",
+            "hasOperatorName": "unknown",
+            "hasOrbit": "c0_o3",
+            "hasSize": null,
+            "hasMass": null
+          }
+        },
+        {
+          "local_id": "c0_o3",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    },
+    "note": "v1.1 终态：数值槽位输出 null（未编造），L1 移除后 preflight 通过"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "text_id": "ssee_00502",
+  "issue": "ODQNv24i4",
+  "page": 7,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "ApproachEvent",
+    "CollisionRiskEvent"
+  ],
+  "text": "relocated to Australia.The SST achieved first light in March 2020 and is expected to reach initial operational capabilities in 2022. DOD participants provided an update on the status of the transition of the satellite catalog (two-line elements) to a nine-digit catalog number, necessitated by increasing space traffic and improved sensor capabilities. Representatives of the USSF/18th Space Control Squadron (SPCS) provided updates on the conjunction assessment process and recent improvements to catalog accuracy following the Space Fence becoming operational. DOD participants presented a briefing on the on-orbit breakups since October 2019,including a lessons learned summary based on these events. ♦",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 76,
+        "latency_s": 1.39
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 109,
+        "latency_s": 2.3
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00502",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

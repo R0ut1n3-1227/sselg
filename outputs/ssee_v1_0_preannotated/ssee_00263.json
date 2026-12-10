@@ -1,0 +1,441 @@
+{
+  "text_id": "ssee_00263",
+  "issue": "ODQNv18i1",
+  "page": 2,
+  "split": "dev",
+  "tags": [
+    "OrbitManeuverEvent"
+  ],
+  "text": "Numerous spacecraft have already been forced to execute evasive maneuvers to avoid potentially catastrophic collisions with debris from Fengyun-1C. The International Space Station conducted such a maneuver in January 2012, as have NASA’s Terra, Aqua, and Cloudsat satellites and many other satellites. Collisions between large intact objects, whether operational or not, and cataloged Fengyun-1C debris are important since they could produce large new debris clouds. Large Population continued from page 1 continued on page 3 collision avoidance maneuvers were required during 2013, reflecting the chaotic nature of the satellite population.",
+  "link_details": [
+    {
+      "mention": "International Space Station",
+      "old_id": "c0_o1",
+      "method": "alias",
+      "norad": 25544,
+      "cospar": "1998-067A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=92.93min",
+      "global_id": "obj_norad_25544"
+    },
+    {
+      "mention": "Terra",
+      "old_id": "c0_o2",
+      "method": "name",
+      "norad": 25994,
+      "cospar": "1999-068A",
+      "class": "Satellite→Payload",
+      "orbit": "SSO/LowEarthOrbit/T=98.55min",
+      "global_id": "obj_norad_25994"
+    },
+    {
+      "mention": "Aqua",
+      "old_id": "c0_o3",
+      "method": "name",
+      "norad": 27424,
+      "cospar": "2002-022A",
+      "class": "Satellite→Payload",
+      "orbit": "SSO/LowEarthOrbit/T=98.48min",
+      "global_id": "obj_norad_27424"
+    },
+    {
+      "mention": "Cloudsat",
+      "old_id": "c0_o4",
+      "method": "name",
+      "norad": 29107,
+      "cospar": "2006-016A",
+      "class": "Satellite→Payload",
+      "orbit": "SSO/LowEarthOrbit/T=96.86min",
+      "global_id": "obj_norad_29107"
+    },
+    {
+      "mention": "Fengyun-1C debris",
+      "old_id": "c1_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "Operational satellites",
+      "old_id": "c1_o2",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 573,
+        "latency_s": 9.85
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 444,
+        "latency_s": 7.85
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 2,
+      "tok": 447,
+      "latency_s": 8.19
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00263",
+    "b_v1": {
+      "triples": 99,
+      "formal_ran": false,
+      "p_codes": [
+        "P16",
+        "P18"
+      ],
+      "formal_error": "Formal RDF input refused: P16-P18: https://w3id.org/tc-sssao/inst/ssee_00263/c1_e1: invalid cardinality for https://w3id.org/tc-sssao#hasPrimaryObject: 0; P16-P18: https://w3id.org/tc-sssao/inst/ssee_00263/c1_e1: invalid cardinality for https://w3id.org/tc-sssao#hasSecondaryObject: 0",
+      "n_violations": 4,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 2,
+        "CollisionRiskEventSpatialPairShape": 2
+      },
+      "violation_details": [
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00263/fengyun-1c-debris",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        },
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00263/operational-satellites",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        },
+        {
+          "shape": "CollisionRiskEventSpatialPairShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00263/c1_e1",
+          "message": "碰撞风险事件的主要目标（hasPrimaryObject）必须恰好一个且为 IRI",
+          "path": "hasPrimaryObject",
+          "value": null,
+          "severity": "Violation"
+        },
+        {
+          "shape": "CollisionRiskEventSpatialPairShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00263/c1_e1",
+          "message": "碰撞风险事件的次要目标（hasSecondaryObject）必须恰好一个且为 IRI",
+          "path": "hasSecondaryObject",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {
+        "causesEvent": 2
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 4,
+        "entity_typed:Payload": 4,
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Satellite": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:OrbitManeuverEvent": 2,
+        "event_typed:CollisionRiskEvent": 1,
+        "coercion_failure": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "provenance:ObservationData": 3,
+        "provenance:AssessmentData": 1,
+        "causal_typed:InhibitingCausalAssertion": 2
+      }
+    },
+    "c_l1": {
+      "triples": 97,
+      "formal_ran": false,
+      "p_codes": [
+        "P16",
+        "P18"
+      ],
+      "formal_error": "Formal RDF input refused: P16-P18: https://w3id.org/tc-sssao/inst/ssee_00263/c1_e1: invalid cardinality for https://w3id.org/tc-sssao#hasPrimaryObject: 0; P16-P18: https://w3id.org/tc-sssao/inst/ssee_00263/c1_e1: invalid cardinality for https://w3id.org/tc-sssao#hasSecondaryObject: 0",
+      "n_violations": 2,
+      "violations_by_shape": {
+        "CollisionRiskEventSpatialPairShape": 2
+      },
+      "violation_details": [
+        {
+          "shape": "CollisionRiskEventSpatialPairShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00263/c1_e1",
+          "message": "碰撞风险事件的主要目标（hasPrimaryObject）必须恰好一个且为 IRI",
+          "path": "hasPrimaryObject",
+          "value": null,
+          "severity": "Violation"
+        },
+        {
+          "shape": "CollisionRiskEventSpatialPairShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00263/c1_e1",
+          "message": "碰撞风险事件的次要目标（hasSecondaryObject）必须恰好一个且为 IRI",
+          "path": "hasSecondaryObject",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {
+        "causesEvent": 2
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 4,
+        "entity_typed:Payload": 4,
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Satellite": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:OrbitManeuverEvent": 2,
+        "event_typed:CollisionRiskEvent": 1,
+        "coercion_failure": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "provenance:ObservationData": 3,
+        "provenance:AssessmentData": 1,
+        "causal_typed:InhibitingCausalAssertion": 2
+      }
+    },
+    "c_full": {
+      "triples": 64,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 4,
+        "entity_typed:Payload": 4,
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Satellite": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:OrbitManeuverEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 2,
+        "formal_ran": false,
+        "p_codes": [
+          "P16",
+          "P18"
+        ]
+      },
+      {
+        "k": 1,
+        "n_violations": 2,
+        "formal_ran": false,
+        "p_codes": [
+          "P16",
+          "P18"
+        ],
+        "n_instructions": 2
+      },
+      {
+        "k": 2,
+        "n_violations": 2,
+        "formal_ran": false,
+        "p_codes": [
+          "P16",
+          "P18"
+        ],
+        "n_instructions": 2
+      },
+      {
+        "k": 3,
+        "n_violations": 2,
+        "formal_ran": false,
+        "p_codes": [
+          "P16",
+          "P18"
+        ],
+        "n_instructions": 2
+      },
+      {
+        "k": "prune",
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 悬空对象引用删除: c1_e1.involvesObject ['fengyun-1c-debris', 'operational-satellites']",
+      "L2 轮次: targets=['c1_e1'] finish=stop 3.0s patched=OK",
+      "L1 悬空对象引用删除: c1_e1.hasPrimaryObject ['https://example.com/satellite1']",
+      "L2 轮次: targets=['c1_e1'] finish=stop 2.9s patched=OK",
+      "L1 悬空对象引用删除: c1_e1.hasPrimaryObject ['Fengyun-1C']",
+      "L2 轮次: targets=['c1_e1'] finish=stop 2.8s patched=OK",
+      "L1 悬空对象引用删除: c1_e1.hasPrimaryObject ['Fengyun-1C']",
+      "确定性裁剪: 删因果 [] 删事件 ['c1_e1']; 事件 3→2, 因果 2→0"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "obj_norad_25544",
+            "hasManeuverType": "evasive",
+            "affectsObject": "obj_norad_25544",
+            "hasOccurrenceTime": "2012-01-01T00:00:00Z",
+            "hasStartTime": "2012-01-01T00:00:00Z",
+            "hasEndTime": "2012-01-01T00:00:00Z",
+            "occursInOrbit": "obj_norad_25544"
+          },
+          "evidence_quote": "The International Space Station conducted such a maneuver in January 2012"
+        },
+        {
+          "local_id": "c0_e2",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "obj_norad_25994",
+            "hasManeuverType": "evasive",
+            "affectsObject": "obj_norad_25994",
+            "hasOccurrenceTime": "2012-01-01T00:00:00Z",
+            "hasStartTime": "2012-01-01T00:00:00Z",
+            "hasEndTime": "2012-01-01T00:00:00Z",
+            "occursInOrbit": "obj_norad_25994"
+          },
+          "evidence_quote": "NASA’s Terra, Aqua, and Cloudsat satellites and many other satellites."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_25544",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 92.93
+          }
+        },
+        {
+          "local_id": "obj_norad_25544",
+          "class": "Payload",
+          "slots": {
+            "hasObjectName": "ISS (ZARYA)",
+            "hasOrbit": "orbit_norad_25544",
+            "hasObjectID": "1998-067A"
+          },
+          "_linked": {
+            "norad": 25544,
+            "method": "alias",
+            "satcat_name": "ISS (ZARYA)",
+            "object_type": "PAY",
+            "launch_date": "1998-11-20"
+          }
+        },
+        {
+          "local_id": "orbit_norad_25994",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 98.55
+          }
+        },
+        {
+          "local_id": "obj_norad_25994",
+          "class": "Payload",
+          "slots": {
+            "hasObjectName": "TERRA",
+            "hasOrbit": "orbit_norad_25994",
+            "hasObjectID": "1999-068A"
+          },
+          "_linked": {
+            "norad": 25994,
+            "method": "name",
+            "satcat_name": "TERRA",
+            "object_type": "PAY",
+            "launch_date": "1999-12-18"
+          }
+        },
+        {
+          "local_id": "orbit_norad_27424",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 98.48
+          }
+        },
+        {
+          "local_id": "obj_norad_27424",
+          "class": "Payload",
+          "slots": {
+            "hasObjectName": "AQUA",
+            "hasOrbit": "orbit_norad_27424",
+            "hasObjectID": "2002-022A"
+          },
+          "_linked": {
+            "norad": 27424,
+            "method": "name",
+            "satcat_name": "AQUA",
+            "object_type": "PAY",
+            "launch_date": "2002-05-04"
+          }
+        },
+        {
+          "local_id": "orbit_norad_29107",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 96.86
+          }
+        },
+        {
+          "local_id": "obj_norad_29107",
+          "class": "Payload",
+          "slots": {
+            "hasObjectName": "CLOUDSAT",
+            "hasOrbit": "orbit_norad_29107",
+            "hasObjectID": "2006-016A"
+          },
+          "_linked": {
+            "norad": 29107,
+            "method": "name",
+            "satcat_name": "CLOUDSAT",
+            "object_type": "PAY",
+            "launch_date": "2006-04-28"
+          }
+        },
+        {
+          "local_id": "c1_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectName": "Fengyun-1C debris",
+            "hasOrbit": "c1_orbit1"
+          }
+        },
+        {
+          "local_id": "c1_o2",
+          "class": "Satellite",
+          "slots": {
+            "hasObjectName": "Operational satellites",
+            "hasOrbit": "c1_orbit1"
+          }
+        },
+        {
+          "local_id": "c1_orbit1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

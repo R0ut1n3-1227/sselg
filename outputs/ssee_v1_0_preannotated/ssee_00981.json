@@ -1,0 +1,189 @@
+{
+  "text_id": "ssee_00981",
+  "issue": "ODQNv29i3",
+  "page": 5,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent",
+    "TrackingEvent"
+  ],
+  "text": "M. MATNEY AND J.-C. LIOU Since the beginning of the Space Age, keeping track of large objects orbiting Earth has been the responsibility of the Department of Defense with the U.S. Space Surveillance Network (SSN). Tracking satellites in orbit requires sensors capable of accurately measuring their position and velocity. From this state vector, an orbit of sufficient fidelity can be constructed so the object can be uniquely identified and its position can be predicted for a later time at the same or different sensor. Tracking enables the construction of a catalog of objects, where each satellite can be assigned to its launch location, date, and country. For missionrelated debris or debris from a fragmentation, the parent object can also be identified. This allows a unique history of each object to be compiled.",
+  "link_details": [
+    {
+      "mention": "c1_o1",
+      "old_id": "c1_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 195,
+        "latency_s": 3.46
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 338,
+        "latency_s": 6.22
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 218,
+        "latency_s": 3.93
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 51,
+        "latency_s": 0.93
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 1,
+      "tok": 292,
+      "latency_s": 5.45
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00981",
+    "b_v1": {
+      "triples": 33,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:ObservationSystem": 1,
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "event_typed:TrackingEvent": 1,
+        "provenance:ObservationData": 2,
+        "causal_typed:DirectCausalAssertion": 1
+      }
+    },
+    "c_l1": {
+      "triples": 23,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ObservationSystem": 1,
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "event_typed:TrackingEvent": 1,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_full": {
+      "triples": 23,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ObservationSystem": 1,
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "event_typed:TrackingEvent": 1,
+        "provenance:ObservationData": 2
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 重复ID重命名: c1_o1(Orbit) → c1_o1_x1",
+      "L1 因果证据无机制词支撑删除: c1 quote='From this state vector, an orbit of sufficient fidelity can '",
+      "L1 悬空对象引用删除: c2_e1.involvesObject ['']",
+      "L1 悬空对象引用删除: c2_e1.occursInOrbit ['']",
+      "L1 观测系统数据挂载: c0_ssn.generatesData→data_c1_e1（原值 ['data1']）"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c1_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "occursInOrbit": "c1_o1",
+            "involvesObject": "c1_o1",
+            "hasOccurrenceTime": "2023-04-01T00:00:00Z"
+          },
+          "evidence_quote": "From this state vector, an orbit of sufficient fidelity can be constructed so the object can be uniquely identified and its position can be predicted for a later time at the same or different sensor."
+        },
+        {
+          "local_id": "c2_e1",
+          "class": "TrackingEvent",
+          "slots": {
+            "hasOccurrenceTime": ""
+          },
+          "evidence_quote": "Tracking enables the construction of a catalog of objects, where each satellite can be assigned to its launch location, date, and country."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_ssn",
+          "class": "ObservationSystem",
+          "slots": {
+            "hasLocation": "United States",
+            "generatesData": "data_c1_e1"
+          }
+        },
+        {
+          "local_id": "c1_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasOrbit": "c1_o1_x1"
+          }
+        },
+        {
+          "local_id": "c1_o1_x1",
+          "class": "Orbit",
+          "slots": {}
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

@@ -1,0 +1,199 @@
+{
+  "text_id": "ssee_00118",
+  "issue": "ODQNv24i4",
+  "page": 11,
+  "split": "dev",
+  "tags": [
+    "FragmentationEvent",
+    "TrackingEvent"
+  ],
+  "text": "Effective numbers of objects per 10 km altitude bin between 200 and 2000 km altitude at three different epochs.These are objects,approximately 10 cm and larger,tracked by the Space Surveillance Network.The increase from 2000 to 2010 was dominated by fragments generated from the Fengyun-1C antisatellite test conducted by China in 2007 and the accidental collision between Cosmos 2251 and the operational Iridium 33 spacecraft in 2009.The increase from 2010 to October 2020 was driven by the on-going build-up of the Starlink large constellation and the proliferation of CubeSats below about 650 km altitude. The NASA Orbital Debris Program Office (ODPO) and",
+  "link_details": [
+    {
+      "mention": "Cosmos 2251",
+      "old_id": "c1_o1",
+      "method": "name",
+      "norad": 22675,
+      "cospar": "1993-036A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=100.47min",
+      "global_id": "obj_norad_22675"
+    },
+    {
+      "mention": "Iridium 33",
+      "old_id": "c1_o2",
+      "method": "name",
+      "norad": 24946,
+      "cospar": "1997-051C",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=100.33min",
+      "global_id": "obj_norad_24946"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 80,
+        "latency_s": 1.52
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 284,
+        "latency_s": 5.5
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00118",
+    "b_v1": {
+      "triples": 30,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:Payload": 2,
+        "event_typed:CollisionRiskEvent": 1,
+        "coercion_failure": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "provenance:ObservationData": 1,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 30,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:Payload": 2,
+        "event_typed:CollisionRiskEvent": 1,
+        "coercion_failure": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "provenance:ObservationData": 1,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "c_full": {
+      "triples": 30,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:Payload": 2,
+        "event_typed:CollisionRiskEvent": 1,
+        "coercion_failure": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "provenance:ObservationData": 1,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 非法数值移除: c1_e1.hasCollisionProbability=None",
+      "L1 非法数值移除: c1_e1.hasPredictedMissDistance=None",
+      "L1 非法数值移除: c1_e1.hasCombinedHardBodyRadius=None"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c1_e1",
+          "class": "CollisionRiskEvent",
+          "slots": {
+            "hasOccurrenceTime": "2009",
+            "hasPrimaryObject": "obj_norad_22675",
+            "hasSecondaryObject": "obj_norad_24946",
+            "hasSpatialRelationship": "collision",
+            "hasEncounterID": "Cosmos 2251 vs Iridium 33"
+          },
+          "evidence_quote": "the accidental collision between Cosmos 2251 and the operational Iridium 33 spacecraft in 2009"
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_22675",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 100.47
+          }
+        },
+        {
+          "local_id": "obj_norad_22675",
+          "class": "Payload",
+          "slots": {
+            "hasObjectName": "COSMOS 2251",
+            "hasOrbit": "orbit_norad_22675",
+            "hasObjectID": "1993-036A"
+          },
+          "_linked": {
+            "norad": 22675,
+            "method": "name",
+            "satcat_name": "COSMOS 2251",
+            "object_type": "PAY",
+            "launch_date": "1993-06-16"
+          }
+        },
+        {
+          "local_id": "orbit_norad_24946",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 100.33
+          }
+        },
+        {
+          "local_id": "obj_norad_24946",
+          "class": "Payload",
+          "slots": {
+            "hasObjectName": "IRIDIUM 33",
+            "hasOrbit": "orbit_norad_24946",
+            "hasObjectID": "1997-051C"
+          },
+          "_linked": {
+            "norad": 24946,
+            "method": "name",
+            "satcat_name": "IRIDIUM 33",
+            "object_type": "PAY",
+            "launch_date": "1997-09-14"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

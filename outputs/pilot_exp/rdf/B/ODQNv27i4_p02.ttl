@@ -1,0 +1,27 @@
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix tc: <https://w3id.org/tc-sssao#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv27i4_p02/e1> a tc:FragmentationEvent ;
+    tc:affectsObject <https://w3id.org/tc-sssao/inst/ODQNv27i4_p02/o1> ;
+    tc:detectedFromData <https://w3id.org/tc-sssao/inst/ODQNv27i4_p02/data_e1> ;
+    tc:hasEndTime "1985-11-22T00:00:00+00:00"^^xsd:dateTime ;
+    tc:hasEventID "Cosmos 2143"^^xsd:string ;
+    tc:hasOccurrenceTime "1985-11-22T00:00:00+00:00"^^xsd:dateTime ;
+    tc:hasStartTime "1985-11-22T00:00:00+00:00"^^xsd:dateTime ;
+    tc:occursInOrbit <https://w3id.org/tc-sssao/inst/ODQNv27i4_p02/o2> ;
+    tc:supportedByData <https://w3id.org/tc-sssao/inst/ODQNv27i4_p02/data_e1> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv27i4_p02/o1> a tc:Satellite ;
+    tc:hasObjectID "Cosmos 2143"^^xsd:string ;
+    tc:hasObjectName "Strela-3 bus"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv27i4_p02/o2> a tc:Orbit ;
+    tc:hasObjectID "LEO"^^xsd:string ;
+    tc:hasObjectName "Low Earth Orbit"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv27i4_p02/data_e1> a tc:ObservationData ;
+    rdfs:comment "The eponymous Strela-3 bus is believed to be identical to that of the Cosmos 1691 (U.S. Satellite Catalog) or Cosmos 1695 (Russian cataloging nomenclature) spacecraft that fragmented on 22 November 1985 after only 43 days on-orbit."^^xsd:string ;
+    tc:hasDataID "ODQNv27i4_p02/e1/provenance"^^xsd:string ;
+    tc:hasDataSource "ODQNv27i4_p02"^^xsd:string .
+

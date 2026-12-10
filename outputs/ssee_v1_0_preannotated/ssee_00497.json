@@ -1,0 +1,97 @@
+{
+  "text_id": "ssee_00497",
+  "issue": "ODQNv24i4",
+  "page": 7,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "ResponseMeasure"
+  ],
+  "text": "Five papers were presented during the Orbital Debris session, cochaired by representatives of the University of Warwick and the NASA Orbital Debris Program Office (ODPO). Representatives from ODPO provided a paper giving an overview on optical characterization of DebriSat fragments in support of orbital debris environmental models and a poster summarizing ES-MCAT nearing Full Operational Capability (FOC). Other papers in this session included a discussion about large constellations of low Earth orbit satellites and astronomy, University of Michigan; the contribution from Space Situational Awareness (SSA) data to the definition of a Space Sustainability Rating, Space Enabled Research Group, MIT Media Lab; the U.S.Air Force compliance with the Orbital Debris Mitigation Standard Practices, University ofTokyo; and a discussion on whether international law can provide a basis for actively removing space debris,The Open University.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 81,
+        "latency_s": 1.48
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 80,
+        "latency_s": 1.52
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 75,
+        "latency_s": 1.41
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00497",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

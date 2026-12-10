@@ -1,0 +1,98 @@
+{
+  "text_id": "ssee_00430",
+  "issue": "ODQNv18i3",
+  "page": 2,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "Dr. Liou led the development of the NASA Orbital Debris Engineering Model, ORDEM2000, and NASA’s LEO to GEO Environment Debris evolutionary model (LEGEND). He has led several key NASA and international studies to investigate the instability of the orbital debris population in LEO and to quantify the effectiveness of environment remediation options. In addition, Dr. Liou directed the ODPO development of new technologies for micrometeoroid and orbital debris in-situ impact detection, including the DRAGONS system, and served as the Principal Investigator and Co-Investigator of Science Mission Directorate-funded sensor development projects. He is currently the lead for DebriSat, a project employing laboratorybased hypervelocity impact experiments to improve satellite breakup models and space situational awareness.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 115,
+        "latency_s": 2.11
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 70,
+        "latency_s": 1.3
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 77,
+        "latency_s": 1.36
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00430",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

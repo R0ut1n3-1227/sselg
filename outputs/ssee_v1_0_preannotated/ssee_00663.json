@@ -1,0 +1,206 @@
+{
+  "text_id": "ssee_00663",
+  "issue": "ODQNv27i1",
+  "page": 1,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent"
+  ],
+  "text": "The first was a major breakup of a Long March 6A (CZ-6A) upper stage (International Designator 2022151B, Catalog Number 54236) associated with the launch of China’s Yunhai-3 weather satellite. The dry mass of the upper stage is approximately 5800 kg. Shortly after the deployment of Yunhai-3, the upper stage experienced a breakup at around 05:24 to 05:29 GMT on 12 November 2022. At the time of the breakup, the apogee altitude, perigee altitude, and inclination of the upper stage were approximately 847 km, 813 km, and 98.8 degrees, respectively.",
+  "link_details": [
+    {
+      "mention": "2022151B",
+      "old_id": "c0_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "Yunhai-3 Upper Stage",
+      "old_id": "c1_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 392,
+        "latency_s": 6.93
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 366,
+        "latency_s": 6.38
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 0,
+      "tok": 288,
+      "latency_s": 5.12
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00663",
+    "b_v1": {
+      "triples": 41,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 2,
+        "entity_typed:Orbit": 2,
+        "unknown_slot:hasApogeeAltitude": 1,
+        "unknown_slot:hasPerigeeAltitude": 1,
+        "unknown_slot:hasInclination": 1,
+        "event_typed:FragmentationEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_l1": {
+      "triples": 41,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 2,
+        "entity_typed:Orbit": 2,
+        "unknown_slot:hasApogeeAltitude": 1,
+        "unknown_slot:hasPerigeeAltitude": 1,
+        "unknown_slot:hasInclination": 1,
+        "event_typed:FragmentationEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_full": {
+      "triples": 41,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 2,
+        "entity_typed:Orbit": 2,
+        "unknown_slot:hasApogeeAltitude": 1,
+        "unknown_slot:hasPerigeeAltitude": 1,
+        "unknown_slot:hasInclination": 1,
+        "event_typed:FragmentationEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c0_o1",
+            "hasEndTime": "2022-01-01T00:00:00Z",
+            "hasEventID": "fragmentation_event_1",
+            "hasOccurrenceTime": "2022-01-01T00:00:00Z",
+            "hasStartTime": "2022-01-01T00:00:00Z",
+            "occursInOrbit": "c0_o_orbit"
+          },
+          "evidence_quote": "The first was a major breakup of a Long March 6A (CZ-6A) upper stage (International Designator 2022151B, Catalog Number 54236) associated with the launch of China’s Yunhai-3 weather satellite."
+        },
+        {
+          "local_id": "c1_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c1_o1",
+            "hasEndTime": "2022-11-12T05:29:00Z",
+            "hasEventID": "Yunhai-3 Upper Stage Breakup",
+            "hasOccurrenceTime": "2022-11-12T05:24:00Z",
+            "hasStartTime": "2022-11-12T05:24:00Z",
+            "involvesObject": "c1_o1",
+            "occursInOrbit": "c1_o2"
+          },
+          "evidence_quote": "Shortly after the deployment of Yunhai-3, the upper stage experienced a breakup at around 05:24 to 05:29 GMT on 12 November 2022."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasLaunchCountry": "China",
+            "hasMass": 5800,
+            "hasObjectID": "2022151B",
+            "hasObjectName": "Long March 6A (CZ-6A) upper stage",
+            "hasOperatorName": "China Aerospace Science and Technology Corporation",
+            "hasOrbit": "c0_o_orbit",
+            "hasSize": null
+          }
+        },
+        {
+          "local_id": "c0_o_orbit",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c1_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "Yunhai-3 Upper Stage",
+            "hasOrbit": "c1_o2"
+          }
+        },
+        {
+          "local_id": "c1_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasApogeeAltitude": 847,
+            "hasPerigeeAltitude": 813,
+            "hasInclination": 98.8
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

@@ -1,0 +1,268 @@
+{
+  "text_id": "ssee_00251",
+  "issue": "ODQNv19i2",
+  "page": 12,
+  "split": "test",
+  "tags": [
+    "TrackingEvent"
+  ],
+  "text": "SA 386 396 51.6 1998-067GA MICROMAS USA 381 391 51.6 1998-067GB LAMBDASAT USA 369 379 51.6 1998-067GC FLOCK 1B 11 USA 385 392 51.6 1998-067GD FLOCK 1B 12 USA 389 396 51.6 2015-010A ABS 3A CHINA EN ROUTE TO GEO 1 0 2015-010B EUTE 115 WEST B (SATMEX7) EUTELSAT EN ROUTE TO GEO 2015-011A MMS 1 USA 1084 70124 28.9 1 0 2015-011B MMS 2 USA 1327 70120 28.9 2015-011C MMS 3 USA 1301 69928 28.9 2015-011D MMS 4 USA 1030 70183 28.9 2015-012A EXPRESS AM7 RUSSIA EN ROUTE TO GEO 1 1 2015-013A NAVSTAR 73 (USA 260) USA 20318 20469 55.0 1 0 2015-014A KOMPSAT 3A SOUTH KOREA 522 541 97.5 1 1 2015-015A IGS OPTICAL 5 JAPAN 473 476 97.4 1 1 2015-016A SOYUZ-TMA 16M RUSSIA 396 405 51.6 1 0 2015-017A GALILEO 7 (263) ESA 23566 23609 55.1 1 0 2015-017B GALILEO 8 (264) ESA 23565 23570 55.1 2015-018A IRNSS 1D INDIA EN ROUTE TO GEO 1 0 2015-019A BEIDOU I1-S CHINA 35797 36781 55.0 1 0 2015-020A OBJECT A RUSSIA 1497 1509 82.5 2015-020B OBJECT B RUSSIA 1496 1507 82.5 2015-020C OBJECT C RUSSIA 1495 1506 82.5 2015-020D OBJECT D RUSSIA 1171 1505 82.5 2015-020E OBJECT E RUSSIA 1173 1506 82.5 Country/ Organization Payloads Rocket Bodies & Debris Total CHINA 177 3539 3716 CIS 1462 4850 6312 ESA 51 45 96 FRANCE 59 445 504 INDIA 58 109 167 JAPAN 137 73 210 USA 1300 3842 5142 OTHER 663 116 779 TOTAL 3907 13019 16926 INTERNATIONAL SPACE MISSIONS 1 January 2015 – 31 March 2015 SATELLITE BOX SCORE (as of 1 April 2015, cataloged by the U.S. SPACE SURVEILLANCE NETWORK) Technical Editor Phillip Anz-Meador Managing Editor Debi Shoots Correspondence concerning the ODQN can be sent to:",
+  "link_details": [
+    {
+      "mention": "2015-011A",
+      "old_id": "c1_o1",
+      "method": "cospar",
+      "norad": 40482,
+      "cospar": "2015-011A",
+      "class": "Satellite→Payload",
+      "orbit": "MEO/EarthOrbit/T=5017.29min",
+      "global_id": "obj_norad_40482"
+    },
+    {
+      "mention": "2015-012A",
+      "old_id": "c1_o2",
+      "method": "cospar",
+      "norad": 40505,
+      "cospar": "2015-012A",
+      "class": "Satellite→Payload",
+      "orbit": "GEO/EarthOrbit/T=1436.11min",
+      "global_id": "obj_norad_40505"
+    },
+    {
+      "mention": "(清理未引用占位轨道 ×2)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 6,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 72,
+        "latency_s": 1.32
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 796,
+        "latency_s": 14.14
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 89,
+        "latency_s": 1.68
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 126,
+        "latency_s": 2.22
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 82,
+        "latency_s": 1.5
+      },
+      {
+        "chunk": 5,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 60,
+        "latency_s": 1.18
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 0,
+      "tok": 71,
+      "latency_s": 1.83
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00251",
+    "b_v1": {
+      "triples": 44,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:EarthOrbit": 2,
+        "entity_typed:Payload": 2,
+        "event_typed:OrbitManeuverEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_l1": {
+      "triples": 46,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:EarthOrbit": 2,
+        "entity_typed:Payload": 2,
+        "event_typed:OrbitManeuverEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_full": {
+      "triples": 46,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:EarthOrbit": 2,
+        "entity_typed:Payload": 2,
+        "event_typed:OrbitManeuverEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 补齐 affectsObject: c1_e1",
+      "L1 补齐 affectsObject: c1_e2"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c1_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "obj_norad_40482",
+            "hasManeuverType": "GEO transfer",
+            "hasOccurrenceTime": "2015-01-11T00:00:00Z",
+            "hasStartTime": "2015-01-11T00:00:00Z",
+            "hasEndTime": "2015-01-11T00:00:00Z",
+            "involvesObject": "obj_norad_40482",
+            "occursInOrbit": "obj_norad_40482",
+            "affectsObject": "obj_norad_40482"
+          },
+          "evidence_quote": "EUTELSAT EN ROUTE TO GEO 2015-011A"
+        },
+        {
+          "local_id": "c1_e2",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "obj_norad_40505",
+            "hasManeuverType": "GEO transfer",
+            "hasOccurrenceTime": "2015-01-12T00:00:00Z",
+            "hasStartTime": "2015-01-12T00:00:00Z",
+            "hasEndTime": "2015-01-12T00:00:00Z",
+            "involvesObject": "obj_norad_40505",
+            "occursInOrbit": "obj_norad_40505",
+            "affectsObject": "obj_norad_40505"
+          },
+          "evidence_quote": "EXPRESS AM7 RUSSIA EN ROUTE TO GEO 1"
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_40482",
+          "class": "EarthOrbit",
+          "slots": {
+            "hasOrbitType": "MEO",
+            "hasOrbitalPeriod": 5017.29
+          }
+        },
+        {
+          "local_id": "obj_norad_40482",
+          "class": "Payload",
+          "slots": {
+            "hasLaunchCountry": "USA",
+            "hasMass": null,
+            "hasObjectID": "2015-011A",
+            "hasObjectName": "MMS 1",
+            "hasOperatorName": null,
+            "hasOrbit": "orbit_norad_40482",
+            "hasSize": null
+          },
+          "_linked": {
+            "norad": 40482,
+            "method": "cospar",
+            "satcat_name": "MMS 1",
+            "object_type": "PAY",
+            "launch_date": "2015-03-13"
+          }
+        },
+        {
+          "local_id": "orbit_norad_40505",
+          "class": "EarthOrbit",
+          "slots": {
+            "hasOrbitType": "GEO",
+            "hasOrbitalPeriod": 1436.11
+          }
+        },
+        {
+          "local_id": "obj_norad_40505",
+          "class": "Payload",
+          "slots": {
+            "hasLaunchCountry": "RUSSIA",
+            "hasMass": null,
+            "hasObjectID": "2015-012A",
+            "hasObjectName": "EXPRESS-AM7",
+            "hasOperatorName": null,
+            "hasOrbit": "orbit_norad_40505",
+            "hasSize": null
+          },
+          "_linked": {
+            "norad": 40505,
+            "method": "cospar",
+            "satcat_name": "EXPRESS-AM7",
+            "object_type": "PAY",
+            "launch_date": "2015-03-18"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

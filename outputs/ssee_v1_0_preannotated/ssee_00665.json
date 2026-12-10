@@ -1,0 +1,92 @@
+{
+  "text_id": "ssee_00665",
+  "issue": "ODQNv27i4",
+  "page": 2,
+  "split": "train",
+  "tags": [
+    "DetectionEvent"
+  ],
+  "text": "As the ODPO Measurement Lead, Gene led development of the Haystack radar project to statistically characterize sub-centimeter debris in low Earth orbit (LEO) and contributed significantly to the Haystack Auxiliary (HAX) radar’s development, commissioning, and use in characterizing debris in the centimeter size range. He also served as co-investigator for the Orbital Debris Radar Calibration Spheres (ODERACS) payload and principal investigator for ODERACS II, which deployed spheres and dipoles to verify calibration of Haystack and other radars and optical continued on page 3",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 340,
+        "latency_s": 6.01
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 99,
+        "latency_s": 1.72
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00665",
+    "b_v1": {
+      "triples": 6,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ObservationSystem": 2
+      }
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 删除无数据观测系统: c0_os1（页面无事件）",
+      "L1 删除无数据观测系统: c0_os2（页面无事件）"
+    ],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

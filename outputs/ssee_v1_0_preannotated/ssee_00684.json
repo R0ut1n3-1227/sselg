@@ -1,0 +1,245 @@
+{
+  "text_id": "ssee_00684",
+  "issue": "ODQNv25i1",
+  "page": 12,
+  "split": "train",
+  "tags": [
+    "TrackingEvent"
+  ],
+  "text": "-079A NUSAT-12 DOROTHY ARGENTINA 465 480 97.3 13 1 0 2020-080A TIANQI 11 CHINA 482 502 97.4 0 0 0 2020-081A RISAT-2BR2 INDIA 569 576 36.9 9 1 0 2020-082A TIANTONG-1 2 CHINA 35779 35796 5.4 0 1 0 2020-083A USA 310 USA NO INITIAL ELEMENTS 0 1 0 2020-084A DRAGON RESILIENCE USA 418 419 51.7 0 0 0 2020-085C CORVUS BC5 USA 488 512 97.4 28 1 2 2020-086A S6 MICHAEL FREILICH ESA 1332 1344 66.1 0 1 0 2020-087A CHANG'E 5 CHINA LUNAR SAMPLE RETURN 0 0 0 2020-088A STARLINK-1777 USA 379 381 53.1 59 0 4 2020-089A LUCAS (JDRS-1) JAPAN 35776 35799 0.0 0 1 0 (as of 05 January 2021, cataloged by the U.S. SPACE SURVEILLANCE NETWORK)",
+  "link_details": [
+    {
+      "mention": "2020-086A",
+      "old_id": "c1_o1",
+      "method": "cospar",
+      "norad": 46984,
+      "cospar": "2020-086A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=112.42min",
+      "global_id": "obj_norad_46984"
+    },
+    {
+      "mention": "2020-087A",
+      "old_id": "c1_o2",
+      "method": "cospar",
+      "norad": 47097,
+      "cospar": "2020-087A",
+      "class": "Satellite→Payload",
+      "orbit": "?/Orbit/T=?min",
+      "global_id": "obj_norad_47097"
+    },
+    {
+      "mention": "2020-088A",
+      "old_id": "c1_o3",
+      "method": "cospar",
+      "norad": 47122,
+      "cospar": "2020-088A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=87.9min",
+      "global_id": "obj_norad_47122"
+    },
+    {
+      "mention": "2020-089A",
+      "old_id": "c1_o4",
+      "method": "cospar",
+      "norad": 47202,
+      "cospar": "2020-089A",
+      "class": "Satellite→Payload",
+      "orbit": "GEO/EarthOrbit/T=1436.09min",
+      "global_id": "obj_norad_47202"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 71,
+        "latency_s": 1.4
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 495,
+        "latency_s": 9.6
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00684",
+    "b_v1": {
+      "triples": 34,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:Payload": 4,
+        "entity_typed:Orbit": 1,
+        "entity_typed:EarthOrbit": 1
+      }
+    },
+    "c_l1": {
+      "triples": 34,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:Payload": 4,
+        "entity_typed:Orbit": 1,
+        "entity_typed:EarthOrbit": 1
+      }
+    },
+    "c_full": {
+      "triples": 34,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:Payload": 4,
+        "entity_typed:Orbit": 1,
+        "entity_typed:EarthOrbit": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [
+        {
+          "local_id": "orbit_norad_46984",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 112.42
+          }
+        },
+        {
+          "local_id": "obj_norad_46984",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2020-086A",
+            "hasObjectName": "SENTINEL-6A",
+            "hasLaunchCountry": "USA",
+            "hasOperatorName": "ESA",
+            "hasOrbit": "orbit_norad_46984"
+          },
+          "_linked": {
+            "norad": 46984,
+            "method": "cospar",
+            "satcat_name": "SENTINEL-6A",
+            "object_type": "PAY",
+            "launch_date": "2020-11-21"
+          }
+        },
+        {
+          "local_id": "orbit_norad_47097",
+          "class": "Orbit",
+          "slots": {}
+        },
+        {
+          "local_id": "obj_norad_47097",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2020-087A",
+            "hasObjectName": "CHANG'E-5",
+            "hasLaunchCountry": "CHINA",
+            "hasOperatorName": "LUNAR SAMPLE RETURN",
+            "hasOrbit": "orbit_norad_47097"
+          },
+          "_linked": {
+            "norad": 47097,
+            "method": "cospar",
+            "satcat_name": "CHANG'E-5",
+            "object_type": "PAY",
+            "launch_date": "2020-11-23"
+          }
+        },
+        {
+          "local_id": "orbit_norad_47122",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 87.9
+          }
+        },
+        {
+          "local_id": "obj_norad_47122",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2020-088A",
+            "hasObjectName": "STARLINK-1777",
+            "hasLaunchCountry": "USA",
+            "hasOperatorName": "SPACE",
+            "hasOrbit": "orbit_norad_47122"
+          },
+          "_linked": {
+            "norad": 47122,
+            "method": "cospar",
+            "satcat_name": "STARLINK-1777",
+            "object_type": "PAY",
+            "launch_date": "2020-11-25"
+          }
+        },
+        {
+          "local_id": "orbit_norad_47202",
+          "class": "EarthOrbit",
+          "slots": {
+            "hasOrbitType": "GEO",
+            "hasOrbitalPeriod": 1436.09
+          }
+        },
+        {
+          "local_id": "obj_norad_47202",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2020-089A",
+            "hasObjectName": "LUCAS (JDRS-1)",
+            "hasLaunchCountry": "JAPAN",
+            "hasOperatorName": "JDRS-1",
+            "hasOrbit": "orbit_norad_47202"
+          },
+          "_linked": {
+            "norad": 47202,
+            "method": "cospar",
+            "satcat_name": "LUCAS (JDRS-1)",
+            "object_type": "PAY",
+            "launch_date": "2020-11-29"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

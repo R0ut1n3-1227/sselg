@@ -1,0 +1,183 @@
+{
+  "text_id": "ssee_00873",
+  "issue": "ODQNv21i4",
+  "page": 3,
+  "split": "train",
+  "tags": [
+    "DetectionEvent"
+  ],
+  "text": "www.orbitaldebris.jsc.nasa.gov 3 camera system with the positions of the targets generated along the simulated orbits. The FOV is defined as the super-scribed circle for square CCD arrays or the super-scribed ellipse for rectangular CCDs using the average of the x, y dimensions. The criteria for detection of a simulated target is defined as four consecutive camera frames where the angular distances between SV(FC) and TSV(INC/RAAN) are smaller in both X (angular distance, phi) and Y (angular distance theta) as defined by the FOV. If both angles are less than their corresponding CCD dimension, the target is considered detected. If the target is found within four consecutive fields and within the rate box (± 5 arcsec in RA and ± 2 arcsec in DEC), then a detection is recorded.",
+  "link_details": [
+    {
+      "mention": "c1_o1",
+      "old_id": "c1_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "c2_o1",
+      "old_id": "c2_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 68,
+        "latency_s": 1.29
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 482,
+        "latency_s": 9.02
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 382,
+        "latency_s": 6.93
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 0,
+      "tok": 53,
+      "latency_s": 1.11
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00873",
+    "b_v1": {
+      "triples": 32,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 2,
+        "entity_typed:Orbit": 2,
+        "event_typed:DetectionEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_l1": {
+      "triples": 32,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 2,
+        "entity_typed:Orbit": 2,
+        "event_typed:DetectionEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_full": {
+      "triples": 32,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 2,
+        "entity_typed:Orbit": 2,
+        "event_typed:DetectionEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c1_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "affectsObject": "c1_o1",
+            "hasEndTime": "2023-01-01T00:00:00Z",
+            "hasEventID": "DETECT-SIM-TARGET",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z",
+            "hasStartTime": "2023-01-01T00:00:00Z",
+            "involvesObject": "c1_o1",
+            "occursInOrbit": "c1_o_orbit"
+          },
+          "evidence_quote": "The criteria for detection of a simulated target is defined as four consecutive camera frames where the angular distances between SV(FC) and TSV(INC/RAAN) are smaller in both X (angular distance, phi) and Y (angular distance theta) as defined by the FOV."
+        },
+        {
+          "local_id": "c2_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "involvesObject": "c2_o1",
+            "occursInOrbit": "c2_o_orbit",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z"
+          },
+          "evidence_quote": "If the target is found within four consecutive fields and within the rate box (± 5 arcsec in RA and ± 2 arcsec in DEC), then a detection is recorded."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c1_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasOrbit": "c1_o_orbit"
+          }
+        },
+        {
+          "local_id": "c1_o_orbit",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c2_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasOrbit": "c2_o_orbit"
+          }
+        },
+        {
+          "local_id": "c2_o_orbit",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

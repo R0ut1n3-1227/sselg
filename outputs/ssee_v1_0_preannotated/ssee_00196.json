@@ -1,0 +1,88 @@
+{
+  "text_id": "ssee_00196",
+  "issue": "ODQNv18i4",
+  "page": 9,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "ORDEM 3.0 AND MASTER-2009 Modeled Small Debris Population Comparison The 65th International Astronautical Congress (IAC) 29 September 3 October 2014, Toronto, Canada Hypervelocity Impact Testing of DebriSat to Improve Satellite Breakup Modeling If you have stopped receiving email notification when the latest ODQN is available, please update your email address using the ODQN Subscription Request Form located on the NASA Orbital Debris Program Office website, www.orbitaldebris.jsc.nasa.gov. This form can be accessed by clicking on “Quarterly News” in the Quick Links area of the website and selecting “ODQN Subscription” from the pop-up box that appears. UPDATE YOUR SUBSCRIPTION ADDRESS...",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 62,
+        "latency_s": 1.15
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 61,
+        "latency_s": 1.11
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00196",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "text_id": "ssee_00944",
+  "issue": "ODQNv28i1",
+  "page": 2,
+  "split": "train",
+  "tags": [
+    "OrbitManeuverEvent",
+    "FragmentationEvent"
+  ],
+  "text": "1992 [1]. The breakup parent was the Cosmos 2227 rocket body, a Zenit-2/SL-16 second stage. The Progress vehicle thrusters were used to conduct a standard 0.5 m/s posigrade maneuver.",
+  "link_details": [
+    {
+      "mention": "Cosmos 2227",
+      "old_id": "o1",
+      "method": "name",
+      "norad": 22284,
+      "cospar": "1992-093A",
+      "class": "SpaceObject→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=101.85min",
+      "global_id": "obj_norad_22284"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 1,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 309,
+        "latency_s": 5.63
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00944",
+    "b_v1": {
+      "triples": 23,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 23,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 23,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_22284",
+            "hasEndTime": "1992-12-31T23:59:59Z",
+            "hasEventID": "fragmentation_cosmos_2227",
+            "hasOccurrenceTime": "1992-01-01T00:00:00Z",
+            "hasStartTime": "1992-01-01T00:00:00Z",
+            "involvesObject": "obj_norad_22284",
+            "occursInOrbit": "o2"
+          },
+          "evidence_quote": "The breakup parent was the Cosmos 2227 rocket body, a Zenit-2/SL-16 second stage."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_22284",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 101.85
+          }
+        },
+        {
+          "local_id": "obj_norad_22284",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "1992-093A",
+            "hasOrbit": "orbit_norad_22284",
+            "hasObjectName": "COSMOS 2227"
+          },
+          "_linked": {
+            "norad": 22284,
+            "method": "name",
+            "satcat_name": "COSMOS 2227",
+            "object_type": "PAY",
+            "launch_date": "1992-12-25"
+          }
+        },
+        {
+          "local_id": "o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

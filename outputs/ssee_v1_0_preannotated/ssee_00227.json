@@ -1,0 +1,169 @@
+{
+  "text_id": "ssee_00227",
+  "issue": "ODQNv25i2",
+  "page": 3,
+  "split": "train",
+  "tags": [
+    "DebrisRiskEvent"
+  ],
+  "text": "utilized the NASA Goldstone bistatic radar since the early 1990’s to statistically characterize the low Earth orbit (LEO) sub-centimeter orbital debris (OD) population. Due to the limited number of hours that are available from this radar each year, it is often used to validate measurements obtained by other radar data sources in the range of orbital debris sizes where the radar systems have an overlap. The Goldstone radar provides significantly better sensitivity than is available from other ground-based radar data sources, enabling it to observe smaller-sized populations of orbital debris.The radar provides a unique capability to detect orbital debris population sizes down to an approximate size of 3 mm for altitudes less than 1000 km. This is important since millimeter-sized orbital debris drives missionending risk to robotic spacecraft in LEO. The size discussed is not a directly observed parameter from the radar system, but rather a derived parameter known as characteristic length that is translated from radar cross section (RCS) via the NASA size estimation model (SEM). Over the decade of observations from 2007 to 2017, PROJECT REVIEW",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 432,
+        "latency_s": 7.97
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 178,
+        "latency_s": 3.27
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 133,
+        "latency_s": 2.5
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 70,
+        "latency_s": 1.32
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00227",
+    "b_v1": {
+      "triples": 18,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 1,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00227/c0_o1",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ObservationSystem": 2,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 17,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ObservationSystem": 2,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 17,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ObservationSystem": 2,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 类型错配引用移除: c0_e1.involvesObject c0_o1(ObservationSystem 非 SpaceObject 族)",
+      "L1 观测系统数据挂载: c0_o1.generatesData→data_c0_e1（原值 ['d1']）",
+      "L1 观测系统数据挂载: c1_os1.generatesData→data_c0_e1（原值 ['d1']）"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "occursInOrbit": "c0_o2",
+            "hasOccurrenceTime": "1990-01-01T00:00:00Z"
+          },
+          "evidence_quote": "utilized the NASA Goldstone bistatic radar since the early 1990's to statistically characterize the low Earth orbit (LEO) sub-centimeter orbital debris (OD) population."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "ObservationSystem",
+          "slots": {
+            "generatesData": "data_c0_e1",
+            "hasLocation": "Goldstone"
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c1_os1",
+          "class": "ObservationSystem",
+          "slots": {
+            "generatesData": "data_c0_e1",
+            "hasLocation": "Goldstone"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

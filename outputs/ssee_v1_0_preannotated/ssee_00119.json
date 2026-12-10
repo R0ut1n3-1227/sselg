@@ -1,0 +1,94 @@
+{
+  "text_id": "ssee_00119",
+  "issue": "ODQNv28i1",
+  "page": 8,
+  "split": "train",
+  "tags": [],
+  "text": "Orbital Debris Quarterly News 8 second facility, the FAF, as shown in Figure 5. The VHX-7000 is used to characterize impact features on returned in situ materials that may be complex (e.g., thin film polymers, as shown in Figure 6) and to image the craters so that they can be properly cut and prepared for further analysis with scanning electron microscopes available within NASA’s Astromaterials Research and Exploration Science Division at JSC. Data from an electron microscope can identify any remaining projectile residue, indicating elements that are associated with orbital debris or micrometeoroids.TheFAF’sEA-300,anelemental analyzer, uses laser-induced breakdown spectroscopy for initial inspection to identify elements of interest. For larger materials, such as the HST MLI, the material can be mounted on a computer-controlled x-y gantry table in the FAF (seen in the background of Figure 5) and examined with the VHX-7000.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 70,
+        "latency_s": 1.35
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 76,
+        "latency_s": 1.74
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 69,
+        "latency_s": 1.25
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00119",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

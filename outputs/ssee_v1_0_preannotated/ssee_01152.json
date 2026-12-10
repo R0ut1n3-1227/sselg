@@ -1,0 +1,198 @@
+{
+  "text_id": "ssee_01152",
+  "issue": "ODQNv22i2",
+  "page": 4,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "Orbital Debris Quarterly News 4 H. COWARDIN, J.-C. LIOU, J. BACON, J. OPIELA, T. HUYNH, M. SORGE, AND N. FITZ-COY The DebriSat project is a collaboration of the NASA Orbital Debris Program Office (ODPO), the Air Force Space and Missile Systems Center (SMC), The Aerospace Corporation (Aerospace), the University of Florida (UF), and the Air Force Arnold Engineering Development Complex (AEDC). The project has four primary goals: 1) design and fabricate a 56-kg flight-like spacecraft (“DebriSat”) representative of modern spacecraft in the low Earth orbit (LEO) environment; 2) conduct a hypervelocity laboratory impact test to simulate a catastrophic fragmentation event of DebriSat; 3) collect and characterize all fragments down to 2 mm in size; and 4) use the data to improve space situational awareness applications and satellite breakup models for better orbital debris environment definition [1]. In 2014, the fabrication of DebriSat was completed and the hypervelocity laboratory impact test was successfully conducted [1].",
+  "link_details": [
+    {
+      "mention": "DebriSat",
+      "old_id": "c2_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 71,
+        "latency_s": 1.33
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 135,
+        "latency_s": 2.49
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 196,
+        "latency_s": 3.78
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 311,
+        "latency_s": 5.34
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 1,
+      "tok": 304,
+      "latency_s": 5.61
+    }
+  },
+  "repair": {
+    "text_id": "ssee_01152",
+    "b_v1": {
+      "triples": 32,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 1,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_01152/c2_o1",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "event_typed:FragmentationEvent": 1,
+        "event_typed:DetectionEvent": 1,
+        "coercion_failure": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "provenance:ObservationData": 2,
+        "causal_typed:IndirectCausalAssertion": 1
+      }
+    },
+    "c_l1": {
+      "triples": 24,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "event_typed:DetectionEvent": 1,
+        "coercion_failure": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_full": {
+      "triples": 24,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "event_typed:DetectionEvent": 1,
+        "coercion_failure": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "provenance:ObservationData": 2
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 因果证据无机制词支撑删除: c1 quote='In 2014, the fabrication of DebriSat was completed and the h'",
+      "L1 悬空对象引用删除: c2_e1.occursInOrbit ['']",
+      "L1 悬空对象引用删除: c3_e1.occursInOrbit [None]",
+      "L1 悬空对象引用删除: c2_o1.hasOrbit ['']",
+      "L1 R16 造占位轨道: c2_o1→orbit_c2_o1"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c2_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c2_o1",
+            "hasEndTime": "",
+            "hasEventID": "DebriSat fragmentation",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z",
+            "hasStartTime": "",
+            "involvesObject": "c2_o1"
+          },
+          "evidence_quote": "hic fragmentation event of DebriSat"
+        },
+        {
+          "local_id": "c3_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "involvesObject": "c2_o1",
+            "hasOccurrenceTime": "2014"
+          },
+          "evidence_quote": "In 2014, the fabrication of DebriSat was completed and the hypervelocity laboratory impact test was successfully conducted [1]."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c2_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "DebriSat",
+            "hasOrbit": "orbit_c2_o1"
+          }
+        },
+        {
+          "local_id": "orbit_c2_o1",
+          "class": "Orbit",
+          "slots": {}
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

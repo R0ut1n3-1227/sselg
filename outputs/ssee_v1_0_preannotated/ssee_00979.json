@@ -1,0 +1,106 @@
+{
+  "text_id": "ssee_00979",
+  "issue": "ODQNv18i1",
+  "page": 5,
+  "split": "test",
+  "tags": [
+    "TrackingEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "www.orbitaldebris.jsc.nasa.gov 5 P. KRISKO In the years since the release of the NASA engineering model ORDEM2000 (aka ORDEM 2.0), the NASA Orbital Debris Program Office (ODPO) has devoted tremendous resources toward advances in data collection, both remote and in situ, companion data analysis techniques, computer modeling, and visualization. As the orbital debris populations have evolved, several data sources that were central to ORDEM 2.0 development have been retired (LMT, LDEF, Eureca, HST-SA, SFU, and Mir) and replaced by others that have matured and are a more current reflection of the debris environment (Space Transportation System [STS] impact database, Goldstone radar, and Michigan Orbital Debris Survey Telescope [MODEST]) [1]. The ‟work horse” radar systems [Space Surveillance Network (SSN), the Haystack radar, and the Haystack Auxiliary (HAX) radar] continue to contribute heavily, with Haystack and HAX typically providing 1250 hours/ year of statistical data (> 5 mm and > 3 cm, respectively). In the smaller debris realm, the STS impact database and Satellite Orbital debris Characterization Impact Test (SOCIT) proved vital to understanding the debris populations and compositions.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.43
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 68,
+        "latency_s": 1.27
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 69,
+        "latency_s": 1.48
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 77,
+        "latency_s": 1.43
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00979",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

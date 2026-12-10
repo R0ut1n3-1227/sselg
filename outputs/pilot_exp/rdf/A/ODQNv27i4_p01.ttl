@@ -1,0 +1,68 @@
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix tc: <https://w3id.org/tc-sssao#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv27i4_p01/c1> a tc:DirectCausalAssertion ;
+    tc:hasCausalEvidence <https://w3id.org/tc-sssao/inst/ODQNv27i4_p01/data_c1> ;
+    tc:hasCause <https://w3id.org/tc-sssao/inst/ODQNv27i4_p01/e1> ;
+    tc:hasEffect <https://w3id.org/tc-sssao/inst/ODQNv27i4_p01/e2> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv27i4_p01/c2> a tc:DirectCausalAssertion ;
+    tc:hasCausalEvidence <https://w3id.org/tc-sssao/inst/ODQNv27i4_p01/data_c2> ;
+    tc:hasCause <https://w3id.org/tc-sssao/inst/ODQNv27i4_p01/e1> ;
+    tc:hasEffect <https://w3id.org/tc-sssao/inst/ODQNv27i4_p01/e3> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv27i4_p01/o1> a tc:Satellite ;
+    tc:hasObjectName "Cosmos 2143"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv27i4_p01/o2> a tc:Satellite ;
+    tc:hasObjectName "Cosmos 1408"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv27i4_p01/o3> a tc:Satellite ;
+    tc:hasObjectName "Fengyun-1C"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv27i4_p01/o4> a tc:Satellite ;
+    tc:hasObjectName "ISS"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv27i4_p01/data_c1> a tc:AssessmentData ;
+    rdfs:comment "The breakup of Cosmos 2143 generated space debris that posed a collision risk to other satellites, leading to the need for collision avoidance maneuvers."^^xsd:string ;
+    tc:hasDataID "ODQNv27i4_p01/c1/evidence"^^xsd:string ;
+    tc:hasDataSource "ODQNv27i4_p01"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv27i4_p01/data_c2> a tc:AssessmentData ;
+    rdfs:comment "The breakup of Cosmos 2143 generated space debris that posed a collision risk to other satellites, leading to the need for collision avoidance maneuvers."^^xsd:string ;
+    tc:hasDataID "ODQNv27i4_p01/c2/evidence"^^xsd:string ;
+    tc:hasDataSource "ODQNv27i4_p01"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv27i4_p01/e2> a tc:OrbitManeuverEvent ;
+    tc:detectedFromData <https://w3id.org/tc-sssao/inst/ODQNv27i4_p01/data_e2> ;
+    tc:hasManeuverType "Predetermined Debris Avoidance Maneuver (PDAM)"^^xsd:string ;
+    tc:hasOccurrenceTime "2023-08-06T02:03:00+00:00"^^xsd:dateTime ;
+    tc:supportedByData <https://w3id.org/tc-sssao/inst/ODQNv27i4_p01/data_e2> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv27i4_p01/e3> a tc:OrbitManeuverEvent ;
+    tc:detectedFromData <https://w3id.org/tc-sssao/inst/ODQNv27i4_p01/data_e3> ;
+    tc:hasManeuverType "Predetermined Debris Avoidance Maneuver (PDAM)"^^xsd:string ;
+    tc:hasOccurrenceTime "2023-08-24T15:00:00+00:00"^^xsd:dateTime ;
+    tc:supportedByData <https://w3id.org/tc-sssao/inst/ODQNv27i4_p01/data_e3> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv27i4_p01/data_e1> a tc:ObservationData ;
+    rdfs:comment "After approximately 32 years on-orbit, the spacecraft experienced a breakup at 06:49 GMT on 29 June 2023."^^xsd:string ;
+    tc:hasDataID "ODQNv27i4_p01/e1/provenance"^^xsd:string ;
+    tc:hasDataSource "ODQNv27i4_p01"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv27i4_p01/data_e2> a tc:ObservationData ;
+    rdfs:comment "The International Space Station (ISS) performed a Predetermined Debris Avoidance Maneuver (PDAM) on 06 August 2023 at 02:03 GMT to mitigate a projected high-risk conjunction with Cosmos 1408 debris."^^xsd:string ;
+    tc:hasDataID "ODQNv27i4_p01/e2/provenance"^^xsd:string ;
+    tc:hasDataSource "ODQNv27i4_p01"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv27i4_p01/data_e3> a tc:ObservationData ;
+    rdfs:comment "A second PDAM was conducted on 24 August 2023 at 15:00 GMT to avoid a high-risk conjunction with Fengyun-1C (FY-1C) debris."^^xsd:string ;
+    tc:hasDataID "ODQNv27i4_p01/e3/provenance"^^xsd:string ;
+    tc:hasDataSource "ODQNv27i4_p01"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv27i4_p01/e1> a tc:FragmentationEvent ;
+    tc:detectedFromData <https://w3id.org/tc-sssao/inst/ODQNv27i4_p01/data_e1> ;
+    tc:hasOccurrenceTime "2023-06-29T06:49:00+00:00"^^xsd:dateTime ;
+    tc:supportedByData <https://w3id.org/tc-sssao/inst/ODQNv27i4_p01/data_e1> .
+

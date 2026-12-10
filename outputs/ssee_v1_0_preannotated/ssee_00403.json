@@ -1,0 +1,328 @@
+{
+  "text_id": "ssee_00403",
+  "issue": "ODQNv27i2",
+  "page": 1,
+  "split": "test",
+  "tags": [
+    "OrbitManeuverEvent",
+    "FragmentationEvent",
+    "ApproachEvent"
+  ],
+  "text": "A second PDAM was conducted on 14 March 2023 at 11:54 GMT to avoid a high-risk conjunction with Cosmos 1408 debris (1982-092PZ, Catalog Number 49982). This debris was created by the November 2021 anti-satellite test on Cosmos 1408 by the Russian Federation (ODQN vol. 26, issue 1, March 2022, pp. 1-5). The 83P Progress vehicle’s thrusters were again used to perform a 0.3 m/s posigrade maneuver. ISS apogee and perigee altitudes were raised by 0.73 km and 0.40 km, respectively.",
+  "link_details": [
+    {
+      "mention": "1982-092PZ",
+      "old_id": "c0_o1",
+      "method": "cospar",
+      "norad": 49982,
+      "cospar": "1982-092PZ",
+      "class": "SpaceObject→SpaceDebris",
+      "orbit": "LEO/LowEarthOrbit/T=87.6min",
+      "global_id": "obj_norad_49982"
+    },
+    {
+      "mention": "c0_o2",
+      "old_id": "c0_o2",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "83P Progress",
+      "old_id": "c1_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "ISS",
+      "old_id": "c1_o2",
+      "method": "alias",
+      "norad": 25544,
+      "cospar": "1998-067A",
+      "class": "SpaceObject→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=92.93min",
+      "global_id": "obj_norad_25544"
+    },
+    {
+      "mention": "(清理未引用占位轨道 ×1)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 455,
+        "latency_s": 8.76
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 571,
+        "latency_s": 10.34
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 1,
+      "tok": 464,
+      "latency_s": 8.47
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00403",
+    "b_v1": {
+      "triples": 72,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 1,
+      "violations_by_shape": {
+        "EventDataEvidenceShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "EventDataEvidenceShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00403/e2",
+          "message": "空间事件缺少数据证据（detectedFromData 或 supportedByData）",
+          "path": null,
+          "value": "https://w3id.org/tc-sssao/inst/ssee_00403/e2",
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:SpaceDebris": 1,
+        "unknown_slot:hasCatalogNumber": 1,
+        "entity_typed:SpaceObject": 2,
+        "entity_typed:Orbit": 2,
+        "entity_typed:Payload": 1,
+        "event_typed:AvoidanceMeasure": 1,
+        "event_typed:CollisionRiskEvent": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "coercion_failure": 3,
+        "coercion_failure:hasEndTime": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "coercion_failure:hasStartTime": 1,
+        "provenance:ObservationData": 3,
+        "provenance:AssessmentData": 1,
+        "causal_typed:InhibitingCausalAssertion": 1
+      }
+    },
+    "c_l1": {
+      "triples": 72,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:SpaceDebris": 1,
+        "unknown_slot:hasCatalogNumber": 1,
+        "entity_typed:SpaceObject": 2,
+        "entity_typed:Orbit": 2,
+        "entity_typed:Payload": 1,
+        "event_typed:AvoidanceMeasure": 1,
+        "event_typed:CollisionRiskEvent": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "coercion_failure": 3,
+        "coercion_failure:hasEndTime": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "coercion_failure:hasStartTime": 1,
+        "provenance:ObservationData": 3,
+        "provenance:AssessmentData": 1,
+        "causal_typed:InhibitingCausalAssertion": 1
+      }
+    },
+    "c_full": {
+      "triples": 72,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:SpaceDebris": 1,
+        "unknown_slot:hasCatalogNumber": 1,
+        "entity_typed:SpaceObject": 2,
+        "entity_typed:Orbit": 2,
+        "entity_typed:Payload": 1,
+        "event_typed:AvoidanceMeasure": 1,
+        "event_typed:CollisionRiskEvent": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "coercion_failure": 3,
+        "coercion_failure:hasEndTime": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "coercion_failure:hasStartTime": 1,
+        "provenance:ObservationData": 3,
+        "provenance:AssessmentData": 1,
+        "causal_typed:InhibitingCausalAssertion": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "AvoidanceMeasure",
+          "slots": {
+            "hasMeasureType": "PDAM",
+            "respondsToEvent": "c0_e2"
+          },
+          "evidence_quote": "A second PDAM was conducted on 14 March 2023 at 11:54 GMT to avoid a high-risk conjunction with Cosmos 1408 debris (1982-092PZ, Catalog Number 49982)."
+        },
+        {
+          "local_id": "c0_e2",
+          "class": "CollisionRiskEvent",
+          "slots": {
+            "hasOccurrenceTime": "2023-03-14T11:54:00Z",
+            "hasPrimaryObject": "obj_norad_49982",
+            "hasSecondaryObject": "c0_o2",
+            "hasSpatialRelationship": "high-risk conjunction"
+          },
+          "evidence_quote": "A second PDAM was conducted on 14 March 2023 at 11:54 GMT to avoid a high-risk conjunction with Cosmos 1408 debris (1982-092PZ, Catalog Number 49982)."
+        },
+        {
+          "local_id": "c1_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "c1_o1",
+            "hasManeuverType": "posigrade",
+            "affectsObject": "obj_norad_25544",
+            "hasEndTime": "2021-11-XXTXX:XX:XXZ",
+            "hasOccurrenceTime": "2021-11-XXTXX:XX:XXZ",
+            "hasStartTime": "2021-11-XXTXX:XX:XXZ",
+            "involvesObject": [
+              "c1_o1",
+              "obj_norad_25544"
+            ]
+          },
+          "evidence_quote": "The 83P Progress vehicle’s thrusters were again used to perform a 0.3 m/s posigrade maneuver."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_49982",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 87.6
+          }
+        },
+        {
+          "local_id": "obj_norad_49982",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasObjectID": "1982-092PZ",
+            "hasObjectName": "COSMOS 1408 DEB",
+            "hasCatalogNumber": 49982,
+            "hasOrbit": "orbit_norad_49982"
+          },
+          "_linked": {
+            "norad": 49982,
+            "method": "cospar",
+            "satcat_name": "COSMOS 1408 DEB",
+            "object_type": "DEB",
+            "launch_date": "1982-09-16"
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "SpaceObject",
+          "slots": {
+            "hasOrbit": "c0_o3"
+          }
+        },
+        {
+          "local_id": "c0_o3",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c1_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "83P Progress",
+            "hasOrbit": "c1_o1_orbit"
+          }
+        },
+        {
+          "local_id": "orbit_norad_25544",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 92.93
+          }
+        },
+        {
+          "local_id": "obj_norad_25544",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "1998-067A",
+            "hasOrbit": "orbit_norad_25544",
+            "hasObjectName": "ISS (ZARYA)"
+          },
+          "_linked": {
+            "norad": 25544,
+            "method": "alias",
+            "satcat_name": "ISS (ZARYA)",
+            "object_type": "PAY",
+            "launch_date": "1998-11-20"
+          }
+        },
+        {
+          "local_id": "c1_o1_orbit",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": [
+        {
+          "local_id": "c1",
+          "class": "InhibitingCausalAssertion",
+          "cause": "c0_e1",
+          "effect": "c0_e2",
+          "slots": {
+            "hasCausalMechanism": "ISS performed an orbit maneuver to avoid a high-risk conjunction with Cosmos 1408 debris.",
+            "hasCausalConfidence": 0.9
+          },
+          "evidence_quote": "A second PDAM was conducted on 14 March 2023 at 11:54 GMT to avoid a high-risk conjunction with Cosmos 1408 debris (1982-092PZ, Catalog Number 49982)."
+        }
+      ]
+    }
+  }
+}

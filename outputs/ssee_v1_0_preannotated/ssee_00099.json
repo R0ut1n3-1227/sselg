@@ -1,0 +1,120 @@
+{
+  "text_id": "ssee_00099",
+  "issue": "ODQNv24i1",
+  "page": 9,
+  "split": "train",
+  "tags": [
+    "DebrisRiskEvent"
+  ],
+  "text": "Dr. Heather Cowardin delivered the status of the Space Debris Sensor (SDS) aboard the ISS and ODPO’s continuing efforts with in situ measurements of the orbital debris environment. The SDS experiment has ended, and the payload was disposed on the Cygnus Northrop Grumman (NG)-12 mission in January 2020. Dr. Mark Matney then gave the status on the development of the NASA ODPO Orbital Debris Engineering Model (ORDEM) v. 3.1. The ORDEM 3.1 version updates the radar, optical, and in situ data sets used in its predecessor, ORDEM 3.0, to better characterize the modern orbital debris environment.",
+  "link_details": [
+    {
+      "mention": "SDS payload",
+      "old_id": "c1_payload",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 106,
+        "latency_s": 1.86
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 285,
+        "latency_s": 5.38
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00099",
+    "b_v1": {
+      "triples": 6,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 1
+      }
+    },
+    "c_l1": {
+      "triples": 6,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 1
+      }
+    },
+    "c_full": {
+      "triples": 6,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [
+        {
+          "local_id": "c1_payload",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "SDS payload",
+            "hasOperatorName": "Northrop Grumman",
+            "hasOrbit": "c1_o1"
+          }
+        },
+        {
+          "local_id": "c1_o1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "events": [
+    {
+      "local_id": "e_mnv",
+      "class": "OrbitManeuverEvent",
+      "slots": {
+        "hasOccurrenceTime": "2022-12-01T11:01:26.409216Z",
+        "hasManeuverType": "orbit raise (TLE-detected)",
+        "affectsObject": "obj_norad_25544",
+        "involvesObject": [
+          "obj_norad_25544"
+        ],
+        "changesOrbit": "orb_iss",
+        "occursInOrbit": "orb_iss"
+      },
+      "evidence_quote": "TLE semi-major axis jump +2.1143 km on 2022-12-01 (pre 6793.834 km → post 6795.854 km, drag trend -86.8 m/day)"
+    },
+    {
+      "local_id": "e_app",
+      "class": "ApproachEvent",
+      "slots": {
+        "hasOccurrenceTime": "2022-12-14T01:39:49Z",
+        "hasPrimaryObject": "obj_norad_25544",
+        "hasSecondaryObject": "obj_norad_52960",
+        "hasRelativeDistance": 138.59,
+        "hasSpatialRelationship": "conjunction",
+        "occursInOrbit": "orb_iss"
+      },
+      "evidence_quote": "SGP4 propagation of real TLEs: ISS vs FREGAT DEB minimum relative distance 138.59 km at TCA 2022-12-14T01:39:49Z (window 2022-12-06~2023-01-05)"
+    },
+    {
+      "local_id": "e_risk",
+      "class": "CollisionRiskEvent",
+      "slots": {
+        "hasOccurrenceTime": "2022-12-21T13:42:00Z",
+        "hasPrimaryObject": "obj_norad_25544",
+        "hasSecondaryObject": "obj_norad_52960",
+        "hasSpatialRelationship": "conjunction",
+        "occursInOrbit": "orb_iss"
+      },
+      "evidence_quote": "This collision avoidance maneuver took place at 13:42 GMT on 21 December 2022, and it raised the apogee"
+    }
+  ],
+  "entities": [
+    {
+      "local_id": "obj_norad_25544",
+      "class": "SpaceObject",
+      "slots": {
+        "hasObjectID": "25544",
+        "hasObjectName": "ISS (ZARYA)",
+        "hasOrbit": "orb_iss"
+      }
+    },
+    {
+      "local_id": "obj_norad_52960",
+      "class": "SpaceObject",
+      "slots": {
+        "hasObjectID": "52960",
+        "hasObjectName": "FREGAT DEB",
+        "hasOrbit": "orb_deb"
+      }
+    },
+    {
+      "local_id": "orb_iss",
+      "class": "Orbit",
+      "slots": {
+        "hasOrbitType": "LEO",
+        "hasSemiMajorAxis": 6795.9
+      }
+    },
+    {
+      "local_id": "orb_deb",
+      "class": "Orbit",
+      "slots": {
+        "hasOrbitType": "LEO",
+        "hasSemiMajorAxis": 7870.1
+      }
+    }
+  ],
+  "causal_assertions": []
+}

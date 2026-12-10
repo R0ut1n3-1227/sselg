@@ -1,0 +1,130 @@
+{
+  "text_id": "ssee_00836",
+  "issue": "ODQNv24i1",
+  "page": 9,
+  "split": "train",
+  "tags": [
+    "TrackingEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "Dr. Tim Kennedy provided an update on the measurement of the orbital debris environment using the Haystack Ultrawideband Satellite Imaging (HUSIR), Haystack Auxiliary (HAX), and Goldstone radars. These facilities provide observations (without tracking) of particles smaller than those that are trackable by the SSN and its new Space Fence sensor.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 1,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 597,
+        "latency_s": 10.68
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00836",
+    "b_v1": {
+      "triples": 16,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ObservationSystem": 3,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 16,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ObservationSystem": 3,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 16,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ObservationSystem": 3,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 观测系统数据挂载: os1.generatesData→data_e1（原值 ['data1']）",
+      "L1 观测系统数据挂载: os2.generatesData→data_e1（原值 ['data2']）",
+      "L1 观测系统数据挂载: os3.generatesData→data_e1（原值 ['data3']）"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "e1",
+          "class": "DetectionEvent",
+          "slots": {},
+          "evidence_quote": "Dr. Tim Kennedy provided an update on the measurement of the orbital debris environment using the Haystack Ultrawideband Satellite Imaging (HUSIR), Haystack Auxiliary (HAX), and Goldstone radars."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "os1",
+          "class": "ObservationSystem",
+          "slots": {
+            "generatesData": "data_e1",
+            "hasLocation": "Haystack Observatory"
+          },
+          "evidence_quote": "Haystack Ultrawideband Satellite Imaging (HUSIR)"
+        },
+        {
+          "local_id": "os2",
+          "class": "ObservationSystem",
+          "slots": {
+            "generatesData": "data_e1",
+            "hasLocation": "Haystack Observatory"
+          },
+          "evidence_quote": "Haystack Auxiliary (HAX)"
+        },
+        {
+          "local_id": "os3",
+          "class": "ObservationSystem",
+          "slots": {
+            "generatesData": "data_e1",
+            "hasLocation": "Goldstone Deep Space Communications Complex"
+          },
+          "evidence_quote": "Goldstone radars"
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "text_id": "ssee_01014",
+  "issue": "ODQNv26i1",
+  "page": 4,
+  "split": "test",
+  "tags": [
+    "FragmentationEvent",
+    "TrackingEvent"
+  ],
+  "text": "In addition to the HUSIR and Goldstone measurement data, MIT/LL, in coordination with the 18 SPCS, also generously shared a unique Space Fence data set with the ODPO. The data consists of the initial two passes of the Cosmos 1408 fragment cloud over the Space Fence on Kwajalein Atoll. The ODPO analyzed the data in a way similar to the analyses of the HUSIR and Goldstone radar data to characterize the observed population. Figure 7 is a composite plot showing the cumulative size distribution of the Cosmos 1408 fragments, from large to small, as estimated from different measurement data. Measurement uncertainties are shown as the dotted curves.The black curve is the SSBM prediction of the cumulative fragment size distribution based on the mass of the Cosmos 1408 spacecraft. Overall, the SSBM prediction matches well with the available measurement data over a wide size range, from the 10 cm and larger fragments tracked by the SSN to fragments as small as approximately 3 mm based on the Goldstone data. The good agreement between the SSBM and measurement data validates ODPO’s prediction of the Cosmos 1408 ASAT fragments and ODPO’s risk assessments for the ISS and NASA robotic missions in LEO.",
+  "link_details": [
+    {
+      "mention": "Cosmos 1408 fragment cloud",
+      "old_id": "c0_o2",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 464,
+        "latency_s": 8.4
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 67,
+        "latency_s": 1.2
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.48
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 74,
+        "latency_s": 1.33
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 75,
+        "latency_s": 1.47
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_01014",
+    "b_v1": {
+      "triples": 18,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Orbit": 1,
+        "entity_typed:SpaceObject": 1,
+        "event_typed:TrackingEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 18,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Orbit": 1,
+        "entity_typed:SpaceObject": 1,
+        "event_typed:TrackingEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 18,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Orbit": 1,
+        "entity_typed:SpaceObject": 1,
+        "event_typed:TrackingEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "TrackingEvent",
+          "slots": {
+            "occursInOrbit": "c0_o1",
+            "hasOccurrenceTime": "2022-01-01T00:00:00Z",
+            "hasStartTime": "2022-01-01T00:00:00Z",
+            "hasEndTime": "2022-01-01T00:00:00Z",
+            "involvesObject": "c0_o2",
+            "affectsObject": "c0_o2"
+          },
+          "evidence_quote": "The data consists of the initial two passes of the Cosmos 1408 fragment cloud over the Space Fence on Kwajalein Atoll."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectName": "Cosmos 1408 fragment cloud",
+            "hasOrbit": "c0_o1"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

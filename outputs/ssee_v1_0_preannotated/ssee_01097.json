@@ -1,0 +1,88 @@
+{
+  "text_id": "ssee_01097",
+  "issue": "ODQNv27i2",
+  "page": 5,
+  "split": "train",
+  "tags": [
+    "DetectionEvent",
+    "TrackingEvent"
+  ],
+  "text": "Some trends are also evident in a quarter-by-quarter look at relative numbers of objects in four main categories. Figure 2 shows the number of new objects each quarter in the debris, large constellation (over 100 satellites), small constellation/single satellite payloads, and rocket bodies’ category. Over the past two years, the launch cadence has increased. It should be noted that the number of rocket bodies in the catalog do not represent all launches, as many larger rocket upper stages perform a targeted de-orbit burn at end of mission and are never tracked for more than one or two rotations. The launch cadence also shows a periodicity, with fewer launches in the first quarter and a slow ramp-up over the course of the year.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.44
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.43
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_01097",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

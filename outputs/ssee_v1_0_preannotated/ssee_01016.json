@@ -1,0 +1,216 @@
+{
+  "text_id": "ssee_01016",
+  "issue": "ODQNv27i2",
+  "page": 2,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent"
+  ],
+  "text": "Orbital Debris Quarterly News 2 Three Minor Breakups continued from page 1 dry mass (estimated) stage (2023-019D, Catalog Number 55565) was in a 442 × 357 km altitude, 37.2° inclination orbit when it broke up. This was the second launch of the SSLV. In addition to the SS3 parent body, five fragments (piece tags F-K, Catalog Numbers 55567, 55568, and 55737-9) were cataloged. All five breakup fragments reentered between 07 and 24 March 2023.",
+  "link_details": [
+    {
+      "mention": "55565",
+      "old_id": "c0_o1",
+      "method": "norad",
+      "norad": 55565,
+      "cospar": "2023-019D",
+      "class": "SpaceObject→RocketBody",
+      "orbit": "LEO/LowEarthOrbit/T=87.41min",
+      "global_id": "obj_norad_55565"
+    },
+    {
+      "mention": "SS3",
+      "old_id": "c1_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 330,
+        "latency_s": 5.88
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 297,
+        "latency_s": 5.32
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 0,
+      "tok": 170,
+      "latency_s": 3.32
+    }
+  },
+  "repair": {
+    "text_id": "ssee_01016",
+    "b_v1": {
+      "triples": 42,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:RocketBody": 1,
+        "entity_typed:Orbit": 2,
+        "entity_typed:Satellite": 1,
+        "event_typed:FragmentationEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_l1": {
+      "triples": 42,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:RocketBody": 1,
+        "entity_typed:Orbit": 2,
+        "entity_typed:Satellite": 1,
+        "event_typed:FragmentationEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_full": {
+      "triples": 42,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:RocketBody": 1,
+        "entity_typed:Orbit": 2,
+        "entity_typed:Satellite": 1,
+        "event_typed:FragmentationEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_55565",
+            "hasEndTime": "2023-01-20T00:00:00Z",
+            "hasEventID": "55565",
+            "hasOccurrenceTime": "2023-01-20T00:00:00Z",
+            "hasStartTime": "2023-01-20T00:00:00Z",
+            "involvesObject": "obj_norad_55565",
+            "occursInOrbit": "c0_o2"
+          },
+          "evidence_quote": "dry mass (estimated) stage (2023-019D, Catalog Number 55565) was in a 442 × 357 km altitude, 37.2° inclination orbit when it broke up."
+        },
+        {
+          "local_id": "c1_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c1_o1",
+            "hasEndTime": "2023-03-24T00:00:00Z",
+            "hasEventID": "fragmentation-sslv-ss3",
+            "hasOccurrenceTime": "2023-03-07T00:00:00Z",
+            "hasStartTime": "2023-03-07T00:00:00Z",
+            "involvesObject": "c1_o1",
+            "occursInOrbit": "c1_o2"
+          },
+          "evidence_quote": "All five breakup fragments reentered between 07 and 24 March 2023."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_55565",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 87.41
+          }
+        },
+        {
+          "local_id": "obj_norad_55565",
+          "class": "RocketBody",
+          "slots": {
+            "hasObjectID": "2023-019D",
+            "hasOrbit": "orbit_norad_55565",
+            "hasObjectName": "SS3 R/B"
+          },
+          "_linked": {
+            "norad": 55565,
+            "method": "norad",
+            "satcat_name": "SS3 R/B",
+            "object_type": "R/B",
+            "launch_date": "2023-02-10"
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c1_o1",
+          "class": "Satellite",
+          "slots": {
+            "hasObjectID": "SS3",
+            "hasOrbit": "c1_o2"
+          }
+        },
+        {
+          "local_id": "c1_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

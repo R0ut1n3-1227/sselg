@@ -1,0 +1,280 @@
+{
+  "text_id": "ssee_00187",
+  "issue": "ODQNv18i1",
+  "page": 9,
+  "split": "test",
+  "tags": [
+    "TrackingEvent"
+  ],
+  "text": "-5) CHINA 737 757 98.0 0 0 2013-069A PROGRESS M-21M RUSSIA 413 420 51.7 1 0 2013-070A CHANG'E 3 CHINA LUNAR SURFACE 0 0 2013-071A SES-8 LUXEMBOURG 35783 35791 0.1 1 0 2013-072A USA 247 USA NO ELEMS. AVAILABLE 1 0 2013-072 (12 additional payloads) USA 2013-073A INMARSAT 5-F1 INMARSAT EN ROUTE TO GEO 1 1 2013-074A GAIA ESA HELIOCENTRIC 0 0 2013-075A TKSAT 1 BOLIVIA 35774 35799 0.3 1 0 2013-076A COSMOS 2488 RUSSIA 1479 1509 82.5 1 1 2013-076B COSMOS 2489 RUSSIA 1482 1511 82.5 2013-076C COSMOS 2490 RUSSIA 1481 1510 82.5 2013-077A EXPRESS AM-5 RUSSIA EN ROUTE TO GEO 1 1 2013-078A AIST 1 RUSSIA 600 625 82.4 1 1 2013-078B SKRL-756A RUSSIA 600 625 82.4 2013-078C SKRL-756B RUSSIA 600 625 82.4 INTERNATIONAL SPACE MISSIONS 1 October 2013 – 31 December 2013 SATELLITE BOX SCORE (as of 1 January 2014, cataloged by the U.S. SPACE SURVEILLANCE NETWORK) Visit the NASA Orbital Debris Program Office Website www.orbitaldebris.jsc.nasa.gov Technical Editor J.-C. Liou Managing Editor Debi Shoots Correspondence concerning the ODQN can be sent to:",
+  "link_details": [
+    {
+      "mention": "2013-069A",
+      "old_id": "c0_o1",
+      "method": "cospar",
+      "norad": 39456,
+      "cospar": "2013-069A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=92.87min",
+      "global_id": "obj_norad_39456"
+    },
+    {
+      "mention": "2013-070A",
+      "old_id": "c0_o2",
+      "method": "cospar",
+      "norad": 39458,
+      "cospar": "2013-070A",
+      "class": "Satellite→Payload",
+      "orbit": "?/Orbit/T=?min",
+      "global_id": "obj_norad_39458"
+    },
+    {
+      "mention": "2013-071A",
+      "old_id": "c0_o3",
+      "method": "cospar",
+      "norad": 39460,
+      "cospar": "2013-071A",
+      "class": "Satellite→Payload",
+      "orbit": "GEO/EarthOrbit/T=1436.12min",
+      "global_id": "obj_norad_39460"
+    },
+    {
+      "mention": "USA 247",
+      "old_id": "c0_o4",
+      "method": "name",
+      "norad": 39462,
+      "cospar": "2013-072A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=107.35min",
+      "global_id": "obj_norad_39462"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 486,
+        "latency_s": 8.54
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 75,
+        "latency_s": 1.38
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 72,
+        "latency_s": 1.3
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 38,
+        "latency_s": 0.72
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 41,
+        "latency_s": 0.75
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00187",
+    "b_v1": {
+      "triples": 42,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:Payload": 4,
+        "entity_typed:Orbit": 1,
+        "entity_typed:EarthOrbit": 1
+      }
+    },
+    "c_l1": {
+      "triples": 42,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:Payload": 4,
+        "entity_typed:Orbit": 1,
+        "entity_typed:EarthOrbit": 1
+      }
+    },
+    "c_full": {
+      "triples": 42,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:Payload": 4,
+        "entity_typed:Orbit": 1,
+        "entity_typed:EarthOrbit": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [
+        {
+          "local_id": "orbit_norad_39456",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 92.87
+          }
+        },
+        {
+          "local_id": "obj_norad_39456",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2013-069A",
+            "hasObjectName": "PROGRESS-M 21M",
+            "hasLaunchCountry": "RUSSIA",
+            "hasMass": 413,
+            "hasSize": 51.7,
+            "hasOperatorName": "Russia",
+            "hasOrbit": "orbit_norad_39456"
+          },
+          "_linked": {
+            "norad": 39456,
+            "method": "cospar",
+            "satcat_name": "PROGRESS-M 21M",
+            "object_type": "PAY",
+            "launch_date": "2013-11-25"
+          }
+        },
+        {
+          "local_id": "orbit_norad_39458",
+          "class": "Orbit",
+          "slots": {}
+        },
+        {
+          "local_id": "obj_norad_39458",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2013-070A",
+            "hasObjectName": "CHANG'E-3",
+            "hasLaunchCountry": "CHINA",
+            "hasMass": 0,
+            "hasSize": 0,
+            "hasOperatorName": "China",
+            "hasOrbit": "orbit_norad_39458"
+          },
+          "_linked": {
+            "norad": 39458,
+            "method": "cospar",
+            "satcat_name": "CHANG'E-3",
+            "object_type": "PAY",
+            "launch_date": "2013-12-01"
+          }
+        },
+        {
+          "local_id": "orbit_norad_39460",
+          "class": "EarthOrbit",
+          "slots": {
+            "hasOrbitType": "GEO",
+            "hasOrbitalPeriod": 1436.12
+          }
+        },
+        {
+          "local_id": "obj_norad_39460",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2013-071A",
+            "hasObjectName": "SES-8",
+            "hasLaunchCountry": "LUXEMBOURG",
+            "hasMass": 35783,
+            "hasSize": 0.1,
+            "hasOperatorName": "Luxembourg",
+            "hasOrbit": "orbit_norad_39460"
+          },
+          "_linked": {
+            "norad": 39460,
+            "method": "cospar",
+            "satcat_name": "SES-8",
+            "object_type": "PAY",
+            "launch_date": "2013-12-03"
+          }
+        },
+        {
+          "local_id": "orbit_norad_39462",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 107.35
+          }
+        },
+        {
+          "local_id": "obj_norad_39462",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2013-072A",
+            "hasObjectName": "USA 247",
+            "hasLaunchCountry": "USA",
+            "hasMass": 0,
+            "hasSize": 0,
+            "hasOperatorName": "USA",
+            "hasOrbit": "orbit_norad_39462"
+          },
+          "_linked": {
+            "norad": 39462,
+            "method": "name",
+            "satcat_name": "USA 247",
+            "object_type": "PAY",
+            "launch_date": "2013-12-06"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

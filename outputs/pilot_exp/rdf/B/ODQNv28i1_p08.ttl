@@ -1,0 +1,15 @@
+@prefix tc: <https://w3id.org/tc-sssao#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv28i1_p08/o1> a tc:Orbit ;
+    tc:hasObjectName "Orbit of HST"^^xsd:string ;
+    tc:hasOperatorName "NASA"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv28i1_p08/o2> a tc:SpaceDebris ;
+    tc:hasObjectID "HST_MLI"^^xsd:string ;
+    tc:hasObjectName "HST MLI"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv28i1_p08/o3> a tc:Orbit ;
+    tc:hasObjectName "Orbit of returned in situ materials"^^xsd:string ;
+    tc:hasOperatorName "NASA"^^xsd:string .
+

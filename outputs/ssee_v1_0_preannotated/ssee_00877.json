@@ -1,0 +1,87 @@
+{
+  "text_id": "ssee_00877",
+  "issue": "ODQNv22i1",
+  "page": 8,
+  "split": "train",
+  "tags": [
+    "ResponseMeasure"
+  ],
+  "text": "Orbital Debris Quarterly News 8 continued from page 7 CubeSat Study Therefore, it is recommended that CubeSats follow the same 25-year rule as other payloads in order to avoid deterioration of mid-LEO altitudes (approximately 600-1000 km). At this time, it is not recommended that CubeSats be required to observe a different PMD standard than that applied to their larger cousins; specifically the 25-year rule. While PMD capabilities for small satellites still are under development, the outcomes of this study indicate that such technology is critical for successful long-term use of satellites in near-Earth space.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 82,
+        "latency_s": 1.5
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 94,
+        "latency_s": 1.67
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00877",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

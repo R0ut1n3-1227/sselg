@@ -1,0 +1,178 @@
+{
+  "text_id": "ssee_00056",
+  "issue": "ODQNv23i1",
+  "page": 2,
+  "split": "test",
+  "tags": [
+    "DebrisRiskEvent"
+  ],
+  "text": "In addition to the parent body, 12 debris (piece tags L-X inclusive) have entered the publicly-available U.S. Satellite Catalog. A Gabbard plot of this debris cloud is presented in Fig. 2. At the time of reporting, more than 30 pieces have been observed by the SSN sensor network. This piece count will be updated in the ODQN and in revisions to the NASA History of On-orbit Satellite Fragmentations as debris cloud cataloging develops. ♦",
+  "link_details": [
+    {
+      "mention": "L-X",
+      "old_id": "c0_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "c1_o1",
+      "old_id": "c1_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 370,
+        "latency_s": 6.66
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 338,
+        "latency_s": 6.12
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 0,
+      "tok": 174,
+      "latency_s": 3.31
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00056",
+    "b_v1": {
+      "triples": 25,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 1,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00056/c0_o1",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceDebris": 2,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_l1": {
+      "triples": 26,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceDebris": 2,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_full": {
+      "triples": 26,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceDebris": 2,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 重复ID重命名: c1_o1(Orbit) → c1_o1_x1",
+      "L1 悬空对象引用删除: c0_o1.hasOrbit ['']",
+      "L1 R16 补轨道链接: c0_o1→c1_o1_x1"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "involvesObject": "c0_o1"
+          },
+          "evidence_quote": "A Gabbard plot of this debris cloud is presented in Fig. 2."
+        },
+        {
+          "local_id": "c1_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "occursInOrbit": "c1_o1",
+            "involvesObject": "c1_o1",
+            "hasOccurrenceTime": "2023-04-01T00:00:00Z"
+          },
+          "evidence_quote": "At the time of reporting, more than 30 pieces have been observed by the SSN sensor network."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasObjectID": "L-X",
+            "hasOperatorName": "U.S.",
+            "hasOrbit": "c1_o1_x1"
+          }
+        },
+        {
+          "local_id": "c1_o1",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasOrbit": "c1_o1_x1"
+          }
+        },
+        {
+          "local_id": "c1_o1_x1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

@@ -1,0 +1,878 @@
+{
+  "text_id": "ssee_01162",
+  "issue": "ODQNv24i3",
+  "page": 14,
+  "split": "train",
+  "tags": [
+    "TrackingEvent"
+  ],
+  "text": "Debris 1998-067 ISS Dispensed Payloads VARIOUS 417 420 51.6 2 0 0 2020-016A DRAGON CRS-20 USA 408 422 51.6 0 0 2 2020-017A BEIDOU 3 G2 CHINA 35776 35798 2.9 0 1 0 2020-018A COSMOS 2545 (GLONASS) RUSSIA 19112 19147 64.8 0 1 0 2020-019A STARLINK-1279 USA 484 486 53.0 59 0 4 2020-020A ONEWEB-0066 UK 583 614 87.6 33 0 0 2020-021A YAOGAN-30 R CHINA 595 602 35.0 0 1 0 2020-021B YAOGAN-30 S CHINA 597 600 35.0 2020-021C YAOGAN-30T CHINA 590 602 35.0 2020-022A TDO 2 SPACECRAFT USA 201 35460 26.5 0 1 0 2020-022B AEHF 6 (USA 298) USA EN ROUTETO GEO 2020-023A SOYUZ MS-16 RUSSIA 417 420 51.7 0 1 0 2019-022M AC 10 PROBE (FULLER) USA 453 457 51.64 0 0 0 2020-024A NOUR 01 IRAN 420 439 59.8 0 1 0 2020-025A STARLINK-1329 USA 549 551 53.0 59 0 4 2020-026A PROGRESS MS-14 RUSSIA 417 420 51.7 0 1 0 2020-027A XZF CAPSULE CHINA 521 3044 40.9 0 1 0 2020-027B INFLATABLETESTMODULE CHINA 164 367 41.1 2020-028A XINGYUN-2 01 CHINA 555 574 97.6 0 1 0 2020-028B XINGYUN-2 02 CHINA 556 574 97.6 2020-011D ULTP USA 476 486 51.65 0 0 0 2020-029A USA 299 USA NO ELEMS.AVAILABLE 0 0 0 2020-029B USA 300 USA NO ELEMS.AVAILABLE 2020-030A HTV-9 JAPAN 417 420 51.7 0 0 0 2020-031A COSMOS 2546 RUSSIA 1689 38663 63.8 0 1 0 2020-032A XJS G CHINA 467 485 35.0 0 0 1 2020-032B XJS H CHINA 466 486 35.0 2020-033A CREW DRAGON DEMO-2 USA 417 420 51.7 0 0 0 2020-034A HEAD-4 CHINA 484 502 97.3 0 0 3 2020-034B GAOFEN 9 02 CHINA 486 504 97.3 (as of 30 June 2020, cataloged by the U.S. SPACE SURVEILLANCE NETWORK)",
+  "link_details": [
+    {
+      "mention": "1998-067",
+      "old_id": "c0_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "2020-016A",
+      "old_id": "c0_o3",
+      "method": "cospar",
+      "norad": 45341,
+      "cospar": "2020-016A",
+      "class": "SpaceObject→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=92.86min",
+      "global_id": "obj_norad_45341"
+    },
+    {
+      "mention": "2020-017A",
+      "old_id": "c0_o5",
+      "method": "cospar",
+      "norad": 45344,
+      "cospar": "2020-017A",
+      "class": "SpaceObject→Payload",
+      "orbit": "GEO/EarthOrbit/T=1436.1min",
+      "global_id": "obj_norad_45344"
+    },
+    {
+      "mention": "2020-018A",
+      "old_id": "c0_o7",
+      "method": "cospar",
+      "norad": 45358,
+      "cospar": "2020-018A",
+      "class": "SpaceObject→Payload",
+      "orbit": "MEO/EarthOrbit/T=675.73min",
+      "global_id": "obj_norad_45358"
+    },
+    {
+      "mention": "2020-019A",
+      "old_id": "c0_o9",
+      "method": "cospar",
+      "norad": 45360,
+      "cospar": "2020-019A",
+      "class": "SpaceObject→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=87.78min",
+      "global_id": "obj_norad_45360"
+    },
+    {
+      "mention": "USA 484",
+      "old_id": "c1_o1",
+      "method": "name",
+      "norad": 62553,
+      "cospar": "2025-005X",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=96.21min",
+      "global_id": "obj_norad_62553"
+    },
+    {
+      "mention": "YAOGAN-30 R",
+      "old_id": "c1_o3",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "TDO 2",
+      "old_id": "c1_o7",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "2020-026A",
+      "old_id": "c3_o1",
+      "method": "cospar",
+      "norad": 45595,
+      "cospar": "2020-026A",
+      "class": "SpaceObject→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=92.95min",
+      "global_id": "obj_norad_45595"
+    },
+    {
+      "mention": "2020-027A",
+      "old_id": "c3_o2",
+      "method": "cospar",
+      "norad": 45599,
+      "cospar": "2020-027A",
+      "class": "SpaceObject→Payload",
+      "orbit": "HEO/EarthOrbit/T=122.28min",
+      "global_id": "obj_norad_45599"
+    },
+    {
+      "mention": "2020-027B",
+      "old_id": "c3_o3",
+      "method": "cospar",
+      "norad": 45600,
+      "cospar": "2020-027B",
+      "class": "SpaceObject→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=89.82min",
+      "global_id": "obj_norad_45600"
+    },
+    {
+      "mention": "2020-028A",
+      "old_id": "c3_o4",
+      "method": "cospar",
+      "norad": 45602,
+      "cospar": "2020-028A",
+      "class": "SpaceObject→Payload",
+      "orbit": "SSO/LowEarthOrbit/T=95.21min",
+      "global_id": "obj_norad_45602"
+    },
+    {
+      "mention": "2020-028B",
+      "old_id": "c3_o5",
+      "method": "cospar",
+      "norad": 45603,
+      "cospar": "2020-028B",
+      "class": "SpaceObject→Payload",
+      "orbit": "SSO/LowEarthOrbit/T=95.23min",
+      "global_id": "obj_norad_45603"
+    },
+    {
+      "mention": "556",
+      "old_id": "c4_o1",
+      "method": "norad",
+      "norad": 556,
+      "cospar": "1961-015GN",
+      "class": "SpaceObject→SpaceDebris",
+      "orbit": "LEO/LowEarthOrbit/T=89.96min",
+      "global_id": "obj_norad_556"
+    },
+    {
+      "mention": "574",
+      "old_id": "c4_o2",
+      "method": "norad",
+      "norad": 574,
+      "cospar": "1963-014A",
+      "class": "SpaceObject→Payload",
+      "orbit": "MEO/EarthOrbit/T=166.42min",
+      "global_id": "obj_norad_574"
+    },
+    {
+      "mention": "2020-011D",
+      "old_id": "c4_o3",
+      "method": "cospar",
+      "norad": 45605,
+      "cospar": "2020-011D",
+      "class": "SpaceObject→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=87.41min",
+      "global_id": "obj_norad_45605"
+    },
+    {
+      "mention": "2020-029A",
+      "old_id": "c4_o4",
+      "method": "cospar",
+      "norad": 45606,
+      "cospar": "2020-029A",
+      "class": "SpaceObject→Payload",
+      "orbit": "?/Orbit/T=?min",
+      "global_id": "obj_norad_45606"
+    },
+    {
+      "mention": "2020-029B",
+      "old_id": "c4_o5",
+      "method": "cospar",
+      "norad": 45610,
+      "cospar": "2020-029B",
+      "class": "SpaceObject→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=91.05min",
+      "global_id": "obj_norad_45610"
+    },
+    {
+      "mention": "2020-030A",
+      "old_id": "c4_o6",
+      "method": "cospar",
+      "norad": 45607,
+      "cospar": "2020-030A",
+      "class": "SpaceObject→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=92.85min",
+      "global_id": "obj_norad_45607"
+    },
+    {
+      "mention": "2020-031A",
+      "old_id": "c4_o7",
+      "method": "cospar",
+      "norad": 45608,
+      "cospar": "2020-031A",
+      "class": "SpaceObject→Payload",
+      "orbit": "HEO/EarthOrbit/T=717.75min",
+      "global_id": "obj_norad_45608"
+    },
+    {
+      "mention": "2020-032A",
+      "old_id": "c4_o8",
+      "method": "cospar",
+      "norad": 45611,
+      "cospar": "2020-032A",
+      "class": "SpaceObject→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=87.94min",
+      "global_id": "obj_norad_45611"
+    },
+    {
+      "mention": "(清理未引用占位轨道 ×10)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 6,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 807,
+        "latency_s": 13.94
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 725,
+        "latency_s": 11.59
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 95,
+        "latency_s": 1.57
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 798,
+        "latency_s": 12.39
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 566,
+        "latency_s": 8.8
+      },
+      {
+        "chunk": 5,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 93,
+        "latency_s": 1.52
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_01162",
+    "b_v1": {
+      "triples": 190,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 2,
+        "entity_typed:Orbit": 4,
+        "entity_typed:LowEarthOrbit": 12,
+        "entity_typed:Payload": 17,
+        "entity_typed:EarthOrbit": 5,
+        "entity_typed:Satellite": 1,
+        "entity_typed:SpaceDebris": 1
+      }
+    },
+    "c_l1": {
+      "triples": 190,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 2,
+        "entity_typed:Orbit": 4,
+        "entity_typed:LowEarthOrbit": 12,
+        "entity_typed:Payload": 17,
+        "entity_typed:EarthOrbit": 5,
+        "entity_typed:Satellite": 1,
+        "entity_typed:SpaceDebris": 1
+      }
+    },
+    "c_full": {
+      "triples": 190,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 2,
+        "entity_typed:Orbit": 4,
+        "entity_typed:LowEarthOrbit": 12,
+        "entity_typed:Payload": 17,
+        "entity_typed:EarthOrbit": 5,
+        "entity_typed:Satellite": 1,
+        "entity_typed:SpaceDebris": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "1998-067",
+            "hasObjectName": "ISS Dispensed Payloads",
+            "hasLaunchCountry": "VARIOUS",
+            "hasMass": 417,
+            "hasSize": 420,
+            "hasOrbit": "c0_o2"
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "orbit_norad_45341",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 92.86
+          }
+        },
+        {
+          "local_id": "obj_norad_45341",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2020-016A",
+            "hasObjectName": "DRAGON CRS-20",
+            "hasLaunchCountry": "USA",
+            "hasMass": 408,
+            "hasSize": 422,
+            "hasOrbit": "orbit_norad_45341"
+          },
+          "_linked": {
+            "norad": 45341,
+            "method": "cospar",
+            "satcat_name": "DRAGON CRS-20",
+            "object_type": "PAY",
+            "launch_date": "2020-03-07"
+          }
+        },
+        {
+          "local_id": "orbit_norad_45344",
+          "class": "EarthOrbit",
+          "slots": {
+            "hasOrbitType": "GEO",
+            "hasOrbitalPeriod": 1436.1
+          }
+        },
+        {
+          "local_id": "obj_norad_45344",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2020-017A",
+            "hasObjectName": "BEIDOU-3 G2",
+            "hasLaunchCountry": "CHINA",
+            "hasMass": 35776,
+            "hasSize": 35798,
+            "hasOrbit": "orbit_norad_45344"
+          },
+          "_linked": {
+            "norad": 45344,
+            "method": "cospar",
+            "satcat_name": "BEIDOU-3 G2",
+            "object_type": "PAY",
+            "launch_date": "2020-03-09"
+          }
+        },
+        {
+          "local_id": "orbit_norad_45358",
+          "class": "EarthOrbit",
+          "slots": {
+            "hasOrbitType": "MEO",
+            "hasOrbitalPeriod": 675.73
+          }
+        },
+        {
+          "local_id": "obj_norad_45358",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2020-018A",
+            "hasObjectName": "COSMOS 2545 [GLONASS-M]",
+            "hasLaunchCountry": "RUSSIA",
+            "hasMass": 19112,
+            "hasSize": 19147,
+            "hasOrbit": "orbit_norad_45358"
+          },
+          "_linked": {
+            "norad": 45358,
+            "method": "cospar",
+            "satcat_name": "COSMOS 2545 [GLONASS-M]",
+            "object_type": "PAY",
+            "launch_date": "2020-03-16"
+          }
+        },
+        {
+          "local_id": "orbit_norad_45360",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 87.78
+          }
+        },
+        {
+          "local_id": "obj_norad_45360",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2020-019A",
+            "hasObjectName": "STARLINK-1279",
+            "hasLaunchCountry": "UNKNOWN",
+            "hasMass": 0,
+            "hasSize": 0,
+            "hasOrbit": "orbit_norad_45360"
+          },
+          "_linked": {
+            "norad": 45360,
+            "method": "cospar",
+            "satcat_name": "STARLINK-1279",
+            "object_type": "PAY",
+            "launch_date": "2020-03-18"
+          }
+        },
+        {
+          "local_id": "orbit_norad_62553",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 96.21
+          }
+        },
+        {
+          "local_id": "obj_norad_62553",
+          "class": "Payload",
+          "slots": {
+            "hasLaunchCountry": "USA",
+            "hasObjectID": "2025-005X",
+            "hasObjectName": "USA 484",
+            "hasOperatorName": "UK",
+            "hasOrbit": "orbit_norad_62553",
+            "hasSize": 53.0,
+            "hasMass": 59
+          },
+          "_linked": {
+            "norad": 62553,
+            "method": "name",
+            "satcat_name": "USA 484",
+            "object_type": "PAY",
+            "launch_date": "2025-01-10"
+          }
+        },
+        {
+          "local_id": "c1_o3",
+          "class": "Satellite",
+          "slots": {
+            "hasLaunchCountry": "CHINA",
+            "hasObjectID": "YAOGAN-30 R",
+            "hasObjectName": "YAOGAN-30",
+            "hasOperatorName": "CHINA",
+            "hasOrbit": "c1_o4",
+            "hasSize": 35.0,
+            "hasMass": 0
+          }
+        },
+        {
+          "local_id": "c1_o4",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c1_o7",
+          "class": "SpaceObject",
+          "slots": {
+            "hasLaunchCountry": "USA",
+            "hasObjectID": "TDO 2",
+            "hasObjectName": "SPACECRAFT",
+            "hasOperatorName": "USA",
+            "hasOrbit": "c1_o8",
+            "hasSize": 201,
+            "hasMass": 3
+          }
+        },
+        {
+          "local_id": "c1_o8",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "orbit_norad_45595",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 92.95
+          }
+        },
+        {
+          "local_id": "obj_norad_45595",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2020-026A",
+            "hasObjectName": "PROGRESS-MS 14",
+            "hasLaunchCountry": "RUSSIA",
+            "hasMass": 417,
+            "hasSize": 420,
+            "hasOrbit": "orbit_norad_45595"
+          },
+          "_linked": {
+            "norad": 45595,
+            "method": "cospar",
+            "satcat_name": "PROGRESS-MS 14",
+            "object_type": "PAY",
+            "launch_date": "2020-04-25"
+          }
+        },
+        {
+          "local_id": "orbit_norad_45599",
+          "class": "EarthOrbit",
+          "slots": {
+            "hasOrbitType": "HEO",
+            "hasOrbitalPeriod": 122.28
+          }
+        },
+        {
+          "local_id": "obj_norad_45599",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2020-027A",
+            "hasObjectName": "XZF CAPSULE",
+            "hasLaunchCountry": "CHINA",
+            "hasMass": 521,
+            "hasSize": 3044,
+            "hasOrbit": "orbit_norad_45599"
+          },
+          "_linked": {
+            "norad": 45599,
+            "method": "cospar",
+            "satcat_name": "XZF CAPSULE",
+            "object_type": "PAY",
+            "launch_date": "2020-05-05"
+          }
+        },
+        {
+          "local_id": "orbit_norad_45600",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 89.82
+          }
+        },
+        {
+          "local_id": "obj_norad_45600",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2020-027B",
+            "hasObjectName": "INFLATABLE TEST MODULE",
+            "hasLaunchCountry": "CHINA",
+            "hasMass": 164,
+            "hasSize": 367,
+            "hasOrbit": "orbit_norad_45600"
+          },
+          "_linked": {
+            "norad": 45600,
+            "method": "cospar",
+            "satcat_name": "INFLATABLE TEST MODULE",
+            "object_type": "PAY",
+            "launch_date": "2020-05-05"
+          }
+        },
+        {
+          "local_id": "orbit_norad_45602",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 95.21
+          }
+        },
+        {
+          "local_id": "obj_norad_45602",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2020-028A",
+            "hasObjectName": "XINGYUN-2 01",
+            "hasLaunchCountry": "CHINA",
+            "hasMass": 555,
+            "hasSize": 574,
+            "hasOrbit": "orbit_norad_45602"
+          },
+          "_linked": {
+            "norad": 45602,
+            "method": "cospar",
+            "satcat_name": "XINGYUN-2 01",
+            "object_type": "PAY",
+            "launch_date": "2020-05-12"
+          }
+        },
+        {
+          "local_id": "orbit_norad_45603",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 95.23
+          }
+        },
+        {
+          "local_id": "obj_norad_45603",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2020-028B",
+            "hasObjectName": "XINGYUN-2 02",
+            "hasLaunchCountry": "CHINA",
+            "hasMass": null,
+            "hasSize": null,
+            "hasOrbit": "orbit_norad_45603"
+          },
+          "_linked": {
+            "norad": 45603,
+            "method": "cospar",
+            "satcat_name": "XINGYUN-2 02",
+            "object_type": "PAY",
+            "launch_date": "2020-05-12"
+          }
+        },
+        {
+          "local_id": "orbit_norad_556",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 89.96
+          }
+        },
+        {
+          "local_id": "obj_norad_556",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasObjectID": "1961-015GN",
+            "hasLaunchCountry": "USA",
+            "hasObjectName": "THOR ABLESTAR DEB",
+            "hasOrbit": "orbit_norad_556"
+          },
+          "_linked": {
+            "norad": 556,
+            "method": "norad",
+            "satcat_name": "THOR ABLESTAR DEB",
+            "object_type": "DEB",
+            "launch_date": "1961-06-29"
+          }
+        },
+        {
+          "local_id": "orbit_norad_574",
+          "class": "EarthOrbit",
+          "slots": {
+            "hasOrbitType": "MEO",
+            "hasOrbitalPeriod": 166.42
+          }
+        },
+        {
+          "local_id": "obj_norad_574",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "1963-014A",
+            "hasLaunchCountry": "USA",
+            "hasObjectName": "MIDAS 6 (FTV 1169)",
+            "hasOrbit": "orbit_norad_574"
+          },
+          "_linked": {
+            "norad": 574,
+            "method": "norad",
+            "satcat_name": "MIDAS 6 (FTV 1169)",
+            "object_type": "PAY",
+            "launch_date": "1963-05-09"
+          }
+        },
+        {
+          "local_id": "orbit_norad_45605",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 87.41
+          }
+        },
+        {
+          "local_id": "obj_norad_45605",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2020-011D",
+            "hasLaunchCountry": "USA",
+            "hasObjectName": "ULTP",
+            "hasOrbit": "orbit_norad_45605"
+          },
+          "_linked": {
+            "norad": 45605,
+            "method": "cospar",
+            "satcat_name": "ULTP",
+            "object_type": "PAY",
+            "launch_date": "2020-02-15"
+          }
+        },
+        {
+          "local_id": "orbit_norad_45606",
+          "class": "Orbit",
+          "slots": {}
+        },
+        {
+          "local_id": "obj_norad_45606",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2020-029A",
+            "hasLaunchCountry": "USA",
+            "hasObjectName": "OTV 6 (USA 299)",
+            "hasOrbit": "orbit_norad_45606"
+          },
+          "_linked": {
+            "norad": 45606,
+            "method": "cospar",
+            "satcat_name": "OTV 6 (USA 299)",
+            "object_type": "PAY",
+            "launch_date": "2020-05-17"
+          }
+        },
+        {
+          "local_id": "orbit_norad_45610",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 91.05
+          }
+        },
+        {
+          "local_id": "obj_norad_45610",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2020-029B",
+            "hasLaunchCountry": "USA",
+            "hasObjectName": "USA 300",
+            "hasOrbit": "orbit_norad_45610"
+          },
+          "_linked": {
+            "norad": 45610,
+            "method": "cospar",
+            "satcat_name": "USA 300",
+            "object_type": "PAY",
+            "launch_date": "2020-05-17"
+          }
+        },
+        {
+          "local_id": "orbit_norad_45607",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 92.85
+          }
+        },
+        {
+          "local_id": "obj_norad_45607",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2020-030A",
+            "hasLaunchCountry": "JAPAN",
+            "hasObjectName": "HTV-9 (KOUNOTORI 9)",
+            "hasOrbit": "orbit_norad_45607"
+          },
+          "_linked": {
+            "norad": 45607,
+            "method": "cospar",
+            "satcat_name": "HTV-9 (KOUNOTORI 9)",
+            "object_type": "PAY",
+            "launch_date": "2020-05-20"
+          }
+        },
+        {
+          "local_id": "orbit_norad_45608",
+          "class": "EarthOrbit",
+          "slots": {
+            "hasOrbitType": "HEO",
+            "hasOrbitalPeriod": 717.75
+          }
+        },
+        {
+          "local_id": "obj_norad_45608",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2020-031A",
+            "hasLaunchCountry": "RUSSIA",
+            "hasObjectName": "COSMOS 2546 (EKS 4)",
+            "hasOrbit": "orbit_norad_45608"
+          },
+          "_linked": {
+            "norad": 45608,
+            "method": "cospar",
+            "satcat_name": "COSMOS 2546 (EKS 4)",
+            "object_type": "PAY",
+            "launch_date": "2020-05-22"
+          }
+        },
+        {
+          "local_id": "orbit_norad_45611",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 87.94
+          }
+        },
+        {
+          "local_id": "obj_norad_45611",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2020-032A",
+            "hasLaunchCountry": "CHINA",
+            "hasObjectName": "XJS G",
+            "hasOrbit": "orbit_norad_45611"
+          },
+          "_linked": {
+            "norad": 45611,
+            "method": "cospar",
+            "satcat_name": "XJS G",
+            "object_type": "PAY",
+            "launch_date": "2020-05-29"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

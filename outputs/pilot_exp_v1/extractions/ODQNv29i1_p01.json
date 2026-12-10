@@ -1,0 +1,89 @@
+{
+  "text_id": "ODQNv29i1_p01",
+  "extraction": {
+    "events": [
+      {
+        "local_id": "c0_e1",
+        "class": "FragmentationEvent",
+        "slots": {
+          "involvesObject": "c0_o1",
+          "occursInOrbit": "c1_o2",
+          "hasOccurrenceTime": "2024-09-06T00:00:00Z",
+          "hasStartTime": "2024-09-06T00:00:00Z",
+          "hasEndTime": "2024-09-06T00:00:00Z"
+        },
+        "evidence_quote": "The first breakup was an Atlas V Centaur (International Designator 2018-022B, U.S. Satellite Catalog Number 43227) on 6 September 2024."
+      },
+      {
+        "local_id": "c1_e1",
+        "class": "FragmentationEvent",
+        "slots": {
+          "involvesObject": "c0_o1",
+          "occursInOrbit": "c1_o2",
+          "hasOccurrenceTime": "2024-10-19T04:30:00Z",
+          "hasStartTime": "2024-10-19T04:30:00Z",
+          "hasEndTime": "2024-10-19T04:30:00Z"
+        },
+        "evidence_quote": "The second breakup was associated with Intelsat 33E (International Designator 2016-053B, U.S. Satellite Catalog Number 41748) in geosynchronous orbit (GEO) at approximately 04:30 UTC on 19 October 2024."
+      }
+    ],
+    "entities": [
+      {
+        "local_id": "c0_o1",
+        "class": "Satellite",
+        "slots": {
+          "hasObjectID": "2018-022B",
+          "hasOperatorName": "NOAA",
+          "hasOrbit": "c1_o2",
+          "hasSize": 2.2,
+          "hasMass": 2200,
+          "hasMissionType": "Geostationary Operational Environmental Satellite (GOES)"
+        }
+      },
+      {
+        "local_id": "c0_o2",
+        "class": "Orbit",
+        "slots": {
+          "hasOrbitType": "MEO"
+        }
+      },
+      {
+        "local_id": "c1_o2",
+        "class": "Orbit",
+        "slots": {
+          "hasOrbitType": "GEO"
+        }
+      }
+    ],
+    "causal_assertions": []
+  },
+  "meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "tok": 353,
+        "latency_s": 8.01
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "tok": 377,
+        "latency_s": 8.14
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 0,
+      "tok": 40,
+      "latency_s": 0.98
+    }
+  }
+}

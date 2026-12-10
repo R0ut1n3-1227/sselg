@@ -1,0 +1,206 @@
+{
+  "text_id": "ssee_00537",
+  "issue": "ODQNv19i1",
+  "page": 6,
+  "split": "test",
+  "tags": [
+    "FragmentationEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "Orbital Debris Quarterly News 6 A. B. VAVRIN Atmospheric drag, governed by solar flux activity, is usually the most important factor in determining orbital lifetime of uncontrolled objects in Low Earth Orbit (LEO) to Geosynchronous Transfer Orbit (GTO). Short-term projections in solar flux activity are developed by the National Oceanic and Atmospheric Administration Space Environment Center (NOAA/SEC) and typically extend through the end of the current cycle. Long-term projections in solar flux activity developed by the NASA Orbital Debris Program Office (ODPO) are used to extend the daily historical flux values and projection beyond the current cycle. Observed solar flux activity shows that the current solar cycle has entered a period of lower solar flux intensity than previously forecasted. This study examines the sensitivity of calculating the orbital lifetime predictions of LEO breakup clouds (specifically the Fengyun 1-C and Iridium 33/Cosmos 2251 breakup events) based on two cases. The first case uses daily variations in solar flux using the NASA-only average flux predicted in 2009. The second case uses actual measured values up through 2013 and the NOAA flux projection up to the end of the current cycle. The solar flux predictions for these years are compared in Figure 1.",
+  "link_details": [
+    {
+      "mention": "Fengyun 1-C",
+      "old_id": "c3_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "Iridium 33/Cosmos 2251",
+      "old_id": "c3_o3",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 68,
+        "latency_s": 1.23
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.49
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 80,
+        "latency_s": 1.49
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 446,
+        "latency_s": 7.84
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.41
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 0,
+      "tok": 134,
+      "latency_s": 2.6
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00537",
+    "b_v1": {
+      "triples": 32,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 2,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_l1": {
+      "triples": 32,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 2,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_full": {
+      "triples": 32,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 2,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c3_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c3_o1",
+            "hasEndTime": "2007-01-20T00:00:00Z",
+            "hasOccurrenceTime": "2007-01-20T00:00:00Z",
+            "involvesObject": "c3_o1",
+            "occursInOrbit": "c3_o2"
+          },
+          "evidence_quote": "Fengyun 1-C breakup event"
+        },
+        {
+          "local_id": "c3_e2",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c3_o3",
+            "hasEndTime": "2009-02-10T00:00:00Z",
+            "hasOccurrenceTime": "2009-02-10T00:00:00Z",
+            "involvesObject": "c3_o3",
+            "occursInOrbit": "c3_o2"
+          },
+          "evidence_quote": "Iridium 33/Cosmos 2251 breakup event"
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c3_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectName": "Fengyun 1-C",
+            "hasOrbit": "c3_o2"
+          }
+        },
+        {
+          "local_id": "c3_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c3_o3",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectName": "Iridium 33/Cosmos 2251",
+            "hasOrbit": "c3_o2"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

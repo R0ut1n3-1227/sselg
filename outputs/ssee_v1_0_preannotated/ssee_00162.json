@@ -1,0 +1,112 @@
+{
+  "text_id": "ssee_00162",
+  "issue": "ODQNv23i4",
+  "page": 3,
+  "split": "dev",
+  "tags": [],
+  "text": "For OD measurement purposes, HUSIR maintains the Haystack standard mode of operating in the well-known fixed beam or staring mode, where the radar is pointed to a particular elevation and azimuth angle, sampling the OD environment by making measurements of OD that travels through the volume of space observed by the radar. Direct measurements from the sensor are range, range-rate and radar cross section (RCS), and an aggregate of these measurements for the case of pointing HUSIR to 75° elevation and due east for all of the years considered are shown in Fig. 1. Assuming a circular orbit and an elevation and azimuth pointing, in this case 75° E, the inclination of OD traveling through the beam may be approximated from the measured range and range-rate or Doppler information for each object [3]. This enables transformation of the range and range-rate data into altitude and Doppler inclination as shown in Fig. 2. Based on the data in Fig. 2, a number of important orbital debris families are evident; of particular note is the heavily trafficked sun-synchronous family of OD clustered about the sun-synchronous inclinations for circular orbits – indicated by the dashed black curve in Fig. 2 [4].The well-known sodium potassium (NaK) population is evident for inclination angles between approximately 63 and 67 degrees, and is discussed in more detail later in this article. Also of interest in Fig. 2 are several highlighted on-orbit events – indicated by the red circles.The center of these circles corresponds to the altitude and inclination at the time of the event [5].",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.5
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 69,
+        "latency_s": 1.22
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 62,
+        "latency_s": 1.18
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 62,
+        "latency_s": 1.15
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 66,
+        "latency_s": 1.19
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00162",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

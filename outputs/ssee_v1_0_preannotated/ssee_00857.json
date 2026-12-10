@@ -1,0 +1,158 @@
+{
+  "text_id": "ssee_00857",
+  "issue": "ODQNv26i2",
+  "page": 4,
+  "split": "train",
+  "tags": [
+    "ApproachEvent",
+    "CollisionRiskEvent"
+  ],
+  "text": "SBRAM simulates a discrete cloud of debris using the SSBM and propagates the debris particles deterministically under perturbations from solar radiation pressure, atmospheric drag, Earth gravitational harmonics, and lunar and solar gravity. It computes the risk to an asset by determining close approaches between it and each modeled debris piece from the SSBM.Then, SBRAM computes the actual collision probability by using a generic, Gaussian, ellipsoid probability distribution centered on each of the bodies within their respective orbits and comparing details of their conjunction-encounter geometry. The accumulation of these probabilities for each individual distribution is similar to the Gaussian Mixture Model method of mapping probability distributions. In addition to computing the probability of collision, the software preserves information on the size of the debris, the estimated time and location of the close approach within the asset’s orbit, and from which directions the debris threatens the asset.",
+  "link_details": [
+    {
+      "mention": "c0_o1",
+      "old_id": "c0_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 443,
+        "latency_s": 7.81
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 111,
+        "latency_s": 1.95
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 63,
+        "latency_s": 1.17
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 68,
+        "latency_s": 1.45
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00857",
+    "b_v1": {
+      "triples": 15,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 16,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 16,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 重复ID重命名: c0_o1(Orbit) → c0_o1_x1"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "occursInOrbit": "c0_o1",
+            "involvesObject": "c0_o1",
+            "affectsObject": "c0_o1",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z"
+          },
+          "evidence_quote": "SBRAM simulates a discrete cloud of debris using the SSBM and propagates the debris particles deterministically under perturbations from solar radiation pressure, atmospheric drag, Earth gravitational harmonics, and lunar and solar gravity."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasOrbit": "c0_o1_x1",
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c0_o1_x1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

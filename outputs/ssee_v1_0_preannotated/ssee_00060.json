@@ -1,0 +1,715 @@
+{
+  "text_id": "ssee_00060",
+  "issue": "ODQNv25i3",
+  "page": 12,
+  "split": "train",
+  "tags": [
+    "TrackingEvent"
+  ],
+  "text": "Debris 1998-067 ISS dispensed payloads Various 407 410 51.6 9 0 1 2021-017A STARLINK-2068 US 546 548 53.1 59 1 4 2021-018A STARLINK-2257 US 547 547 53.1 59 0 4 2021-019A SHIYAN 9 (SY-9) PRC 470 35835 19.8 0 1 0 2021-20A YAOGAN-31 K PRC 1078 1102 63.4 0 1 2 2021-20C YAOGAN-31 L PRC 1078 1102 63.4 2021-20D YAOGAN-31 M PRC 1078 1102 63.4 2021-21A STARLINK-2258 US 546 548 53.1 59 0 4 2021-22A CAS500-1 SKOR 493 510 97.4 36 ? ? 2021-23A VEERY-RL1 US 538 557 45.0 6 1 0 2021-24A STARLINK-2087 US 547 548 53.1 59 0 4 2021-25A ONEWEB-0115 UK 1213 1216 87.9 35 0 0 2021-26A GAOFEN 12 (02) PRC 628 629 97.9 0 1 0 2021-27A STARLINK-2048 US 347 353 53.1 59 0 4 2021-28A SHIYAN 6 03(SY-6 03) PRC 991 1002 99.5 0 1 0 2021-29A SOYUZ MS-18 CIS 419 421 51.6 0 1 0 2021-30A DRAGON ENDEAVOUR 2 US 419 421 51.6 0 0 0 2021-31A ONEWEB-0176 UK 1012 1022 87.8 35 0 0 2021-32A USA 314 US NO INITIAL ELEMENTS 0 0 0 2021-33A OBJECT A PRC 496 510 97.4 8 1 0 2021-34A PNE03 FR 623 625 97.9 5 0 0 2021-35A CSS (TIANHE-1) PRC 373 386 41.5 0 1 0 2021-36A STARLINK-2567 US 348 351 53.1 59 0 4 2021-37A YAOGAN-34 PRC 1079 1101 63.4 0 1 0 2021-38A STARLINK-2613 US 546 548 53.1 59 0 4 2021-039A YAOGAN-30 X PRC 595 601 35.0 0 1 0 2021-039B YAOGAN-30 Y PRC 594 602 35.0 2021-039C YAOGAN-30 Z PRC 596 600 35.0 2021-039D TIANQI-12 PRC 589 598 35.0 2021-40A STARLINK-2461 US 546 548 53.1 59 0 4 2021-41A STARLINK-2063 US 546 549 53.1 53 0 5 2021-042A SBIRS GEO 5 (USA 315) US 35696 35716 7.9 0 0 0 2021-042B TDO 3 SPACECRAFT US 174 4199 26.2 2021-042C TDO 4 SPACECRAFT US 182 4175 26.2 2021-43A HAIYANG 2D PRC 946 958 66.0 0 1 3 2021-44A STARLINK-2758 US 546 548 53.1 59 0 4 2021-45A ONEWEB-0211 UK 747 760 87.6 35 0 0 2021-46A TIANZHOU 2 PRC 373 386 41.5 0 1 3 (as of 3 July 2021, cataloged by the U.S. SPACE SURVEILLANCE NETWORK)",
+  "link_details": [
+    {
+      "mention": "1998-067",
+      "old_id": "c0_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "2021-017A",
+      "old_id": "c0_o3",
+      "method": "cospar",
+      "norad": 47722,
+      "cospar": "2021-017A",
+      "class": "SpaceObject→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=92.52min",
+      "global_id": "obj_norad_47722"
+    },
+    {
+      "mention": "2021-018A",
+      "old_id": "c0_o5",
+      "method": "cospar",
+      "norad": 47787,
+      "cospar": "2021-018A",
+      "class": "SpaceObject→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=92.13min",
+      "global_id": "obj_norad_47787"
+    },
+    {
+      "mention": "2021-019A",
+      "old_id": "c0_o6",
+      "method": "cospar",
+      "norad": 47851,
+      "cospar": "2021-019A",
+      "class": "SpaceObject→Payload",
+      "orbit": "GEO/EarthOrbit/T=1436.12min",
+      "global_id": "obj_norad_47851"
+    },
+    {
+      "mention": "2021-20A",
+      "old_id": "c0_o8",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "2021-30A",
+      "old_id": "c3_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "ONEWEB-0176",
+      "old_id": "c3_o2",
+      "method": "name",
+      "norad": 48210,
+      "cospar": "2021-031A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=109.55min",
+      "global_id": "obj_norad_48210"
+    },
+    {
+      "mention": "USA 314",
+      "old_id": "c3_o3",
+      "method": "name",
+      "norad": 48247,
+      "cospar": "2021-032A",
+      "class": "Satellite→Payload",
+      "orbit": "SSO/LowEarthOrbit/T=97.88min",
+      "global_id": "obj_norad_48247"
+    },
+    {
+      "mention": "2021-33A",
+      "old_id": "c3_o4",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "2021-34A",
+      "old_id": "c3_o5",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "2021-042A",
+      "old_id": "c5_o1",
+      "method": "cospar",
+      "norad": 48618,
+      "cospar": "2021-042A",
+      "class": "Satellite→Payload",
+      "orbit": "GEO/EarthOrbit/T=1436.11min",
+      "global_id": "obj_norad_48618"
+    },
+    {
+      "mention": "2021-042B",
+      "old_id": "c5_o2",
+      "method": "cospar",
+      "norad": 48619,
+      "cospar": "2021-042B",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=88.73min",
+      "global_id": "obj_norad_48619"
+    },
+    {
+      "mention": "2021-042C",
+      "old_id": "c5_o3",
+      "method": "cospar",
+      "norad": 48620,
+      "cospar": "2021-042C",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=88.41min",
+      "global_id": "obj_norad_48620"
+    },
+    {
+      "mention": "2021-43A",
+      "old_id": "c5_o4",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "STARLINK-2758",
+      "old_id": "c5_o5",
+      "method": "name",
+      "norad": 48638,
+      "cospar": "2021-044A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=87.56min",
+      "global_id": "obj_norad_48638"
+    },
+    {
+      "mention": "ONEWEB-0211",
+      "old_id": "c5_o6",
+      "method": "name",
+      "norad": 48767,
+      "cospar": "2021-045A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=109.41min",
+      "global_id": "obj_norad_48767"
+    },
+    {
+      "mention": "2021-46A",
+      "old_id": "c5_o7",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "(清理未引用占位轨道 ×2)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 7,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 801,
+        "latency_s": 14.8
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 73,
+        "latency_s": 1.49
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 69,
+        "latency_s": 1.35
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 457,
+        "latency_s": 8.32
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 117,
+        "latency_s": 2.15
+      },
+      {
+        "chunk": 5,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 802,
+        "latency_s": 14.29
+      },
+      {
+        "chunk": 6,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 55,
+        "latency_s": 0.97
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00060",
+    "b_v1": {
+      "triples": 145,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 5,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 5
+      },
+      "violation_details": [
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00060/c3_o4",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        },
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00060/c5_o4",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        },
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00060/c3_o1",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        },
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00060/c3_o5",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        },
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00060/c5_o7",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 4,
+        "entity_typed:Orbit": 2,
+        "entity_typed:LowEarthOrbit": 8,
+        "entity_typed:Payload": 10,
+        "entity_typed:EarthOrbit": 2,
+        "entity_typed:Satellite": 3
+      }
+    },
+    "c_l1": {
+      "triples": 150,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 4,
+        "entity_typed:Orbit": 2,
+        "entity_typed:LowEarthOrbit": 8,
+        "entity_typed:Payload": 10,
+        "entity_typed:EarthOrbit": 2,
+        "entity_typed:Satellite": 3
+      }
+    },
+    "c_full": {
+      "triples": 150,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 4,
+        "entity_typed:Orbit": 2,
+        "entity_typed:LowEarthOrbit": 8,
+        "entity_typed:Payload": 10,
+        "entity_typed:EarthOrbit": 2,
+        "entity_typed:Satellite": 3
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 R16 补轨道链接: c3_o1→c0_o2",
+      "L1 R16 补轨道链接: c3_o4→c0_o2",
+      "L1 R16 补轨道链接: c3_o5→c0_o2",
+      "L1 R16 补轨道链接: c5_o4→c0_o2",
+      "L1 R16 补轨道链接: c5_o7→c0_o2"
+    ],
+    "final_extraction": {
+      "events": [],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "1998-067",
+            "hasObjectName": "ISS dispensed payloads Various",
+            "hasLaunchCountry": "Various",
+            "hasMass": 407,
+            "hasSize": 410,
+            "hasOrbit": "c0_o2"
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "orbit_norad_47722",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 92.52
+          }
+        },
+        {
+          "local_id": "obj_norad_47722",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2021-017A",
+            "hasObjectName": "STARLINK-2068",
+            "hasLaunchCountry": "US",
+            "hasMass": 546,
+            "hasSize": 548,
+            "hasOrbit": "orbit_norad_47722"
+          },
+          "_linked": {
+            "norad": 47722,
+            "method": "cospar",
+            "satcat_name": "STARLINK-2068",
+            "object_type": "PAY",
+            "launch_date": "2021-03-04"
+          }
+        },
+        {
+          "local_id": "orbit_norad_47787",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 92.13
+          }
+        },
+        {
+          "local_id": "obj_norad_47787",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2021-018A",
+            "hasObjectName": "STARLINK-2257",
+            "hasLaunchCountry": "US",
+            "hasMass": 547,
+            "hasSize": 547,
+            "hasOrbit": "orbit_norad_47787"
+          },
+          "_linked": {
+            "norad": 47787,
+            "method": "cospar",
+            "satcat_name": "STARLINK-2257",
+            "object_type": "PAY",
+            "launch_date": "2021-03-11"
+          }
+        },
+        {
+          "local_id": "orbit_norad_47851",
+          "class": "EarthOrbit",
+          "slots": {
+            "hasOrbitType": "GEO",
+            "hasOrbitalPeriod": 1436.12
+          }
+        },
+        {
+          "local_id": "obj_norad_47851",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2021-019A",
+            "hasObjectName": "SHIYAN-9 (SY-9)",
+            "hasLaunchCountry": "PRC",
+            "hasMass": 470,
+            "hasSize": 35835,
+            "hasOrbit": "orbit_norad_47851"
+          },
+          "_linked": {
+            "norad": 47851,
+            "method": "cospar",
+            "satcat_name": "SHIYAN-9 (SY-9)",
+            "object_type": "PAY",
+            "launch_date": "2021-03-11"
+          }
+        },
+        {
+          "local_id": "c0_o8",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "2021-20A",
+            "hasObjectName": "YAOGAN-31 K",
+            "hasLaunchCountry": "PRC",
+            "hasMass": 1078,
+            "hasSize": 1,
+            "hasOrbit": "c0_o9"
+          }
+        },
+        {
+          "local_id": "c0_o9",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c3_o1",
+          "class": "Satellite",
+          "slots": {
+            "hasObjectID": "2021-30A",
+            "hasObjectName": "DRAGON ENDEAVOUR 2",
+            "hasLaunchCountry": "US",
+            "hasOrbit": "c0_o2"
+          }
+        },
+        {
+          "local_id": "orbit_norad_48210",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 109.55
+          }
+        },
+        {
+          "local_id": "obj_norad_48210",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2021-031A",
+            "hasObjectName": "ONEWEB-0176",
+            "hasLaunchCountry": "UK",
+            "hasOrbit": "orbit_norad_48210"
+          },
+          "_linked": {
+            "norad": 48210,
+            "method": "name",
+            "satcat_name": "ONEWEB-0176",
+            "object_type": "PAY",
+            "launch_date": "2021-04-25"
+          }
+        },
+        {
+          "local_id": "orbit_norad_48247",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 97.88
+          }
+        },
+        {
+          "local_id": "obj_norad_48247",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2021-032A",
+            "hasObjectName": "USA 314",
+            "hasLaunchCountry": "US",
+            "hasOrbit": "orbit_norad_48247"
+          },
+          "_linked": {
+            "norad": 48247,
+            "method": "name",
+            "satcat_name": "USA 314",
+            "object_type": "PAY",
+            "launch_date": "2021-04-26"
+          }
+        },
+        {
+          "local_id": "c3_o4",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "2021-33A",
+            "hasObjectName": "OBJECT A",
+            "hasLaunchCountry": "PRC",
+            "hasOrbit": "c0_o2"
+          }
+        },
+        {
+          "local_id": "c3_o5",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "2021-34A",
+            "hasObjectName": "PNE03",
+            "hasLaunchCountry": "FR",
+            "hasOrbit": "c0_o2"
+          }
+        },
+        {
+          "local_id": "orbit_norad_48618",
+          "class": "EarthOrbit",
+          "slots": {
+            "hasOrbitType": "GEO",
+            "hasOrbitalPeriod": 1436.11
+          }
+        },
+        {
+          "local_id": "obj_norad_48618",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2021-042A",
+            "hasObjectName": "SBIRS GEO-5 (USA 315)",
+            "hasLaunchCountry": "US",
+            "hasMass": 546,
+            "hasSize": 53.1,
+            "hasOperatorName": "USA",
+            "hasOrbit": "orbit_norad_48618"
+          },
+          "_linked": {
+            "norad": 48618,
+            "method": "cospar",
+            "satcat_name": "SBIRS GEO-5 (USA 315)",
+            "object_type": "PAY",
+            "launch_date": "2021-05-18"
+          }
+        },
+        {
+          "local_id": "orbit_norad_48619",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 88.73
+          }
+        },
+        {
+          "local_id": "obj_norad_48619",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2021-042B",
+            "hasObjectName": "TDO-3",
+            "hasLaunchCountry": "US",
+            "hasMass": 35696,
+            "hasSize": 7.9,
+            "hasOperatorName": "USA",
+            "hasOrbit": "orbit_norad_48619"
+          },
+          "_linked": {
+            "norad": 48619,
+            "method": "cospar",
+            "satcat_name": "TDO-3",
+            "object_type": "PAY",
+            "launch_date": "2021-05-18"
+          }
+        },
+        {
+          "local_id": "orbit_norad_48620",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 88.41
+          }
+        },
+        {
+          "local_id": "obj_norad_48620",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2021-042C",
+            "hasObjectName": "TDO-4",
+            "hasLaunchCountry": "US",
+            "hasMass": 4199,
+            "hasSize": 26.2,
+            "hasOperatorName": "USA",
+            "hasOrbit": "orbit_norad_48620"
+          },
+          "_linked": {
+            "norad": 48620,
+            "method": "cospar",
+            "satcat_name": "TDO-4",
+            "object_type": "PAY",
+            "launch_date": "2021-05-18"
+          }
+        },
+        {
+          "local_id": "c5_o4",
+          "class": "Satellite",
+          "slots": {
+            "hasObjectID": "2021-43A",
+            "hasObjectName": "HAIYANG 2D",
+            "hasLaunchCountry": "PRC",
+            "hasMass": 946,
+            "hasSize": 66.0,
+            "hasOperatorName": "PRC",
+            "hasOrbit": "c0_o2"
+          }
+        },
+        {
+          "local_id": "orbit_norad_48638",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 87.56
+          }
+        },
+        {
+          "local_id": "obj_norad_48638",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2021-044A",
+            "hasObjectName": "STARLINK-2758",
+            "hasLaunchCountry": "US",
+            "hasMass": 546,
+            "hasSize": 53.1,
+            "hasOperatorName": "USA",
+            "hasOrbit": "orbit_norad_48638"
+          },
+          "_linked": {
+            "norad": 48638,
+            "method": "name",
+            "satcat_name": "STARLINK-2758",
+            "object_type": "PAY",
+            "launch_date": "2021-05-26"
+          }
+        },
+        {
+          "local_id": "orbit_norad_48767",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 109.41
+          }
+        },
+        {
+          "local_id": "obj_norad_48767",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2021-045A",
+            "hasObjectName": "ONEWEB-0211",
+            "hasLaunchCountry": "UK",
+            "hasMass": 747,
+            "hasSize": 87.6,
+            "hasOperatorName": "UK",
+            "hasOrbit": "orbit_norad_48767"
+          },
+          "_linked": {
+            "norad": 48767,
+            "method": "name",
+            "satcat_name": "ONEWEB-0211",
+            "object_type": "PAY",
+            "launch_date": "2021-05-28"
+          }
+        },
+        {
+          "local_id": "c5_o7",
+          "class": "Satellite",
+          "slots": {
+            "hasObjectID": "2021-46A",
+            "hasObjectName": "TIANZHOU 2",
+            "hasLaunchCountry": "PRC",
+            "hasMass": 373,
+            "hasSize": 41.5,
+            "hasOperatorName": "PRC",
+            "hasOrbit": "c0_o2"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

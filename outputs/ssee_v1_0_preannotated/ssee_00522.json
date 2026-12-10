@@ -1,0 +1,105 @@
+{
+  "text_id": "ssee_00522",
+  "issue": "ODQNv28i1",
+  "page": 12,
+  "split": "train",
+  "tags": [
+    "DebrisRiskEvent"
+  ],
+  "text": "Orbital Debris Quarterly News 12 continued on page 13 Authors Abstract Title and Summary P. ANZ-MEADOR, M. MURRAY, J. HYDE, E. CHRISTIANSEN, AND H. COWARDIN A Survey of ISS and Visiting Vehicle Returned Surfaces for Environmental Characterization and Computer Model Development We examine the impact record of ISS-associated returned surfaces, including identifying impactor residues as MM or OD. We compare OD data with the NASA Orbital Debris Engineering Model (ORDEM) version 3.2 predictions. [6116] J. ARNOLD, J. MURRAY, A. MANIS, AND M. MATNEY Radar Measurements of Orbital Debris from the Haystack Ultra-Wideband Satellite Imaging Radar (HUSIR): 2020 to 2022 This presentation will provide an overview of recent Haystack Ultra-wideband Satellite Imaging Radar (HUSIR) measurements of the LEO debris environment for calendar years 2020 to 2022. [6020] H. COWARDIN, P. ANZMEADOR, M. MURRAY, C. CRUZ, J. OPIELA, ET AL.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 89,
+        "latency_s": 1.59
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 74,
+        "latency_s": 1.45
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 61,
+        "latency_s": 1.15
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 50,
+        "latency_s": 0.9
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00522",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

@@ -1,0 +1,279 @@
+{
+  "text_id": "ssee_00076",
+  "issue": "ODQNv27i2",
+  "page": 12,
+  "split": "train",
+  "tags": [
+    "TrackingEvent"
+  ],
+  "text": "591 596 44.0 2023-036A GAOFEN 13 02 PRC 35777 35795 3.0 0 1 0 2023-037A STARLINK-5856 US 428 432 70.0 51 0 4 2023-038A SES 18 SES 35706 35784 0.1 0 1 0 2023-038B SES 19 SES 35784 35787 0.0 2023-039A OBJECT A PRC 499 522 97.4 0 1 0 2023-039B OBJECT B PRC 499 519 97.4 2023-039C OBJECT C PRC 499 516 97.4 2023-039D OBJECT D PRC 498 514 97.4 2023-040A COSMOS 2567 CIS 494 507 97.6 0 1 0 2023-041B GLOBAL-19 US 443 452 42.0 0 2 1 2023-041C GLOBAL-5 US 440 451 42.0 2023-042A STARLINK-5905 US 419 421 43.0 55 0 4 2023-043A ONEWEB-0537 UK 552 575 87.1 35 1 0 2023-044A OBJECT A ISRA NO ELEMS AVAILABLE 0 0 0 2023-044B OBJECT B ISRA NO ELEMS AVAILABLE 2023-045A COSMOS 2568 CIS 320 337 96.5 0 1 0 2023-046A STARLINK-6102 US 433 435 43.0 55 0 4 2023-047A OBJECT A PRC 507 524 97.4 0 0 0 2023-047B OBJECT B PRC 509 527 97.4 2023-047C OBJECT C PRC 507 527 97.4 2023-047D OBJECT D PRC 514 529 97.4 2023-048A OBJECT A PRC 1082 1098 63.4 0 0 0 2023-048B OBJECT B PRC 913 1097 63.4 (as of 03 May 2023, cataloged by the U.S. SPACE SURVEILLANCE NETWORK) Country/ Organization Spacecraft* Spent Rocket Bodies & Other Cataloged Debris Total CHINA 609 4357 4966 CIS 1567 5734 7301 ESA 96 29 125 FRANCE 86 538 624 INDIA 113 105 218 JAPAN 204 108 312 UK 673 1 674 USA 6047 5115 11162 OTHER 1181 85 1266 Total 10576 16072 26648 continued from page 11",
+  "link_details": [
+    {
+      "mention": "PRC 499",
+      "old_id": "c1_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "PRC 498",
+      "old_id": "c1_o3",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "CIS 494",
+      "old_id": "c1_o5",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "US 443",
+      "old_id": "c1_o7",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "US 440",
+      "old_id": "c1_o9",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "STARLINK-59",
+      "old_id": "c1_o11",
+      "method": "name",
+      "norad": 44271,
+      "cospar": "2019-029AN",
+      "class": "SpaceObject→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=88.3min",
+      "global_id": "obj_norad_44271"
+    },
+    {
+      "mention": "(清理未引用占位轨道 ×1)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 68,
+        "latency_s": 1.29
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 824,
+        "latency_s": 14.9
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 101,
+        "latency_s": 1.82
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 118,
+        "latency_s": 2.14
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 68,
+        "latency_s": 1.32
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00076",
+    "b_v1": {
+      "triples": 41,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 5,
+        "entity_typed:Orbit": 4,
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1
+      }
+    },
+    "c_l1": {
+      "triples": 41,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 5,
+        "entity_typed:Orbit": 4,
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1
+      }
+    },
+    "c_full": {
+      "triples": 41,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 5,
+        "entity_typed:Orbit": 4,
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [
+        {
+          "local_id": "c1_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "PRC 499",
+            "hasLaunchCountry": "PRC",
+            "hasSize": 519,
+            "hasOrbit": "c1_o4"
+          }
+        },
+        {
+          "local_id": "c1_o3",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "PRC 498",
+            "hasLaunchCountry": "PRC",
+            "hasSize": 514,
+            "hasOrbit": "c1_o4"
+          }
+        },
+        {
+          "local_id": "c1_o4",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c1_o5",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "CIS 494",
+            "hasLaunchCountry": "CIS",
+            "hasSize": 507,
+            "hasOrbit": "c1_o6"
+          }
+        },
+        {
+          "local_id": "c1_o6",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c1_o7",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "US 443",
+            "hasLaunchCountry": "US",
+            "hasSize": 452,
+            "hasOrbit": "c1_o8"
+          }
+        },
+        {
+          "local_id": "c1_o8",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c1_o9",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "US 440",
+            "hasLaunchCountry": "US",
+            "hasSize": 451,
+            "hasOrbit": "c1_o10"
+          }
+        },
+        {
+          "local_id": "c1_o10",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "orbit_norad_44271",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 88.3
+          }
+        },
+        {
+          "local_id": "obj_norad_44271",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2019-029AN",
+            "hasLaunchCountry": "US",
+            "hasSize": null,
+            "hasOrbit": "orbit_norad_44271",
+            "hasObjectName": "STARLINK-59"
+          },
+          "_linked": {
+            "norad": 44271,
+            "method": "name",
+            "satcat_name": "STARLINK-59",
+            "object_type": "PAY",
+            "launch_date": "2019-05-24"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

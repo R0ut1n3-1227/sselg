@@ -1,0 +1,37 @@
+{
+  "text_id": "ODQNv28i1_p05",
+  "group": "B",
+  "extraction": {
+    "events": [],
+    "entities": [
+      {
+        "local_id": "o1",
+        "class": "Orbit",
+        "slots": {
+          "hasObjectName": "orbit",
+          "hasObjectID": "orbit_id",
+          "hasOperatorName": "NASA"
+        }
+      },
+      {
+        "local_id": "o2",
+        "class": "Orbit",
+        "slots": {
+          "hasObjectName": "orbit",
+          "hasObjectID": "orbit_id_2",
+          "hasOperatorName": "NASA"
+        }
+      }
+    ],
+    "causal_assertions": []
+  },
+  "meta": {
+    "json_valid": true,
+    "finish_reason": "stop",
+    "error": null,
+    "latency_s": 3.336,
+    "prompt_tokens": 1996,
+    "completion_tokens": 139
+  },
+  "raw_output": "```json\n{\n  \"events\": [],\n  \"entities\": [\n    {\n      \"local_id\": \"o1\",\n      \"class\": \"Orbit\",\n      \"slots\": {\n        \"hasObjectName\": \"orbit\",\n        \"hasObjectID\": \"orbit_id\",\n        \"hasOperatorName\": \"NASA\"\n      }\n    },\n    {\n      \"local_id\": \"o2\",\n      \"class\": \"Orbit\",\n      \"slots\": {\n        \"hasObjectName\": \"orbit\",\n        \"hasObjectID\": \"orbit_id_2\",\n        \"hasOperatorName\": \"NASA\"\n      }\n    }\n  ],\n  \"causal_assertions\": []\n}\n```"
+}

@@ -1,0 +1,159 @@
+{
+  "text_id": "ssee_00674",
+  "issue": "ODQNv20i3",
+  "page": 3,
+  "split": "test",
+  "tags": [
+    "OrbitManeuverEvent",
+    "FragmentationEvent"
+  ],
+  "text": "Transtage vehicles are known to have fragmented in GEO. Orbital debris scientists regularly conduct telescopic observations of the GEO region to characterize the debris continued on page 4 Titan Transtage Arrives at JSC to be Studied by Orbital Debris Scientists Figures 1 4 (clockwise from upper left). 1)TheTitanTranstage is lifted onto a tractor-trailer for transport to NASA JSC. It was found at the U.S.Air Force’s Aerospace Maintenance and Regeneration Group,“the Boneyard,”at Davis-MonthanAir Force Base inTucson,Arizona. In the background are KC-135 Stratotankers in storage.(Image courtesy of Rob Raine,U.S.Air Force 309th Aerospace Maintenance and Regeneration Group). 2)TheTitanTranstage arrives at JSC after a road journey shared with curious drivers. Anecdotally,the 18-wheeler was detained going through Houston by a curious sheriff who said“You aren’t doing anything wrong. I just wanted to see what this thing was.” (Image credit: NASA/David DeHoyos). 3) The Titan Transtage arrives outside the building that will house it during inspection.(Image credit:Jacobs/D Shoots). 4) NASA JSC team members maneuver theTitanTranstage into a holding cradle where scientists with the ODPO optical team will study its properties.(Image credit: NASA/David DeHoyos).",
+  "link_details": [
+    {
+      "mention": "titan-transtage",
+      "old_id": "c0_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 453,
+        "latency_s": 7.97
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 76,
+        "latency_s": 1.37
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 73,
+        "latency_s": 1.35
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 76,
+        "latency_s": 1.43
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00674",
+    "b_v1": {
+      "triples": 19,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 19,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 19,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c0_o1",
+            "hasEndTime": "2023-01-01T00:00:00Z",
+            "hasEventID": "fragmentation-of-titan-transtage",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z",
+            "hasStartTime": "2023-01-01T00:00:00Z",
+            "involvesObject": "c0_o1",
+            "occursInOrbit": "c0_o2"
+          },
+          "evidence_quote": "Transtage vehicles are known to have fragmented in GEO."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "titan-transtage",
+            "hasOrbit": "c0_o2"
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "GEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

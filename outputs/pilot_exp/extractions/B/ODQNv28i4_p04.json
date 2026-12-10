@@ -1,0 +1,18 @@
+{
+  "text_id": "ODQNv28i4_p04",
+  "group": "B",
+  "extraction": {
+    "events": [],
+    "entities": [],
+    "causal_assertions": []
+  },
+  "meta": {
+    "json_valid": true,
+    "finish_reason": "stop",
+    "error": null,
+    "latency_s": 2.426,
+    "prompt_tokens": 1915,
+    "completion_tokens": 97
+  },
+  "raw_output": "```json\n{\n  \"events\": [],\n  \"entities\": [],\n  \"causal_assertions\": []\n}\n```\n\n解析说明：提供的文本主要描述了关于轨道碎片在再入大气层过程中力学分析和材料失效模型的内容，但没有明确提及任何具体的航天安全事件（如轨道机动、碰撞风险等）。因此，根据给定的Schema，无法从中提取出符合要求的事件、实体或因果关系信息。所以返回为空列表。"
+}

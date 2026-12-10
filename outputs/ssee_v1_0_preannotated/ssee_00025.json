@@ -1,0 +1,177 @@
+{
+  "text_id": "ssee_00025",
+  "issue": "ODQNv24i1",
+  "page": 11,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent",
+    "TrackingEvent",
+    "ApproachEvent"
+  ],
+  "text": "If a break-up occurs, surveys of the break-up field can be followed for discovery and investigations of daughter debris fragments from the parent satellite. Discovery can be accomplished by surveying orbits near to and including the parent object’s orbit.Targeted observations of debris can be taken with a suite of broadband filters for characterizing individual objects by rate-tracking their known or calculated orbital elements (twoline element sets,TLEs).These observations can be used in conjunction with NASA’s Standard Satellite Break-up Model (SSBM).",
+  "link_details": [
+    {
+      "mention": "parent satellite",
+      "old_id": "c0_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "c1_o1",
+      "old_id": "c1_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 365,
+        "latency_s": 6.38
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 354,
+        "latency_s": 6.26
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 0,
+      "tok": 85,
+      "latency_s": 1.68
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00025",
+    "b_v1": {
+      "triples": 29,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:Orbit": 2,
+        "entity_typed:SpaceObject": 1,
+        "event_typed:DetectionEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_l1": {
+      "triples": 29,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:Orbit": 2,
+        "entity_typed:SpaceObject": 1,
+        "event_typed:DetectionEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_full": {
+      "triples": 29,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:Orbit": 2,
+        "entity_typed:SpaceObject": 1,
+        "event_typed:DetectionEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "involvesObject": "c0_o1",
+            "occursInOrbit": "c0_o2",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z"
+          },
+          "evidence_quote": "surveys of the break-up field can be followed for discovery and investigations of daughter debris fragments from the parent satellite."
+        },
+        {
+          "local_id": "c1_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "involvesObject": "c1_o1",
+            "occursInOrbit": "c1_o2",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z"
+          },
+          "evidence_quote": "Discovery can be accomplished by surveying orbits near to and including the parent object’s orbit."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasObjectID": "parent satellite",
+            "hasOrbit": "c0_o2"
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c1_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasOrbit": "c1_o2"
+          }
+        },
+        {
+          "local_id": "c1_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

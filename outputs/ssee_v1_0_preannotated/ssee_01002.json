@@ -1,0 +1,162 @@
+{
+  "text_id": "ssee_01002",
+  "issue": "ODQNv24i4",
+  "page": 9,
+  "split": "train",
+  "tags": [
+    "DebrisRiskEvent"
+  ],
+  "text": "ES-MCAT can collect data of specific objects with known orbits or can search for objects with orbits similar to those of spacecraft or rocket bodies that have recently broken up. However, the primary goal for ES-MCAT is to survey the geosynchronous (GEO) belt to provide a statistical sample of the GEO debris environment for both engineering models for spacecraft designers and long-term environment evolutionary purposes.The approach for sweeping the sky to statistically survey GEO has been investigated and updated from past surveys taken by NASA and will be reported, herein referred to as the Candy Cane method. ES-MCAT’s optical performance and the limiting magnitude for the full optical system will be discussed.An analysis used to determine which filter to use for GEO surveys (SDSS rꞌ) includes combining the reflectivity of the primary and secondary mirrors, transmission of the field corrector and CCD window, and the quantum efficiency of the CCD detector, resulting in throughput of the full optical path. This throughput is then combined with the expected typical transparency of the atmosphere at ES-MCAT’s altitude/location for the Sloan Digital Sky Survey (SDSS) gꞌrꞌiꞌzꞌ and Johnson/Kron-Cousins BVRI filters to yield expected relative throughput. ♦",
+  "link_details": [
+    {
+      "mention": "c0_o1",
+      "old_id": "c0_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "c0_o2",
+      "old_id": "c0_o2",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 336,
+        "latency_s": 6.28
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 72,
+        "latency_s": 1.38
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 85,
+        "latency_s": 1.61
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 83,
+        "latency_s": 1.59
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 74,
+        "latency_s": 1.35
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_01002",
+    "b_v1": {
+      "triples": 7,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ObservationSystem": 1,
+        "entity_typed:SpaceObject": 2
+      }
+    },
+    "c_l1": {
+      "triples": 5,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 2,
+        "entity_typed:Orbit": 1
+      }
+    },
+    "c_full": {
+      "triples": 5,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 2,
+        "entity_typed:Orbit": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 悬空对象引用删除: c0_o1.hasOrbit ['or1']",
+      "L1 悬空对象引用删除: c0_o2.hasOrbit ['or2']",
+      "L1 R16 造占位轨道: c0_o1→orbit_c0_o1",
+      "L1 R16 补轨道链接: c0_o2→orbit_c0_o1",
+      "L1 删除无数据观测系统: c0_os1（页面无事件）"
+    ],
+    "final_extraction": {
+      "events": [],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasOrbit": "orbit_c0_o1"
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "SpaceObject",
+          "slots": {
+            "hasOrbit": "orbit_c0_o1"
+          }
+        },
+        {
+          "local_id": "orbit_c0_o1",
+          "class": "Orbit",
+          "slots": {}
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

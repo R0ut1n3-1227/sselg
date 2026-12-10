@@ -1,0 +1,103 @@
+{
+  "text_id": "ssee_00460",
+  "issue": "ODQNv27i3",
+  "page": 4,
+  "split": "dev",
+  "tags": [],
+  "text": "By comparing sample environments, readers can view some of the ways in which meteoroid flux differs between trajectories. For instance, readers may notice that the Earth tends to protect one Figure 1. A sample set of visualizations of the microgram-or-larger meteoroid flux encountered along an NRHO trajectory. Figure 2. (Left) The flux of microgram-or-larger meteoroids on the spacecraft Aqua for surfaces with different orientations. Note that the flux on the nadiror Earth-facing surface is much lower than that on the zenith-facing surface. (Right) The meteoroid flux encountered by GOES14: in this case, the flux is very similar on the nadirand zenith-facing surfaces. r w a m a k e p o b o r t s t a r z e a r d n n i t h a d i r E a r t h i S u n a n t S u n 0 1 2 3 Spacecraft Surface Orientation ﬂux (m −2 yr −1 ) high density low density total 0 20 40 60 80 velocity (km s −1) 0.0 0.1 0.2 0.3 0.4 ﬂux per bin (m −2 yr −1 ) high density low density total 0 2000 4000 6000 8000 density (kg m −3) 0.00 0.05 0.10 0.15 (m − ﬂux per bin 2 − yr 1 ) high density low density total 0.0000 0.0020 0.0040 0.0060 0.0080 ﬂux (m −2 yr −1 (5 ◦ ) −2 ) -30° +30° 180° 120° 60° 0° 300° 240° 180° +90° high density port starbd.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 57,
+        "latency_s": 1.12
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 108,
+        "latency_s": 2.0
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 67,
+        "latency_s": 1.28
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 80,
+        "latency_s": 1.49
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00460",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

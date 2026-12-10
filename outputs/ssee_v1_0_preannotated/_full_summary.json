@@ -1,0 +1,101 @@
+{
+  "n": 1164,
+  "t_total_s": 90.3,
+  "t_per_para_s": 18.1,
+  "json_valid_first": 1135,
+  "json_valid_after_retry": 1136,
+  "n_retried": 32,
+  "fabricated": 76,
+  "coercion": 176,
+  "formal": {
+    "B-v1.2": 1152,
+    "C-L1": 1149,
+    "C-Full": 1164
+  },
+  "violations": {
+    "B-v1.2": 186,
+    "C-L1": 52,
+    "C-Full": 0
+  },
+  "triples": {
+    "B-v1.2": 16558,
+    "C-L1": 15717,
+    "C-Full": 15385
+  },
+  "event_dist": {
+    "FragmentationEvent": 208,
+    "OrbitManeuverEvent": 122,
+    "CollisionRiskEvent": 52,
+    "DetectionEvent": 125,
+    "DebrisRiskEvent": 32,
+    "ResponseMeasure": 5,
+    "AvoidanceMeasure": 3,
+    "TrackingEvent": 20,
+    "TestEvent": 1,
+    "SpaceEvent": 2
+  },
+  "causal_dist": {
+    "DirectCausalAssertion": 22,
+    "InhibitingCausalAssertion": 30,
+    "PromotingCausalAssertion": 4,
+    "IndirectCausalAssertion": 7
+  },
+  "n_responses": 1,
+  "link": {
+    "miss": 394,
+    "name": 108,
+    "cospar": 396,
+    "alias": 57,
+    "norad": 24
+  },
+  "l1_actions": {
+    "L1 悬空对象引用删除": 194,
+    "L1 R16 造占位轨道": 18,
+    "L1 R16 补轨道链接": 54,
+    "L1 类型错配引用移除": 73,
+    "L1 非法数值移除": 129,
+    "L1 重复ID重命名": 15,
+    "L1 观测系统数据挂载": 69,
+    "L1 因果证据无机制词支撑删除": 56,
+    "L1 删除无数据观测系统": 77,
+    "L2 轮次": 66,
+    "L1 顶层属性归位": 1,
+    "L1 因果证据锚定放宽(端点证据含机制词)": 21,
+    "L1 补齐 affectsObject": 21,
+    "L1 实体剥离事件槽位": 9,
+    "L1 数值无原文出处删除": 7,
+    "确定性裁剪": 18,
+    "L1 实体自环引用删除": 2,
+    "L1 MultiCause单因降级Direct": 4,
+    "L2 删除不成立因果": 11,
+    "L1 参考文献条目段清空": 1,
+    "L1 类-集合归位": 3
+  },
+  "l2_kdist": {
+    "0": 1133,
+    "1": 12,
+    "3": 16,
+    "2": 3
+  },
+  "rule_tracked": {
+    "precedesEvent": 259,
+    "followsEvent": 259,
+    "causesEvent": 63,
+    "leadsToState": 2,
+    "overlapsWithEvent": 32
+  },
+  "vpd_vpt": {
+    "B-v1.2": {
+      "VPD": 0.16,
+      "VPT": 1.123
+    },
+    "C-L1": {
+      "VPD": 0.045,
+      "VPT": 0.331
+    },
+    "C-Full": {
+      "VPD": 0.0,
+      "VPT": 0.0
+    }
+  }
+}

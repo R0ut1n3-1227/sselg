@@ -1,0 +1,32 @@
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix tc: <https://w3id.org/tc-sssao#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv29i1_p01/e1> a tc:FragmentationEvent ;
+    tc:detectedFromData <https://w3id.org/tc-sssao/inst/ODQNv29i1_p01/data_e1> ;
+    tc:hasOccurrenceTime "2024-09-06" ;
+    tc:hasOrbitType "Medium Earth Orbit (MEO)"^^xsd:string ;
+    tc:supportedByData <https://w3id.org/tc-sssao/inst/ODQNv29i1_p01/data_e1> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv29i1_p01/e2> a tc:FragmentationEvent ;
+    tc:detectedFromData <https://w3id.org/tc-sssao/inst/ODQNv29i1_p01/data_e2> ;
+    tc:hasOccurrenceTime "2024-10-19" ;
+    tc:hasOrbitType "Geosynchronous Orbit (GEO)"^^xsd:string ;
+    tc:supportedByData <https://w3id.org/tc-sssao/inst/ODQNv29i1_p01/data_e2> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv29i1_p01/o1> a tc:RocketBody ;
+    tc:hasObjectName "Atlas V Centaur (International Designator 2018-022B, U.S. Satellite Catalog Number 43227)"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv29i1_p01/o2> a tc:Satellite ;
+    tc:hasObjectName "Intelsat 33E (International Designator 2016-053B, U.S. Satellite Catalog Number 41748)"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv29i1_p01/data_e1> a tc:ObservationData ;
+    rdfs:comment "The first breakup was an Atlas V Centaur (International Designator 2018-022B, U.S. Satellite Catalog Number 43227) on 6 September 2024."^^xsd:string ;
+    tc:hasDataID "ODQNv29i1_p01/e1/provenance"^^xsd:string ;
+    tc:hasDataSource "ODQNv29i1_p01"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv29i1_p01/data_e2> a tc:ObservationData ;
+    rdfs:comment "The second breakup was associated with Intelsat 33E (International Designator 2016-053B, U.S. Satellite Catalog Number 41748) in geosynchronous orbit (GEO) at approximately 04:30 UTC on 19 October 2024."^^xsd:string ;
+    tc:hasDataID "ODQNv29i1_p01/e2/provenance"^^xsd:string ;
+    tc:hasDataSource "ODQNv29i1_p01"^^xsd:string .
+

@@ -1,0 +1,121 @@
+{
+  "text_id": "ssee_00560",
+  "issue": "ODQNv28i1",
+  "page": 2,
+  "split": "train",
+  "tags": [
+    "OrbitManeuverEvent",
+    "TrackingEvent"
+  ],
+  "text": "conducted by the ISS against tracked objects since 1999. The figure depicts the number of ISS collision avoidance maneuvers against objects large enough to be tracked since 1999.",
+  "link_details": [
+    {
+      "mention": "o1",
+      "old_id": "o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 1,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 399,
+        "latency_s": 7.15
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00560",
+    "b_v1": {
+      "triples": 15,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 14,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 14,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 悬空对象引用删除: e1.changesOrbit ['LEO']"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "hasManeuverType": "collision avoidance",
+            "affectsObject": "o1",
+            "occursInOrbit": "o1",
+            "hasOccurrenceTime": "1999-01-01T00:00:00Z"
+          },
+          "evidence_quote": "The figure depicts the number of ISS collision avoidance maneuvers against objects large enough to be tracked since 1999."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasOrbit": "o1",
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

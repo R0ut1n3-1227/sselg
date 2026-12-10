@@ -1,0 +1,97 @@
+{
+  "text_id": "ssee_00864",
+  "issue": "ODQNv21i2",
+  "page": 8,
+  "split": "dev",
+  "tags": [
+    "OrbitManeuverEvent",
+    "FragmentationEvent"
+  ],
+  "text": "Orbital Debris Quarterly News 8 On average, the resulting debris from deliberate actions are short-lived (Fig. 3), the exception being Fengyun 1C. Propulsion-related breakups, currently the most frequent class, include catastrophic malfunctions during orbital injection or maneuvers, subsequent explosions based on residual propellants, and failures of active attitude control systems. Breakups of rocket bodies due to propulsion failures are usually more prolific and produce longer-lived debris than the intentional destruction of payloads, often due to the higher altitudes of the malfunctioning rocket bodies rather than the mechanics of the explosive event. References 1. Johnson, N.L, Gabbard, J.R., DeVere, G.T. and Johnson, E.E. “History of On-Orbit Satellite Fragmentations,” Teledyne Brown Engineering report CS84-BMDSC-0018, Colorado Spring, CO,August 1984.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 74,
+        "latency_s": 1.36
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 63,
+        "latency_s": 1.23
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 72,
+        "latency_s": 1.4
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00864",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

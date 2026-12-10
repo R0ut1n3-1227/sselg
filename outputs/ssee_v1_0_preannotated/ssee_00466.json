@@ -1,0 +1,303 @@
+{
+  "text_id": "ssee_00466",
+  "issue": "ODQNv27i4",
+  "page": 1,
+  "split": "test",
+  "tags": [
+    "OrbitManeuverEvent",
+    "FragmentationEvent",
+    "ApproachEvent",
+    "DebrisRiskEvent",
+    "ResponseMeasure"
+  ],
+  "text": "Gene Stansbery Passes 2 HUSIR Radar Measurements of the OD Environment: 2022 3 Thirty Years Later: A Look Back at the 1993 Perseid Stormwatch Center 6 IOC II Commences in December 2023 8 NASA ODPO and HVIT Abstract 8 Conference Report 9 Orbital Debris Environment Plots 10 Space Missions and Satellite Box Score 12 Volume 27, Issue 4 October 2023 N A S A O R B ITAL DEBRIS PROGR A M O F F I C E M E A S U R E MENTS MODELING M I T I G A T I O N ISS Maneuvers to Avoid Potential Collisions Twice in August 2023 continued on page 2 The International Space Station (ISS) performed a Predetermined Debris Avoidance Maneuver (PDAM) on 06 August 2023 at 02:03 GMT to mitigate a projected highrisk conjunction with Cosmos 1408 debris (International Designator 1982-092BZV, U.S. Satellite Catalog Number 52808). This small fragment was created by the November 2021 anti-satellitetestonCosmos1408bytheRussian Federation (ODQN vol. 26, issue 1, March 2022, pp. 1-5). The 83P Progress vehicle thrusters were again used to perform a standard 0.3 m/s posigrade maneuver. ISS apogee and perigee altitudes were raised by 0.73 km and 0.40 km, respectively.",
+  "link_details": [
+    {
+      "mention": "International Space Station (ISS)",
+      "old_id": "c2_o2",
+      "method": "alias",
+      "norad": 25544,
+      "cospar": "1998-067A",
+      "class": "SpaceObject→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=92.93min",
+      "global_id": "obj_norad_25544"
+    },
+    {
+      "mention": "1982-092BZV",
+      "old_id": "c3_o1",
+      "method": "cospar",
+      "norad": 52808,
+      "cospar": "1982-092BZV",
+      "class": "SpaceDebris",
+      "orbit": "LEO/LowEarthOrbit/T=93.76min",
+      "global_id": "obj_norad_52808"
+    },
+    {
+      "mention": "83P Progress",
+      "old_id": "c4_o2",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "(清理未引用占位轨道 ×1)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 46,
+        "latency_s": 0.86
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 42,
+        "latency_s": 0.78
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 340,
+        "latency_s": 6.3
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 324,
+        "latency_s": 5.92
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 304,
+        "latency_s": 5.52
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 0,
+      "tok": 175,
+      "latency_s": 3.45
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00466",
+    "b_v1": {
+      "triples": 50,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 1,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00466/c4_o1",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:Orbit": 2,
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:Payload": 1,
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:SpaceObject": 1,
+        "event_typed:OrbitManeuverEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_l1": {
+      "triples": 49,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:Orbit": 2,
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:Payload": 1,
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:SpaceObject": 1,
+        "event_typed:OrbitManeuverEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_full": {
+      "triples": 49,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:Orbit": 2,
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:Payload": 1,
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:SpaceObject": 1,
+        "event_typed:OrbitManeuverEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 类型错配引用移除: c4_e1.affectsObject c4_o1(Orbit 非 SpaceObject 族)"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c2_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "c2_o1",
+            "hasManeuverType": "Predetermined Debris Avoidance Maneuver (PDAM)",
+            "affectsObject": "obj_norad_25544",
+            "hasOccurrenceTime": "2023-08-06T02:03:00Z",
+            "hasStartTime": "2023-08-06T02:03:00Z",
+            "hasEndTime": "2023-08-06T02:03:00Z",
+            "occursInOrbit": "c2_o1"
+          },
+          "evidence_quote": "The International Space Station (ISS) performed a Predetermined Debris Avoidance Maneuver (PDAM) on 06 August 2023 at 02:03 GMT to mitigate a projected highrisk conjunction with Cosmos 140"
+        },
+        {
+          "local_id": "c4_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "c4_o1",
+            "hasManeuverType": "posigrade",
+            "occursInOrbit": "c4_o1",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z",
+            "hasStartTime": "2023-01-01T00:00:00Z",
+            "hasEndTime": "2023-01-01T00:00:00Z"
+          },
+          "evidence_quote": "The 83P Progress vehicle thrusters were again used to perform a standard 0.3 m/s posigrade maneuver."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c2_o1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "orbit_norad_25544",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 92.93
+          }
+        },
+        {
+          "local_id": "obj_norad_25544",
+          "class": "Payload",
+          "slots": {
+            "hasObjectName": "ISS (ZARYA)",
+            "hasOrbit": "orbit_norad_25544",
+            "hasObjectID": "1998-067A"
+          },
+          "_linked": {
+            "norad": 25544,
+            "method": "alias",
+            "satcat_name": "ISS (ZARYA)",
+            "object_type": "PAY",
+            "launch_date": "1998-11-20"
+          }
+        },
+        {
+          "local_id": "orbit_norad_52808",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 93.76
+          }
+        },
+        {
+          "local_id": "obj_norad_52808",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasObjectID": "1982-092BZV",
+            "hasLaunchCountry": "United States",
+            "hasOperatorName": "",
+            "hasOrbit": "orbit_norad_52808",
+            "hasSize": null,
+            "hasMass": null,
+            "hasObjectName": "COSMOS 1408 DEB"
+          },
+          "_linked": {
+            "norad": 52808,
+            "method": "cospar",
+            "satcat_name": "COSMOS 1408 DEB",
+            "object_type": "DEB",
+            "launch_date": "1982-09-16"
+          }
+        },
+        {
+          "local_id": "c4_o1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c4_o2",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "83P Progress",
+            "hasOrbit": "c4_o1"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

@@ -1,0 +1,264 @@
+{
+  "text_id": "ssee_00897",
+  "issue": "ODQNv23i1",
+  "page": 8,
+  "split": "test",
+  "tags": [
+    "DetectionEvent"
+  ],
+  "text": "In preparation for the decommissioning of DSS-15, a test was performed on 27 October 2017 in which both DSS-15 and DSS-25 were operated as receivers simultaneously. The experiment ran for 2.44 hours. During that time, DSS-15, operating at a system temperature of 14.35 °K, detected 87 objects in its principle polarization channel; DSS-25, operating at a system temperature of 39.98 °K, detected 41 objects in its principle polarization channel. Current results indicate debris particles detected with DSS-25/DSS-26 will be ~45% of detected particles with DSS-15, due to smaller overlap in antenna beams.",
+  "link_details": [
+    {
+      "mention": "c1_o1",
+      "old_id": "c1_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 557,
+        "latency_s": 10.18
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 758,
+        "latency_s": 13.72
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 0,
+      "tok": 134,
+      "latency_s": 2.55
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00897",
+    "b_v1": {
+      "triples": 56,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 4,
+      "violations_by_shape": {
+        "ObservationSystemDataShape": 2,
+        "SpaceObjectOrbitShape": 2
+      },
+      "violation_details": [
+        {
+          "shape": "ObservationSystemDataShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00897/c0_o2",
+          "message": "观测系统未生成任何观测数据（generatesData）",
+          "path": null,
+          "value": "https://w3id.org/tc-sssao/inst/ssee_00897/c0_o2",
+          "severity": "Violation"
+        },
+        {
+          "shape": "ObservationSystemDataShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00897/c0_o1",
+          "message": "观测系统未生成任何观测数据（generatesData）",
+          "path": null,
+          "value": "https://w3id.org/tc-sssao/inst/ssee_00897/c0_o1",
+          "severity": "Violation"
+        },
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00897/c0_o2",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        },
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00897/c0_o1",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {
+        "precedesEvent": 2,
+        "followsEvent": 2
+      },
+      "map_stats": {
+        "entity_typed:ObservationSystem": 4,
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "event_typed:DetectionEvent": 2,
+        "provenance:ObservationData": 3
+      }
+    },
+    "c_l1": {
+      "triples": 56,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 2,
+        "followsEvent": 2
+      },
+      "map_stats": {
+        "entity_typed:ObservationSystem": 4,
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "event_typed:DetectionEvent": 2,
+        "provenance:ObservationData": 3
+      }
+    },
+    "c_full": {
+      "triples": 56,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 2,
+        "followsEvent": 2
+      },
+      "map_stats": {
+        "entity_typed:ObservationSystem": 4,
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "event_typed:DetectionEvent": 2,
+        "provenance:ObservationData": 3
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 悬空对象引用删除: c0_e1.changesOrbit ['']",
+      "L1 悬空对象引用删除: c0_e1.occursInOrbit ['']",
+      "L1 悬空对象引用删除: c0_o1.hasOrbit ['']",
+      "L1 悬空对象引用删除: c0_o2.hasOrbit ['']",
+      "L1 类型错配引用移除: c0_e1.affectsObject c0_o1(ObservationSystem 非 SpaceObject 族)",
+      "L1 类型错配引用移除: c0_e1.affectsObject c0_o2(ObservationSystem 非 SpaceObject 族)",
+      "L1 观测系统数据挂载: c0_o1.generatesData→data_c0_e1（原值 缺失）",
+      "L1 观测系统数据挂载: c0_o2.generatesData→data_c0_e1（原值 缺失）",
+      "L1 观测系统数据挂载: c1_dss15.generatesData→data_c0_e1（原值 ['c1_o1']）",
+      "L1 观测系统数据挂载: c1_dss25.generatesData→data_c0_e1（原值 ['c1_o1']）"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "hasManeuverType": "Operate as receivers simultaneously",
+            "hasEndTime": "2017-10-27T02:44:00Z",
+            "hasEventID": "test-operation-2017-10-27",
+            "hasOccurrenceTime": "2017-10-27T00:00:00Z",
+            "hasStartTime": "2017-10-27T00:00:00Z"
+          },
+          "evidence_quote": "In preparation for the decommissioning of DSS-15, a test was performed on 27 October 2017 in which both DSS-15 and DSS-25 were operated as receivers simultaneously."
+        },
+        {
+          "local_id": "c1_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "affectsObject": "c1_o1",
+            "hasEndTime": "2023-10-01T00:00:00Z",
+            "hasEventID": "DE1",
+            "hasOccurrenceTime": "2023-10-01T00:00:00Z",
+            "hasStartTime": "2023-10-01T00:00:00Z",
+            "involvesObject": "c1_o1",
+            "occursInOrbit": "c1_o2"
+          },
+          "evidence_quote": "DSS-15, operating at a system temperature of 14.35 °K, detected 87 objects in its principle polarization channel."
+        },
+        {
+          "local_id": "c1_e2",
+          "class": "DetectionEvent",
+          "slots": {
+            "affectsObject": "c1_o1",
+            "hasEndTime": "2023-10-01T00:00:00Z",
+            "hasEventID": "DE2",
+            "hasOccurrenceTime": "2023-10-01T00:00:00Z",
+            "hasStartTime": "2023-10-01T00:00:00Z",
+            "involvesObject": "c1_o1",
+            "occursInOrbit": "c1_o2"
+          },
+          "evidence_quote": "DSS-25, operating at a system temperature of 39.98 °K, detected 41 objects in its principle polarization channel."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "ObservationSystem",
+          "slots": {
+            "generatesData": "data_c0_e1",
+            "hasLocation": "DSS-15"
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "ObservationSystem",
+          "slots": {
+            "generatesData": "data_c0_e1",
+            "hasLocation": "DSS-25"
+          }
+        },
+        {
+          "local_id": "c1_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasOrbit": "c1_o2"
+          }
+        },
+        {
+          "local_id": "c1_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c1_dss15",
+          "class": "ObservationSystem",
+          "slots": {
+            "generatesData": "data_c0_e1",
+            "hasLocation": "DSS-15"
+          }
+        },
+        {
+          "local_id": "c1_dss25",
+          "class": "ObservationSystem",
+          "slots": {
+            "generatesData": "data_c0_e1",
+            "hasLocation": "DSS-25"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

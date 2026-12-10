@@ -1,0 +1,323 @@
+{
+  "text_id": "ssee_00602",
+  "issue": "ODQNv23i1",
+  "page": 7,
+  "split": "dev",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent"
+  ],
+  "text": "The percentage distribution is driven primarily by the intentional (FY-1C) and accidental (Iridium 33 and Cosmos 2251) collision’s payload breakup events. This does not diminish, in any way, the imperative for launch providers and spacecraft owner/operators to lessen the probability of accidental fragmentation by employing robust root-cause analysis to identify existing or potential failure modes, reviewing and updating design best practices on a regular basis, and incorporating design lessons learned into the life cycle of spacecraft and rocket bodies in a timely fashion. Pro-active design and operational procedures, when implemented, have proven their worth by demonstrably reducing fragmentations over multiple launch agencies and vehicle types. References 1. Johnson, N., et al. “History of On-orbit Satellite Fragmentations (14th Edition),” NASA/ TM-2008-214779, (2008).",
+  "link_details": [
+    {
+      "mention": "Iridium 33",
+      "old_id": "c0_o1",
+      "method": "name",
+      "norad": 24946,
+      "cospar": "1997-051C",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=100.33min",
+      "global_id": "obj_norad_24946"
+    },
+    {
+      "mention": "Cosmos 2251",
+      "old_id": "c0_o2",
+      "method": "name",
+      "norad": 22675,
+      "cospar": "1993-036A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=100.47min",
+      "global_id": "obj_norad_22675"
+    },
+    {
+      "mention": "FY-1C",
+      "old_id": "c0_o3",
+      "method": "alias",
+      "norad": 25730,
+      "cospar": "1999-025A",
+      "class": "Satellite→Payload",
+      "orbit": "SSO/LowEarthOrbit/T=100.88min",
+      "global_id": "obj_norad_25730"
+    },
+    {
+      "mention": "unknown",
+      "old_id": "c0_o4",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "(清理未引用占位轨道 ×1)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 658,
+        "latency_s": 11.78
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 75,
+        "latency_s": 1.38
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 77,
+        "latency_s": 1.38
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 1,
+      "tok": 323,
+      "latency_s": 5.8
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00602",
+    "b_v1": {
+      "triples": 66,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 1,
+      "violations_by_shape": {
+        "CauseBeforeEffectShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "CauseBeforeEffectShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00602/c0_e1",
+          "message": "原因事件的发生时间晚于结果事件",
+          "path": null,
+          "value": "https://w3id.org/tc-sssao/inst/ssee_00602/c0_e1",
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1,
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 3,
+        "entity_typed:Payload": 3,
+        "entity_typed:Satellite": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:CollisionRiskEvent": 2,
+        "provenance:ObservationData": 2,
+        "provenance:AssessmentData": 2,
+        "causal_typed:DirectCausalAssertion": 1
+      }
+    },
+    "c_l1": {
+      "triples": 66,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 1,
+      "violations_by_shape": {
+        "CauseBeforeEffectShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "CauseBeforeEffectShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00602/c0_e1",
+          "message": "原因事件的发生时间晚于结果事件",
+          "path": null,
+          "value": "https://w3id.org/tc-sssao/inst/ssee_00602/c0_e1",
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1,
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 3,
+        "entity_typed:Payload": 3,
+        "entity_typed:Satellite": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:CollisionRiskEvent": 2,
+        "provenance:ObservationData": 2,
+        "provenance:AssessmentData": 2,
+        "causal_typed:DirectCausalAssertion": 1
+      }
+    },
+    "c_full": {
+      "triples": 56,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 3,
+        "entity_typed:Payload": 3,
+        "entity_typed:Satellite": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:CollisionRiskEvent": 2,
+        "provenance:ObservationData": 2,
+        "provenance:AssessmentData": 2
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 1,
+        "formal_ran": true,
+        "p_codes": []
+      },
+      {
+        "k": 1,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": [],
+        "n_instructions": 1
+      }
+    ],
+    "repair_log": [
+      "L2 轮次: targets=['c1'] finish=stop 1.5s patched=OK",
+      "L2 删除不成立因果: c1"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "CollisionRiskEvent",
+          "slots": {
+            "hasPrimaryObject": "obj_norad_24946",
+            "hasSecondaryObject": "obj_norad_22675",
+            "hasSpatialRelationship": "collision",
+            "hasOccurrenceTime": "2009-02-10T12:56:00Z"
+          },
+          "evidence_quote": "accidental (Iridium 33 and Cosmos 2251)"
+        },
+        {
+          "local_id": "c0_e2",
+          "class": "CollisionRiskEvent",
+          "slots": {
+            "hasPrimaryObject": "obj_norad_25730",
+            "hasSecondaryObject": "c0_o4",
+            "hasSpatialRelationship": "collision",
+            "hasOccurrenceTime": "2007-01-11T18:26:00Z"
+          },
+          "evidence_quote": "intentional (FY-1C)"
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_24946",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 100.33
+          }
+        },
+        {
+          "local_id": "obj_norad_24946",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "1997-051C",
+            "hasOrbit": "orbit_norad_24946",
+            "hasObjectName": "IRIDIUM 33"
+          },
+          "_linked": {
+            "norad": 24946,
+            "method": "name",
+            "satcat_name": "IRIDIUM 33",
+            "object_type": "PAY",
+            "launch_date": "1997-09-14"
+          }
+        },
+        {
+          "local_id": "orbit_norad_22675",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 100.47
+          }
+        },
+        {
+          "local_id": "obj_norad_22675",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "1993-036A",
+            "hasOrbit": "orbit_norad_22675",
+            "hasObjectName": "COSMOS 2251"
+          },
+          "_linked": {
+            "norad": 22675,
+            "method": "name",
+            "satcat_name": "COSMOS 2251",
+            "object_type": "PAY",
+            "launch_date": "1993-06-16"
+          }
+        },
+        {
+          "local_id": "orbit_norad_25730",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 100.88
+          }
+        },
+        {
+          "local_id": "obj_norad_25730",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "1999-025A",
+            "hasOrbit": "orbit_norad_25730",
+            "hasObjectName": "FENGYUN 1C"
+          },
+          "_linked": {
+            "norad": 25730,
+            "method": "alias",
+            "satcat_name": "FENGYUN 1C",
+            "object_type": "PAY",
+            "launch_date": "1999-05-10"
+          }
+        },
+        {
+          "local_id": "c0_o4",
+          "class": "Satellite",
+          "slots": {
+            "hasObjectID": "unknown",
+            "hasOrbit": "c0_o6"
+          }
+        },
+        {
+          "local_id": "c0_o6",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

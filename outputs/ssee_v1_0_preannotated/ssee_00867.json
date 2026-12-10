@@ -1,0 +1,218 @@
+{
+  "text_id": "ssee_00867",
+  "issue": "ODQNv24i4",
+  "page": 4,
+  "split": "train",
+  "tags": [
+    "DebrisRiskEvent",
+    "ResponseMeasure"
+  ],
+  "text": "Solar activity plays an important role in the evolution of the orbital debris environment. Orbital lifetimes of uncontrolled objects in or crossing through low Earth orbit (LEO) are typically driven by atmospheric drag, and atmospheric density is sensitive to the solar flux. Increased solar extreme ultraviolet (EUV) radiation causes an increase in the density of the exosphere,increasing atmospheric drag,and shortening orbital lifetimes. Conversely, decreased solar flux decreases atmospheric drag, which leads to longer orbital lifetimes. These effects help drive the evolution of the overall orbital debris environment as, during solar maxima, the increased atmospheric drag helps to “clean out” debris from the low altitude environment at a faster rate, while during solar minima the slower drag rates can allow LEO debris populations to build up. The National Oceanic and Atmospheric Administration (NOAA) SpaceWeather Prediction Center develops predictions for solar activity, specifically in terms of the sunspot number and solar radio flux at 10.7 cm, known as the F10.7 index, which serves as a ground-based measurable proxy for the EUV. A 27-day forecast of daily values provides a near-term prediction, and monthly values are provided by NOAA for the approximately 11-year solar cycle prediction. Because environment modeling and space mission planning can require solar flux predictions on a longer time scale than the 11-year solar cycle, the NASA Orbital Debris Program Office (ODPO) uses the F10.7 and sunspot histories together with NOAA predictions to develop long-term F10.7 projections (100–200 years) in support of models for atmospheric drag and orbit evolution. These long-term solar flux predictions are released on a quarterly basis for use by the NASA Debris Assessment Software (DAS), which enables mission planners to assess their compliance with the NASA requirements for limiting orbital debris.Also, these predictions are used continued on page 5",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 7,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 55,
+        "latency_s": 1.06
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 569,
+        "latency_s": 10.14
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 83,
+        "latency_s": 1.47
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 85,
+        "latency_s": 1.51
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 76,
+        "latency_s": 1.49
+      },
+      {
+        "chunk": 5,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 87,
+        "latency_s": 1.69
+      },
+      {
+        "chunk": 6,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 80,
+        "latency_s": 1.5
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 1,
+      "tok": 300,
+      "latency_s": 5.77
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00867",
+    "b_v1": {
+      "triples": 38,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 1,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00867/c1_o1",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 2,
+        "provenance:ObservationData": 2,
+        "causal_typed:DirectCausalAssertion": 1
+      }
+    },
+    "c_l1": {
+      "triples": 36,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 2,
+        "provenance:ObservationData": 2,
+        "causal_typed:DirectCausalAssertion": 1
+      }
+    },
+    "c_full": {
+      "triples": 36,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 2,
+        "provenance:ObservationData": 2,
+        "causal_typed:DirectCausalAssertion": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 类型错配引用移除: c1_e1.involvesObject c1_o1(Orbit 非 SpaceObject 族)",
+      "L1 类型错配引用移除: c1_e2.involvesObject c1_o1(Orbit 非 SpaceObject 族)"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c1_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "occursInOrbit": "c1_o1",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z",
+            "hasEndTime": "2023-01-01T00:00:00Z",
+            "hasStartTime": "2023-01-01T00:00:00Z",
+            "hasEventID": "c1_e1"
+          },
+          "evidence_quote": "Increased solar extreme ultraviolet (EUV) radiation causes an increase in the density of the exosphere, increasing atmospheric drag, and shortening orbital lifetimes."
+        },
+        {
+          "local_id": "c1_e2",
+          "class": "DetectionEvent",
+          "slots": {
+            "occursInOrbit": "c1_o1",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z",
+            "hasEndTime": "2023-01-01T00:00:00Z",
+            "hasStartTime": "2023-01-01T00:00:00Z",
+            "hasEventID": "c1_e2"
+          },
+          "evidence_quote": "Conversely, decreased solar flux decreases atmospheric drag, which leads to longer orbital lifetimes."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c1_o1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": [
+        {
+          "local_id": "c1",
+          "class": "DirectCausalAssertion",
+          "cause": "c1_e1",
+          "effect": "c1_e2",
+          "slots": {
+            "hasCausalMechanism": "Increased solar extreme ultraviolet (EUV) radiation causes an increase in the density of the exosphere, increasing atmospheric drag, and shortening orbital life. Conversely, decreased solar flux decreases atmospheric drag, which leads to longer orbital lifetimes.",
+            "hasCausalConfidence": 0.9
+          },
+          "evidence_quote": "Increased solar extreme ultraviolet (EUV) radiation causes an increase in the density of the exosphere, increasing atmospheric drag, and shortening orbital life. Conversely, decreased solar flux decreases atmospheric drag, which leads to longer orbital lifetimes."
+        }
+      ]
+    }
+  }
+}

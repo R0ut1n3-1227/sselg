@@ -1,0 +1,87 @@
+{
+  "text_id": "ssee_00126",
+  "issue": "ODQNv18i2",
+  "page": 2,
+  "split": "train",
+  "tags": [
+    "ResponseMeasure"
+  ],
+  "text": "After joining NASA, Mr. Johnson worked diligently to broaden and strengthen orbital debris mitigation guidelines and standards within NASA, the U.S. Government, and internationally. Due largely to Mr. Johnson’s diligence, the U.S. Government Orbital Debris Mitigation Standard Practices were approved in 2001 and the Space Debris Mitigation Guidelines of the Committee on the Peaceful Uses of Outer Space (COPUOS) were adopted first by COPUOS and later by the full United Nations in 2007. Mr. Johnson led the U.S. delegation to the Inter-Agency Space Debris Coordination Committee (IADC) from 1996 to 2013.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 82,
+        "latency_s": 1.45
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 72,
+        "latency_s": 1.37
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00126",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

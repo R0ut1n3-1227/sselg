@@ -1,0 +1,255 @@
+{
+  "text_id": "ssee_00530",
+  "issue": "ODQNv27i3",
+  "page": 8,
+  "split": "dev",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent"
+  ],
+  "text": "continued from page 7 Debris Evolution Table 1. Significant breakup events considered in this review. Note (*) reference date is 01 June 2023 Breakup Debris [*] Parent Body Satellite Name International Designator Satellite Catalog Number Satellite Owner Launch Date Breakup Date Cataloged to Date On Orbit Apogee Altitude [km] Perigee Altitude [km] Inclination [°] FENGYUN 1C 1999-025A 25730 PRC 10-May-99 11-Jan-07 3532 2747 865 845 98.6 COSMOS 2251 1993-036A 22675 CIS 16-Jun-93 10-Feb-09 1715 973 800 775 74.0 IRIDIUM 33 1997-051C 24946 USA 14-Sep-97 10-Feb-09 657 260 780 775 86.4 NOAA 16 2000-055A 26536 USA 21-Sep-00 25-Nov-15 458 447 858 842 98.9 COSMOS 1408 1982-092A 13552 CIS 16-Sep-82 15-Nov-21 1788 158 490 465 82.6 YUNHAI 3 CZ-6A R/B 2022-151B 54236 PRC 11-Nov-22 12-Nov-22 781 722 847 813 98.8 Figure 1. Total cataloged spatial density in LEO compared to the individual spatial density-altitude distributions of the six clouds examined. Figure 2. The ratio of individual cloud spatial density to the overall spatial density of cataloged objects within an altitude band. Epoch time is 01 June 2023.",
+  "link_details": [
+    {
+      "mention": "1999-025A",
+      "old_id": "c1_o1",
+      "method": "cospar",
+      "norad": 25730,
+      "cospar": "1999-025A",
+      "class": "Satellite→Payload",
+      "orbit": "SSO/LowEarthOrbit/T=100.88min",
+      "global_id": "obj_norad_25730"
+    },
+    {
+      "mention": "1993-036A",
+      "old_id": "c1_o2",
+      "method": "cospar",
+      "norad": 22675,
+      "cospar": "1993-036A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=100.47min",
+      "global_id": "obj_norad_22675"
+    },
+    {
+      "mention": "2022-151B",
+      "old_id": "c3_s1",
+      "method": "cospar",
+      "norad": 54236,
+      "cospar": "2022-151B",
+      "class": "Satellite→RocketBody",
+      "orbit": "SSO/LowEarthOrbit/T=102.18min",
+      "global_id": "obj_norad_54236"
+    },
+    {
+      "mention": "(清理未引用占位轨道 ×3)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 76,
+        "latency_s": 1.38
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 406,
+        "latency_s": 7.64
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 114,
+        "latency_s": 2.15
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 447,
+        "latency_s": 8.13
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 72,
+        "latency_s": 1.33
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00530",
+    "b_v1": {
+      "triples": 33,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 3,
+        "entity_typed:Payload": 2,
+        "entity_typed:RocketBody": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 32,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 3,
+        "entity_typed:Payload": 2,
+        "entity_typed:RocketBody": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 32,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 3,
+        "entity_typed:Payload": 2,
+        "entity_typed:RocketBody": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 悬空对象引用删除: c3_e1.changesOrbit ['c3_o1']"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c3_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "hasManeuverType": "发射"
+          },
+          "evidence_quote": "5 82.6 YUNHAI 3 CZ-6A R/B 2022-151B 54236 PRC 11-Nov-22 12-Nov-22 781 722 847 813 98.8"
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_25730",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 100.88
+          }
+        },
+        {
+          "local_id": "obj_norad_25730",
+          "class": "Payload",
+          "slots": {
+            "hasLaunchCountry": "PRC",
+            "hasObjectID": "1999-025A",
+            "hasObjectName": "FENGYUN 1C",
+            "hasOrbit": "orbit_norad_25730"
+          },
+          "_linked": {
+            "norad": 25730,
+            "method": "cospar",
+            "satcat_name": "FENGYUN 1C",
+            "object_type": "PAY",
+            "launch_date": "1999-05-10"
+          }
+        },
+        {
+          "local_id": "orbit_norad_22675",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 100.47
+          }
+        },
+        {
+          "local_id": "obj_norad_22675",
+          "class": "Payload",
+          "slots": {
+            "hasLaunchCountry": "CIS",
+            "hasObjectID": "1993-036A",
+            "hasObjectName": "COSMOS 2251",
+            "hasOrbit": "orbit_norad_22675"
+          },
+          "_linked": {
+            "norad": 22675,
+            "method": "cospar",
+            "satcat_name": "COSMOS 2251",
+            "object_type": "PAY",
+            "launch_date": "1993-06-16"
+          }
+        },
+        {
+          "local_id": "orbit_norad_54236",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 102.18
+          }
+        },
+        {
+          "local_id": "obj_norad_54236",
+          "class": "RocketBody",
+          "slots": {
+            "hasLaunchCountry": "PRC",
+            "hasObjectID": "2022-151B",
+            "hasObjectName": "CZ-6A R/B",
+            "hasOrbit": "orbit_norad_54236"
+          },
+          "_linked": {
+            "norad": 54236,
+            "method": "cospar",
+            "satcat_name": "CZ-6A R/B",
+            "object_type": "R/B",
+            "launch_date": "2022-11-11"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

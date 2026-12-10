@@ -1,0 +1,215 @@
+{
+  "text_id": "ssee_00955",
+  "issue": "ODQNv22i1",
+  "page": 12,
+  "split": "train",
+  "tags": [
+    "TrackingEvent"
+  ],
+  "text": "A COSMOS 2524 RUSSIA 901 910 67.2 1 0 2017-077A LKW-1 CHINA 487 504 97.5 0 4 2017-078A ALCOMSAT 1 ALGERIA 35775 35799 0.0 1 0 2017-079A GALILEO 19 (2C5) ESA 23298 23316 57.0 1 0 2017-079B GALILEO 20 (2C6) ESA 23171 23183 56.9 2017-079C GALILEO 21 (2C7) ESA 23073 23096 56.9 2017-079D GALILEO 22 (2C8) ESA 23156 23157 56.9 2017-080A DRAGON CRS-13 USA 402 406 51.6 0 2 2017-081A SOYUZ MS-07 RUSSIA 402 406 51.6 1 0 2017-082A GCOM-C JAPAN 791 794 98.7 1 2 2017-082B SLATS JAPAN 458 628 98.3 2017-083A IRIDIUM 135 USA 664 681 86.6 0 0 2017-083B IRIDIUM 138 USA 610 628 86.7 2017-083C IRIDIUM 116 USA 610 627 86.7 2017-083D IRIDIUM 130 USA 702 703 86.5 2017-083E IRIDIUM 151 USA 610 627 86.7 2017-083F IRIDIUM 134 USA 697 698 86.5 2017-083G IRIDIUM 137 USA 609 627 86.7 2017-083H IRIDIUM 141 USA 609 627 86.7 2017-083J IRIDIUM 153 USA 608 627 86.7 2017-083K IRIDIUM 131 USA 699 700 86.5 2017-084A LKW-2 CHINA 489 503 97.5 0 3 2017-085A YAOGAN-30 G CHINA 585 596 35.0 1 0 2017-085B YAOGAN-30 H CHINA 594 603 35.0 2017-085C YAOGAN-30 J CHINA 604 611 35.0 2017-086A ANGOSAT 1 ANGOLA 35962 36117 0.1 2 5 SATELLITE BOX SCORE (as of 04 January 2018, cataloged by the U.S. SPACE SURVEILLANCE NETWORK) Country/ Organization Payloads* Rocket Bodies & Debris Total CHINA 269 3594 3863 CIS 1515 5003 6518 ESA 81 56 137 FRANCE 63 483 546 INDIA 85 115 200 JAPAN 170 100 270 USA 1634 4687 6321 OTHER 866 114 980 TOTAL 4683 14152 18835 Technical Editor PhillipAnz-Meador, Ph.D.",
+  "link_details": [
+    {
+      "mention": "2017-085B",
+      "old_id": "c4_o1",
+      "method": "cospar",
+      "norad": 43082,
+      "cospar": "2017-085B",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=95.79min",
+      "global_id": "obj_norad_43082"
+    },
+    {
+      "mention": "2017-086A",
+      "old_id": "c4_o3",
+      "method": "cospar",
+      "norad": 43087,
+      "cospar": "2017-086A",
+      "class": "Satellite→Payload",
+      "orbit": "GEO/EarthOrbit/T=1449.01min",
+      "global_id": "obj_norad_43087"
+    },
+    {
+      "mention": "(清理未引用占位轨道 ×3)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 6,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 93,
+        "latency_s": 1.77
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 68,
+        "latency_s": 1.44
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 129,
+        "latency_s": 2.44
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 83,
+        "latency_s": 1.59
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 530,
+        "latency_s": 9.6
+      },
+      {
+        "chunk": 5,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 63,
+        "latency_s": 1.19
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00955",
+    "b_v1": {
+      "triples": 20,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 2,
+        "entity_typed:EarthOrbit": 1
+      }
+    },
+    "c_l1": {
+      "triples": 20,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 2,
+        "entity_typed:EarthOrbit": 1
+      }
+    },
+    "c_full": {
+      "triples": 20,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 2,
+        "entity_typed:EarthOrbit": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [
+        {
+          "local_id": "orbit_norad_43082",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 95.79
+          }
+        },
+        {
+          "local_id": "obj_norad_43082",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2017-085B",
+            "hasObjectName": "YAOGAN-30 04B",
+            "hasLaunchCountry": "CHINA",
+            "hasMass": 594,
+            "hasSize": 35.0,
+            "hasOrbit": "orbit_norad_43082"
+          },
+          "_linked": {
+            "norad": 43082,
+            "method": "cospar",
+            "satcat_name": "YAOGAN-30 04B",
+            "object_type": "PAY",
+            "launch_date": "2017-12-25"
+          }
+        },
+        {
+          "local_id": "orbit_norad_43087",
+          "class": "EarthOrbit",
+          "slots": {
+            "hasOrbitType": "GEO",
+            "hasOrbitalPeriod": 1449.01
+          }
+        },
+        {
+          "local_id": "obj_norad_43087",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2017-086A",
+            "hasObjectName": "ANGOSAT 1",
+            "hasLaunchCountry": "ANGOLA",
+            "hasMass": 35962,
+            "hasSize": 0.1,
+            "hasOrbit": "orbit_norad_43087"
+          },
+          "_linked": {
+            "norad": 43087,
+            "method": "cospar",
+            "satcat_name": "ANGOSAT 1",
+            "object_type": "PAY",
+            "launch_date": "2017-12-26"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

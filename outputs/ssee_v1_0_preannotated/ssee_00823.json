@@ -1,0 +1,105 @@
+{
+  "text_id": "ssee_00823",
+  "issue": "ODQNv19i4",
+  "page": 3,
+  "split": "test",
+  "tags": [
+    "ResponseMeasure"
+  ],
+  "text": "An Update to “A Review of Space Environment Implications of CubeSat Traffic” The article “A Review of Space Environment Implications of CubeSat Traffic, 2003-2014,” appearing in the previous ODQN (ODQN, vol. 19, issue 3, July 2015, pp. 4-6), garnered considerable interest and correspondence from readers. One item in that article of particular interest was Fig. 5, which showed the number of U.S. CubeSats listed as being \"Unknown\" in terms of compliance with common post-mission lifetime guidelines. As a reminder, residence in the Unknown category simply indicates that there were no publicly-available Joint Space Operations Center two line element (TLE) sets available to estimate the CubeSat’s area-to-mass ratio, and thereby estimate its orbital lifetime following the (assumed) 2-year operational lifetime. Since publication, several aerospace organizations and professionals have provided information sufficient to revise the original figure, shown here.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 66,
+        "latency_s": 1.22
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 75,
+        "latency_s": 1.41
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 75,
+        "latency_s": 1.38
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 68,
+        "latency_s": 1.27
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00823",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "text_id": "ssee_00702",
+  "issue": "ODQNv30i3",
+  "page": 5,
+  "split": "train",
+  "tags": [
+    "ResponseMeasure"
+  ],
+  "text": "A major theme emerged around the distinction between hard and soft passivation. Hard passivation, the historically preferred method, involves permanently disconnecting the battery from its charging source and draining it to a near-zero state of charge. This method minimizes uncertainty and reduces reliance on extensive testing. NASA specialists outlined multiple ways spacecraft architectures can accomplish such disconnection—through relays, MOSFET-based switches, solar array input shunts, or charging circuit reconfiguration. These methods depend on a bus’s electrical design, but the underlying requirement is consistent: once a spacecraft reaches end-of-mission, battery charging must be fully disabled, and the battery energy must be depleted. Soft passivation, by contrast, remains more challenging. In this approach, the battery is left connected but maintained at a low state of charge where any failure would not generate debris. Demonstrating compliance requires controlled testing on infamily cells and batteries: those sharing chemistry, manufacturer, design, and potentially even lot number. Hypervelocity impact testing may be necessary to verify that a battery at its controlled low state of charge does not produce more debris than a fully depleted battery. Missions relying on soft passivation must justify their methods with empirical evidence, making this approach more burdensome for small satellite missions, CubeSats, and commercially derived platforms. Design-for-containment",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 81,
+        "latency_s": 1.61
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 75,
+        "latency_s": 1.53
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 70,
+        "latency_s": 1.34
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 55,
+        "latency_s": 1.17
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 73,
+        "latency_s": 1.32
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00702",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

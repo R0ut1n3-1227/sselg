@@ -1,0 +1,314 @@
+{
+  "text_id": "ssee_00655",
+  "issue": "ODQNv26i2",
+  "page": 12,
+  "split": "train",
+  "tags": [
+    "TrackingEvent"
+  ],
+  "text": "024A NOUR 02 IRAN 488 515 58.3 0 1 0 2022-025A STARLINK-3700 US 448 450 53.2 47 0 4 2022-026B SPACEBEE-121 US 502 541 97.5 20 1 0 2022-027A YAOGAN-34 02 PRC 1084 1096 63.4 0 1 0 2022-028A SOYUZ MS-21 CIS 415 422 51.6 0 1 0 2022-029A STARLINK-3537 US 333 339 53.2 52 0 4 2022-030A MERIDIAN 10 CIS 975 39766 62.8 0 1 0 2022-030B FREGAT R/B CIS 861 39592 62.8 2022-031A TK-2 PRC 585 605 97.8 0 1 0 2022-031B PUJIANG 2 (PJ-2) PRC 586 606 97.8 2022-032A OBJECTA PRC 588 607 97.8 0 1 0 2022-032C OBJECT C PRC 580 604 97.8 2022-032D OBJECT D PRC 579 604 97.8 (as of 4 May 2022, cataloged by the U.S. SPACE SURVEILLANCE NETWORK)",
+  "link_details": [
+    {
+      "mention": "2022-030B",
+      "old_id": "c1_o1",
+      "method": "cospar",
+      "norad": 52146,
+      "cospar": "2022-030B",
+      "class": "SpaceObject→RocketBody",
+      "orbit": "HEO/EarthOrbit/T=719.48min",
+      "global_id": "obj_norad_52146"
+    },
+    {
+      "mention": "2022-031A",
+      "old_id": "c1_o2",
+      "method": "cospar",
+      "norad": 52150,
+      "cospar": "2022-031A",
+      "class": "Satellite→Payload",
+      "orbit": "SSO/LowEarthOrbit/T=95.73min",
+      "global_id": "obj_norad_52150"
+    },
+    {
+      "mention": "2022-031B",
+      "old_id": "c1_o3",
+      "method": "cospar",
+      "norad": 52151,
+      "cospar": "2022-031B",
+      "class": "Satellite→Payload",
+      "orbit": "SSO/LowEarthOrbit/T=96.36min",
+      "global_id": "obj_norad_52151"
+    },
+    {
+      "mention": "2022-032A",
+      "old_id": "c1_o4",
+      "method": "cospar",
+      "norad": 52153,
+      "cospar": "2022-032A",
+      "class": "SpaceObject→Payload",
+      "orbit": "SSO/LowEarthOrbit/T=96.16min",
+      "global_id": "obj_norad_52153"
+    },
+    {
+      "mention": "2022-032C",
+      "old_id": "c1_o5",
+      "method": "cospar",
+      "norad": 52155,
+      "cospar": "2022-032C",
+      "class": "SpaceObject→Payload",
+      "orbit": "SSO/LowEarthOrbit/T=95.86min",
+      "global_id": "obj_norad_52155"
+    },
+    {
+      "mention": "2022-032D",
+      "old_id": "c1_o6",
+      "method": "cospar",
+      "norad": 52156,
+      "cospar": "2022-032D",
+      "class": "SpaceObject→Payload",
+      "orbit": "SSO/LowEarthOrbit/T=95.21min",
+      "global_id": "obj_norad_52156"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 77,
+        "latency_s": 1.5
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 570,
+        "latency_s": 10.67
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00655",
+    "b_v1": {
+      "triples": 48,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:EarthOrbit": 1,
+        "entity_typed:RocketBody": 1,
+        "entity_typed:LowEarthOrbit": 5,
+        "entity_typed:Payload": 5
+      }
+    },
+    "c_l1": {
+      "triples": 48,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:EarthOrbit": 1,
+        "entity_typed:RocketBody": 1,
+        "entity_typed:LowEarthOrbit": 5,
+        "entity_typed:Payload": 5
+      }
+    },
+    "c_full": {
+      "triples": 48,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:EarthOrbit": 1,
+        "entity_typed:RocketBody": 1,
+        "entity_typed:LowEarthOrbit": 5,
+        "entity_typed:Payload": 5
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [
+        {
+          "local_id": "orbit_norad_52146",
+          "class": "EarthOrbit",
+          "slots": {
+            "hasOrbitType": "HEO",
+            "hasOrbitalPeriod": 719.48
+          }
+        },
+        {
+          "local_id": "obj_norad_52146",
+          "class": "RocketBody",
+          "slots": {
+            "hasObjectID": "2022-030B",
+            "hasObjectName": "FREGAT R/B",
+            "hasLaunchCountry": "CIS",
+            "hasOrbit": "orbit_norad_52146"
+          },
+          "_linked": {
+            "norad": 52146,
+            "method": "cospar",
+            "satcat_name": "FREGAT R/B",
+            "object_type": "R/B",
+            "launch_date": "2022-03-22"
+          }
+        },
+        {
+          "local_id": "orbit_norad_52150",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 95.73
+          }
+        },
+        {
+          "local_id": "obj_norad_52150",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2022-031A",
+            "hasObjectName": "TK-2",
+            "hasLaunchCountry": "PRC",
+            "hasOrbit": "orbit_norad_52150"
+          },
+          "_linked": {
+            "norad": 52150,
+            "method": "cospar",
+            "satcat_name": "TK-2",
+            "object_type": "PAY",
+            "launch_date": "2022-03-29"
+          }
+        },
+        {
+          "local_id": "orbit_norad_52151",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 96.36
+          }
+        },
+        {
+          "local_id": "obj_norad_52151",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2022-031B",
+            "hasObjectName": "PUJIANG 2 (PJ-2)",
+            "hasLaunchCountry": "PRC",
+            "hasOrbit": "orbit_norad_52151"
+          },
+          "_linked": {
+            "norad": 52151,
+            "method": "cospar",
+            "satcat_name": "PUJIANG 2 (PJ-2)",
+            "object_type": "PAY",
+            "launch_date": "2022-03-29"
+          }
+        },
+        {
+          "local_id": "orbit_norad_52153",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 96.16
+          }
+        },
+        {
+          "local_id": "obj_norad_52153",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2022-032A",
+            "hasObjectName": "TIANPING 2A",
+            "hasLaunchCountry": "PRC",
+            "hasOrbit": "orbit_norad_52153"
+          },
+          "_linked": {
+            "norad": 52153,
+            "method": "cospar",
+            "satcat_name": "TIANPING 2A",
+            "object_type": "PAY",
+            "launch_date": "2022-03-30"
+          }
+        },
+        {
+          "local_id": "orbit_norad_52155",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 95.86
+          }
+        },
+        {
+          "local_id": "obj_norad_52155",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2022-032C",
+            "hasObjectName": "TIANPING 2B",
+            "hasLaunchCountry": "PRC",
+            "hasOrbit": "orbit_norad_52155"
+          },
+          "_linked": {
+            "norad": 52155,
+            "method": "cospar",
+            "satcat_name": "TIANPING 2B",
+            "object_type": "PAY",
+            "launch_date": "2022-03-30"
+          }
+        },
+        {
+          "local_id": "orbit_norad_52156",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 95.21
+          }
+        },
+        {
+          "local_id": "obj_norad_52156",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2022-032D",
+            "hasObjectName": "TIANPING 2C",
+            "hasLaunchCountry": "PRC",
+            "hasOrbit": "orbit_norad_52156"
+          },
+          "_linked": {
+            "norad": 52156,
+            "method": "cospar",
+            "satcat_name": "TIANPING 2C",
+            "object_type": "PAY",
+            "launch_date": "2022-03-30"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

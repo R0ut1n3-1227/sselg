@@ -1,0 +1,172 @@
+{
+  "text_id": "ssee_00384",
+  "issue": "ODQNv28i1",
+  "page": 2,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "ApproachEvent",
+    "ResponseMeasure"
+  ],
+  "text": "10 November 2023 at 15:07 GMT to mitigate a projected highrisk conjunction with SL-16 debris (International Designator 1992-093KT, U.S. Satellite Catalog Number 39841). This fragment was created during one of four known breakup events; the first event occurred on 26 December 1992, within 26 hours of the 25Decemberlaunch,andthelasteventoccurringon30December",
+  "link_details": [
+    {
+      "mention": "SL-16 debris (International Designator 1992-093KT, U.S. Satellite Catalog Number 39841)",
+      "old_id": "o1",
+      "method": "cospar",
+      "norad": 39841,
+      "cospar": "1992-093KT",
+      "class": "SpaceObject→SpaceDebris",
+      "orbit": "LEO/LowEarthOrbit/T=92.47min",
+      "global_id": "obj_norad_39841"
+    },
+    {
+      "mention": "unknown",
+      "old_id": "o2",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 1,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 579,
+        "latency_s": 10.34
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00384",
+    "b_v1": {
+      "triples": 28,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:SpaceObject": 1,
+        "event_typed:CollisionRiskEvent": 1,
+        "provenance:ObservationData": 1,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 28,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:SpaceObject": 1,
+        "event_typed:CollisionRiskEvent": 1,
+        "provenance:ObservationData": 1,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "c_full": {
+      "triples": 28,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:SpaceObject": 1,
+        "event_typed:CollisionRiskEvent": 1,
+        "provenance:ObservationData": 1,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 悬空对象引用删除: o2.hasOrbit ['o2_orbit']",
+      "L1 非法数值移除: e1.hasCollisionProbability=None",
+      "L1 非法数值移除: e1.hasPredictedMissDistance=None",
+      "L1 非法数值移除: e1.hasCombinedHardBodyRadius=None",
+      "L1 R16 补轨道链接: o2→orbit_norad_39841"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "e1",
+          "class": "CollisionRiskEvent",
+          "slots": {
+            "hasOccurrenceTime": "2023-11-10T15:07:00Z",
+            "hasEndTime": "2023-11-10T15:07:00Z",
+            "hasStartTime": "2023-11-10T15:07:00Z",
+            "hasEncounterID": "SL-16 debris (International Designator 1992-093KT, U.S. Satellite Catalog Number 39841)",
+            "hasPrimaryObject": "obj_norad_39841",
+            "hasSecondaryObject": "o2",
+            "hasSpatialRelationship": "conjunction"
+          },
+          "evidence_quote": "10 November 2023 at 15:07 GMT to mitigate a projected highrisk conjunction with SL-16 debris (International Designator 1992-093KT, U.S. Satellite Catalog Number 39841)"
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_39841",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 92.47
+          }
+        },
+        {
+          "local_id": "obj_norad_39841",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasObjectID": "1992-093KT",
+            "hasOrbit": "orbit_norad_39841",
+            "hasObjectName": "SL-16 DEB"
+          },
+          "_linked": {
+            "norad": 39841,
+            "method": "cospar",
+            "satcat_name": "SL-16 DEB",
+            "object_type": "DEB",
+            "launch_date": "1992-12-25"
+          }
+        },
+        {
+          "local_id": "o2",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "unknown",
+            "hasOrbit": "orbit_norad_39841"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

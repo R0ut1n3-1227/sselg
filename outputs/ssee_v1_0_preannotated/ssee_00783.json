@@ -1,0 +1,106 @@
+{
+  "text_id": "ssee_00783",
+  "issue": "ODQNv27i3",
+  "page": 3,
+  "split": "dev",
+  "tags": [
+    "OrbitManeuverEvent",
+    "ResponseMeasure"
+  ],
+  "text": "Delegates from industry and government agencies spent one day reviewing both new and previously deferred comments on ISO 24113 and solicited new ideas for future discussion. These topics include mandatory check-out orbits, collision avoidance, higher reliability thresholds, a five-year disposal rule, and highaltitude disposal orbits. Another topic is the possible application of debris mitigation requirements to non-Earth orbits. Some topics have a growing body of data (supportive or otherwise) to inform discussion, while others may need further study. ISO does not carry out scientific studies but relies on the knowledge brought by the delegates. The drafting process is guided by inputs and publications from industry, space agencies and regulatory bodies, and, most importantly, the Inter-Agency Space Debris Coordination Committee. To be relevant and effective, the world’s standards organizations must keep pace with the knowledge of, use of, and effects on the space environment.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 83,
+        "latency_s": 1.7
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 90,
+        "latency_s": 1.86
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 77,
+        "latency_s": 1.4
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 74,
+        "latency_s": 1.33
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00783",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

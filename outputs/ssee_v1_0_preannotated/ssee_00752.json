@@ -1,0 +1,318 @@
+{
+  "text_id": "ssee_00752",
+  "issue": "ODQNv22i3",
+  "page": 2,
+  "split": "train",
+  "tags": [
+    "DebrisRiskEvent"
+  ],
+  "text": "Orbital Debris Quarterly News 2 The Space Debris Sensor (SDS), a Class 1E technical demonstrator payload, was robotically installed and activated aboard the International Space Station’s Columbus module on 1 January 2018. As reported previously (ODQN vol. 22, Issue 2, May 2018, p. 1), SDS suffered a failure to recover telemetry on 26 January at approximately 0330 GMT. During its January operations, SDS had regularly experienced partial software lockups and failed to accept commanding or send data over its 1553 standard low data-rate channel (data on the ISS LAN Ethernet medium datarate channel was unaffected); termed Anomaly 1 by the SDS Engineering and Operations (Ops) teams, the payload could be recovered by cycling operational power. This was facilitated by NASA Marshall Space Flight Center/ Payload Operations and Integration Center (POIC) and ESA colleagues. Anomaly 2, associated with the 26 January event, resulted in complete loss of telemetry and command capability.",
+  "link_details": [
+    {
+      "mention": "SDS",
+      "old_id": "c0_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "SDS",
+      "old_id": "c1_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "c2_payload1",
+      "old_id": "c2_payload1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "c3_o1",
+      "old_id": "c3_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 295,
+        "latency_s": 5.43
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 370,
+        "latency_s": 6.93
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 514,
+        "latency_s": 9.01
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 410,
+        "latency_s": 7.58
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 2,
+      "tok": 293,
+      "latency_s": 5.55
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00752",
+    "b_v1": {
+      "triples": 90,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 3,
+        "followsEvent": 3,
+        "causesEvent": 2
+      },
+      "map_stats": {
+        "entity_typed:Payload": 2,
+        "entity_typed:Orbit": 4,
+        "entity_typed:Satellite": 1,
+        "entity_typed:SpaceObject": 1,
+        "event_typed:DetectionEvent": 3,
+        "coercion_failure": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 4,
+        "causal_typed:DirectCausalAssertion": 2
+      }
+    },
+    "c_l1": {
+      "triples": 90,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 3,
+        "followsEvent": 3,
+        "causesEvent": 2
+      },
+      "map_stats": {
+        "entity_typed:Payload": 2,
+        "entity_typed:Orbit": 4,
+        "entity_typed:Satellite": 1,
+        "entity_typed:SpaceObject": 1,
+        "event_typed:DetectionEvent": 3,
+        "coercion_failure": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 4,
+        "causal_typed:DirectCausalAssertion": 2
+      }
+    },
+    "c_full": {
+      "triples": 90,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 3,
+        "followsEvent": 3,
+        "causesEvent": 2
+      },
+      "map_stats": {
+        "entity_typed:Payload": 2,
+        "entity_typed:Orbit": 4,
+        "entity_typed:Satellite": 1,
+        "entity_typed:SpaceObject": 1,
+        "event_typed:DetectionEvent": 3,
+        "coercion_failure": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 4,
+        "causal_typed:DirectCausalAssertion": 2
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 重复ID重命名: c1_o1(Orbit) → c1_o1_x1",
+      "L1 重复ID重命名: c3_o1(Orbit) → c3_o1_x1"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "affectsObject": "c0_o1",
+            "hasEndTime": "2018-01-26T03:30:00Z",
+            "hasEventID": "SDS_Telemetry_Failure",
+            "hasOccurrenceTime": "2018-01-26T03:30:00Z",
+            "hasStartTime": "2018-01-26T03:30:00Z",
+            "involvesObject": "c0_o1",
+            "occursInOrbit": "c0_o2"
+          },
+          "evidence_quote": "SDS suffered a failure to recover telemetry on 26 January at approximately 0330 GMT."
+        },
+        {
+          "local_id": "c1_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "occursInOrbit": "c1_o1",
+            "involvesObject": "c1_o1",
+            "hasOccurrenceTime": "2023-01"
+          },
+          "evidence_quote": "During its January operations, SDS had regularly experienced partial software lockups and failed to accept commanding or send data over its 1553 standard low data-rate channel (data on the ISS LAN Ethernet medium datarate channel was unaffected)"
+        },
+        {
+          "local_id": "c2_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "c2_orbit1",
+            "hasManeuverType": "cycling operational power",
+            "affectsObject": "c2_payload1",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z",
+            "hasStartTime": "2023-01-01T00:00:00Z",
+            "hasEndTime": "2023-01-01T00:00:00Z",
+            "occursInOrbit": "c2_orbit1"
+          },
+          "evidence_quote": "Anomaly 1 by the SDS Engineering and Operations (Ops) teams, the payload could be recovered by cycling operational power."
+        },
+        {
+          "local_id": "c3_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "occursInOrbit": "c3_o1",
+            "involvesObject": "c3_o1",
+            "hasOccurrenceTime": "2023-01-26T00:00:00Z",
+            "hasEndTime": "2023-01-26T00:00:00Z",
+            "affectsObject": "c3_o1"
+          },
+          "evidence_quote": "Anomaly 2, associated with the 26 January event, resulted in complete loss of telemetry and command capability."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "SDS",
+            "hasOrbit": "c0_o2"
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c1_o1",
+          "class": "Satellite",
+          "slots": {
+            "hasObjectName": "SDS",
+            "hasOrbit": "c1_o1_x1"
+          }
+        },
+        {
+          "local_id": "c1_o1_x1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c2_payload1",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "c2_payload1",
+            "hasOperatorName": "SDS Engineering and Operations (Ops) teams",
+            "hasOrbit": "c2_orbit1"
+          }
+        },
+        {
+          "local_id": "c2_orbit1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c3_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasOrbit": "c3_o1_x1"
+          }
+        },
+        {
+          "local_id": "c3_o1_x1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": [
+        {
+          "local_id": "c1",
+          "class": "DirectCausalAssertion",
+          "cause": "c1_e1",
+          "effect": "c0_e1",
+          "slots": {
+            "hasCausalMechanism": "partial software lockups and failed to accept commanding or send data over its 1553 standard low data-rate channel",
+            "hasCausalConfidence": 0.9
+          },
+          "evidence_quote": "During its January operations, SDS had regularly experienced partial software lockups and failed to accept commanding or send data over its 1553 standard low data-rate channel"
+        },
+        {
+          "local_id": "c2",
+          "class": "DirectCausalAssertion",
+          "cause": "c1_e1",
+          "effect": "c3_e1",
+          "slots": {
+            "hasCausalMechanism": "partial software lockups and failed to accept commanding or send data over its 1553 standard low data-rate channel",
+            "hasCausalConfidence": 0.9
+          },
+          "evidence_quote": "During its January operations, SDS had regularly experienced partial software lockups and failed to accept commanding or send data over its 1553 standard low data-rate channel"
+        }
+      ]
+    }
+  }
+}

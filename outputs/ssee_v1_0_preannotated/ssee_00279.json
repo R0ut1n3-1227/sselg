@@ -1,0 +1,116 @@
+{
+  "text_id": "ssee_00279",
+  "issue": "ODQNv25i1",
+  "page": 1,
+  "split": "train",
+  "tags": [
+    "DetectionEvent",
+    "DebrisRiskEvent",
+    "ResponseMeasure"
+  ],
+  "text": "domestic space object registry maintained by the Secretary of State and internationally registered with the United Nations as soon as practicable; • Limit the creation of new debris, consistent with mission requirements and cost effectiveness, during the procurement and operation of spacecraft,launch services,and conduct of tests and experiments in space by following and periodically updating the United States Government Orbital Debris Mitigation Standard Practices; • Regularly assess existing guidelines for non-government activities in or beyond Earth orbit, and maintain a timely and responsive regulatory environment for licensing those activities, consistent with United States law and international obligations; • Pursue research and development of technologies and techniques to characterize and to mitigate risks from orbital debris,reduce hazards,and increase understanding of the current and future debris environment; • Evaluate and pursue, in coordination with allies and partners, active debris removal as a potential long-term approach to ensure the safety of flight in key orbital regimes; • Require approval of exceptions to the United States Government Orbital Debris Mitigation Standard Practices from the head of the sponsoring agency and notification to the Secretary of State;and",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.54
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 84,
+        "latency_s": 1.53
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 75,
+        "latency_s": 1.41
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 78,
+        "latency_s": 1.42
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.53
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00279",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

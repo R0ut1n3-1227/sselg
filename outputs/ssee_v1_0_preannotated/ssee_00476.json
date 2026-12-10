@@ -1,0 +1,119 @@
+{
+  "text_id": "ssee_00476",
+  "issue": "ODQNv27i1",
+  "page": 8,
+  "split": "train",
+  "tags": [
+    "DetectionEvent"
+  ],
+  "text": "The data collected by Goldstone is used for the development and validation of debris populations for the NASA Orbital Debris Engineering Model (ORDEM). Due to the dynamic nature of the OD environment, measurements are performed on an ongoing basis to update ORDEM as the environment evolves. This review describes a new pointing plan developed for Goldstone and an overviewofradardatacollectedincalendaryear(CY)2020to2021. A detailed report on the most recent Goldstone observations from CY 2020-2021 will be published soon [1]. Goldstone is a bistatic radar and performs measurements in a beamparkmodeinwhichthetransmitterispointed at a fixed azimuth and elevation, the receiver is pointed to intersect the transmitter beam at a target slant range, and objects are detected as they pass through the common volume of the transmitter and receiver beams. For 25 years, orbital debris operations utilized Goldstone’s Deep Space Station (DSS) sensors, specifically DSS-14 as a transmitter and DSS-15 as a receiver, to provide a short baseline for beam overlap for all of LEO with a single pointing geometry.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 89,
+        "latency_s": 1.57
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.48
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 103,
+        "latency_s": 1.93
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 69,
+        "latency_s": 1.2
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 304,
+        "latency_s": 5.76
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00476",
+    "b_v1": {
+      "triples": 6,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ObservationSystem": 2
+      }
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 删除无数据观测系统: c4_os1（页面无事件）",
+      "L1 删除无数据观测系统: c4_os2（页面无事件）"
+    ],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

@@ -1,0 +1,209 @@
+{
+  "text_id": "ssee_01129",
+  "issue": "ODQNv19i2",
+  "page": 1,
+  "split": "test",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent",
+    "TrackingEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "On 03 February 2015, at approximately 17:40 UT, a Defense Meteorological Satellite Program (DMSP) spacecraft experienced a single breakup event, resulting in the creation of a new debris cloud. This spacecraft is part of a series of satellites used to monitor meteorological, oceanographic, and solar-terrestrial physics for the United States Department of Defense. Known as USA 109 (International Designator 1995-015A, U.S. Strategic Command [USSTRATCOM] Space Surveillance Network [SSN] catalog number 23533) and also as DMSP 5D-2/F13, this ~850 kg spacecraft was launched on 24 March 1995 in a nearly circular orbit at an altitude of about 840 km and an inclination of 98.75º.",
+  "link_details": [
+    {
+      "mention": "DMSP satellite",
+      "old_id": "c0_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "1995-015A",
+      "old_id": "c1_o1",
+      "method": "cospar",
+      "norad": 23533,
+      "cospar": "1995-015A",
+      "class": "Satellite→Payload",
+      "orbit": "SSO/LowEarthOrbit/T=101.62min",
+      "global_id": "obj_norad_23533"
+    },
+    {
+      "mention": "23533",
+      "old_id": "c2_o1",
+      "method": "norad",
+      "norad": 23533,
+      "merged_into": "obj_norad_23533"
+    },
+    {
+      "mention": "(清理未引用占位轨道 ×1)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 373,
+        "latency_s": 6.58
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 193,
+        "latency_s": 3.47
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 381,
+        "latency_s": 7.01
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_01129",
+    "b_v1": {
+      "triples": 29,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Satellite": 1,
+        "entity_typed:Orbit": 1,
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 29,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Satellite": 1,
+        "entity_typed:Orbit": 1,
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 29,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Satellite": 1,
+        "entity_typed:Orbit": 1,
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c0_o1",
+            "hasEndTime": "2015-02-03T17:40:00Z",
+            "hasEventID": "fragmentation-dmsp-2015",
+            "hasOccurrenceTime": "2015-02-03T17:40:00Z",
+            "hasStartTime": "2015-02-03T17:40:00Z",
+            "involvesObject": "c0_o1",
+            "occursInOrbit": "c0_o_orbit"
+          },
+          "evidence_quote": "On 03 February 2015, at approximately 17:40 UT, a Defense Meteorological Satellite Program (DMSP) spacecraft experienced a single breakup event, resulting in the creation of a new debris cloud."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "Satellite",
+          "slots": {
+            "hasLaunchCountry": "USA",
+            "hasMass": null,
+            "hasObjectID": "DMSP satellite",
+            "hasObjectName": "Defense Meteorological Satellite Program spacecraft",
+            "hasOperatorName": null,
+            "hasOrbit": "c0_o_orbit",
+            "hasSize": null
+          }
+        },
+        {
+          "local_id": "c0_o_orbit",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "orbit_norad_23533",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 101.62
+          }
+        },
+        {
+          "local_id": "obj_norad_23533",
+          "class": "Payload",
+          "slots": {
+            "hasObjectName": "DMSP 5D-2 F13 (USA 109)",
+            "hasObjectID": "1995-015A",
+            "hasOperatorName": "United States Department of Defense",
+            "hasOrbit": "orbit_norad_23533"
+          },
+          "_linked": {
+            "norad": 23533,
+            "method": "cospar",
+            "satcat_name": "DMSP 5D-2 F13 (USA 109)",
+            "object_type": "PAY",
+            "launch_date": "1995-03-24"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

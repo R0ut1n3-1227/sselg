@@ -1,0 +1,82 @@
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix tc: <https://w3id.org/tc-sssao#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv28i4_p01/e1> a tc:FragmentationEvent ;
+    tc:affectsObject <https://w3id.org/tc-sssao/inst/ODQNv28i4_p01/o1> ;
+    tc:detectedFromData <https://w3id.org/tc-sssao/inst/ODQNv28i4_p01/data_e1> ;
+    tc:hasEndTime "2024-06-26T16:32:00+00:00"^^xsd:dateTime ;
+    tc:hasEventID "2024-06-26T16:32:00Z"^^xsd:string ;
+    tc:hasOccurrenceTime "2024-06-26T16:32:00+00:00"^^xsd:dateTime ;
+    tc:hasStartTime "2024-06-26T16:32:00+00:00"^^xsd:dateTime ;
+    tc:involvesObject <https://w3id.org/tc-sssao/inst/ODQNv28i4_p01/o1> ;
+    tc:occursInOrbit <https://w3id.org/tc-sssao/inst/ODQNv28i4_p01/o2> ;
+    tc:supportedByData <https://w3id.org/tc-sssao/inst/ODQNv28i4_p01/data_e1> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv28i4_p01/e2> a tc:FragmentationEvent ;
+    tc:affectsObject <https://w3id.org/tc-sssao/inst/ODQNv28i4_p01/o3> ;
+    tc:detectedFromData <https://w3id.org/tc-sssao/inst/ODQNv28i4_p01/data_e2> ;
+    tc:hasEndTime "2024-07-19T20:41:00+00:00"^^xsd:dateTime ;
+    tc:hasEventID "2024-07-19T20:41:00Z"^^xsd:string ;
+    tc:hasOccurrenceTime "2024-07-19T20:41:00+00:00"^^xsd:dateTime ;
+    tc:hasStartTime "2024-07-19T20:41:00+00:00"^^xsd:dateTime ;
+    tc:involvesObject <https://w3id.org/tc-sssao/inst/ODQNv28i4_p01/o3> ;
+    tc:occursInOrbit <https://w3id.org/tc-sssao/inst/ODQNv28i4_p01/o4> ;
+    tc:supportedByData <https://w3id.org/tc-sssao/inst/ODQNv28i4_p01/data_e2> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv28i4_p01/e3> a tc:FragmentationEvent ;
+    tc:affectsObject <https://w3id.org/tc-sssao/inst/ODQNv28i4_p01/o5> ;
+    tc:detectedFromData <https://w3id.org/tc-sssao/inst/ODQNv28i4_p01/data_e3> ;
+    tc:hasEndTime "2024-08-06T17:15:00+00:00"^^xsd:dateTime ;
+    tc:hasEventID "2024-08-06T17:15:00Z"^^xsd:string ;
+    tc:hasOccurrenceTime "2024-08-06T17:15:00+00:00"^^xsd:dateTime ;
+    tc:hasStartTime "2024-08-06T17:15:00+00:00"^^xsd:dateTime ;
+    tc:involvesObject <https://w3id.org/tc-sssao/inst/ODQNv28i4_p01/o5> ;
+    tc:occursInOrbit <https://w3id.org/tc-sssao/inst/ODQNv28i4_p01/o6> ;
+    tc:supportedByData <https://w3id.org/tc-sssao/inst/ODQNv28i4_p01/data_e3> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv28i4_p01/o2> a tc:Orbit ;
+    tc:hasObjectID "2013-030A"^^xsd:string ;
+    tc:hasObjectName "Resurs P1"^^xsd:string ;
+    tc:hasOperatorName "Russian"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv28i4_p01/o4> a tc:Orbit ;
+    tc:hasObjectID "1987-053A"^^xsd:string ;
+    tc:hasObjectName "DMSP 5D-2 F8"^^xsd:string ;
+    tc:hasOperatorName "Defense Meteorological Satellite Program"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv28i4_p01/o6> a tc:Orbit ;
+    tc:hasObjectID "2024-140U"^^xsd:string ;
+    tc:hasObjectName "Long March 6A (CZ-6A) upper stage"^^xsd:string ;
+    tc:hasOperatorName "China"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv28i4_p01/data_e1> a tc:ObservationData ;
+    rdfs:comment "The first breakup was associated with the Russian Resurs P1 spacecraft (International Designator 2013-030A, U.S. Satellite Catalog Number 39186). The breakup occurred at 16:32 GMT on 26 June 2024."^^xsd:string ;
+    tc:hasDataID "ODQNv28i4_p01/e1/provenance"^^xsd:string ;
+    tc:hasDataSource "ODQNv28i4_p01"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv28i4_p01/data_e2> a tc:ObservationData ;
+    rdfs:comment "The second breakup was associated with the Defense Meteorological Satellite Program (DMSP) 5D-2 F8 spacecraft (International Designator 1987-053A, U.S. Satellite Catalog Number 18123) at 20:41 GMT on 19 July 2024."^^xsd:string ;
+    tc:hasDataID "ODQNv28i4_p01/e2/provenance"^^xsd:string ;
+    tc:hasDataSource "ODQNv28i4_p01"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv28i4_p01/data_e3> a tc:ObservationData ;
+    rdfs:comment "The third breakup was associated with a Long March 6A (CZ-6A) upper stage after its successful deployment of the first 18 spacecraft for China’s Qianfan large constellation. The 18 SDS detected the breakup of this CZ-6A upper stage (International Designator 2024-140U, U.S. Satellite Catalog Number 60397), which had a dry mass of approximately 5800 kg, at 17:15 GMT on 6 August 2024."^^xsd:string ;
+    tc:hasDataID "ODQNv28i4_p01/e3/provenance"^^xsd:string ;
+    tc:hasDataSource "ODQNv28i4_p01"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv28i4_p01/o1> a tc:Satellite ;
+    tc:hasObjectID "2013-030A"^^xsd:string ;
+    tc:hasObjectName "Resurs P1"^^xsd:string ;
+    tc:hasOperatorName "Russian"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv28i4_p01/o3> a tc:Satellite ;
+    tc:hasObjectID "1987-053A"^^xsd:string ;
+    tc:hasObjectName "DMSP 5D-2 F8"^^xsd:string ;
+    tc:hasOperatorName "Defense Meteorological Satellite Program"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv28i4_p01/o5> a tc:RocketBody ;
+    tc:hasObjectID "2024-140U"^^xsd:string ;
+    tc:hasObjectName "Long March 6A (CZ-6A) upper stage"^^xsd:string ;
+    tc:hasOperatorName "China"^^xsd:string .
+

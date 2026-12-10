@@ -1,0 +1,96 @@
+{
+  "text_id": "ssee_00204",
+  "issue": "ODQNv21i1",
+  "page": 4,
+  "split": "train",
+  "tags": [
+    "ResponseMeasure"
+  ],
+  "text": "Orbital Debris Quarterly News 4 J. OPIELA AND A.VAVRIN A revision of NASA’s Debris Assessment Software (DAS) version 2 has been released. DAS is provided by the NASA Orbital Debris Program Office as a means of assessing, during the planning and design phase, space missions’ compliance with NASA’s requirements for mitigation of orbital debris. DAS is designed to assist NASAsupported programs in performing orbital debris assessments (ODA), as required by and described in NASA Technical Standard 8719.14A, Process for Limiting Orbital Debris. The software reflects the structure of the Standard and provides the user with tools to assess compliance with the requirements. If non-compliant, DAS may also be used to explore debris mitigation options to bring a program within requirements.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 90,
+        "latency_s": 1.61
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.42
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 63,
+        "latency_s": 1.13
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00204",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

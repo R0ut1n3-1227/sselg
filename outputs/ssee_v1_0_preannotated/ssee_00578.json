@@ -1,0 +1,132 @@
+{
+  "text_id": "ssee_00578",
+  "issue": "ODQNv25i2",
+  "page": 1,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "The U.S. NOAA 17 meteorological satellite, shown stowed for launch in Figure 1, was launched in 2002. It successfully completed its mission and was decommissioned in 2013. Prior to the breakup, the 1457 kg spacecraft was on an 817 x 800 km altitude orbit with an inclination of 98.62°.",
+  "link_details": [
+    {
+      "mention": "NOAA 17",
+      "old_id": "o1",
+      "method": "name",
+      "norad": 27453,
+      "cospar": "2002-032A",
+      "class": "Satellite→Payload",
+      "orbit": "SSO/LowEarthOrbit/T=100.96min",
+      "global_id": "obj_norad_27453"
+    },
+    {
+      "mention": "(清理未引用占位轨道 ×1)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 1,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 287,
+        "latency_s": 5.18
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00578",
+    "b_v1": {
+      "triples": 10,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1
+      }
+    },
+    "c_l1": {
+      "triples": 10,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1
+      }
+    },
+    "c_full": {
+      "triples": 10,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [
+        {
+          "local_id": "orbit_norad_27453",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 100.96
+          }
+        },
+        {
+          "local_id": "obj_norad_27453",
+          "class": "Payload",
+          "slots": {
+            "hasLaunchCountry": "USA",
+            "hasMass": 1457,
+            "hasObjectID": "2002-032A",
+            "hasObjectName": "NOAA 17",
+            "hasOperatorName": "NOAA",
+            "hasOrbit": "orbit_norad_27453"
+          },
+          "_linked": {
+            "norad": 27453,
+            "method": "name",
+            "satcat_name": "NOAA 17",
+            "object_type": "PAY",
+            "launch_date": "2002-06-24"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

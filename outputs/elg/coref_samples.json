@@ -1,0 +1,75 @@
+[
+  {
+    "gid": "ev_00067",
+    "class": "FragmentationEvent",
+    "time": "2023-01-01~2023-01-01",
+    "objects": [
+      "name:motor"
+    ],
+    "n_sources": 4,
+    "sources": [
+      "ssee_00098(ODQNv23i4,dev)",
+      "ssee_00874(ODQNv21i4,train)",
+      "ssee_01058(ODQNv22i4,train)",
+      "ssee_01106(ODQNv22i3,train)"
+    ],
+    "quote0": "The motor was in a highly elliptical 18907 × 541 km-altitude orbit at an inclination of 65° at the time of the"
+  },
+  {
+    "gid": "ev_00619",
+    "class": "OrbitManeuverEvent",
+    "time": "2023-07-05~2023-07-05",
+    "objects": [
+      "norad:25544"
+    ],
+    "n_sources": 3,
+    "sources": [
+      "tle_25544(TLE-gp_history,multisource)",
+      "ms_52960_2023-07-03(TLE-gp_history,multisource)",
+      "ms_52960_2023-07-26(TLE-gp_history,multisource)"
+    ],
+    "quote0": "TLE semi-major axis jump +3.3073 km on 2023-07-05"
+  },
+  {
+    "gid": "ev_00001",
+    "class": "OrbitManeuverEvent",
+    "time": "1999-01-01~1999-01-01",
+    "objects": [
+      "norad:25544"
+    ],
+    "n_sources": 2,
+    "sources": [
+      "ssee_00006(ODQNv26i1,dev)",
+      "ssee_01147(ODQNv24i3,dev)"
+    ],
+    "quote0": "Presently, the ISS has conducted 30 collision avoidance maneuvers since 1999."
+  },
+  {
+    "gid": "ev_00061",
+    "class": "FragmentationEvent",
+    "time": "2020-01-09~2020-01-09",
+    "objects": [
+      "norad:44421"
+    ],
+    "n_sources": 2,
+    "sources": [
+      "ssee_00095(ODQNv24i3,train)",
+      "ssee_00998(ODQNv24i2,train)"
+    ],
+    "quote0": "The Cosmos 2535 (International Designator 2019-039A,U.S.Space Command [USSPACECOM] Space Surveillance Network "
+  },
+  {
+    "gid": "ev_00163",
+    "class": "OrbitManeuverEvent",
+    "time": "1999-01-01~1999-01-01",
+    "objects": [
+      "norad:25544"
+    ],
+    "n_sources": 2,
+    "sources": [
+      "ssee_00260(ODQNv29i3,train)",
+      "ssee_01099(ODQNv29i2,dev)"
+    ],
+    "quote0": "This PDAM increased the total number of collision avoidance maneuvers conducted by the ISS to avoid potential "
+  }
+]

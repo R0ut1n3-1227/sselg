@@ -1,0 +1,224 @@
+{
+  "text_id": "ssee_01081",
+  "issue": "ODQNv21i4",
+  "page": 5,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "TrackingEvent"
+  ],
+  "text": "www.orbitaldebris.jsc.nasa.gov 5 ABSTRACTS FROM THE NASA ORBITAL DEBRIS PROGRAM OFFICE The 18th Advanced Maui Optical and Space Surveillance Technologies Conference (AMOS), 19-22 September 2017, Maui, Hawaii Characterizing GEOTitan IIICTranstage Fragmentations using Ground-based andTelescopic Measurements H. COWARDIN, P. ANZ-MEADOR, AND J. REYES In a continued effort to better characterize the geosynchronous orbit (GEO) environment, NASA’s Orbital Debris Program Office (ODPO) utilizes various ground-based optical assets to acquire photometric and spectral data of known debris associated with fragmentations in or near GEO. The Titan IIIC Transtage upper stage is known to have fragmented four times. Two of the four fragmentations were in GEO while the Transtage fragmented a third time in GEO transfer orbit. The forth fragmentation occurred in low Earth orbit.",
+  "link_details": [
+    {
+      "mention": "GEOTitan IIICTranstage",
+      "old_id": "c0_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "Titan IIIC Transtage",
+      "old_id": "c2_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 459,
+        "latency_s": 8.22
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 127,
+        "latency_s": 2.28
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 306,
+        "latency_s": 5.37
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 146,
+        "latency_s": 2.48
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 0,
+      "tok": 78,
+      "latency_s": 1.58
+    }
+  },
+  "repair": {
+    "text_id": "ssee_01081",
+    "b_v1": {
+      "triples": 49,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 3,
+        "followsEvent": 3
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 2,
+        "entity_typed:Orbit": 3,
+        "event_typed:FragmentationEvent": 3,
+        "provenance:ObservationData": 3
+      }
+    },
+    "c_l1": {
+      "triples": 49,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 3,
+        "followsEvent": 3
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 2,
+        "entity_typed:Orbit": 3,
+        "event_typed:FragmentationEvent": 3,
+        "provenance:ObservationData": 3
+      }
+    },
+    "c_full": {
+      "triples": 49,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 3,
+        "followsEvent": 3
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 2,
+        "entity_typed:Orbit": 3,
+        "event_typed:FragmentationEvent": 3,
+        "provenance:ObservationData": 3
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c0_o1",
+            "hasEndTime": "2017-09-22T00:00:00Z",
+            "hasEventID": "GEOTitan IIICTranstage Fragmentations",
+            "hasOccurrenceTime": "2017-09-19T00:00:00Z",
+            "hasStartTime": "2017-09-19T00:00:00Z",
+            "involvesObject": "c0_o1",
+            "occursInOrbit": "c0_o2"
+          },
+          "evidence_quote": "Characterizing GEOTitan IIICTranstage Fragmentations using Ground-based and Telescopic Measurements"
+        },
+        {
+          "local_id": "c2_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c2_o1",
+            "hasEndTime": "1970-01-01T00:00:00Z",
+            "hasEventID": "fragmentation-titan-transtage-geo",
+            "hasOccurrenceTime": "1970-01-01T00:00:00Z",
+            "hasStartTime": "1970-01-01T00:00:00Z",
+            "involvesObject": "c2_o1",
+            "occursInOrbit": "c2_o2"
+          },
+          "evidence_quote": "The Titan IIIC Transtage upper stage is known to have fragmented four times. Two of the four fragmentations were in GEO"
+        },
+        {
+          "local_id": "c3_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "occursInOrbit": "c3_o1",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z"
+          },
+          "evidence_quote": "The forth fragmentation occurred in low Earth orbit."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "GEOTitan IIICTranstage",
+            "hasOrbit": "c0_o2"
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c2_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "Titan IIIC Transtage",
+            "hasOrbit": "c2_o2"
+          }
+        },
+        {
+          "local_id": "c2_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "GEO"
+          }
+        },
+        {
+          "local_id": "c3_o1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

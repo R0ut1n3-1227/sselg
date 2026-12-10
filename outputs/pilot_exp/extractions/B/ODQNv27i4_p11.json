@@ -1,0 +1,101 @@
+{
+  "text_id": "ODQNv27i4_p11",
+  "group": "B",
+  "extraction": {
+    "events": [
+      {
+        "local_id": "e1",
+        "class": "FragmentationEvent",
+        "slots": {
+          "affectsObject": "o1",
+          "causesEvent": "",
+          "hasEndTime": "2007-01-01T00:00:00Z",
+          "hasEventID": "Fengyun-1C antisatellite test",
+          "hasOccurrenceTime": "2007-01-01T00:00:00Z",
+          "hasStartTime": "2007-01-01T00:00:00Z",
+          "involvesObject": "o1",
+          "occursInOrbit": "o2"
+        },
+        "evidence_quote": "The increase from 2000 to 2010 was dominated by fragments generated from the Fengyun-1C antisatellite test conducted by China in 2007"
+      },
+      {
+        "local_id": "e2",
+        "class": "CollisionRiskEvent",
+        "slots": {
+          "affectsObject": "o3",
+          "causesEvent": "",
+          "hasCollisionProbability": 1.0,
+          "hasEncounterID": "Cosmos 2251 and Iridium 33 collision",
+          "hasEndTime": "2009-02-10T00:00:00Z",
+          "hasEventID": "Cosmos 2251 and Iridium 33 collision",
+          "hasOccurrenceTime": "2009-02-10T00:00:00Z",
+          "hasPredictedMissDistance": 0.0,
+          "hasPrimaryObject": "o3",
+          "hasSecondaryObject": "o4",
+          "hasSpatialRelationship": "collision",
+          "hasStartTime": "2009-02-10T00:00:00Z",
+          "involvesObject": "o3",
+          "occursInOrbit": "o5"
+        },
+        "evidence_quote": "The increase from 2000 to 2010 was dominated by the accidental collision between Cosmos 2251 and the operational Iridium 33 spacecraft in 2009"
+      }
+    ],
+    "entities": [
+      {
+        "local_id": "o1",
+        "class": "Satellite",
+        "slots": {
+          "hasObjectName": "Fengyun-1C",
+          "hasObjectID": "FY-1C",
+          "hasOperatorName": "China"
+        }
+      },
+      {
+        "local_id": "o2",
+        "class": "Orbit",
+        "slots": {
+          "hasObjectName": "Fengyun-1C orbit",
+          "hasObjectID": "FY-1C orbit",
+          "hasOperatorName": "China"
+        }
+      },
+      {
+        "local_id": "o3",
+        "class": "Satellite",
+        "slots": {
+          "hasObjectName": "Cosmos 2251",
+          "hasObjectID": "Cosmos 2251",
+          "hasOperatorName": "Russia"
+        }
+      },
+      {
+        "local_id": "o4",
+        "class": "Satellite",
+        "slots": {
+          "hasObjectName": "Iridium 33",
+          "hasObjectID": "Iridium 33",
+          "hasOperatorName": "Iridium"
+        }
+      },
+      {
+        "local_id": "o5",
+        "class": "Orbit",
+        "slots": {
+          "hasObjectName": "Cosmos 2251 and Iridium 33 orbit",
+          "hasObjectID": "Cosmos 2251 and Iridium 33 orbit",
+          "hasOperatorName": "International"
+        }
+      }
+    ],
+    "causal_assertions": []
+  },
+  "meta": {
+    "json_valid": true,
+    "finish_reason": "stop",
+    "error": null,
+    "latency_s": 19.345,
+    "prompt_tokens": 1644,
+    "completion_tokens": 889
+  },
+  "raw_output": "```json\n{\n  \"events\": [\n    {\n      \"local_id\": \"e1\",\n      \"class\": \"FragmentationEvent\",\n      \"slots\": {\n        \"affectsObject\": \"o1\",\n        \"causesEvent\": \"\",\n        \"hasEndTime\": \"2007-01-01T00:00:00Z\",\n        \"hasEventID\": \"Fengyun-1C antisatellite test\",\n        \"hasOccurrenceTime\": \"2007-01-01T00:00:00Z\",\n        \"hasStartTime\": \"2007-01-01T00:00:00Z\",\n        \"involvesObject\": \"o1\",\n        \"occursInOrbit\": \"o2\"\n      },\n      \"evidence_quote\": \"The increase from 2000 to 2010 was dominated by fragments generated from the Fengyun-1C antisatellite test conducted by China in 2007\"\n    },\n    {\n      \"local_id\": \"e2\",\n      \"class\": \"CollisionRiskEvent\",\n      \"slots\": {\n        \"affectsObject\": \"o3\",\n        \"causesEvent\": \"\",\n        \"hasCollisionProbability\": 1.0,\n        \"hasEncounterID\": \"Cosmos 2251 and Iridium 33 collision\",\n        \"hasEndTime\": \"2009-02-10T00:00:00Z\",\n        \"hasEventID\": \"Cosmos 2251 and Iridium 33 collision\",\n        \"hasOccurrenceTime\": \"2009-02-10T00:00:00Z\",\n        \"hasPredictedMissDistance\": 0.0,\n        \"hasPrimaryObject\": \"o3\",\n        \"hasSecondaryObject\": \"o4\",\n        \"hasSpatialRelationship\": \"collision\",\n        \"hasStartTime\": \"2009-02-10T00:00:00Z\",\n        \"involvesObject\": \"o3\",\n        \"occursInOrbit\": \"o5\"\n      },\n      \"evidence_quote\": \"The increase from 2000 to 2010 was dominated by the accidental collision between Cosmos 2251 and the operational Iridium 33 spacecraft in 2009\"\n    }\n  ],\n  \"entities\": [\n    {\n      \"local_id\": \"o1\",\n      \"class\": \"Satellite\",\n      \"slots\": {\n        \"hasObjectName\": \"Fengyun-1C\",\n        \"hasObjectID\": \"FY-1C\",\n        \"hasOperatorName\": \"China\"\n      }\n    },\n    {\n      \"local_id\": \"o2\",\n      \"class\": \"Orbit\",\n      \"slots\": {\n        \"hasObjectName\": \"Fengyun-1C orbit\",\n        \"hasObjectID\": \"FY-1C orbit\",\n        \"hasOperatorName\": \"China\"\n      }\n    },\n    {\n      \"local_id\": \"o3\",\n      \"class\": \"Satellite\",\n      \"slots\": {\n        \"hasObjectName\": \"Cosmos 2251\",\n        \"hasObjectID\": \"Cosmos 2251\",\n        \"hasOperatorName\": \"Russia\"\n      }\n    },\n    {\n      \"local_id\": \"o4\",\n      \"class\": \"Satellite\",\n      \"slots\": {\n        \"hasObjectName\": \"Iridium 33\",\n        \"hasObjectID\": \"Iridium 33\",\n        \"hasOperatorName\": \"Iridium\"\n      }\n    },\n    {\n      \"local_id\": \"o5\",\n      \"class\": \"Orbit\",\n      \"slots\": {\n        \"hasObjectName\": \"Cosmos 2251 and Iridium 33 orbit\",\n        \"hasObjectID\": \"Cosmos 2251 and Iridium 33 orbit\",\n        \"hasOperatorName\": \"International\"\n      }\n    }\n  ],\n  \"causal_assertions\": []\n}\n```"
+}

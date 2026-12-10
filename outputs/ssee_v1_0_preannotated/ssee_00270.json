@@ -1,0 +1,179 @@
+{
+  "text_id": "ssee_00270",
+  "issue": "ODQNv22i2",
+  "page": 4,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent"
+  ],
+  "text": "A minor breakup has now been identified and associated with this rocket body. The event is estimated to have occurred at 2101 GMT on 28 February 2018, after approximately 49 years on-orbit. The rocket body was in a 6.23° inclined 37257 x 35886 km orbit. The approximately 1824 kg (dry mass) Transtage 3C-17 was the first Transtage launched to feature an active Heat Rejection System for stage thermal management and a monopropellant, anhydrous hydrazine (N2H4)Attitude Control System.",
+  "link_details": [
+    {
+      "mention": "c0_o1",
+      "old_id": "c0_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "Transtage 3C-17",
+      "old_id": "c1_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 311,
+        "latency_s": 5.5
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 345,
+        "latency_s": 6.12
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00270",
+    "b_v1": {
+      "triples": 24,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:RocketBody": 1,
+        "entity_typed:Orbit": 2,
+        "entity_typed:SpaceObject": 1,
+        "unknown_slot:hasPerigee": 1,
+        "unknown_slot:hasApogee": 1,
+        "unknown_slot:hasInclination": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 24,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:RocketBody": 1,
+        "entity_typed:Orbit": 2,
+        "entity_typed:SpaceObject": 1,
+        "unknown_slot:hasPerigee": 1,
+        "unknown_slot:hasApogee": 1,
+        "unknown_slot:hasInclination": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 24,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:RocketBody": 1,
+        "entity_typed:Orbit": 2,
+        "entity_typed:SpaceObject": 1,
+        "unknown_slot:hasPerigee": 1,
+        "unknown_slot:hasApogee": 1,
+        "unknown_slot:hasInclination": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c0_o1",
+            "hasEndTime": "2018-02-28T21:01:00Z",
+            "hasEventID": "minor-breakup-2018-02-28",
+            "hasOccurrenceTime": "2018-02-28T21:01:00Z",
+            "hasStartTime": "2018-02-28T21:01:00Z",
+            "involvesObject": "c0_o1",
+            "occursInOrbit": "c0_o_orbit"
+          },
+          "evidence_quote": "A minor breakup has now been identified and associated with this rocket body. The event is estimated to have occurred at 2101 GMT on 28 February 2018, after approximately 49 years on-orbit."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "RocketBody",
+          "slots": {
+            "hasOrbit": "c0_o_orbit"
+          }
+        },
+        {
+          "local_id": "c0_o_orbit",
+          "class": "Orbit",
+          "slots": {}
+        },
+        {
+          "local_id": "c1_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "Transtage 3C-17",
+            "hasObjectName": "Transtage 3C-17",
+            "hasOperatorName": "",
+            "hasLaunchCountry": "",
+            "hasMass": 1824,
+            "hasSize": null,
+            "hasOrbit": "c1_o2"
+          }
+        },
+        {
+          "local_id": "c1_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasPerigee": 35886,
+            "hasApogee": 37257,
+            "hasInclination": 6.23
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

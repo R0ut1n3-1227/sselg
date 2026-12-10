@@ -1,0 +1,237 @@
+{
+  "text_id": "ssee_00911",
+  "issue": "ODQNv24i3",
+  "page": 2,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "TrackingEvent"
+  ],
+  "text": "At the time of the May 2020 event, the SBB was in a 3606 x 422 kmaltitude, 51.5° inclination orbit. It had been on-orbit for approximately 4.0 years and 8.8 years at the respective times of the two events. A total of 24 fragments were initially tracked from the August 2015 event. As of 5 June 2020, however, none had been confirmed and cataloged. The May 2020 event produced approximately 65 tracked debris of which 36, including the parent body, had entered the catalog by 5 June.The 2011-037 debris ensemble of the parent body (piece tag B) and new debris (piece tags H through AT, inclusive) are portrayed in the figure’s Gabbard diagram (shown on pg. 3). While the presence of residual stored energy, particularly the hypergolic propellants, offers a likely root cause of this energetic event, uncertainties associated with actual construction details render the actual cause unknown at this time. ♦",
+  "link_details": [
+    {
+      "mention": "SBB",
+      "old_id": "c0_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "parent body",
+      "old_id": "c1_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 329,
+        "latency_s": 5.93
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 311,
+        "latency_s": 5.65
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 76,
+        "latency_s": 1.41
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 46,
+        "latency_s": 0.81
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 1,
+      "tok": 159,
+      "latency_s": 3.0
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00911",
+    "b_v1": {
+      "triples": 49,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:Satellite": 1,
+        "entity_typed:Orbit": 2,
+        "entity_typed:SpaceObject": 1,
+        "event_typed:FragmentationEvent": 2,
+        "coercion_failure": 2,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "coercion_failure:hasStartTime": 1,
+        "provenance:ObservationData": 2,
+        "causal_typed:IndirectCausalAssertion": 1
+      }
+    },
+    "c_l1": {
+      "triples": 49,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:Satellite": 1,
+        "entity_typed:Orbit": 2,
+        "entity_typed:SpaceObject": 1,
+        "event_typed:FragmentationEvent": 2,
+        "coercion_failure": 2,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "coercion_failure:hasStartTime": 1,
+        "provenance:ObservationData": 2,
+        "causal_typed:IndirectCausalAssertion": 1
+      }
+    },
+    "c_full": {
+      "triples": 49,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:Satellite": 1,
+        "entity_typed:Orbit": 2,
+        "entity_typed:SpaceObject": 1,
+        "event_typed:FragmentationEvent": 2,
+        "coercion_failure": 2,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "coercion_failure:hasStartTime": 1,
+        "provenance:ObservationData": 2,
+        "causal_typed:IndirectCausalAssertion": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c0_o1",
+            "hasEndTime": "2020-06-05T00:00:00Z",
+            "hasEventID": "SBB Fragmentation",
+            "hasOccurrenceTime": "2015-08-00T00:00:00Z",
+            "hasStartTime": "2015-08-00T00:00:00Z",
+            "involvesObject": "c0_o1",
+            "occursInOrbit": "c0_o2"
+          },
+          "evidence_quote": "A total of 24 fragments were initially tracked from the August 2015 event."
+        },
+        {
+          "local_id": "c1_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c1_o1",
+            "hasEndTime": "2020-06-05T00:00:00Z",
+            "hasEventID": "May 2020 fragmentation event",
+            "hasOccurrenceTime": "2020-05-01T00:00:00Z",
+            "hasStartTime": "2020-05-01T00:00:00Z",
+            "involvesObject": "c1_o1",
+            "occursInOrbit": "c1_o2"
+          },
+          "evidence_quote": "The May 2020 event produced approximately 65 tracked debris of which 36, including the parent body, had entered the catalog by 5 June."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "Satellite",
+          "slots": {
+            "hasLaunchCountry": "",
+            "hasMass": null,
+            "hasObjectID": "SBB",
+            "hasObjectName": "SBB",
+            "hasOperatorName": "",
+            "hasOrbit": "c0_o2",
+            "hasSize": null
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c1_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "parent body",
+            "hasOrbit": "c1_o2"
+          }
+        },
+        {
+          "local_id": "c1_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": [
+        {
+          "local_id": "c1",
+          "class": "IndirectCausalAssertion",
+          "cause": "c0_e1",
+          "effect": "c1_e1",
+          "slots": {
+            "hasCausalMechanism": "Residual stored energy, particularly the hypergolic propellants, likely caused the energetic event.",
+            "hasCausalConfidence": 0.8
+          },
+          "evidence_quote": "While the presence of residual stored energy, particularly the hypergolic propellants, offers a likely root cause of this energetic event, uncertainties associated with actual construction details render the actual cause unknown at this time."
+        }
+      ]
+    }
+  }
+}

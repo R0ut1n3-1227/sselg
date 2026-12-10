@@ -1,0 +1,145 @@
+{
+  "text_id": "ssee_01102",
+  "issue": "ODQNv18i4",
+  "page": 7,
+  "split": "train",
+  "tags": [
+    "DetectionEvent"
+  ],
+  "text": "Observations of GEO orbital debris using the twin 6.5-m Magellan telescopes at Las Campanas Observatory in Chile for deep imaging(Baade)andspectroscopicdata(Clay) began in 2011. Through the data acquired on Baade, debris has been detected that reaches ~3 magnitudes fainter than detections with MODEST, while the spectral data from Clay provide better resolved information used in material characterization analyses.",
+  "link_details": [
+    {
+      "mention": "o1",
+      "old_id": "o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 1,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 504,
+        "latency_s": 8.93
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_01102",
+    "b_v1": {
+      "triples": 17,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "coercion_failure": 2,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "coercion_failure:hasStartTime": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 17,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "coercion_failure": 2,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "coercion_failure:hasStartTime": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 17,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "coercion_failure": 2,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "coercion_failure:hasStartTime": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "affectsObject": "o1",
+            "hasEndTime": null,
+            "hasEventID": "e1",
+            "hasOccurrenceTime": "2011",
+            "hasStartTime": "2011",
+            "involvesObject": "o1",
+            "occursInOrbit": "o2"
+          },
+          "evidence_quote": "Observations of GEO orbital debris using the twin 6.5-m Magellan telescopes at Las Campanas Observatory in Chile for deep imaging(Baade)andspectroscopicdata(Clay) began in 2011."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "o1",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasLaunchCountry": null,
+            "hasMass": null,
+            "hasObjectID": null,
+            "hasObjectName": null,
+            "hasOperatorName": null,
+            "hasOrbit": "o2",
+            "hasSize": null
+          }
+        },
+        {
+          "local_id": "o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "GEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

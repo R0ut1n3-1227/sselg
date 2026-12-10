@@ -1,0 +1,87 @@
+{
+  "text_id": "ssee_00309",
+  "issue": "ODQNv19i4",
+  "page": 8,
+  "split": "test",
+  "tags": [
+    "DetectionEvent"
+  ],
+  "text": "An Analysis of 20 Years of Space Weathering Effects on the Boeing 376 Spacecraft J. FRITH, P. ANZ-MEADOR, S. LEDERER, H. COWARDIN, AND B. BUCKALEW The Boeing HS-376 spin stabilized spacecraft was a popular design that was launched continuously into geosynchronous orbit starting in 1980 with the last launch occurring in 2002. Over 50 of the HS-376 buses were produced to fulfill a variety of different communication missions for countries all over the world. The design of the bus is easily approximated as a telescoping cylinder that is covered with solar cells and an Earth facing antenna that is despun at the top of the cylinder.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 76,
+        "latency_s": 1.39
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 127,
+        "latency_s": 2.25
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00309",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

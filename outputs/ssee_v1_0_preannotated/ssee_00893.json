@@ -1,0 +1,347 @@
+{
+  "text_id": "ssee_00893",
+  "issue": "ODQNv18i2",
+  "page": 1,
+  "split": "train",
+  "tags": [
+    "OrbitManeuverEvent",
+    "TrackingEvent",
+    "ResponseMeasure"
+  ],
+  "text": "Debris objects passing through Nicholas Johnson Retires as NASA Chief Scientist for OD 2 First Results of WFPC2 Crater Analysis Presented at 2014 LPSC 2 NASA MCAT's New Destination is Ascension Island 4 Hypervelocity Impact Test with Large Mass Projectile 6 Space Missions and Satellite Box Score 9 continued on page 2 International Space Station Maneuvers Twice to Avoid Tracked Debris NASA Resumes Haystack Data Collection Radome cap lift in May 2010 was one of the first steps in the HUSIR integration sequence. The HUSIR has increased W-band resolution while maintaining X-band sensitivity. After more than a year without a collision avoidance maneuver, the International Space Station (ISS) recently performed two maneuvers to avoid conjunctions with two separate debris pieces. The first maneuver was implemented at 1:30 GMT on 17 March against tracked debris (International Designator 1979-095BJ, U.S. Space Surveillance Network [SSN] satellite number 36917). This was the 17th ISS collision avoidance maneuver since 1999, but the first since 31 October 2012. The debris was a small, high drag object that originated from the Meteor 2-5 spacecraft (International Designator 1979-095A, U.S.",
+  "link_details": [
+    {
+      "mention": "c1_o2",
+      "old_id": "c1_o2",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "ISS",
+      "old_id": "c3_o2",
+      "method": "alias",
+      "norad": 25544,
+      "cospar": "1998-067A",
+      "class": "SpaceObject→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=92.93min",
+      "global_id": "obj_norad_25544"
+    },
+    {
+      "mention": "1979-095BJ",
+      "old_id": "c3_d1",
+      "method": "cospar",
+      "norad": 36917,
+      "cospar": "1979-095BJ",
+      "class": "SpaceDebris",
+      "orbit": "LEO/LowEarthOrbit/T=91.95min",
+      "global_id": "obj_norad_36917"
+    },
+    {
+      "mention": "ISS",
+      "old_id": "c4_o2",
+      "method": "alias",
+      "norad": 25544,
+      "merged_into": "obj_norad_25544"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 64,
+        "latency_s": 1.14
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 272,
+        "latency_s": 4.74
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 57,
+        "latency_s": 1.08
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 367,
+        "latency_s": 7.02
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 402,
+        "latency_s": 7.07
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 1,
+      "tok": 399,
+      "latency_s": 7.37
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00893",
+    "b_v1": {
+      "triples": 79,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 1,
+      "violations_by_shape": {
+        "EventDataEvidenceShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "EventDataEvidenceShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00893/e2",
+          "message": "空间事件缺少数据证据（detectedFromData 或 supportedByData）",
+          "path": null,
+          "value": "https://w3id.org/tc-sssao/inst/ssee_00893/e2",
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {
+        "precedesEvent": 3,
+        "followsEvent": 3,
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:Orbit": 3,
+        "entity_typed:SpaceDebris": 2,
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:Payload": 1,
+        "event_typed:AvoidanceMeasure": 1,
+        "event_typed:DetectionEvent": 1,
+        "event_typed:OrbitManeuverEvent": 2,
+        "provenance:ObservationData": 4,
+        "causal_typed:InhibitingCausalAssertion": 1
+      }
+    },
+    "c_l1": {
+      "triples": 79,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 3,
+        "followsEvent": 3,
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:Orbit": 3,
+        "entity_typed:SpaceDebris": 2,
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:Payload": 1,
+        "event_typed:AvoidanceMeasure": 1,
+        "event_typed:DetectionEvent": 1,
+        "event_typed:OrbitManeuverEvent": 2,
+        "provenance:ObservationData": 4,
+        "causal_typed:InhibitingCausalAssertion": 1
+      }
+    },
+    "c_full": {
+      "triples": 79,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 3,
+        "followsEvent": 3,
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:Orbit": 3,
+        "entity_typed:SpaceDebris": 2,
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:Payload": 1,
+        "event_typed:AvoidanceMeasure": 1,
+        "event_typed:DetectionEvent": 1,
+        "event_typed:OrbitManeuverEvent": 2,
+        "provenance:ObservationData": 4,
+        "causal_typed:InhibitingCausalAssertion": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 因果证据锚定放宽(端点证据含机制词): c1"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c1_e1",
+          "class": "AvoidanceMeasure",
+          "slots": {
+            "hasMeasureType": "maneuver",
+            "respondsToEvent": "c1_e2"
+          },
+          "evidence_quote": "International Space Station Maneuvers Twice to Avoid Tracked Debris"
+        },
+        {
+          "local_id": "c1_e2",
+          "class": "DetectionEvent",
+          "slots": {
+            "occursInOrbit": "c1_o1",
+            "involvesObject": "c1_o2",
+            "hasOccurrenceTime": "2010-05-01T00:00:00Z"
+          },
+          "evidence_quote": "International Space Station Maneuvers Twice to Avoid Tracked Debris"
+        },
+        {
+          "local_id": "c3_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "c3_o1",
+            "hasManeuverType": "collision avoidance",
+            "affectsObject": "obj_norad_25544",
+            "hasEndTime": "2022-03-17T01:30:00Z",
+            "hasOccurrenceTime": "2022-03-17T01:30:00Z",
+            "hasStartTime": "2022-03-17T01:30:00Z",
+            "occursInOrbit": "c3_o1"
+          },
+          "evidence_quote": "The first maneuver was implemented at 1:30 GMT on 17 March against tracked debris (International Designator 1979-095BJ, U.S."
+        },
+        {
+          "local_id": "c4_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "c4_o1",
+            "hasManeuverType": "collision avoidance",
+            "affectsObject": "obj_norad_25544",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z",
+            "hasStartTime": "2023-01-01T00:00:00Z",
+            "hasEndTime": "2023-01-01T00:00:00Z",
+            "occursInOrbit": "c4_o1"
+          },
+          "evidence_quote": "Space Surveillance Network [SSN] satellite number 36917). This was the 17th ISS collision avoidance maneuver since 1999, but the first since 31 October 2012."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c1_o1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c1_o2",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasOrbit": "c1_o1"
+          }
+        },
+        {
+          "local_id": "c3_o1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "orbit_norad_25544",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 92.93
+          }
+        },
+        {
+          "local_id": "obj_norad_25544",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "1998-067A",
+            "hasOrbit": "orbit_norad_25544",
+            "hasObjectName": "ISS (ZARYA)"
+          },
+          "_linked": {
+            "norad": 25544,
+            "method": "alias",
+            "satcat_name": "ISS (ZARYA)",
+            "object_type": "PAY",
+            "launch_date": "1998-11-20"
+          }
+        },
+        {
+          "local_id": "orbit_norad_36917",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 91.95
+          }
+        },
+        {
+          "local_id": "obj_norad_36917",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasObjectID": "1979-095BJ",
+            "hasOrbit": "orbit_norad_36917",
+            "hasObjectName": "METEOR 2-5 DEB"
+          },
+          "_linked": {
+            "norad": 36917,
+            "method": "cospar",
+            "satcat_name": "METEOR 2-5 DEB",
+            "object_type": "DEB",
+            "launch_date": "1979-10-31"
+          }
+        },
+        {
+          "local_id": "c4_o1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": [
+        {
+          "local_id": "c1",
+          "class": "InhibitingCausalAssertion",
+          "cause": "c3_e1",
+          "effect": "c1_e1",
+          "slots": {
+            "hasCausalMechanism": "The orbit maneuver event (c3_e1) was implemented to avoid a conjunction with tracked debris, thereby inhibiting the potential collision risk.",
+            "hasCausalConfidence": 0.9
+          },
+          "evidence_quote": "The first maneuver was implemented at 1:30 GMT on 17 March against tracked debris (International Designator 1979-095BJ, U.S. Space Surveillance Network [SSN] satellite number 36917)."
+        }
+      ]
+    }
+  }
+}

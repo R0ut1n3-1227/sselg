@@ -1,0 +1,155 @@
+{
+  "text_id": "ssee_00329",
+  "issue": "ODQNv19i4",
+  "page": 11,
+  "split": "test",
+  "tags": [
+    "DetectionEvent",
+    "TrackingEvent"
+  ],
+  "text": "Although there were only six papers in this session, there were many other orbital debris-related talks in other sessions. During the Non-Resolved Optical Characterization Session, four papers were presented related to orbital debris. First, Schildknecht presented work based on photometric monitoring on non-resolved space debris and generating a database of optical lightcurves and their corresponding rotation rates. Brent Buckalew then discussed the IRTF SpeX observations of orbital objects and analyses from Kira Abercromby’s unmixing algorithm used to determine material type of unknown objects. Next, Michael Pasqual presented work on active polarimetric measurements of orbital debris to acquire polarimetric bidirectional reflectance distribution functions to aid in material characterization. The last orbital debris-related paper presented in the session was by James Frith, discussing data acquired on the United Kingdom Infrared Telescope (UKIRT) focused on HS-376 bus types to characterize space weathering effects as a function of launch date over a 20-year span.",
+  "link_details": [
+    {
+      "mention": "non-resolved space debris",
+      "old_id": "c1_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.42
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 363,
+        "latency_s": 6.54
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 76,
+        "latency_s": 1.39
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.48
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00329",
+    "b_v1": {
+      "triples": 15,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 15,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 15,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c1_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "involvesObject": "c1_o1",
+            "occursInOrbit": "c1_o_orbit",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z"
+          },
+          "evidence_quote": "First, Schildknecht presented work based on photometric monitoring on non-resolved space debris and generating a database of optical lightcurves and their corresponding rotation rates."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c1_o1",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasObjectName": "non-resolved space debris",
+            "hasOrbit": "c1_o_orbit"
+          }
+        },
+        {
+          "local_id": "c1_o_orbit",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

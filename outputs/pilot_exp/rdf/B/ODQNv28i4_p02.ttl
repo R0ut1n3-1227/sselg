@@ -1,0 +1,54 @@
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix tc: <https://w3id.org/tc-sssao#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv28i4_p02/e1> a tc:FragmentationEvent ;
+    tc:affectsObject <https://w3id.org/tc-sssao/inst/ODQNv28i4_p02/o1> ;
+    tc:detectedFromData <https://w3id.org/tc-sssao/inst/ODQNv28i4_p02/data_e1> ;
+    tc:hasEndTime "2022-03-01T00:00:00+00:00"^^xsd:dateTime ;
+    tc:hasEventID "2022-151B"^^xsd:string ;
+    tc:hasOccurrenceTime "2022-03-01T00:00:00+00:00"^^xsd:dateTime ;
+    tc:hasStartTime "2022-03-01T00:00:00+00:00"^^xsd:dateTime ;
+    tc:occursInOrbit <https://w3id.org/tc-sssao/inst/ODQNv28i4_p02/o2> ;
+    tc:supportedByData <https://w3id.org/tc-sssao/inst/ODQNv28i4_p02/data_e1> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv28i4_p02/e2> a tc:FragmentationEvent ;
+    tc:affectsObject <https://w3id.org/tc-sssao/inst/ODQNv28i4_p02/o3> ;
+    tc:detectedFromData <https://w3id.org/tc-sssao/inst/ODQNv28i4_p02/data_e2> ;
+    tc:hasEndTime "2022-03-01T00:00:00+00:00"^^xsd:dateTime ;
+    tc:hasEventID "2022-151A"^^xsd:string ;
+    tc:hasOccurrenceTime "2022-03-01T00:00:00+00:00"^^xsd:dateTime ;
+    tc:hasStartTime "2022-03-01T00:00:00+00:00"^^xsd:dateTime ;
+    tc:occursInOrbit <https://w3id.org/tc-sssao/inst/ODQNv28i4_p02/o4> ;
+    tc:supportedByData <https://w3id.org/tc-sssao/inst/ODQNv28i4_p02/data_e2> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv28i4_p02/o1> a tc:SpaceDebris ;
+    tc:hasObjectID "2022-151B"^^xsd:string ;
+    tc:hasObjectName "2022-151B"^^xsd:string ;
+    tc:hasOperatorName "Unknown"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv28i4_p02/o2> a tc:Orbit ;
+    tc:hasObjectID "847 km x 813 km"^^xsd:string ;
+    tc:hasObjectName "847 km x 813 km"^^xsd:string ;
+    tc:hasOperatorName "Unknown"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv28i4_p02/o3> a tc:SpaceDebris ;
+    tc:hasObjectID "2022-151A"^^xsd:string ;
+    tc:hasObjectName "2022-151A"^^xsd:string ;
+    tc:hasOperatorName "Unknown"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv28i4_p02/o4> a tc:Orbit ;
+    tc:hasObjectID "847 km x 813 km"^^xsd:string ;
+    tc:hasObjectName "847 km x 813 km"^^xsd:string ;
+    tc:hasOperatorName "Unknown"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv28i4_p02/data_e1> a tc:ObservationData ;
+    rdfs:comment "To date, 793 large fragments from the breakup of 2022-151B have been cataloged, making it the fourth worst historical breakup event and the number one worst breakup of an upper stage in history."^^xsd:string ;
+    tc:hasDataID "ODQNv28i4_p02/e1/provenance"^^xsd:string ;
+    tc:hasDataSource "ODQNv28i4_p02"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv28i4_p02/data_e2> a tc:ObservationData ;
+    rdfs:comment "Prior to this breakup, another CZ-6A upper stage, 2022-151B, also experienced a major breakup at 847 km x 813 km in 2022 (ODQN vol. 27, issue 1, March 2023, pp. 1-2)."^^xsd:string ;
+    tc:hasDataID "ODQNv28i4_p02/e2/provenance"^^xsd:string ;
+    tc:hasDataSource "ODQNv28i4_p02"^^xsd:string .
+

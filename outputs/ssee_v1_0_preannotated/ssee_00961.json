@@ -1,0 +1,105 @@
+{
+  "text_id": "ssee_00961",
+  "issue": "ODQNv19i4",
+  "page": 7,
+  "split": "test",
+  "tags": [
+    "DebrisRiskEvent"
+  ],
+  "text": "Stanford Meteor Environment and Effects (SMEE) Workshop 14-16 July 2015, Stanford University, Stanford, California, USA Using the Shuttle In Situ Window and Radiator Data for Meteoroid Measurements M. MATNEY Every time NASA’s Space Shuttle flew in orbit, it was exposed to the natural meteoroid and artificial debris environment. NASA Johnson Space Center maintains a database of impact cratering data of 60 Shuttle missions flown since the mid-1990s that were inspected after flight. These represent a total net exposure time to the space environment of 2 years. Impact damage was recorded on the windows and radiators, and in many cases information on the impactor material was determined by later analysis of the crater residue. This information was used to segregate damage caused by natural meteoroids and artificial space debris. The windows represent a total area of 3.565 m2 , and were capable of resolving craters down to about 10 µm in size. The radiators represent a total area of 119.26 m2 , and saw damage from objects up to ~1 mm in diameter.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 77,
+        "latency_s": 1.41
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 89,
+        "latency_s": 1.58
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 87,
+        "latency_s": 1.71
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 93,
+        "latency_s": 1.63
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00961",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

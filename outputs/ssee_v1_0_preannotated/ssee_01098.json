@@ -1,0 +1,184 @@
+{
+  "text_id": "ssee_01098",
+  "issue": "ODQNv19i2",
+  "page": 8,
+  "split": "test",
+  "tags": [
+    "DebrisRiskEvent"
+  ],
+  "text": "Initial surveys and characterizations produced 25 regions of interest (ROI) on backshell thermal protection system tiles. An internal imagery review and additional inspections reduced the ROI list down to six features that were designated as “possible MMOD.” Table 1 provides details of the six potential impact sites in the TPS tiles. Figures 2 and 3 provide general locations of the six regions of interest on the capsule TPS. Figures 4 and 5 show typical imagery acquired during inspection work in the field. Five of the six tiles containing the potential MMOD damage were removed and sent to the HVIT group at JSC for additional analysis with higher magnification microscopes and 2D/3D surface profilers. A typical microscope image and 2D crater profile from the lab can be seen in Fig. 6. Four crew module windows and the hatch window were also examined for MMOD damage features. A total of 42 small window features were found; 27 on the crew module windows and 15 on the hatch window. It is very possible these small features were due to a non-MMOD source, but the investigation into the cause of these damages is ongoing. Figure 7 provides the total number of observations for each window. The damage features in the windows (see Fig. 8) were all fairly consistent in appearance and ranged from 0.1 mm diameter to 0.5 mm diameter. An as-flown analysis was performed by Lockheed Martin against the final trajectory using the Bumper 3 code and the ORDEM 3 orbital debris environment. Figure 9 shows the observed TPS tile damage (in this case depth was used) with the results of the Bumper Figure 6. Laboratory measurement of region of interest #20. continued from page 7 Orion EFT-1 Inspection continued on page 9",
+  "link_details": [
+    {
+      "mention": "capsule TPS",
+      "old_id": "c1_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 7,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 80,
+        "latency_s": 1.43
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 410,
+        "latency_s": 7.63
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.47
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 77,
+        "latency_s": 1.38
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 60,
+        "latency_s": 1.12
+      },
+      {
+        "chunk": 5,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 74,
+        "latency_s": 1.39
+      },
+      {
+        "chunk": 6,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 48,
+        "latency_s": 0.9
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_01098",
+    "b_v1": {
+      "triples": 19,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DebrisRiskEvent": 1,
+        "provenance:ObservationData": 1,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 19,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DebrisRiskEvent": 1,
+        "provenance:ObservationData": 1,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "c_full": {
+      "triples": 19,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DebrisRiskEvent": 1,
+        "provenance:ObservationData": 1,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c1_e1",
+          "class": "DebrisRiskEvent",
+          "slots": {
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z",
+            "involvesObject": "c1_o1",
+            "occursInOrbit": "c1_o2"
+          },
+          "evidence_quote": "An internal imagery review and additional inspections reduced the ROI list down to six features that were designated as “possible MMOD.”"
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c1_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectName": "capsule TPS",
+            "hasOrbit": "c1_o2"
+          }
+        },
+        {
+          "local_id": "c1_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

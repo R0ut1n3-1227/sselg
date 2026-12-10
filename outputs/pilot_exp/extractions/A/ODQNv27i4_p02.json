@@ -1,0 +1,88 @@
+{
+  "text_id": "ODQNv27i4_p02",
+  "group": "A",
+  "extraction": {
+    "events": [
+      {
+        "local_id": "e1",
+        "class": "FragmentationEvent",
+        "slots": {
+          "hasOccurrenceTime": "1985-11-22T00:00:00Z",
+          "hasInvolvedObject": [
+            "Cosmos 1691",
+            "Cosmos 1695"
+          ],
+          "hasGeneratedFragments": true,
+          "hasOrbit": "low Earth orbit"
+        },
+        "evidence_quote": "The eponymous Strela-3 bus is believed to be identical to that of the Cosmos 1691 (U.S. Satellite Catalog) or Cosmos 1695 (Russian cataloging nomenclature) spacecraft that fragmented on 22 November 1985 after only 43 days on-orbit."
+      },
+      {
+        "local_id": "e2",
+        "class": "FragmentationEvent",
+        "slots": {
+          "hasOccurrenceTime": "2023-08-29T00:00:00Z",
+          "hasInvolvedObject": [
+            "Cosmos 2143"
+          ],
+          "hasGeneratedFragments": true,
+          "hasOrbit": "low Earth orbit"
+        },
+        "evidence_quote": "Cosmos 2143 debris ensemble at an epoch of 29 August 2023. The maximum change in inclination is 0.43° and maximum change in period is 2.5 minutes."
+      }
+    ],
+    "entities": [
+      {
+        "local_id": "o1",
+        "class": "Payload",
+        "slots": {
+          "hasObjectName": "Strela-3 bus"
+        }
+      },
+      {
+        "local_id": "o2",
+        "class": "Satellite",
+        "slots": {
+          "hasObjectName": "Cosmos 1691"
+        }
+      },
+      {
+        "local_id": "o3",
+        "class": "Satellite",
+        "slots": {
+          "hasObjectName": "Cosmos 1695"
+        }
+      },
+      {
+        "local_id": "o4",
+        "class": "Satellite",
+        "slots": {
+          "hasObjectName": "Cosmos 2143"
+        }
+      }
+    ],
+    "causal_assertions": [
+      {
+        "local_id": "c1",
+        "class": "DirectCausalAssertion",
+        "cause": "e1",
+        "effect": "e2",
+        "slots": {
+          "hasCauseEvent": "e1",
+          "hasEffectEvent": "e2",
+          "hasMechanism": "high-pressure NiH2 battery"
+        },
+        "evidence_quote": "Other battery-related breakup events in low Earth orbit occurred after less than one year on-orbit, so the attribution of the inactive Cosmos 2143 event to a battery-related fragmentation would be unique but provided the limited inventory of stored energy aboard these small spacecraft, the high-pressure battery assembly cannot be excluded as a possible root cause in this case."
+      }
+    ]
+  },
+  "meta": {
+    "json_valid": true,
+    "finish_reason": "stop",
+    "error": null,
+    "latency_s": 14.832,
+    "prompt_tokens": 1193,
+    "completion_tokens": 682
+  },
+  "raw_output": "```json\n{\n  \"events\": [\n    {\n      \"local_id\": \"e1\",\n      \"class\": \"FragmentationEvent\",\n      \"slots\": {\n        \"hasOccurrenceTime\": \"1985-11-22T00:00:00Z\",\n        \"hasInvolvedObject\": [\"Cosmos 1691\", \"Cosmos 1695\"],\n        \"hasGeneratedFragments\": true,\n        \"hasOrbit\": \"low Earth orbit\"\n      },\n      \"evidence_quote\": \"The eponymous Strela-3 bus is believed to be identical to that of the Cosmos 1691 (U.S. Satellite Catalog) or Cosmos 1695 (Russian cataloging nomenclature) spacecraft that fragmented on 22 November 1985 after only 43 days on-orbit.\"\n    },\n    {\n      \"local_id\": \"e2\",\n      \"class\": \"FragmentationEvent\",\n      \"slots\": {\n        \"hasOccurrenceTime\": \"2023-08-29T00:00:00Z\",\n        \"hasInvolvedObject\": [\"Cosmos 2143\"],\n        \"hasGeneratedFragments\": true,\n        \"hasOrbit\": \"low Earth orbit\"\n      },\n      \"evidence_quote\": \"Cosmos 2143 debris ensemble at an epoch of 29 August 2023. The maximum change in inclination is 0.43° and maximum change in period is 2.5 minutes.\"\n    }\n  ],\n  \"entities\": [\n    {\n      \"local_id\": \"o1\",\n      \"class\": \"Payload\",\n      \"slots\": {\n        \"hasObjectName\": \"Strela-3 bus\"\n      }\n    },\n    {\n      \"local_id\": \"o2\",\n      \"class\": \"Satellite\",\n      \"slots\": {\n        \"hasObjectName\": \"Cosmos 1691\"\n      }\n    },\n    {\n      \"local_id\": \"o3\",\n      \"class\": \"Satellite\",\n      \"slots\": {\n        \"hasObjectName\": \"Cosmos 1695\"\n      }\n    },\n    {\n      \"local_id\": \"o4\",\n      \"class\": \"Satellite\",\n      \"slots\": {\n        \"hasObjectName\": \"Cosmos 2143\"\n      }\n    }\n  ],\n  \"causal_assertions\": [\n    {\n      \"local_id\": \"c1\",\n      \"class\": \"DirectCausalAssertion\",\n      \"cause\": \"e1\",\n      \"effect\": \"e2\",\n      \"slots\": {\n        \"hasCauseEvent\": \"e1\",\n        \"hasEffectEvent\": \"e2\",\n        \"hasMechanism\": \"high-pressure NiH2 battery\"\n      },\n      \"evidence_quote\": \"Other battery-related breakup events in low Earth orbit occurred after less than one year on-orbit, so the attribution of the inactive Cosmos 2143 event to a battery-related fragmentation would be unique but provided the limited inventory of stored energy aboard these small spacecraft, the high-pressure battery assembly cannot be excluded as a possible root cause in this case.\"\n    }\n  ]\n}\n```"
+}

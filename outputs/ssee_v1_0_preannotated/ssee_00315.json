@@ -1,0 +1,114 @@
+{
+  "text_id": "ssee_00315",
+  "issue": "ODQNv30i3",
+  "page": 5,
+  "split": "train",
+  "tags": [
+    "ResponseMeasure"
+  ],
+  "text": "A recurring challenge noted in the workshop is the lack of a comprehensive NASA database on battery failure modes, debris generation potential, and end-of-life behavior. Without large-scale, systematic testing, NASA cannot make generalized probability assessments about post-mission explosions or debris generation. While commercial lithium ion manufacturing statistics suggest spontaneous internal short rates of roughly one-in-one million to one-in-ten million cells, spacecraft-level behavior is far more complex. Thermal runaway propagation, battery ejecta characteristics, and battery debris size distributions remain poorly quantified, and modeling tools lack sufficient validation. NASA experts stressed the need for expanded testing, including micrometeoroid and orbital debris impact testing, end-of-life battery behavior, and controlled demonstrations of passivation techniques, to establish a reliable dataset for future analyses. Throughout the workshop, participants emphasized that",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 86,
+        "latency_s": 1.52
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 78,
+        "latency_s": 1.49
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 75,
+        "latency_s": 1.38
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 74,
+        "latency_s": 1.35
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 51,
+        "latency_s": 1.19
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00315",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

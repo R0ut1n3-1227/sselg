@@ -1,0 +1,180 @@
+{
+  "text_id": "ssee_00904",
+  "issue": "ODQNv27i1",
+  "page": 10,
+  "split": "test",
+  "tags": [
+    "FragmentationEvent",
+    "TrackingEvent",
+    "ApproachEvent",
+    "DebrisRiskEvent",
+    "ResponseMeasure"
+  ],
+  "text": "presented details on the response of the 18SDS to the breakup of Cosmos 1408, including the rapid cataloging of fragments in the debris cloud and their incorporation into conjunction assessments. DOD personnel presented a Space Surveillance Telescope update as it proceeded through initial operating capability to operational acceptance into the Space Surveillance Network in September 2022. The final DOD presentation, from the Air Force Research Laboratory, discussed research and operational updates in their efforts to improve tracking and debris mitigation in cislunar space. ♦",
+  "link_details": [
+    {
+      "mention": "Cosmos 1408",
+      "old_id": "c0_o1",
+      "method": "name",
+      "norad": 13552,
+      "cospar": "1982-092A",
+      "class": "SpaceObject→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=87.4min",
+      "global_id": "obj_norad_13552"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 316,
+        "latency_s": 5.73
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 242,
+        "latency_s": 4.22
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00904",
+    "b_v1": {
+      "triples": 26,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 1,
+        "entity_typed:ObservationSystem": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 26,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 1,
+        "entity_typed:ObservationSystem": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 26,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 1,
+        "entity_typed:ObservationSystem": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 观测系统数据挂载: c1_ost1.generatesData→data_c0_e1（原值 ['d1']）"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "affectsObject": "obj_norad_13552",
+            "hasEndTime": "2022-01-01T00:00:00Z",
+            "hasEventID": "DE1",
+            "hasOccurrenceTime": "2022-01-01T00:00:00Z",
+            "hasStartTime": "2022-01-01T00:00:00Z",
+            "involvesObject": "obj_norad_13552",
+            "occursInOrbit": "c0_o2"
+          },
+          "evidence_quote": "presented details on the response of the 18SDS to the breakup of Cosmos 1408, including the rapid cataloging of fragments in the debris cloud and their incorporation into conjunction assessments."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_13552",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 87.4
+          }
+        },
+        {
+          "local_id": "obj_norad_13552",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "1982-092A",
+            "hasOrbit": "orbit_norad_13552",
+            "hasObjectName": "COSMOS 1408"
+          },
+          "_linked": {
+            "norad": 13552,
+            "method": "name",
+            "satcat_name": "COSMOS 1408",
+            "object_type": "PAY",
+            "launch_date": "1982-09-16"
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c1_ost1",
+          "class": "ObservationSystem",
+          "slots": {
+            "generatesData": "data_c0_e1",
+            "hasLocation": "未提供具体位置"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

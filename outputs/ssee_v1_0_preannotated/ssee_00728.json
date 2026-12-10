@@ -1,0 +1,96 @@
+{
+  "text_id": "ssee_00728",
+  "issue": "ODQNv28i1",
+  "page": 11,
+  "split": "train",
+  "tags": [
+    "TrackingEvent"
+  ],
+  "text": "The Next Generation of Kevlar® Fiber for Improved Micrometeoroid and Orbital Debris Protection DuPont™ CoreMatrix™ Technology is a step-change in debris protection that allows for improving system-level performance while removing heavier portions of the system. [6013] The Second International Orbital Debris Conference (IOC), 04-07 December 2023, Sugar Land, Texas, USA CONFERENCE ABSTRACTS FROM THE NASA HYPERVELOCITY IMPACT TECHNOLOGY TEAM The NASA Orbital Debris Photo Gallery has high resolution, computer-generated images of objects in Earth orbit that are currently being tracked. Photos and graphics may be freely downloaded from the NASA ODPO webpages, unless they include a third-party credit line. In these cases, permission must be granted by the copyright owner.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 76,
+        "latency_s": 1.41
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 37,
+        "latency_s": 0.68
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.38
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00728",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

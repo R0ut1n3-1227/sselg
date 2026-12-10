@@ -1,0 +1,104 @@
+{
+  "text_id": "ssee_00139",
+  "issue": "ODQNv27i1",
+  "page": 10,
+  "split": "train",
+  "tags": [
+    "DebrisRiskEvent"
+  ],
+  "text": "(ES-MCAT). The ES-MCAT concluded its first complete survey of the geosynchronous region in February 2022. The final ODPO presentation outlined details of the Object Reentry Survival Analysis Tool (ORSAT) 7.0, released in October 2022, including the newly implemented charring ablation model for fiberreinforced plastic materials and drag and heating models for hollow objects. Closing the formal NASA presentations, an overview of the meteoroid environment, which dominates the risk for the increasing number of missions proposed and operated in cislunar and lunar space, was given by the NASA Meteoroid Environment Office.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 349,
+        "latency_s": 6.42
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 77,
+        "latency_s": 1.44
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00139",
+    "b_v1": {
+      "triples": 8,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 1,
+      "violations_by_shape": {
+        "ObservationSystemDataShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "ObservationSystemDataShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00139/c0_orsat-7.0",
+          "message": "观测系统未生成任何观测数据（generatesData）",
+          "path": null,
+          "value": "https://w3id.org/tc-sssao/inst/ssee_00139/c0_orsat-7.0",
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ObservationSystem": 3
+      }
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 删除无数据观测系统: c0_es-mcat（页面无事件）",
+      "L1 删除无数据观测系统: c0_odpo-presentation（页面无事件）",
+      "L1 删除无数据观测系统: c0_orsat-7.0（页面无事件）"
+    ],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

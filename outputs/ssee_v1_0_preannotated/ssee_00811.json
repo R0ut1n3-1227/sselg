@@ -1,0 +1,985 @@
+{
+  "text_id": "ssee_00811",
+  "issue": "ODQNv27i1",
+  "page": 14,
+  "split": "train",
+  "tags": [
+    "TrackingEvent"
+  ],
+  "text": "3 370 51.7 0 0 1 2022-160A OBJECT A PRC 492 499 35.0 0 0 0 2022-160B OBJECT B PRC 480 489 35.0 2022-160C OBJECT C PRC 492 500 35.0 2022-160D OBJECT D PRC 477 487 35.0 2022-160E OBJECT E PRC 491 500 35.0 2022-161A COSMOS 2564 (GLONASS) CIS 19113 19147 64.8 0 1 0 2022-162A SZ-15 PRC 383 386 41.5 0 1 0 2022-163A COSMOS 2565 CIS 900 910 67.2 0 1 0 2022-163C OBJECT C CIS 893 913 67.1 2022-163D OBJECT D CIS 894 915 67.1 2022-164A OBJECT A PRC 736 751 98.4 0 1 0 2022-165A GAOFEN 5 01A PRC 699 701 98.1 0 1 0 2022-166A ONEWEB-0527 UK 735 749 86.8 39 0 0 2022-167A OBJECT A PRC 526 545 97.5 13 0 0 2022-167B OBJECT B PRC 298 553 97.6 2022-168A HAKUTO-R M1 JPN EN ROUTE TO MOON 0 0 0 2022-168B LUNAR FLASHLIGHT US EN ROUTE TO 12 HOUR MEO 2022-169A OBJECT A PRC 791 801 60.0 0 0 0 2022-169B OBJECT B PRC 787 805 60.0 2022-169C OBJECT C PRC 658 796 60.0 2022-169D OBJECT D PRC 788 801 60.0 2022-170A GALAXY 35 US 35776 35797 0.1 0 1 1 2022-170B GALAXY 36 US 35590 35609 0.0 2022-170C METEOSAT 12 (MTG I1) EUME 35779 35798 0.9 2022-171A OBJECT A PRC 493 499 35.0 0 0 0 2022-171B OBJECT B PRC 483 489 35.0 2022-171C OBJECT C PRC 493 500 35.0 2022-171D OBJECT D PRC 481 487 35.0 2022-171E OBJECT E PRC 488 504 35.0 2022-172A SHIYAN 21 (SY-21) PRC 464 502 36.0 0 0 0 2022-173A SWOT US 859 860 77.6 0 0 0 2022-174A SES MPOWER-A F1 SES EN ROUTE TO 4.7 HOUR MEO 0 1 0 2022-174B SES MPOWER-A F2 SES EN ROUTE TO 4.7 HOUR MEO 2022-175A STARLINK-5464 US 490 492 53.2 53 0 4 2022-176A GAOFEN 11 04 PRC 239 610 97.3 0 1 0 2022-177A STARLINK-5382 US 524 526 43.0 53 0 4 2022-178A SHIYAN 10 02 (SY-10 02) PRC 1781 38574 63.3 0 1 0 2022-179A EROS C3 ISRA 482 497 139.4 0 1 0 (as of 04 February 2023, cataloged by the U.S. SPACE SURVEILLANCE NETWORK)",
+  "link_details": [
+    {
+      "mention": "2022-160A",
+      "old_id": "c0_o1",
+      "method": "cospar",
+      "norad": 54372,
+      "cospar": "2022-160A",
+      "class": "SpaceObject→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=93.55min",
+      "global_id": "obj_norad_54372"
+    },
+    {
+      "mention": "2022-160B",
+      "old_id": "c0_o2",
+      "method": "cospar",
+      "norad": 54373,
+      "cospar": "2022-160B",
+      "class": "SpaceObject→RocketBody",
+      "orbit": "LEO/LowEarthOrbit/T=88.65min",
+      "global_id": "obj_norad_54373"
+    },
+    {
+      "mention": "2022-160C",
+      "old_id": "c0_o3",
+      "method": "cospar",
+      "norad": 54374,
+      "cospar": "2022-160C",
+      "class": "SpaceObject→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=94.57min",
+      "global_id": "obj_norad_54374"
+    },
+    {
+      "mention": "2022-160D",
+      "old_id": "c0_o4",
+      "method": "cospar",
+      "norad": 54375,
+      "cospar": "2022-160D",
+      "class": "SpaceObject→SpaceDebris",
+      "orbit": "LEO/LowEarthOrbit/T=88.0min",
+      "global_id": "obj_norad_54375"
+    },
+    {
+      "mention": "2022-160E",
+      "old_id": "c0_o5",
+      "method": "cospar",
+      "norad": 54376,
+      "cospar": "2022-160E",
+      "class": "SpaceObject→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=94.53min",
+      "global_id": "obj_norad_54376"
+    },
+    {
+      "mention": "2022-161A",
+      "old_id": "c0_o6",
+      "method": "cospar",
+      "norad": 54377,
+      "cospar": "2022-161A",
+      "class": "SpaceObject→Payload",
+      "orbit": "MEO/EarthOrbit/T=675.73min",
+      "global_id": "obj_norad_54377"
+    },
+    {
+      "mention": "2022-162A",
+      "old_id": "c1_o1",
+      "method": "cospar",
+      "norad": 54379,
+      "cospar": "2022-162A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=92.33min",
+      "global_id": "obj_norad_54379"
+    },
+    {
+      "mention": "2022-163A",
+      "old_id": "c1_o2",
+      "method": "cospar",
+      "norad": 54381,
+      "cospar": "2022-163A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=103.1min",
+      "global_id": "obj_norad_54381"
+    },
+    {
+      "mention": "2022-163C",
+      "old_id": "c1_o3",
+      "method": "cospar",
+      "norad": 54383,
+      "cospar": "2022-163C",
+      "class": "SpaceDebris",
+      "orbit": "LEO/LowEarthOrbit/T=103.02min",
+      "global_id": "obj_norad_54383"
+    },
+    {
+      "mention": "2022-163D",
+      "old_id": "c1_o4",
+      "method": "cospar",
+      "norad": 54817,
+      "cospar": "2022-163D",
+      "class": "SpaceDebris",
+      "orbit": "LEO/LowEarthOrbit/T=103.04min",
+      "global_id": "obj_norad_54817"
+    },
+    {
+      "mention": "2022-164A",
+      "old_id": "c1_o5",
+      "method": "cospar",
+      "norad": 54588,
+      "cospar": "2022-164A",
+      "class": "Satellite→Payload",
+      "orbit": "SSO/LowEarthOrbit/T=99.57min",
+      "global_id": "obj_norad_54588"
+    },
+    {
+      "mention": "2022-165A",
+      "old_id": "c1_o6",
+      "method": "cospar",
+      "norad": 54640,
+      "cospar": "2022-165A",
+      "class": "Satellite→Payload",
+      "orbit": "SSO/LowEarthOrbit/T=98.78min",
+      "global_id": "obj_norad_54640"
+    },
+    {
+      "mention": "2022-169B",
+      "old_id": "c3_o3",
+      "method": "cospar",
+      "norad": 54700,
+      "cospar": "2022-169B",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=100.73min",
+      "global_id": "obj_norad_54700"
+    },
+    {
+      "mention": "2022-169C",
+      "old_id": "c3_o4",
+      "method": "cospar",
+      "norad": 54701,
+      "cospar": "2022-169C",
+      "class": "Satellite→RocketBody",
+      "orbit": "LEO/LowEarthOrbit/T=99.19min",
+      "global_id": "obj_norad_54701"
+    },
+    {
+      "mention": "2022-169D",
+      "old_id": "c3_o5",
+      "method": "cospar",
+      "norad": 54702,
+      "cospar": "2022-169D",
+      "class": "Satellite→SpaceDebris",
+      "orbit": "LEO/LowEarthOrbit/T=100.52min",
+      "global_id": "obj_norad_54702"
+    },
+    {
+      "mention": "2022-170A",
+      "old_id": "c3_o6",
+      "method": "cospar",
+      "norad": 54741,
+      "cospar": "2022-170A",
+      "class": "Satellite→Payload",
+      "orbit": "GEO/EarthOrbit/T=1436.1min",
+      "global_id": "obj_norad_54741"
+    },
+    {
+      "mention": "2022-170B",
+      "old_id": "c3_o8",
+      "method": "cospar",
+      "norad": 54742,
+      "cospar": "2022-170B",
+      "class": "Satellite→Payload",
+      "orbit": "GEO/EarthOrbit/T=1436.11min",
+      "global_id": "obj_norad_54742"
+    },
+    {
+      "mention": "2022-174B",
+      "old_id": "c5_o1",
+      "method": "cospar",
+      "norad": 54756,
+      "cospar": "2022-174B",
+      "class": "Satellite→Payload",
+      "orbit": "MEO/EarthOrbit/T=287.93min",
+      "global_id": "obj_norad_54756"
+    },
+    {
+      "mention": "2022-175A",
+      "old_id": "c5_o3",
+      "method": "cospar",
+      "norad": 54758,
+      "cospar": "2022-175A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=94.01min",
+      "global_id": "obj_norad_54758"
+    },
+    {
+      "mention": "2022-176A",
+      "old_id": "c5_o5",
+      "method": "cospar",
+      "norad": 54818,
+      "cospar": "2022-176A",
+      "class": "Satellite→Payload",
+      "orbit": "SSO/LowEarthOrbit/T=94.52min",
+      "global_id": "obj_norad_54818"
+    },
+    {
+      "mention": "2022-177A",
+      "old_id": "c5_o7",
+      "method": "cospar",
+      "norad": 54820,
+      "cospar": "2022-177A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=94.27min",
+      "global_id": "obj_norad_54820"
+    },
+    {
+      "mention": "2022-178A",
+      "old_id": "c5_o9",
+      "method": "cospar",
+      "norad": 54878,
+      "cospar": "2022-178A",
+      "class": "Satellite→Payload",
+      "orbit": "HEO/EarthOrbit/T=717.8min",
+      "global_id": "obj_norad_54878"
+    },
+    {
+      "mention": "2022-179A",
+      "old_id": "c5_o11",
+      "method": "cospar",
+      "norad": 54880,
+      "cospar": "2022-179A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=95.24min",
+      "global_id": "obj_norad_54880"
+    },
+    {
+      "mention": "(清理未引用占位轨道 ×8)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 6,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 606,
+        "latency_s": 10.96
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 691,
+        "latency_s": 12.6
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 106,
+        "latency_s": 2.01
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 730,
+        "latency_s": 13.15
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 71,
+        "latency_s": 1.4
+      },
+      {
+        "chunk": 5,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 814,
+        "latency_s": 14.78
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00811",
+    "b_v1": {
+      "triples": 215,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 18,
+        "entity_typed:Payload": 17,
+        "entity_typed:RocketBody": 2,
+        "entity_typed:SpaceDebris": 4,
+        "entity_typed:EarthOrbit": 5
+      }
+    },
+    "c_l1": {
+      "triples": 215,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 18,
+        "entity_typed:Payload": 17,
+        "entity_typed:RocketBody": 2,
+        "entity_typed:SpaceDebris": 4,
+        "entity_typed:EarthOrbit": 5
+      }
+    },
+    "c_full": {
+      "triples": 215,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 18,
+        "entity_typed:Payload": 17,
+        "entity_typed:RocketBody": 2,
+        "entity_typed:SpaceDebris": 4,
+        "entity_typed:EarthOrbit": 5
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [
+        {
+          "local_id": "orbit_norad_54372",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 93.55
+          }
+        },
+        {
+          "local_id": "obj_norad_54372",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2022-160A",
+            "hasObjectName": "YAOGAN-36 03A",
+            "hasLaunchCountry": "PRC",
+            "hasMass": 492,
+            "hasSize": 35.0,
+            "hasOrbit": "orbit_norad_54372"
+          },
+          "_linked": {
+            "norad": 54372,
+            "method": "cospar",
+            "satcat_name": "YAOGAN-36 03A",
+            "object_type": "PAY",
+            "launch_date": "2022-11-27"
+          }
+        },
+        {
+          "local_id": "orbit_norad_54373",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 88.65
+          }
+        },
+        {
+          "local_id": "obj_norad_54373",
+          "class": "RocketBody",
+          "slots": {
+            "hasObjectID": "2022-160B",
+            "hasObjectName": "CZ-2D R/B",
+            "hasLaunchCountry": "PRC",
+            "hasMass": 480,
+            "hasSize": 35.0,
+            "hasOrbit": "orbit_norad_54373"
+          },
+          "_linked": {
+            "norad": 54373,
+            "method": "cospar",
+            "satcat_name": "CZ-2D R/B",
+            "object_type": "R/B",
+            "launch_date": "2022-11-27"
+          }
+        },
+        {
+          "local_id": "orbit_norad_54374",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 94.57
+          }
+        },
+        {
+          "local_id": "obj_norad_54374",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2022-160C",
+            "hasObjectName": "YAOGAN-36 03B",
+            "hasLaunchCountry": "PRC",
+            "hasMass": 492,
+            "hasSize": 35.0,
+            "hasOrbit": "orbit_norad_54374"
+          },
+          "_linked": {
+            "norad": 54374,
+            "method": "cospar",
+            "satcat_name": "YAOGAN-36 03B",
+            "object_type": "PAY",
+            "launch_date": "2022-11-27"
+          }
+        },
+        {
+          "local_id": "orbit_norad_54375",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 88.0
+          }
+        },
+        {
+          "local_id": "obj_norad_54375",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasObjectID": "2022-160D",
+            "hasObjectName": "CZ-2D DEB",
+            "hasLaunchCountry": "PRC",
+            "hasMass": 477,
+            "hasSize": 35.0,
+            "hasOrbit": "orbit_norad_54375"
+          },
+          "_linked": {
+            "norad": 54375,
+            "method": "cospar",
+            "satcat_name": "CZ-2D DEB",
+            "object_type": "DEB",
+            "launch_date": "2022-11-27"
+          }
+        },
+        {
+          "local_id": "orbit_norad_54376",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 94.53
+          }
+        },
+        {
+          "local_id": "obj_norad_54376",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2022-160E",
+            "hasObjectName": "YAOGAN-36 03C",
+            "hasLaunchCountry": "PRC",
+            "hasMass": 491,
+            "hasSize": 35.0,
+            "hasOrbit": "orbit_norad_54376"
+          },
+          "_linked": {
+            "norad": 54376,
+            "method": "cospar",
+            "satcat_name": "YAOGAN-36 03C",
+            "object_type": "PAY",
+            "launch_date": "2022-11-27"
+          }
+        },
+        {
+          "local_id": "orbit_norad_54377",
+          "class": "EarthOrbit",
+          "slots": {
+            "hasOrbitType": "MEO",
+            "hasOrbitalPeriod": 675.73
+          }
+        },
+        {
+          "local_id": "obj_norad_54377",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2022-161A",
+            "hasObjectName": "COSMOS 2564 [GLONASS-M]",
+            "hasLaunchCountry": "CIS",
+            "hasMass": 191,
+            "hasOrbit": "orbit_norad_54377"
+          },
+          "_linked": {
+            "norad": 54377,
+            "method": "cospar",
+            "satcat_name": "COSMOS 2564 [GLONASS-M]",
+            "object_type": "PAY",
+            "launch_date": "2022-11-28"
+          }
+        },
+        {
+          "local_id": "orbit_norad_54379",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 92.33
+          }
+        },
+        {
+          "local_id": "obj_norad_54379",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2022-162A",
+            "hasObjectName": "SHENZHOU-15 (SZ-15)",
+            "hasLaunchCountry": "PRC",
+            "hasMass": 383,
+            "hasSize": 386,
+            "hasOrbit": "orbit_norad_54379"
+          },
+          "_linked": {
+            "norad": 54379,
+            "method": "cospar",
+            "satcat_name": "SHENZHOU-15 (SZ-15)",
+            "object_type": "PAY",
+            "launch_date": "2022-11-29"
+          }
+        },
+        {
+          "local_id": "orbit_norad_54381",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 103.1
+          }
+        },
+        {
+          "local_id": "obj_norad_54381",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2022-163A",
+            "hasObjectName": "COSMOS 2565",
+            "hasLaunchCountry": "CIS",
+            "hasMass": 900,
+            "hasSize": 910,
+            "hasOrbit": "orbit_norad_54381"
+          },
+          "_linked": {
+            "norad": 54381,
+            "method": "cospar",
+            "satcat_name": "COSMOS 2565",
+            "object_type": "PAY",
+            "launch_date": "2022-11-30"
+          }
+        },
+        {
+          "local_id": "orbit_norad_54383",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 103.02
+          }
+        },
+        {
+          "local_id": "obj_norad_54383",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasObjectID": "2022-163C",
+            "hasObjectName": "COSMOS 2566",
+            "hasLaunchCountry": "CIS",
+            "hasMass": 893,
+            "hasSize": 913,
+            "hasOrbit": "orbit_norad_54383"
+          },
+          "_linked": {
+            "norad": 54383,
+            "method": "cospar",
+            "satcat_name": "COSMOS 2566",
+            "object_type": "PAY",
+            "launch_date": "2022-11-30"
+          }
+        },
+        {
+          "local_id": "orbit_norad_54817",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 103.04
+          }
+        },
+        {
+          "local_id": "obj_norad_54817",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasObjectID": "2022-163D",
+            "hasObjectName": "OBJECT D",
+            "hasLaunchCountry": "CIS",
+            "hasMass": 894,
+            "hasSize": 915,
+            "hasOrbit": "orbit_norad_54817"
+          },
+          "_linked": {
+            "norad": 54817,
+            "method": "cospar",
+            "satcat_name": "OBJECT D",
+            "object_type": "PAY",
+            "launch_date": "2022-11-30"
+          }
+        },
+        {
+          "local_id": "orbit_norad_54588",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 99.57
+          }
+        },
+        {
+          "local_id": "obj_norad_54588",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2022-164A",
+            "hasObjectName": "JIAOTONG VDES",
+            "hasLaunchCountry": "PRC",
+            "hasMass": 736,
+            "hasSize": 751,
+            "hasOrbit": "orbit_norad_54588"
+          },
+          "_linked": {
+            "norad": 54588,
+            "method": "cospar",
+            "satcat_name": "JIAOTONG VDES",
+            "object_type": "PAY",
+            "launch_date": "2022-12-07"
+          }
+        },
+        {
+          "local_id": "orbit_norad_54640",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 98.78
+          }
+        },
+        {
+          "local_id": "obj_norad_54640",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2022-165A",
+            "hasObjectName": "GAOFEN-5 01A",
+            "hasLaunchCountry": "PRC",
+            "hasMass": null,
+            "hasSize": null,
+            "hasOrbit": "orbit_norad_54640"
+          },
+          "_linked": {
+            "norad": 54640,
+            "method": "cospar",
+            "satcat_name": "GAOFEN-5 01A",
+            "object_type": "PAY",
+            "launch_date": "2022-12-08"
+          }
+        },
+        {
+          "local_id": "orbit_norad_54700",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 100.73
+          }
+        },
+        {
+          "local_id": "obj_norad_54700",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2022-169B",
+            "hasObjectName": "SHIYAN-20B (SY-20B)",
+            "hasLaunchCountry": "PRC",
+            "hasMass": 787,
+            "hasSize": 805,
+            "hasOrbit": "orbit_norad_54700"
+          },
+          "_linked": {
+            "norad": 54700,
+            "method": "cospar",
+            "satcat_name": "SHIYAN-20B (SY-20B)",
+            "object_type": "PAY",
+            "launch_date": "2022-12-12"
+          }
+        },
+        {
+          "local_id": "orbit_norad_54701",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 99.19
+          }
+        },
+        {
+          "local_id": "obj_norad_54701",
+          "class": "RocketBody",
+          "slots": {
+            "hasObjectID": "2022-169C",
+            "hasObjectName": "CZ-4C R/B",
+            "hasLaunchCountry": "PRC",
+            "hasMass": 658,
+            "hasSize": 796,
+            "hasOrbit": "orbit_norad_54701"
+          },
+          "_linked": {
+            "norad": 54701,
+            "method": "cospar",
+            "satcat_name": "CZ-4C R/B",
+            "object_type": "R/B",
+            "launch_date": "2022-12-12"
+          }
+        },
+        {
+          "local_id": "orbit_norad_54702",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 100.52
+          }
+        },
+        {
+          "local_id": "obj_norad_54702",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasObjectID": "2022-169D",
+            "hasObjectName": "CZ-4C DEB",
+            "hasLaunchCountry": "PRC",
+            "hasMass": 788,
+            "hasSize": 801,
+            "hasOrbit": "orbit_norad_54702"
+          },
+          "_linked": {
+            "norad": 54702,
+            "method": "cospar",
+            "satcat_name": "CZ-4C DEB",
+            "object_type": "DEB",
+            "launch_date": "2022-12-12"
+          }
+        },
+        {
+          "local_id": "orbit_norad_54741",
+          "class": "EarthOrbit",
+          "slots": {
+            "hasOrbitType": "GEO",
+            "hasOrbitalPeriod": 1436.1
+          }
+        },
+        {
+          "local_id": "obj_norad_54741",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2022-170A",
+            "hasObjectName": "GALAXY 35 (G-35)",
+            "hasLaunchCountry": "US",
+            "hasMass": 35776,
+            "hasSize": 35797,
+            "hasOrbit": "orbit_norad_54741"
+          },
+          "_linked": {
+            "norad": 54741,
+            "method": "cospar",
+            "satcat_name": "GALAXY 35 (G-35)",
+            "object_type": "PAY",
+            "launch_date": "2022-12-13"
+          }
+        },
+        {
+          "local_id": "orbit_norad_54742",
+          "class": "EarthOrbit",
+          "slots": {
+            "hasOrbitType": "GEO",
+            "hasOrbitalPeriod": 1436.11
+          }
+        },
+        {
+          "local_id": "obj_norad_54742",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2022-170B",
+            "hasObjectName": "GALAXY 36 (G-36)",
+            "hasLaunchCountry": "US",
+            "hasMass": 35590,
+            "hasSize": 35609,
+            "hasOrbit": "orbit_norad_54742"
+          },
+          "_linked": {
+            "norad": 54742,
+            "method": "cospar",
+            "satcat_name": "GALAXY 36 (G-36)",
+            "object_type": "PAY",
+            "launch_date": "2022-12-13"
+          }
+        },
+        {
+          "local_id": "orbit_norad_54756",
+          "class": "EarthOrbit",
+          "slots": {
+            "hasOrbitType": "MEO",
+            "hasOrbitalPeriod": 287.93
+          }
+        },
+        {
+          "local_id": "obj_norad_54756",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2022-174B",
+            "hasObjectName": "O3B MPOWER F2",
+            "hasOperatorName": "SES",
+            "hasOrbit": "orbit_norad_54756"
+          },
+          "_linked": {
+            "norad": 54756,
+            "method": "cospar",
+            "satcat_name": "O3B MPOWER F2",
+            "object_type": "PAY",
+            "launch_date": "2022-12-16"
+          }
+        },
+        {
+          "local_id": "orbit_norad_54758",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 94.01
+          }
+        },
+        {
+          "local_id": "obj_norad_54758",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2022-175A",
+            "hasObjectName": "STARLINK-5464",
+            "hasOperatorName": "US",
+            "hasOrbit": "orbit_norad_54758"
+          },
+          "_linked": {
+            "norad": 54758,
+            "method": "cospar",
+            "satcat_name": "STARLINK-5464",
+            "object_type": "PAY",
+            "launch_date": "2022-12-17"
+          }
+        },
+        {
+          "local_id": "orbit_norad_54818",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 94.52
+          }
+        },
+        {
+          "local_id": "obj_norad_54818",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2022-176A",
+            "hasObjectName": "GAOFEN-11 04",
+            "hasOperatorName": "PRC",
+            "hasOrbit": "orbit_norad_54818"
+          },
+          "_linked": {
+            "norad": 54818,
+            "method": "cospar",
+            "satcat_name": "GAOFEN-11 04",
+            "object_type": "PAY",
+            "launch_date": "2022-12-27"
+          }
+        },
+        {
+          "local_id": "orbit_norad_54820",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 94.27
+          }
+        },
+        {
+          "local_id": "obj_norad_54820",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2022-177A",
+            "hasObjectName": "STARLINK-5382",
+            "hasOperatorName": "US",
+            "hasOrbit": "orbit_norad_54820"
+          },
+          "_linked": {
+            "norad": 54820,
+            "method": "cospar",
+            "satcat_name": "STARLINK-5382",
+            "object_type": "PAY",
+            "launch_date": "2022-12-28"
+          }
+        },
+        {
+          "local_id": "orbit_norad_54878",
+          "class": "EarthOrbit",
+          "slots": {
+            "hasOrbitType": "HEO",
+            "hasOrbitalPeriod": 717.8
+          }
+        },
+        {
+          "local_id": "obj_norad_54878",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2022-178A",
+            "hasObjectName": "SHIYAN-10 02 (SY-10 02)",
+            "hasOperatorName": "PRC",
+            "hasOrbit": "orbit_norad_54878"
+          },
+          "_linked": {
+            "norad": 54878,
+            "method": "cospar",
+            "satcat_name": "SHIYAN-10 02 (SY-10 02)",
+            "object_type": "PAY",
+            "launch_date": "2022-12-29"
+          }
+        },
+        {
+          "local_id": "orbit_norad_54880",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 95.24
+          }
+        },
+        {
+          "local_id": "obj_norad_54880",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2022-179A",
+            "hasObjectName": "EROS C3",
+            "hasOperatorName": "ISRA",
+            "hasOrbit": "orbit_norad_54880"
+          },
+          "_linked": {
+            "norad": 54880,
+            "method": "cospar",
+            "satcat_name": "EROS C3",
+            "object_type": "PAY",
+            "launch_date": "2022-12-30"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

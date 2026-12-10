@@ -1,0 +1,238 @@
+{
+  "text_id": "ssee_00218",
+  "issue": "ODQNv18i2",
+  "page": 6,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent",
+    "TrackingEvent"
+  ],
+  "text": "MCAT’s unique capabilities include four sophisticated observing modes that involve automated detection, acquisition, tracking, and – via preliminary orbit generation and refinement – re-acquisition of both GEO and LEO targets. They include: (1) GEO survey/ GEO follow-up mode, (2) Catalog/Object of Interest mode, (3) Orbit Scan mode (LEO), and (4) Stare-Detect-Chase mode (LEO). Figure 4 shows the expected field mapping of the GEO field at a snapshot in time (GEO survey). The Catalog/Object of Interest mode tracks a known target with known orbital parameters. The newer Orbit Scan mode tracks an expected orbital rate to detect unknown objects. StareDetect-Chase mode detects streaks, and in realtime, calculates the expected orbital rate and direction to chase the newly detected object. In the event of an explosion or collision, MCAT affords NASA the ability to rapidly respond to the event and track the time evolution of the cloud of debris. For all modes, filter photometry will be employed to characterize targets (e.g., brightness measurements can be used to estimate sizes or lightcurves for rotation/tumble rates).",
+  "link_details": [
+    {
+      "mention": "c0_o1",
+      "old_id": "c0_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "c3_o1",
+      "old_id": "c3_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "(清理未引用占位轨道 ×1)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 463,
+        "latency_s": 8.07
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 78,
+        "latency_s": 1.6
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 257,
+        "latency_s": 4.47
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 340,
+        "latency_s": 6.37
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 67,
+        "latency_s": 1.28
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 1,
+      "tok": 351,
+      "latency_s": 6.39
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00218",
+    "b_v1": {
+      "triples": 50,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 2,
+        "entity_typed:Orbit": 2,
+        "entity_typed:ObservationSystem": 2,
+        "event_typed:DetectionEvent": 2,
+        "event_typed:TrackingEvent": 1,
+        "provenance:ObservationData": 3,
+        "causal_typed:DirectCausalAssertion": 1
+      }
+    },
+    "c_l1": {
+      "triples": 40,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 2,
+        "entity_typed:Orbit": 2,
+        "entity_typed:ObservationSystem": 2,
+        "event_typed:DetectionEvent": 2,
+        "event_typed:TrackingEvent": 1,
+        "provenance:ObservationData": 3
+      }
+    },
+    "c_full": {
+      "triples": 40,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 2,
+        "entity_typed:Orbit": 2,
+        "entity_typed:ObservationSystem": 2,
+        "event_typed:DetectionEvent": 2,
+        "event_typed:TrackingEvent": 1,
+        "provenance:ObservationData": 3
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 因果证据无机制词支撑删除: c1 quote='StareDetect-Chase mode detects streaks, and in realtime, cal'",
+      "L1 观测系统数据挂载: c2_o1.generatesData→data_c0_e1（原值 ['c2_o1']）",
+      "L1 观测系统数据挂载: c2_o2.generatesData→data_c0_e1（原值 ['c2_o2']）"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "involvesObject": "c0_o1",
+            "occursInOrbit": "c0_o2"
+          },
+          "evidence_quote": "MCAT’s unique capabilities include four sophisticated observing modes that involve automated detection, acquisition, tracking, and – via preliminary orbit generation and refinement – re-acquisition of both GEO and LEO targets."
+        },
+        {
+          "local_id": "c0_e2",
+          "class": "TrackingEvent",
+          "slots": {
+            "involvesObject": "c0_o1",
+            "occursInOrbit": "c0_o2"
+          },
+          "evidence_quote": "MCAT’s unique capabilities include four sophisticated observing modes that involve automated detection, acquisition, tracking, and – via preliminary orbit generation and refinement – re-acquisition of both GEO and LEO targets."
+        },
+        {
+          "local_id": "c3_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "involvesObject": "c3_o1",
+            "occursInOrbit": "c3_o2",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z"
+          },
+          "evidence_quote": "StareDetect-Chase mode detects streaks, and in realtime, calculates the expected orbital rate and direction to chase the newly detected object."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasOrbit": "c0_o2"
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "GEO"
+          }
+        },
+        {
+          "local_id": "c2_o1",
+          "class": "ObservationSystem",
+          "slots": {
+            "generatesData": "data_c0_e1"
+          }
+        },
+        {
+          "local_id": "c2_o2",
+          "class": "ObservationSystem",
+          "slots": {
+            "generatesData": "data_c0_e1"
+          }
+        },
+        {
+          "local_id": "c3_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasOrbit": "c3_o2"
+          }
+        },
+        {
+          "local_id": "c3_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "text_id": "ssee_00717",
+  "issue": "ODQNv24i4",
+  "page": 1,
+  "split": "train",
+  "tags": [
+    "OrbitManeuverEvent",
+    "FragmentationEvent"
+  ],
+  "text": "ϯϬϬ ϰϬϬ ϱϬϬ ϲϬϬ ϳϬϬ ϴϬϬ ϵϮ ϵϯ ϵϰ ϵϱ ϵϲ ϵϳ ϵϴ \u0004ůƚŝƚƵĚĞ\u0003;ŬŵͿ KƌďŝƚĂů\u0003WĞƌŝŽĚ\u0003;ŵŝŶͿ \u0004ƉŽŐĞĞ WĞƌŝŐĞĞ Orbital Debris Volume 24, Issue 4 November 2020 National Aeronautics and Space Administration A publication of the NASA Orbital Debris Program Office (ODPO) Quarterly News Two New Breakups with One Resulting in an ISS Maneuver Inside...",
+  "link_details": [
+    {
+      "mention": "ISS",
+      "old_id": "o1",
+      "method": "alias",
+      "norad": 25544,
+      "cospar": "1998-067A",
+      "class": "SpaceObject→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=92.93min",
+      "global_id": "obj_norad_25544"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 1,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 366,
+        "latency_s": 6.82
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00717",
+    "b_v1": {
+      "triples": 19,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 19,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 19,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "involvesObject": "obj_norad_25544",
+            "occursInOrbit": "o2",
+            "hasOccurrenceTime": "2020-11-01T00:00:00Z"
+          },
+          "evidence_quote": "Two New Breakups with One Resulting in an ISS Maneuver"
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_25544",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 92.93
+          }
+        },
+        {
+          "local_id": "obj_norad_25544",
+          "class": "Payload",
+          "slots": {
+            "hasObjectName": "ISS (ZARYA)",
+            "hasOrbit": "orbit_norad_25544",
+            "hasObjectID": "1998-067A"
+          },
+          "_linked": {
+            "norad": 25544,
+            "method": "alias",
+            "satcat_name": "ISS (ZARYA)",
+            "object_type": "PAY",
+            "launch_date": "1998-11-20"
+          }
+        },
+        {
+          "local_id": "o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

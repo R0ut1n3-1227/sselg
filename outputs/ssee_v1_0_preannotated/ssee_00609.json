@@ -1,0 +1,159 @@
+{
+  "text_id": "ssee_00609",
+  "issue": "ODQNv21i1",
+  "page": 4,
+  "split": "train",
+  "tags": [
+    "DetectionEvent",
+    "TrackingEvent"
+  ],
+  "text": "The second observatory, JRBT, is designed to augment and complement the observations of the primary telescope. Its primary goal is to support initial orbit determination of uncatalogued debris by immediately and persistently tracking objects of interest detected by MCAT during survey operations. JRBT is also perfectly situated to provide near-simultaneous observations of MCAT targets that, when combined with observing in different filters, will help to explore debris colormaterial type relationships [3].",
+  "link_details": [
+    {
+      "mention": "JRBT",
+      "old_id": "c1_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 284,
+        "latency_s": 5.1
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 326,
+        "latency_s": 5.8
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00609",
+    "b_v1": {
+      "triples": 21,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ObservationSystem": 2,
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 21,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ObservationSystem": 2,
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 21,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ObservationSystem": 2,
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 观测系统数据挂载: c0_o1.generatesData→data_c1_e1（原值 ['o1_data']）",
+      "L1 观测系统数据挂载: c0_o2.generatesData→data_c1_e1（原值 ['o2_data']）"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c1_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "involvesObject": "c1_o1",
+            "occursInOrbit": "c1_o2",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z"
+          },
+          "evidence_quote": "detected by MCAT during survey operations."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "ObservationSystem",
+          "slots": {
+            "generatesData": "data_c1_e1",
+            "hasLocation": "unknown"
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "ObservationSystem",
+          "slots": {
+            "generatesData": "data_c1_e1",
+            "hasLocation": "unknown"
+          }
+        },
+        {
+          "local_id": "c1_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectName": "JRBT",
+            "hasOrbit": "c1_o2"
+          }
+        },
+        {
+          "local_id": "c1_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

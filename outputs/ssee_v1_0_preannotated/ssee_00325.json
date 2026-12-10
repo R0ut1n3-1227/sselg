@@ -1,0 +1,184 @@
+{
+  "text_id": "ssee_00325",
+  "issue": "ODQNv26i4",
+  "page": 7,
+  "split": "dev",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "As characterization of R/B MRD is considered more complete by sub-class at the time of writing, this MRD component over time can be examined to observe trends. This time series by sub-class for R/B MRD identifications to date is presented in Figure 6. In this figure, the introduction and on-going use of launchers employing PES and other relatively large MRD is clear, as are the presence of separated propellant tanks. Of note, the “SL-23 DEB” presented in Table 1 also used a separated fuel tank, previously discussed as a breakup event parent (ODQN, vol. 20, issues 1-2, January/April 2016, pp. 2-3; ODQN, vol. 24, issue 3, August 2020, pp. 2-3). Work remains to further identify and distribute generic MRD by sub-class. In this project review, the current state of the fragmentation debris environment has been presented, along with the effort to better characterize MROs. The intentional nature of the top two most prolific breakup events does not diminish, to any degree, the imperative for launch providers and spacecraft or constellation Space Environment Figure 5. Fragmentation debris isolated in the MRD study. “Fragments associated with this International Designator” refer to cases where the parent object (spacecraft or R/B[s]) could not be determined. “Provisional fragments” refers to a historical debris ensemble whose particulars are not available. continued on page 8 continued from page 6 Figure 4. (left) A pre-study description of MRD in the ODPO database; (right) post-study in which the 7672 historical MRD are associated with their parent bodies or properly identified as belonging to the more general MROs or other population component categories.",
+  "link_details": [
+    {
+      "mention": "SL-23 DEB",
+      "old_id": "c2_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 7,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 80,
+        "latency_s": 1.44
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 80,
+        "latency_s": 1.41
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 461,
+        "latency_s": 8.41
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 68,
+        "latency_s": 1.25
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 84,
+        "latency_s": 1.5
+      },
+      {
+        "chunk": 5,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 62,
+        "latency_s": 1.17
+      },
+      {
+        "chunk": 6,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 82,
+        "latency_s": 1.63
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00325",
+    "b_v1": {
+      "triples": 16,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 16,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 16,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c2_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c2_o1",
+            "hasOccurrenceTime": "2016-01-01T00:00:00Z",
+            "involvesObject": "c2_o1",
+            "occursInOrbit": "c2_o2"
+          },
+          "evidence_quote": "Of note, the “SL-23 DEB” presented in Table 1 also used a separated fuel tank, previously discussed as a breakup event parent (ODQN, vol. 20, issues 1-2, January/April 2016, pp. 2-3; ODQN, vol. 24, issue 3, August 2020, pp."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c2_o1",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasObjectID": "SL-23 DEB",
+            "hasOrbit": "c2_o2"
+          }
+        },
+        {
+          "local_id": "c2_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

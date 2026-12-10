@@ -1,0 +1,105 @@
+{
+  "text_id": "ssee_00657",
+  "issue": "ODQNv27i3",
+  "page": 11,
+  "split": "dev",
+  "tags": [
+    "DebrisRiskEvent"
+  ],
+  "text": "0.1 1 10 100 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 Ratio of Cloud to Total Spatial Density [%] Epoch Time [YYYY] Iri33 C2251 FY-1C C1408 CZ-6A R/B NOAA 16 Six Cloud TOTAL Iri33 C2251 C1408 FY-1C N16 CZ6A 6 Cld Total Figure 7. The time history of the cataloged component of the six debris clouds and cloud total experienced by the C-Train’s altitude band. Figure 8. The time history of the cataloged component of the six debris clouds and cloud total experienced by the A-Train’s altitude band. 0.1 1 10 100 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 Ratio of Cloud to Total Spatial Density [%] Epoch Time [YYYY] Iri33 C2251 FY-1C C1408 CZ-6A R/B NOAA 16 Six Cloud TOTAL C1408 C2251 FY-1C CZ6A N16 Iri33 6 Cld Total Debris Evolution continued from page 10 The ODPO announces an opening for a postdoctoral fellow via the NASA Postdoctoral Progam. This position would support an in-situ sensor in development to characterize the small (millimeter-sized) orbital debris environment in low Earth orbit. Opportunities are available to support the development of the sensor and provide oversight and analyses that directly support future flight missions. For more information on this position, please see the request.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 84,
+        "latency_s": 1.91
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 105,
+        "latency_s": 1.97
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.41
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 94,
+        "latency_s": 1.72
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00657",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

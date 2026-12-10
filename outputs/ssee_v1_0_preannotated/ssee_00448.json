@@ -1,0 +1,96 @@
+{
+  "text_id": "ssee_00448",
+  "issue": "ODQNv29i1",
+  "page": 7,
+  "split": "test",
+  "tags": [
+    "ResponseMeasure"
+  ],
+  "text": "14-18 October 2024: 75th International Astronautical Congress (IAC), Milan, Italy The 75th International Astronautical Congress (IAC) took place at the MICO Convention Center in Milan on 14-18 October 2024. Following the IAC tradition, the Space Debris Committee of the International Academy of Astronautics again organized a successful Space Debris Symposium during the IAC. More than 100 papers were presented in 10 debris sessions. Topics of the papers ranged from space situational awareness with radars and telescopes, environment modeling, orbital debris mitigation, active debris removal, and space sustainability, which reflected well with the main theme of the 2024 IAC: Responsible Space for Sustainability.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 65,
+        "latency_s": 1.23
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.48
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 59,
+        "latency_s": 1.17
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00448",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

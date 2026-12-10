@@ -1,0 +1,92 @@
+{
+  "text_id": "ssee_00990",
+  "issue": "ODQNv28i4",
+  "page": 10,
+  "split": "test",
+  "tags": [
+    "DetectionEvent"
+  ],
+  "text": "measurements from optical, radar, and in situ measurements to facilitate the development of data-driven orbital debris environmental engineering models such as the NASA Orbital Debris Engineering Model (ORDEM). For optical measurements, theODPOreliesonground-basedopticaltelescopestostatistically assess objects in geosynchronous orbit (GEO) and, in the future, low Earth orbit (LEO). The data collected include the detected object’s orbital parameters, time of observation, and optical magnitude. The latter parameter can be converted to a size using NASA’s optical Size Estimation Model (oSEM). It is well known that the observed magnitude of orbital debris can vary based on an object’s material constituents, observational geometry, and the effects of space weathering.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 317,
+        "latency_s": 5.76
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 72,
+        "latency_s": 1.33
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00990",
+    "b_v1": {
+      "triples": 6,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ObservationSystem": 2
+      }
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 删除无数据观测系统: c0_sys1（页面无事件）",
+      "L1 删除无数据观测系统: c0_sys2（页面无事件）"
+    ],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

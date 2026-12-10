@@ -1,0 +1,92 @@
+{
+  "text_id": "ssee_00587",
+  "issue": "ODQNv25i4",
+  "page": 8,
+  "split": "train",
+  "tags": [
+    "TrackingEvent",
+    "ApproachEvent"
+  ],
+  "text": "The USSF and NASA ODPO provided opening remarks, followed by a joint NASA and USSF presentation on Space Fence data collection and its contributions to the Space Surveillance Network (SSN) catalog. The Space Fence is an S-band, phased-array space surveillance radar located on Kwajalein Atoll that reached initial operational capability in March 2020.Then NASA and the USSF gave an update on conjunction assessments and potential future methods for assessing and conveying risks.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 94,
+        "latency_s": 1.71
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 193,
+        "latency_s": 3.66
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00587",
+    "b_v1": {
+      "triples": 4,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ObservationSystem": 1
+      }
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 删除无数据观测系统: c1_os1（页面无事件）"
+    ],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "text_id": "ssee_00354",
+  "issue": "ODQNv29i1",
+  "page": 3,
+  "split": "test",
+  "tags": [
+    "DetectionEvent"
+  ],
+  "text": "A comparison of the results using manual review of images, the OCS detection algorithm, and the ML model on GEO survey data from 2023 is given in the Table. With the ML model, 14 objects were discovered that were missed during manual review, a substantial improvement in identifying objects below the human detection threshold. Otherwise, the number of objects identified during manual review includes all objects detected by eitherMLorOCS,sothatthetotalnumberofobjects is the sum of the manual review number and the 14 faint objects. Even with these missed objects, manual review of the data still finds 95% of objects. The ML model finds 67% of the total objects in these data sets with the majority of missed objects being bright, overexposed point sources. Compared to OCS (53%), the ML model is a better detection method, but both computerized methods fall significantly below the manual review. If the two computer results are combined (removing any overlap of detected objects to avoid double counting), the percentage of total objects detected rises to 84%, a significant improvement over using one model alone. Additional model improvements can be attained by expanding the data set with additional images to improve the detection rates for objects underrepresented in the current simulated training data, or by building an ensemble of models.",
+  "link_details": [
+    {
+      "mention": "unknown",
+      "old_id": "c0_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 443,
+        "latency_s": 7.94
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 64,
+        "latency_s": 1.14
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 80,
+        "latency_s": 1.49
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.45
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 59,
+        "latency_s": 1.05
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00354",
+    "b_v1": {
+      "triples": 19,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 19,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 19,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "affectsObject": "c0_o1",
+            "hasEndTime": "2023-12-31T23:59:59Z",
+            "hasEventID": "ML_model_detection_2023",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z",
+            "hasStartTime": "2023-01-01T00:00:00Z",
+            "involvesObject": "c0_o1",
+            "occursInOrbit": "c0_o_orbit"
+          },
+          "evidence_quote": "With the ML model, 14 objects were discovered that were missed during manual review, a substantial improvement in identifying objects below the human detection threshold."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "unknown",
+            "hasOrbit": "c0_o_orbit"
+          }
+        },
+        {
+          "local_id": "c0_o_orbit",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "GEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

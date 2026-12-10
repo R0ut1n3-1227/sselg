@@ -1,0 +1,174 @@
+{
+  "text_id": "ssee_00125",
+  "issue": "ODQNv25i1",
+  "page": 3,
+  "split": "train",
+  "tags": [
+    "TrackingEvent"
+  ],
+  "text": "The plot in Figure 4 encompasses a single 25-night cycle, where a single night’s data creates an “X” swath shape, as in Figure 1.These X’s begin on the bottom left of the dashed circle and continue to span the circle, while rotating slightly counterclockwise, until they reach the top of this outer circle.The X’s are also created at (0°, 0°) where the section of the GEO belt with approximately 0° Dec is continuously observed.With this movement of coverage in the INC/RAAN space, and with the addition of more cycles, the region of interest can be covered with expectation values of 0.3 or greater while minimizing over-coverage. The Tie-Dye plot of 14 cycles/350 nights is shown in Figure 5. As the survey progresses, the region of interest,for actual observations,will be monitored and temporary adjustments in observations may be made to fill in some spaces that were unobserved or under-observed due to weather or clouds.",
+  "link_details": [
+    {
+      "mention": "(清理未引用占位轨道 ×1)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 68,
+        "latency_s": 1.22
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 373,
+        "latency_s": 6.62
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 311,
+        "latency_s": 5.48
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 0,
+      "tok": 60,
+      "latency_s": 1.25
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00125",
+    "b_v1": {
+      "triples": 24,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 2,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 2
+      },
+      "violation_details": [
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00125/c2_o1",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        },
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00125/c1_o1",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Orbit": 2,
+        "event_typed:TrackingEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_l1": {
+      "triples": 22,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Orbit": 2,
+        "event_typed:TrackingEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_full": {
+      "triples": 22,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Orbit": 2,
+        "event_typed:TrackingEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 悬空对象引用删除: c1_e1.involvesObject ['c1_o1']",
+      "L1 类型错配引用移除: c2_e1.involvesObject c2_o1(Orbit 非 SpaceObject 族)"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c1_e1",
+          "class": "TrackingEvent",
+          "slots": {
+            "occursInOrbit": "c1_o2",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z"
+          },
+          "evidence_quote": "the section of the GEO belt with approximately 0° Dec is continuously observed."
+        },
+        {
+          "local_id": "c2_e1",
+          "class": "TrackingEvent",
+          "slots": {
+            "occursInOrbit": "c2_o1",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z"
+          },
+          "evidence_quote": "the region of interest, for actual observations, will be monitored and temporary adjustments in observations may be made to fill in some spaces that were unobserved or under-observed due to weather or clouds."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c1_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "GEO"
+          }
+        },
+        {
+          "local_id": "c2_o1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

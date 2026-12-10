@@ -1,0 +1,171 @@
+{
+  "text_id": "ssee_01056",
+  "issue": "ODQNv23i4",
+  "page": 2,
+  "split": "dev",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent"
+  ],
+  "text": "This SOZ unit (International Designator 2010-041H, SSN# 37144), is associated with the launch of the Cosmos 2464-2466 spacecraft triplet, members of the Russian global positioning navigation system (GLONASS) constellation. Its sister unit, International Designator 2010041G, SSN# 37143, had previously fragmented on 3 September 2017 [1].",
+  "link_details": [
+    {
+      "mention": "2010-041H",
+      "old_id": "o1",
+      "method": "cospar",
+      "norad": 37144,
+      "cospar": "2010-041H",
+      "class": "Satellite→RocketBody",
+      "orbit": "HEO/EarthOrbit/T=338.93min",
+      "global_id": "obj_norad_37144"
+    },
+    {
+      "mention": "2010041G",
+      "old_id": "o2",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 1,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 342,
+        "latency_s": 6.0
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_01056",
+    "b_v1": {
+      "triples": 25,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:EarthOrbit": 1,
+        "entity_typed:RocketBody": 1,
+        "entity_typed:Satellite": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 25,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:EarthOrbit": 1,
+        "entity_typed:RocketBody": 1,
+        "entity_typed:Satellite": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 25,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:EarthOrbit": 1,
+        "entity_typed:RocketBody": 1,
+        "entity_typed:Satellite": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "o2",
+            "hasEndTime": "2017-09-03T00:00:00Z",
+            "hasOccurrenceTime": "2017-09-03T00:00:00Z",
+            "involvesObject": "o2"
+          },
+          "evidence_quote": "Its sister unit, International Designator 2010041G, SSN# 37143, had previously fragmented on 3 September 2017 [1]"
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_37144",
+          "class": "EarthOrbit",
+          "slots": {
+            "hasOrbitType": "HEO",
+            "hasOrbitalPeriod": 338.93
+          }
+        },
+        {
+          "local_id": "obj_norad_37144",
+          "class": "RocketBody",
+          "slots": {
+            "hasObjectID": "2010-041H",
+            "hasOperatorName": "Russian",
+            "hasOrbit": "orbit_norad_37144",
+            "hasObjectName": "SL-12 R/B(AUX MOTOR)"
+          },
+          "_linked": {
+            "norad": 37144,
+            "method": "cospar",
+            "satcat_name": "SL-12 R/B(AUX MOTOR)",
+            "object_type": "R/B",
+            "launch_date": "2010-09-02"
+          }
+        },
+        {
+          "local_id": "o2",
+          "class": "Satellite",
+          "slots": {
+            "hasObjectID": "2010041G",
+            "hasOperatorName": "Russian",
+            "hasOrbit": "o3"
+          }
+        },
+        {
+          "local_id": "o3",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "text_id": "ssee_00191",
+  "issue": "ODQNv25i4",
+  "page": 4,
+  "split": "train",
+  "tags": [
+    "DetectionEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "For comparison, the low-density, “flakelike”CFRP projectile from HITF21189 is shown in Figure 5. In shot HITF21189, a 0.671 mm long by 2.402 mm diameter CFRP disk has been launched to 6.99 km/s normal to the surface of the target. During the flight of the projectile, the CFRP disk rotated to a pitch of 10.3°. The debris cloud evolution within the Whipple shield is shown at 400 ns intervals; once again, time progresses from the top right to the bottom left.For this projectile and impact condition, a jet of material preceded the debris cloud. The resultant entrance hole into the shield and the front surface of the arresting rear wall are shown in Figure 6.The shield failed for this projectile impact condition as a result of the material jet, which produced a sub-1 mm hole in the rear wall.",
+  "link_details": [
+    {
+      "mention": "HITF21189",
+      "old_id": "c0_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 518,
+        "latency_s": 9.21
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 68,
+        "latency_s": 1.22
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 90,
+        "latency_s": 1.57
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00191",
+    "b_v1": {
+      "triples": 17,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 17,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 17,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 悬空对象引用删除: c0_e1.changesOrbit ['']"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "hasManeuverType": "launch",
+            "affectsObject": "c0_o1",
+            "occursInOrbit": "c0_o2",
+            "hasOccurrenceTime": "",
+            "hasStartTime": "",
+            "hasEndTime": ""
+          },
+          "evidence_quote": "a 0.671 mm long by 2.402 mm diameter CFRP disk has been launched to 6.99 km/s normal to the surface of the target."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "HITF21189",
+            "hasObjectName": "CFRP projectile",
+            "hasSize": 2.402,
+            "hasMass": null,
+            "hasOrbit": "c0_o2"
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LowEarthOrbit"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

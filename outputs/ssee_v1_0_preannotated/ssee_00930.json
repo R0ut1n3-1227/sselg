@@ -1,0 +1,116 @@
+{
+  "text_id": "ssee_00930",
+  "issue": "ODQNv27i1",
+  "page": 8,
+  "split": "train",
+  "tags": [
+    "TrackingEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "Orbital Debris Quarterly News 8 Goldstone Orbital Debris Radar Measurements of the Orbital Debris Environment: 2020 to 2021 J. MURRAY, M. MATNEY, AND A. MANIS For nearly 30 years, the NASA Orbital Debris Program Office (ODPO) has used the Goldstone Orbital Debris Radar (Goldstone) to characterize the orbital debris (OD) in low Earth orbit (LEO) too small to be tracked by the U.S. Space Surveillance Network. Goldstone is operated by NASA’s Jet Propulsion Laboratory and can detect OD as small as 3 mm for altitudes up to 1000 km. It is the most sensitive radar used for these types of measurements and provides the ODPO with unique and important insights on small OD in LEO.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 108,
+        "latency_s": 2.13
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 221,
+        "latency_s": 3.92
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00930",
+    "b_v1": {
+      "triples": 3,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ObservationSystem": 1,
+        "entity_unknown_class": 1,
+        "unknown_class:Data": 1
+      }
+    },
+    "c_l1": {
+      "triples": 1,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_unknown_class": 1,
+        "unknown_class:Data": 1,
+        "entity_typed:Orbit": 1
+      }
+    },
+    "c_full": {
+      "triples": 1,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_unknown_class": 1,
+        "unknown_class:Data": 1,
+        "entity_typed:Orbit": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 R16 造占位轨道: c1_d1→orbit_c1_d1",
+      "L1 删除无数据观测系统: c1_gs（页面无事件）"
+    ],
+    "final_extraction": {
+      "events": [],
+      "entities": [
+        {
+          "local_id": "c1_d1",
+          "class": "Data",
+          "slots": {
+            "hasOrbit": "orbit_c1_d1"
+          }
+        },
+        {
+          "local_id": "orbit_c1_d1",
+          "class": "Orbit",
+          "slots": {}
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

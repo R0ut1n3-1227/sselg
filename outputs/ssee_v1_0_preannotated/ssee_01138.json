@@ -1,0 +1,110 @@
+{
+  "text_id": "ssee_01138",
+  "issue": "ODQNv23i1",
+  "page": 8,
+  "split": "test",
+  "tags": [
+    "DebrisRiskEvent"
+  ],
+  "text": "Originally operated in a near zenith-pointing configuration,the system has undergone a number of upgrades including a receiver bandwidth upgrade, a redesigned pointing geometry, and an addition of a second, independently triggered, orthogonal circular polarization receiver. On 28 February 2018, DSS-15 was decommissioned. The 34-m “Apollo” antennas DSS-25 and DSS-26 were identified as potential receiving antenna replacements for DSS-15. The baseline between DSS-14 and DSS-15 is approximately 497 m, which allowed that configuration to sample the entirety of LEO with a single pointing. The baseline between DSS-14 and DSS-25/DSS-26, as shown in Fig. 1, is approximately 9.4 km, which restricts the altitude range over which the transmitter and receiver beams intersect. Before DSS-15 was decommissioned, the pointing configuration consisted of DSS-14 pointing eastward at an elevation of 75 degrees with DSS-15 pointed such that the beam centers intersected at 550 km from DSS-14.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 75,
+        "latency_s": 1.4
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 281,
+        "latency_s": 5.05
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 87,
+        "latency_s": 1.57
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 72,
+        "latency_s": 1.32
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_01138",
+    "b_v1": {
+      "triples": 6,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ObservationSystem": 2
+      }
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 删除无数据观测系统: c1_os1（页面无事件）",
+      "L1 删除无数据观测系统: c1_os2（页面无事件）"
+    ],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

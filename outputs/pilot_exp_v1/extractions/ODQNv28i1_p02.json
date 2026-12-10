@@ -1,0 +1,64 @@
+{
+  "text_id": "ODQNv28i1_p02",
+  "extraction": {
+    "events": [
+      {
+        "local_id": "c0_e1",
+        "class": "OrbitManeuverEvent",
+        "slots": {
+          "changesOrbit": "c0_o1",
+          "hasManeuverType": "posigrade",
+          "involvesObject": "c0_o1",
+          "occursInOrbit": "c0_o1",
+          "hasStartTime": "2023-11-10T15:07:00Z",
+          "hasEndTime": "2023-11-10T15:07:00Z",
+          "hasEventID": "PDAM_2023_11_10"
+        },
+        "evidence_quote": "The International Space Station (ISS) performed a Predetermined Debris Avoidance Maneuver (PDAM) on 10 November 2023 at 15:07 GMT to mitigate a projected high-risk conjunction with SL-16 debris."
+      }
+    ],
+    "entities": [
+      {
+        "local_id": "c0_o1",
+        "class": "Satellite",
+        "slots": {
+          "hasObjectName": "International Space Station (ISS)",
+          "hasOrbit": "c0_o2",
+          "hasOperatorName": "NASA"
+        }
+      },
+      {
+        "local_id": "c0_o2",
+        "class": "Orbit",
+        "slots": {
+          "hasOrbitType": "LEO"
+        }
+      }
+    ],
+    "causal_assertions": []
+  },
+  "meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "tok": 333,
+        "latency_s": 7.45
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "tok": 71,
+        "latency_s": 1.7
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  }
+}

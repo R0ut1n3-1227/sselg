@@ -1,0 +1,106 @@
+{
+  "text_id": "ssee_00660",
+  "issue": "ODQNv18i2",
+  "page": 6,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "TrackingEvent"
+  ],
+  "text": "The test article was a 5X scaled-up version of a smaller multi-shock shield previously tested using a 1.4 cm diameter aluminum projectile for an inflatable module project several years ago. Hydrocode simulations were performed prior to the impact test and indicated that some adjustments were needed to the shield to successfully stop the projectile in the AEDC test, primarily because the cylindrical shape was difficult to fragment. Therefore, a steel mesh bumper was added continued on page 7 continued from page 5 MCAT Figure 1. Diagram of multi-shock shield target. S1 S1 10cm 55cm S1/2 S1/2 Projectile: 598 g, Al and Nylon cylinder Fiberglass cloth Bumpers Steel mesh Bumper Kevlar rear walls Hypervelocity Impact Test with Large Mass Projectile this end, a fully automated software package has been designed specifically for MCAT by Euclid Research of Canada to command the telescope and dome, monitor weather and clouds, determine the priority of observing, collect data, and (during the following daytime hours), perform a standardized data reduction procedure. This ‘reduced’ data will then be sent via satellite to NASA ODPO for analysis.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 80,
+        "latency_s": 1.47
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 69,
+        "latency_s": 1.27
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 87,
+        "latency_s": 1.55
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 67,
+        "latency_s": 1.25
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00660",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

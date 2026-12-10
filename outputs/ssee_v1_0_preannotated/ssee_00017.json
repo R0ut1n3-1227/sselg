@@ -1,0 +1,197 @@
+{
+  "text_id": "ssee_00017",
+  "issue": "ODQNv21i1",
+  "page": 1,
+  "split": "train",
+  "tags": [
+    "DetectionEvent"
+  ],
+  "text": "The SDS is a flight demonstration of an impact sensor designed to detect and characterize impacts by small debris objects. The sensor will be attached to the ESA Columbus module facing the ISS velocity vector with one square meter of detection area. The sensor combines multiple technologies to measure the time, speed, direction, size, and density of objects greater than 50 µm in size. With this information, as well as the orbital position of each detection, the sensor should collect enough data over its intended minimum 2-year mission to update the NASA Orbital Debris Engineering Model for objects smaller than 1 mm near ISS altitudes. With lessons learned from the SDS experience, a follow-on mission to place a second-generation sensor at higher altitudes will someday provide the ability to update the risk from small debris to many operational spacecraft in low Earth orbit. ♦",
+  "link_details": [
+    {
+      "mention": "SDS sensor",
+      "old_id": "c0_sdssensor",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "Columbus module",
+      "old_id": "c0_columbusmodule",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 314,
+        "latency_s": 5.52
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 384,
+        "latency_s": 7.02
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 64,
+        "latency_s": 1.2
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 46,
+        "latency_s": 0.89
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00017",
+    "b_v1": {
+      "triples": 22,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 1,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00017/c1_o1",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 2,
+        "entity_typed:Orbit": 2,
+        "entity_typed:ObservationSystem": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 21,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 2,
+        "entity_typed:Orbit": 2,
+        "entity_typed:ObservationSystem": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 21,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 2,
+        "entity_typed:Orbit": 2,
+        "entity_typed:ObservationSystem": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 类型错配引用移除: c1_e1.involvesObject c1_o1(ObservationSystem 非 SpaceObject 族)",
+      "L1 观测系统数据挂载: c1_o1.generatesData→data_c1_e1（原值 ['d1']）"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c1_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "occursInOrbit": "c1_o2"
+          },
+          "evidence_quote": "With this information, as well as the orbital position of each detection, the sensor should collect enough data over its intended minimum 2-year mission to update the NASA Orbital Debris Engineering Model for objects smaller than 1 mm near ISS altitude."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_sdssensor",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectName": "SDS sensor",
+            "hasOperatorName": "ESA",
+            "hasOrbit": "c0_issorbit"
+          }
+        },
+        {
+          "local_id": "c0_columbusmodule",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectName": "Columbus module",
+            "hasOperatorName": "ESA",
+            "hasOrbit": "c0_issorbit"
+          }
+        },
+        {
+          "local_id": "c0_issorbit",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c1_o1",
+          "class": "ObservationSystem",
+          "slots": {
+            "generatesData": "data_c1_e1"
+          }
+        },
+        {
+          "local_id": "c1_o2",
+          "class": "Orbit",
+          "slots": {}
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

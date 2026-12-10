@@ -1,0 +1,107 @@
+{
+  "text_id": "ssee_00883",
+  "issue": "ODQNv29i3",
+  "page": 4,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent",
+    "ResponseMeasure"
+  ],
+  "text": "These explosion probabilities integrated over a nominal mission lifetime are about a factor of 4 higher than the requirement in the ODMSP, which states that missions should limit the risk of accidental explosion to less than 0.001 (1 in 1000) during deployment and mission operations. The effect of reducing the explosion probability of S/C over an 8-year mission duration from 0.0045 (as determined from the fit to historical data) to 0.001 (as given in the ODMSP) was assessed for a 200-year future LEGEND simulation by scaling the cumulative probability curve from Equation (3). The results are shown in Figure 5 and compare the effective number of LEO objects 10 cm and larger for the two explosion probabilities assuming a noPMD (“No Mitigation”) scenario and a PMD scenario with 90% success rate and 25-year PMD lifetime (“25-year Rule”). Lowering the explosion probabilities reduces the effective number of objects by approximately 21% and 15% for the no-mitigation and 25-year rule scenarios, respectively.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 68,
+        "latency_s": 1.34
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 66,
+        "latency_s": 1.31
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 83,
+        "latency_s": 1.58
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 72,
+        "latency_s": 1.27
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00883",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

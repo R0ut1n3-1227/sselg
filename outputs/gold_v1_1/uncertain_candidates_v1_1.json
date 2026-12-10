@@ -1,0 +1,19 @@
+{
+ "policy": "保留归因来源与不确定性，排除于主评分集（不计入 v1.1 gold）",
+ "candidates": [
+  {
+   "split": "dev",
+   "ssee_id": "ssee_00038",
+   "claim": "2009 通量跃升 likely a result of 双星碰撞（Iridium 33/Cosmos 2251）",
+   "attribution_source": "原文 likely a result of 措辞（带置信度）",
+   "uncertainty": "是否接纳带置信度的环境变化事件待仲裁"
+  },
+  {
+   "split": "dev",
+   "ssee_id": "ssee_00797",
+   "claim": "Cosmos 1275 碎裂归因电池碎裂，原因端→e1 Direct",
+   "attribution_source": "报告措辞 is assessed ... to have been caused by（带来源归因）",
+   "uncertainty": "是否接纳带来源的归因待仲裁"
+  }
+ ]
+}

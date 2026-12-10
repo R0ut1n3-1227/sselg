@@ -1,0 +1,168 @@
+{
+  "text_id": "ssee_00744",
+  "issue": "ODQNv23i3",
+  "page": 12,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "TrackingEvent",
+    "ResponseMeasure"
+  ],
+  "text": "Orbital Debris Analyst, Second in an Occasional Series This feature acknowledges the fifth anniversary of the last known fragmentation event associated with the Delta and Delta II second stages, now retired, by examining the effectiveness of stage passivation for orbital debris mitigation. Fragmenting on 28 April 2014, the ARGOS/ Ørsted/SUNSAT rocket body (International Designator 1999-008D, U.S. Strategic Command Space Surveillance Network catalog number 25637) produced a minor cloud, with seven new debris entering the public satellite catalog and none remaining on orbit as of 5 June 2019.",
+  "link_details": [
+    {
+      "mention": "1999-008D",
+      "old_id": "c1_o1",
+      "method": "cospar",
+      "norad": 25637,
+      "cospar": "1999-008D",
+      "class": "RocketBody",
+      "orbit": "SSO/LowEarthOrbit/T=99.35min",
+      "global_id": "obj_norad_25637"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": false,
+        "finish": "stop",
+        "err": null,
+        "retried": true,
+        "tok": 326,
+        "latency_s": 5.66
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 426,
+        "latency_s": 7.98
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00744",
+    "b_v1": {
+      "triples": 24,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:RocketBody": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 24,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:RocketBody": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 24,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:RocketBody": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c1_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_25637",
+            "hasEndTime": "2019-06-05T00:00:00Z",
+            "hasEventID": "fragmentation_1999-008D",
+            "hasOccurrenceTime": "2014-04-28T00:00:00Z",
+            "hasStartTime": "2014-04-28T00:00:00Z",
+            "involvesObject": "obj_norad_25637",
+            "occursInOrbit": "c1_o_orbit"
+          },
+          "evidence_quote": "Fragmenting on 28 April 2014, the ARGOS/ Ørsted/SUNSAT rocket body (International Designator cq1999-008D, U.S. Strategic Command Space Surveillance Network catalog number 25637) produced a minor cloud, with seven new debris entering the public satellite catalog and none remaining on orbit as of 5 June 2019."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_25637",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 99.35
+          }
+        },
+        {
+          "local_id": "obj_norad_25637",
+          "class": "RocketBody",
+          "slots": {
+            "hasObjectID": "1999-008D",
+            "hasObjectName": "DELTA 2 R/B",
+            "hasOperatorName": "U.S. Strategic Command Space Surveillance Network",
+            "hasOrbit": "orbit_norad_25637",
+            "hasSize": null,
+            "hasMass": null
+          },
+          "_linked": {
+            "norad": 25637,
+            "method": "cospar",
+            "satcat_name": "DELTA 2 R/B",
+            "object_type": "R/B",
+            "launch_date": "1999-02-23"
+          }
+        },
+        {
+          "local_id": "c1_o_orbit",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

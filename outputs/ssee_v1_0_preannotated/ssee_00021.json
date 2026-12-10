@@ -1,0 +1,262 @@
+{
+  "text_id": "ssee_00021",
+  "issue": "ODQNv21i2",
+  "page": 10,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "TrackingEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "Orbital Debris Quarterly News 10 ObservingStrategiesfor Focused OrbitalDebris Surveys Using the MagellanTelescope Development of the Space Debris Sensor J. FRITH, H. COWARDIN, B. BUCKALEW, P. ANZ-MEADOR, S. LEDERER, AND M. MATNEY A breakup of the Titan 3C-17 Transtage rocket body was reported to have occurred on 4 June 2014 at 02:38 UT by the Space Surveillance Network (SSN). Five objects were associated with this breakup and this is the fourth breakup known for this class of object. There are likely many more objects associated with this event that are not within the SSN’s ability to detect and have not been catalogued. Several months after the breakup, observing time was obtained on the Magellan Baade 6.5 meter telescope to be used for observations of geosynchronous (GEO) space debris targets. Using the NASA Standard Satellite Breakup Model, a simulated debris cloud of the recent Transtage breakup was produced and propagated forward in time. This provided right ascension, declination, and tracking rate predictions for where debris associated with this breakup may be more likely to be detectable during the Magellan observing run. Magellan observations were then optimized using the angles and tracking rates from the model predictions to focus the search forTranstage debris. ♦",
+  "link_details": [
+    {
+      "mention": "Titan 3C-17 Transtage",
+      "old_id": "c0_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "Transtage",
+      "old_id": "c2_o2",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "Transtage debris",
+      "old_id": "c3_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 332,
+        "latency_s": 6.07
+      },
+      {
+        "chunk": 1,
+        "json_valid": false,
+        "finish": "stop",
+        "err": null,
+        "retried": true,
+        "tok": 396,
+        "latency_s": 7.1
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 332,
+        "latency_s": 6.12
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 416,
+        "latency_s": 7.48
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 2,
+      "tok": 574,
+      "latency_s": 10.5
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00021",
+    "b_v1": {
+      "triples": 69,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 2,
+        "followsEvent": 2,
+        "causesEvent": 2
+      },
+      "map_stats": {
+        "entity_typed:RocketBody": 1,
+        "entity_typed:Orbit": 3,
+        "entity_typed:SpaceDebris": 2,
+        "event_typed:FragmentationEvent": 1,
+        "event_typed:DetectionEvent": 2,
+        "provenance:ObservationData": 3,
+        "causal_typed:DirectCausalAssertion": 2
+      }
+    },
+    "c_l1": {
+      "triples": 59,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 2,
+        "followsEvent": 2,
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:RocketBody": 1,
+        "entity_typed:Orbit": 3,
+        "entity_typed:SpaceDebris": 2,
+        "event_typed:FragmentationEvent": 1,
+        "event_typed:DetectionEvent": 2,
+        "provenance:ObservationData": 3,
+        "causal_typed:DirectCausalAssertion": 1
+      }
+    },
+    "c_full": {
+      "triples": 59,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 2,
+        "followsEvent": 2,
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:RocketBody": 1,
+        "entity_typed:Orbit": 3,
+        "entity_typed:SpaceDebris": 2,
+        "event_typed:FragmentationEvent": 1,
+        "event_typed:DetectionEvent": 2,
+        "provenance:ObservationData": 3,
+        "causal_typed:DirectCausalAssertion": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 因果证据无机制词支撑删除: c2 quote='A breakup of the Titan 3C-17 Transtage rocket body was repor'"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c0_o1",
+            "hasEndTime": "2014-06-04T02:38:00Z",
+            "hasEventID": "Titan 3C-17 Transtage breakup",
+            "hasOccurrenceTime": "2014-06-04T02:38:00Z",
+            "hasStartTime": "2014-06-04T02:38:00Z",
+            "involvesObject": "c0_o1",
+            "occursInOrbit": "c0_o2"
+          },
+          "evidence_quote": "A breakup of the Titan 3C-17 Transtage rocket body was reported to have occurred on 4 June 2014 at 02:38 UT by the Space Surveillance Network (SSN)."
+        },
+        {
+          "local_id": "c2_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "occursInOrbit": "c2_o1",
+            "involvesObject": "c2_o2",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z"
+          },
+          "evidence_quote": "Using the NASA Standard Satellite Breakup Model, a simulated debris cloud of the recent Transtage breakup was produced and propagated forward in time."
+        },
+        {
+          "local_id": "c3_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "involvesObject": "c3_o1",
+            "occursInOrbit": "c3_o2",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z"
+          },
+          "evidence_quote": "This provided right ascension, declination, and tracking rate predictions for where debris associated with this breakup may be more likely to be detectable during the Magellan observing run."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "RocketBody",
+          "slots": {
+            "hasObjectID": "Titan 3C-17 Transtage",
+            "hasOrbit": "c0_o2"
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c2_o1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "GEO"
+          }
+        },
+        {
+          "local_id": "c2_o2",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasObjectName": "Transtage",
+            "hasOrbit": "c2_o1"
+          }
+        },
+        {
+          "local_id": "c3_o1",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasObjectName": "Transtage debris",
+            "hasOrbit": "c3_o2"
+          }
+        },
+        {
+          "local_id": "c3_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": [
+        {
+          "local_id": "c1",
+          "class": "DirectCausalAssertion",
+          "cause": "c0_e1",
+          "effect": "c2_e1",
+          "slots": {
+            "hasCausalMechanism": "The breakup of the Titan 3C-17 Transtage rocket body created a debris cloud which was later detected.",
+            "hasCausalConfidence": 0.9
+          },
+          "evidence_quote": "A breakup of the Titan 3C-17 Transtage rocket body was reported to have occurred on 4 June 2014 at 02:38 UT by the Space Surveillance Network (SSN). Using the NASA Standard Satellite Breakup Model, a simulated debris cloud of the recent Transtage breakup was produced and propagated forward in time."
+        }
+      ]
+    }
+  }
+}

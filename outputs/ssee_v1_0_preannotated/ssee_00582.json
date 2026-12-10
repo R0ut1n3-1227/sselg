@@ -1,0 +1,183 @@
+{
+  "text_id": "ssee_00582",
+  "issue": "ODQNv20i3",
+  "page": 6,
+  "split": "test",
+  "tags": [
+    "DetectionEvent"
+  ],
+  "text": "Orbital Debris Quarterly News 6 July 2016 marks the 50th anniversary of a unique debris event that also marked a significant engineering milestone in mankind’s first exploration of the Moon. The event was the launch of NASA’s AS-203 mission, sometimes referred to as SA-203. This launch was the second launch of the Saturn 1B vehicle, whose second stage was the Douglas Saturn IVB cryogenic stage. Also lofted were an IBM SaturnV Instrument Unit and an aerodynamic fairing; though not technically a “payload,” the stage also carried the maximum load of liquid hydrogen propellant. The primary engineering objective included testing the S-IVB engine restart on-orbit (necessary for the translunar injection burn), the hydrogen continuous venting system, the evaluation of the engine chilldown and recirculation system, and observations of hydrogen fluid dynamics. The S-IVB stage was a cylinder of 28.3 m length overall and 6.6 m in diameter,with a dry mass of 26552 kg. A significant engineering feature of the stage was the decision to incorporate a common bulkhead between the liquid hydrogen fuel and liquid oxygen oxidizer tanks—the bulkhead contributed substantially to reducing both the length of the stage and its dry mass. Also pioneered was internal cryogenic insulation, in contrast to the external insulation panels employed by the contemporary cryogenic Centaur upper stage.",
+  "link_details": [
+    {
+      "mention": "IBM SaturnV Instrument Unit",
+      "old_id": "c1_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "aerodynamic fairing",
+      "old_id": "c1_o3",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 71,
+        "latency_s": 1.43
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 331,
+        "latency_s": 5.9
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 76,
+        "latency_s": 1.4
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 265,
+        "latency_s": 4.88
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 77,
+        "latency_s": 1.44
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00582",
+    "b_v1": {
+      "triples": 10,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 2,
+        "entity_typed:Orbit": 1,
+        "entity_unknown_class": 1,
+        "unknown_class:Payload|RocketBody|RocketDebris|SpaceDebris": 1
+      }
+    },
+    "c_l1": {
+      "triples": 10,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 2,
+        "entity_typed:Orbit": 1,
+        "entity_unknown_class": 1,
+        "unknown_class:Payload|RocketBody|RocketDebris|SpaceDebris": 1
+      }
+    },
+    "c_full": {
+      "triples": 10,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 2,
+        "entity_typed:Orbit": 1,
+        "entity_unknown_class": 1,
+        "unknown_class:Payload|RocketBody|RocketDebris|SpaceDebris": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 悬空对象引用删除: c3_o1.hasOrbit ['']",
+      "L1 R16 补轨道链接: c3_o1→c1_o2"
+    ],
+    "final_extraction": {
+      "events": [],
+      "entities": [
+        {
+          "local_id": "c1_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectName": "IBM SaturnV Instrument Unit",
+            "hasOperatorName": "IBM",
+            "hasOrbit": "c1_o2"
+          }
+        },
+        {
+          "local_id": "c1_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c1_o3",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectName": "aerodynamic fairing",
+            "hasOperatorName": "IBM",
+            "hasOrbit": "c1_o2"
+          }
+        },
+        {
+          "local_id": "c3_o1",
+          "class": "Payload|RocketBody|RocketDebris|SpaceDebris",
+          "slots": {
+            "hasObjectID": "S-IVB",
+            "hasObjectName": "S-IVB stage",
+            "hasLaunchCountry": "",
+            "hasMass": 26552,
+            "hasSize": 28.3,
+            "hasOrbit": "c1_o2"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

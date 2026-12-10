@@ -1,0 +1,98 @@
+{
+  "text_id": "ssee_00491",
+  "issue": "ODQNv22i3",
+  "page": 7,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent",
+    "ResponseMeasure"
+  ],
+  "text": "One can certainly make an argument that limiting accidental explosion probabilities is part of PMD reliability. Historically, however, due to the dominance of explosion fragments in the environment and the immediate threat from the generated fragments to other operational spacecraft, this aspect of orbital debris mitigation has been treated separately from PMD [4]. More than 170 accidental explosions have been documented since 1957 and many of them occurred years after the end of mission operations. Since the spacecraft in the same LC are likely to share similar, if not identical, designs and fabrication processes, a potential flaw leading to explosionscanexistinmanyspacecraftandmaynot be identified until years after launch or operations in orbit. Based on the parametric study results, it is necessary to limit the probability of accidental explosions for the LC spacecraft during mission operations to less than 0.001, which is consistent with the NASA orbital debris requirement to limit accidental explosions [3].",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 52,
+        "latency_s": 1.06
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 193,
+        "latency_s": 3.38
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 75,
+        "latency_s": 1.35
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00491",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

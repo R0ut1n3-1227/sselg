@@ -1,0 +1,189 @@
+{
+  "text_id": "ssee_00305",
+  "issue": "ODQNv19i1",
+  "page": 2,
+  "split": "train",
+  "tags": [
+    "OrbitManeuverEvent",
+    "FragmentationEvent",
+    "DetectionEvent",
+    "CollisionRiskEvent"
+  ],
+  "text": "Avoidance Maneuvers continued from page 1 DRAGONS to Fly on the ISS Iridium Anomalous Debris Events A Gabbard diagram of the Iridium 47 breakup. Hollow symbols indicate payload orbit. In this Gabbard diagram, red and blue symbols denote a given object's apogee and perigee altitudes, respectively. 500 600 700 800 900 1000 1100 1200 97 98 99 100 101 102 103 104 105 Altitude [km] Period [minutes] continued on page 3 ISS configurations. In this case, the maneuver would commence at TCA – 140 minutes ± 15 minutes. Mission analysts verify that the PDAM does not inadvertently increase collision risk subsequent to a maneuver. The capability of performing an ATV PDAM was introduced on ATV-4 Albert Einstein but not used, and provided redundancy to using either the ISS Zvezda module’s onboard thrusters or docked Russian Progress vehicles for ISS maneuvers. The ATV-5, the heaviest Ariane 5 launch to date, is the last ESA supply vehicle. These maneuvers were the 20th and 21st overall since 1999 and the fourth and fifth of 2014.",
+  "link_details": [
+    {
+      "mention": "c2_o1",
+      "old_id": "c2_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 72,
+        "latency_s": 1.34
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 81,
+        "latency_s": 1.65
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 443,
+        "latency_s": 7.9
+      },
+      {
+        "chunk": 3,
+        "json_valid": false,
+        "finish": "stop",
+        "err": null,
+        "retried": true,
+        "tok": 500,
+        "latency_s": 8.68
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 249,
+        "latency_s": 4.5
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 0,
+      "tok": 98,
+      "latency_s": 1.99
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00305",
+    "b_v1": {
+      "triples": 26,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:OrbitManeuverEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_l1": {
+      "triples": 27,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:OrbitManeuverEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_full": {
+      "triples": 27,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:OrbitManeuverEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 重复ID重命名: c2_o1(Orbit) → c2_o1_x1",
+      "L1 悬空对象引用删除: c4_e1.changesOrbit ['']",
+      "L1 悬空对象引用删除: c4_e1.involvesObject ['']",
+      "L1 悬空对象引用删除: c4_e1.occursInOrbit ['']",
+      "L1 补齐 affectsObject: c2_e1"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c2_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "c2_o1",
+            "hasManeuverType": "maneuver",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z",
+            "hasStartTime": "2023-01-01T00:00:00Z",
+            "hasEndTime": "2023-01-01T02:10:00Z",
+            "involvesObject": "c2_o1",
+            "occursInOrbit": "c2_o1",
+            "affectsObject": "c2_o1"
+          },
+          "evidence_quote": "the maneuver would commence at TCA – 140 minutes ± 15 minutes."
+        },
+        {
+          "local_id": "c4_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "hasManeuverType": "maneuver"
+          },
+          "evidence_quote": "These maneuvers were the 20th and 21st overall since 1999 and the fourth and fifth of 2014."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c2_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasOrbit": "c2_o1_x1"
+          }
+        },
+        {
+          "local_id": "c2_o1_x1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

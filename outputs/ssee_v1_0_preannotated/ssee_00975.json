@@ -1,0 +1,241 @@
+{
+  "text_id": "ssee_00975",
+  "issue": "ODQNv27i4",
+  "page": 3,
+  "split": "test",
+  "tags": [
+    "FragmentationEvent",
+    "TrackingEvent"
+  ],
+  "text": "The NASA Orbital Debris Program Office (ODPO) relies on radar measurements to characterize the distribution of orbital debris (OD) in low Earth orbit (LEO) smaller than those typically tracked and cataloged by the U.S. Space Command’s Space Surveillance Network (SSN), but large enough to pose a threat to operational satellites, robotic missions, and human spaceflight. The dynamic nature of the OD environment requires ongoing monitoring. This review article gives an overview of the OD radar data collected by the Haystack Ultrawideband Satellite Imaging Radar (HUSIR) during calendar year (CY) 2022 and outlines significant changes to the OD environment compared with CY2021 (ODQN, vol. 26, issue 3, September 2022, pp. 3-5) and [1] including the effects of a direct-ascent anti-satellite (ASAT) test conducted by Russia against its Cosmos 1408 (C1408) satellite (ODQN, vol. 26, issue 1, March 2022, pp. 1-5).",
+  "link_details": [
+    {
+      "mention": "c1_object1",
+      "old_id": "c1_object1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "Cosmos 1408",
+      "old_id": "c3_o1",
+      "method": "name",
+      "norad": 13552,
+      "cospar": "1982-092A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=87.4min",
+      "global_id": "obj_norad_13552"
+    },
+    {
+      "mention": "(清理未引用占位轨道 ×1)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 74,
+        "latency_s": 1.36
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 350,
+        "latency_s": 6.0
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 2.01
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 503,
+        "latency_s": 8.97
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 46,
+        "latency_s": 0.92
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 0,
+      "tok": 117,
+      "latency_s": 2.24
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00975",
+    "b_v1": {
+      "triples": 39,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "event_typed:TrackingEvent": 1,
+        "event_typed:DebrisRiskEvent": 1,
+        "provenance:ObservationData": 2,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 39,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "event_typed:TrackingEvent": 1,
+        "event_typed:DebrisRiskEvent": 1,
+        "provenance:ObservationData": 2,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "c_full": {
+      "triples": 39,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "event_typed:TrackingEvent": 1,
+        "event_typed:DebrisRiskEvent": 1,
+        "provenance:ObservationData": 2,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c1_e1",
+          "class": "TrackingEvent",
+          "slots": {
+            "occursInOrbit": "c1_orbit1",
+            "involvesObject": "c1_object1",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z"
+          },
+          "evidence_quote": "Space Command’s Space Surveillance Network (SSN), but large enough to pose a threat to operational satellites, robotic missions, and human spaceflight. The dynamic nature of the OD environment requires ongoing monitoring."
+        },
+        {
+          "local_id": "c3_e1",
+          "class": "DebrisRiskEvent",
+          "slots": {
+            "affectsObject": "obj_norad_13552",
+            "hasEndTime": "2022-03-01T00:00:00Z",
+            "hasEventID": "Russia ASAT test against Cosmos 1408",
+            "hasOccurrenceTime": "2022-03-01T00:00:00Z",
+            "hasStartTime": "2022-03-01T00:00:00Z",
+            "involvesObject": "obj_norad_13552"
+          },
+          "evidence_quote": "Russia ASAT test against its Cosmos 1408 (C1408) satellite"
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c1_object1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasOrbit": "c1_orbit1"
+          }
+        },
+        {
+          "local_id": "c1_orbit1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "orbit_norad_13552",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 87.4
+          }
+        },
+        {
+          "local_id": "obj_norad_13552",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "1982-092A",
+            "hasObjectName": "COSMOS 1408",
+            "hasOperatorName": "Russia",
+            "hasOrbit": "orbit_norad_13552"
+          },
+          "_linked": {
+            "norad": 13552,
+            "method": "name",
+            "satcat_name": "COSMOS 1408",
+            "object_type": "PAY",
+            "launch_date": "1982-09-16"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

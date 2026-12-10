@@ -1,0 +1,309 @@
+{
+  "text_id": "ssee_00378",
+  "issue": "ODQNv28i2",
+  "page": 2,
+  "split": "test",
+  "tags": [
+    "FragmentationEvent",
+    "TrackingEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "Orbital Debris Quarterly News 2 A. MANIS, M. MATNEY, AND P. ANZ-MEADOR Soon after the direct-ascent antisatellite test (ASAT) against Cosmos 1408 on 15 November 2021 by the Russian Federation, the NASAOrbitalDebrisProgramOffice (ODPO)releasedanewversion of the Orbital Debris Engineering Model (ORDEM), version 3.2, using analysis of special radar measurements to incorporate fragments from the breakup (ODQN vol. 26, issue 1, March 2022, pp. 1-5). Data available at that time from the Goldstone Orbital Debris Radar, the Haystack Ultrawideband Satellite Imaging Radar (HUSIR), and the Space Fence indicated the modeled breakup using the NASA Standard Satellite Breakup Model (SSBM) matched radar measurements very well. The subsequent 2 years of statistical radar data collections by HUSIR on sub-centimetersized debris, as well as continued cataloging of fragments greater than approximately 10 cm, have allowed regular assessments of the state and evolution of the Cosmos 1408 breakup fragments. In particular, the debris cloud appears to be dragging out faster than originally estimated due to solar flux activity increasing at a faster rate and reaching higher levels than the original Solar Cycle 25 prediction [1]. This project review highlights the latest available data on the Cosmos 1408 breakup cloud from HUSIR and the Space Surveillance Network (SSN), as well as comparisons between the initial predictions used in ORDEM 3.2 development and new analysis using the recorded solar flux values for the 2 years following the breakup.",
+  "link_details": [
+    {
+      "mention": "Cosmos 1408",
+      "old_id": "c0_o1",
+      "method": "name",
+      "norad": 13552,
+      "cospar": "1982-092A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=87.4min",
+      "global_id": "obj_norad_13552"
+    },
+    {
+      "mention": "Russian Federation ASAT",
+      "old_id": "c0_o2",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "mos-1408",
+      "old_id": "c3_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 354,
+        "latency_s": 6.3
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 336,
+        "latency_s": 5.92
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 153,
+        "latency_s": 2.65
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 274,
+        "latency_s": 4.74
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 76,
+        "latency_s": 1.32
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 2,
+      "tok": 673,
+      "latency_s": 12.4
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00378",
+    "b_v1": {
+      "triples": 78,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 1,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00378/unknown",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {
+        "precedesEvent": 3,
+        "followsEvent": 3,
+        "causesEvent": 2
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 2,
+        "entity_typed:Orbit": 2,
+        "entity_typed:SpaceObject": 1,
+        "event_typed:CollisionRiskEvent": 1,
+        "event_typed:FragmentationEvent": 2,
+        "provenance:ObservationData": 3,
+        "provenance:AssessmentData": 1,
+        "causal_typed:IndirectCausalAssertion": 1,
+        "causal_typed:PromotingCausalAssertion": 1
+      }
+    },
+    "c_l1": {
+      "triples": 66,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 3,
+        "followsEvent": 3,
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 2,
+        "entity_typed:Orbit": 2,
+        "entity_typed:SpaceObject": 1,
+        "event_typed:CollisionRiskEvent": 1,
+        "event_typed:FragmentationEvent": 2,
+        "provenance:ObservationData": 3,
+        "provenance:AssessmentData": 1,
+        "causal_typed:PromotingCausalAssertion": 1
+      }
+    },
+    "c_full": {
+      "triples": 66,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 3,
+        "followsEvent": 3,
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 2,
+        "entity_typed:Orbit": 2,
+        "entity_typed:SpaceObject": 1,
+        "event_typed:CollisionRiskEvent": 1,
+        "event_typed:FragmentationEvent": 2,
+        "provenance:ObservationData": 3,
+        "provenance:AssessmentData": 1,
+        "causal_typed:PromotingCausalAssertion": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 因果证据无机制词支撑删除: c1 quote='Soon after the direct-ascent antisatellite test (ASAT) again'",
+      "L1 悬空对象引用删除: c1_e1.involvesObject ['unknown']",
+      "L1 悬空对象引用删除: c1_e1.occursInOrbit ['unknown']",
+      "L1 非法数值移除: c0_e1.hasCollisionProbability=None",
+      "L1 非法数值移除: c0_e1.hasPredictedMissDistance=None",
+      "L1 非法数值移除: c0_e1.hasCombinedHardBodyRadius=None"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "CollisionRiskEvent",
+          "slots": {
+            "hasOccurrenceTime": "2021-11-15T00:00:00",
+            "hasPrimaryObject": "obj_norad_13552",
+            "hasSecondaryObject": "c0_o2",
+            "hasSpatialRelationship": "collision",
+            "hasEncounterID": "Cosmos 1408 ASAT collision"
+          },
+          "evidence_quote": "Soon after the direct-ascent antisatellite test (ASAT) against Cosmos 1408 on 15 November 2021 by the Russian Federation"
+        },
+        {
+          "local_id": "c1_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "hasOccurrenceTime": "2022-03-01T00:00:00Z"
+          },
+          "evidence_quote": "Data available at that time from the Goldstone Orbital Debris Radar, the Haystack Ultrawideband Satellite Imaging Radar (HUSIR), and the Space Fence indicated the modeled breakup using the NASA Standard Satellite Breakup Model (SSBM) matched radar measurements very well."
+        },
+        {
+          "local_id": "c3_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c3_o1",
+            "hasEndTime": null,
+            "hasEventID": "fragmentation-of-mos-1408",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z",
+            "hasStartTime": "2023-01-01T00:00:00Z",
+            "involvesObject": "c3_o1",
+            "occursInOrbit": "c3_o_orbit"
+          },
+          "evidence_quote": "mos 1408 breakup fragments."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_13552",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 87.4
+          }
+        },
+        {
+          "local_id": "obj_norad_13552",
+          "class": "Payload",
+          "slots": {
+            "hasObjectName": "COSMOS 1408",
+            "hasLaunchCountry": "Russia",
+            "hasOrbit": "orbit_norad_13552",
+            "hasObjectID": "1982-092A"
+          },
+          "_linked": {
+            "norad": 13552,
+            "method": "name",
+            "satcat_name": "COSMOS 1408",
+            "object_type": "PAY",
+            "launch_date": "1982-09-16"
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "Payload",
+          "slots": {
+            "hasObjectName": "Russian Federation ASAT",
+            "hasLaunchCountry": "Russia",
+            "hasOrbit": "c0_o3"
+          }
+        },
+        {
+          "local_id": "c0_o3",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c3_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "mos-1408",
+            "hasOrbit": "c3_o_orbit"
+          }
+        },
+        {
+          "local_id": "c3_o_orbit",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": [
+        {
+          "local_id": "c2",
+          "class": "PromotingCausalAssertion",
+          "cause": "c1_e1",
+          "effect": "c3_e1",
+          "slots": {
+            "hasCausalMechanism": "Solar flux activity increased at a faster rate and reached higher levels than the original Solar Cycle 25 prediction, causing the debris cloud to evolve faster than originally estimated.",
+            "hasCausalConfidence": 0.9
+          },
+          "evidence_quote": "In particular, the debris cloud appears to be dragging out faster than originally estimated due to solar flux activity increasing at a faster rate and reaching higher levels than the original Solar Cycle 25 prediction."
+        }
+      ]
+    }
+  }
+}

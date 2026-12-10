@@ -1,0 +1,211 @@
+{
+  "text_id": "ssee_01160",
+  "issue": "ODQNv27i1",
+  "page": 5,
+  "split": "train",
+  "tags": [
+    "DetectionEvent",
+    "TrackingEvent"
+  ],
+  "text": "mirror was re-installed, and an integrated system check-out was performed to ensure the observatory and instruments were ready for data collection in preparation for the next GEO survey to be used with ORDEM. The second GEO survey commenced in January2023.FillingintheregionofinterestwithanEVAL≥0.3will continue to be the goal of the GEO surveys while also expanding capabilities that may include calculating orbits with non-zero eccentricities. Future surveys will use insight from the first survey to remove as much downtime as possible while allowing for optimal pointings that better account for the solar phase angle, moon phase, and galactic plane positions, which affect detection capabilities by changing the background noise of the images. With regular travel to Ascension Island and maintenance of the facility resuming, including regular cleaning of all optical components, the detection capabilities of the ES-MCAT are expected to remain at nominal levels throughout the remainder of the next GEO survey. This will be reflected in the limiting magnitude and minimum detectable size of the system, to be assessed when more data becomes available. In addition to the recent completion of the initial GEO survey and the reinstallation of the re-coated primary mirror, preliminary steps are underway for ES-MCAT to become a contributing sensor to the Space Surveillance Network (SSN).",
+  "link_details": [
+    {
+      "mention": "observatory",
+      "old_id": "c0_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 344,
+        "latency_s": 6.06
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 263,
+        "latency_s": 4.48
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 80,
+        "latency_s": 1.38
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 80,
+        "latency_s": 1.36
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 67,
+        "latency_s": 1.18
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 1,
+      "tok": 337,
+      "latency_s": 5.8
+    }
+  },
+  "repair": {
+    "text_id": "ssee_01160",
+    "b_v1": {
+      "triples": 32,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 2,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 2
+      },
+      "violation_details": [
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_01160/c0_o1",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        },
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_01160/observatory",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 2,
+        "causal_typed:PromotingCausalAssertion": 1
+      }
+    },
+    "c_l1": {
+      "triples": 22,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_full": {
+      "triples": 22,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 2
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 因果证据无机制词支撑删除: c1 quote='mirror was re-installed, and an integrated system check-out '",
+      "L1 悬空对象引用删除: c0_e1.changesOrbit ['']",
+      "L1 悬空对象引用删除: c0_e1.affectsObject ['observatory']",
+      "L1 悬空对象引用删除: c0_e1.occursInOrbit ['']",
+      "L1 悬空对象引用删除: c0_o1.hasOrbit ['']",
+      "L1 R16 补轨道链接: c0_o1→c1_o1"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "hasManeuverType": "re-installation of mirror and system check-out",
+            "hasOccurrenceTime": "",
+            "hasStartTime": "",
+            "hasEndTime": ""
+          },
+          "evidence_quote": "mirror was re-installed, and an integrated system check-out was performed to ensure the observatory and instruments were ready for data collection in preparation for the next GEO survey to be used with ORDEM."
+        },
+        {
+          "local_id": "c1_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "occursInOrbit": "c1_o1",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z"
+          },
+          "evidence_quote": "The second GEO survey commenced in January 2023."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectName": "observatory",
+            "hasOrbit": "c1_o1"
+          }
+        },
+        {
+          "local_id": "c1_o1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "GEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

@@ -1,0 +1,225 @@
+{
+  "n_entities": 19,
+  "method_counts": {
+    "cospar": 8,
+    "alias": 4,
+    "miss": 4,
+    "name": 3
+  },
+  "hit_rate": 0.7894736842105263,
+  "details": [
+    {
+      "mention": "1991-033A",
+      "old_id": "c0_o1",
+      "method": "cospar",
+      "norad": 21299,
+      "cospar": "1991-033A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=113.93min",
+      "global_id": "obj_norad_21299",
+      "page": "ODQNv27i4_p01"
+    },
+    {
+      "mention": "ISS",
+      "old_id": "c0_iss",
+      "method": "alias",
+      "norad": 25544,
+      "cospar": "1998-067A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=92.93min",
+      "global_id": "obj_norad_25544",
+      "page": "ODQNv27i4_p01"
+    },
+    {
+      "mention": "Cosmos Communications Spacecraft",
+      "old_id": "c1_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）",
+      "page": "ODQNv27i4_p01"
+    },
+    {
+      "mention": "C1408",
+      "old_id": "c0_o1",
+      "method": "name",
+      "norad": 13552,
+      "cospar": "1982-092A",
+      "class": "SpaceObject→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=87.4min",
+      "global_id": "obj_norad_13552",
+      "page": "ODQNv27i4_p05"
+    },
+    {
+      "mention": "FY-1C debris",
+      "old_id": "o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）",
+      "page": "ODQNv27i4_p11"
+    },
+    {
+      "mention": "Cosmos 2251",
+      "old_id": "o2",
+      "method": "name",
+      "norad": 22675,
+      "cospar": "1993-036A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=100.47min",
+      "global_id": "obj_norad_22675",
+      "page": "ODQNv27i4_p11"
+    },
+    {
+      "mention": "Iridium 33",
+      "old_id": "o3",
+      "method": "name",
+      "norad": 24946,
+      "cospar": "1997-051C",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=100.33min",
+      "global_id": "obj_norad_24946",
+      "page": "ODQNv27i4_p11"
+    },
+    {
+      "mention": "(清理未引用占位轨道 ×2)",
+      "method": "prune",
+      "page": "ODQNv27i4_p11"
+    },
+    {
+      "mention": "International Space Station (ISS)",
+      "old_id": "c0_o1",
+      "method": "alias",
+      "norad": 25544,
+      "cospar": "1998-067A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=92.93min",
+      "global_id": "obj_norad_25544",
+      "page": "ODQNv28i1_p02"
+    },
+    {
+      "mention": "(清理未引用占位轨道 ×1)",
+      "method": "prune",
+      "page": "ODQNv28i1_p02"
+    },
+    {
+      "mention": "Fengyun-1C",
+      "old_id": "c0_o2",
+      "method": "alias",
+      "norad": 25730,
+      "cospar": "1999-025A",
+      "class": "Satellite→Payload",
+      "orbit": "SSO/LowEarthOrbit/T=100.88min",
+      "global_id": "obj_norad_25730",
+      "page": "ODQNv28i1_p04"
+    },
+    {
+      "mention": "DebriSat",
+      "old_id": "c1_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）",
+      "page": "ODQNv28i1_p06"
+    },
+    {
+      "mention": "2013-030A",
+      "old_id": "c0_o1",
+      "method": "cospar",
+      "norad": 39186,
+      "cospar": "2013-030A",
+      "class": "Satellite→Payload",
+      "orbit": "SSO/LowEarthOrbit/T=87.15min",
+      "global_id": "obj_norad_39186",
+      "page": "ODQNv28i4_p01"
+    },
+    {
+      "mention": "1987-053A",
+      "old_id": "c0_o3",
+      "method": "cospar",
+      "norad": 18123,
+      "cospar": "1987-053A",
+      "class": "Satellite→Payload",
+      "orbit": "SSO/LowEarthOrbit/T=101.44min",
+      "global_id": "obj_norad_18123",
+      "page": "ODQNv28i4_p01"
+    },
+    {
+      "mention": "2024-140U",
+      "old_id": "c0_o5",
+      "method": "cospar",
+      "norad": 60397,
+      "cospar": "2024-140U",
+      "class": "Payload→RocketBody",
+      "orbit": "LEO/LowEarthOrbit/T=101.41min",
+      "global_id": "obj_norad_60397",
+      "page": "ODQNv28i4_p01"
+    },
+    {
+      "mention": "2022-151B",
+      "old_id": "c1_o1",
+      "method": "cospar",
+      "norad": 54236,
+      "cospar": "2022-151B",
+      "class": "Satellite→RocketBody",
+      "orbit": "SSO/LowEarthOrbit/T=102.18min",
+      "global_id": "obj_norad_54236",
+      "page": "ODQNv28i4_p02"
+    },
+    {
+      "mention": "DebriSat",
+      "old_id": "c0_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）",
+      "page": "ODQNv28i4_p06"
+    },
+    {
+      "mention": "2018-022B",
+      "old_id": "c0_o1",
+      "method": "cospar",
+      "norad": 43227,
+      "cospar": "2018-022B",
+      "class": "Satellite→RocketBody",
+      "orbit": "MEO/EarthOrbit/T=763.59min",
+      "global_id": "obj_norad_43227",
+      "page": "ODQNv29i1_p01"
+    },
+    {
+      "mention": "(清理未引用占位轨道 ×1)",
+      "method": "prune",
+      "page": "ODQNv29i1_p01"
+    },
+    {
+      "mention": "International Space Station (ISS)",
+      "old_id": "o1",
+      "method": "alias",
+      "norad": 25544,
+      "cospar": "1998-067A",
+      "class": "SpaceObject→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=92.93min",
+      "global_id": "obj_norad_25544",
+      "page": "ODQNv29i2_p01"
+    },
+    {
+      "mention": "1995-015FU",
+      "old_id": "d1",
+      "method": "cospar",
+      "norad": 40680,
+      "cospar": "1995-015FU",
+      "class": "SpaceDebris",
+      "orbit": "SSO/LowEarthOrbit/T=92.16min",
+      "global_id": "obj_norad_40680",
+      "page": "ODQNv29i2_p01"
+    },
+    {
+      "mention": "1999-025AEN",
+      "old_id": "d2",
+      "method": "cospar",
+      "norad": 30423,
+      "cospar": "1999-025AEN",
+      "class": "SpaceDebris",
+      "orbit": "SSO/LowEarthOrbit/T=90.42min",
+      "global_id": "obj_norad_30423",
+      "page": "ODQNv29i2_p01"
+    },
+    {
+      "mention": "(清理未引用占位轨道 ×3)",
+      "method": "prune",
+      "page": "ODQNv29i2_p01"
+    }
+  ]
+}

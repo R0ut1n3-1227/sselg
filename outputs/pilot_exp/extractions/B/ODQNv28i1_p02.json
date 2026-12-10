@@ -1,0 +1,93 @@
+{
+  "text_id": "ODQNv28i1_p02",
+  "group": "B",
+  "extraction": {
+    "events": [
+      {
+        "local_id": "e1",
+        "class": "OrbitManeuverEvent",
+        "slots": {
+          "affectsObject": "iss",
+          "changesOrbit": "orbit1",
+          "hasEventID": "PDAM_10_November_2023",
+          "hasManeuverType": "posigrade",
+          "hasOccurrenceTime": "2023-11-10T15:07:00Z",
+          "hasStartTime": "2023-11-10T15:07:00Z",
+          "hasEndTime": "2023-11-10T15:07:00Z",
+          "involvesObject": "progress_vehicle",
+          "occursInOrbit": "orbit1"
+        },
+        "evidence_quote": "The International Space Station (ISS) performed a Predetermined Debris Avoidance Maneuver (PDAM) on 10 November 2023 at 15:07 GMT to mitigate a projected high-risk conjunction with SL-16 debris."
+      },
+      {
+        "local_id": "e2",
+        "class": "CollisionRiskEvent",
+        "slots": {
+          "affectsObject": "iss",
+          "hasCollisionProbability": 0.9,
+          "hasEncounterID": "encounter_10_November_2023",
+          "hasPredictedMissDistance": 0,
+          "hasPrimaryObject": "iss",
+          "hasSecondaryObject": "sl-16_debris",
+          "hasSpatialRelationship": "high-risk conjunction",
+          "hasOccurrenceTime": "2023-11-10T15:07:00Z",
+          "hasStartTime": "2023-11-10T15:07:00Z",
+          "hasEndTime": "2023-11-10T15:07:00Z",
+          "involvesObject": "sl-16_debris",
+          "occursInOrbit": "orbit1"
+        },
+        "evidence_quote": "to mitigate a projected high-risk conjunction with SL-16 debris (International Designator 1992-093KT, U.S. Satellite Catalog Number 39841)"
+      }
+    ],
+    "entities": [
+      {
+        "local_id": "iss",
+        "class": "Satellite",
+        "slots": {
+          "hasObjectName": "International Space Station (ISS)",
+          "hasObjectID": "ISS"
+        }
+      },
+      {
+        "local_id": "sl-16_debris",
+        "class": "SpaceDebris",
+        "slots": {
+          "hasObjectName": "SL-16 debris",
+          "hasObjectID": "SL-16 debris"
+        }
+      },
+      {
+        "local_id": "orbit1",
+        "class": "Orbit",
+        "slots": {
+          "hasObjectName": "Orbit of ISS",
+          "hasObjectID": "ISS orbit"
+        }
+      }
+    ],
+    "causal_assertions": [
+      {
+        "local_id": "c1",
+        "class": "DirectCausalAssertion",
+        "cause": "e2",
+        "effect": "e1",
+        "slots": {
+          "hasCausalConfidence": 0.9,
+          "hasCausalEvidence": "evidence_quote",
+          "hasCause": "e2",
+          "hasEffect": "e1"
+        },
+        "evidence_quote": "The International Space Station (ISS) performed a Predetermined Debris Avoidance Maneuver (PDAM) on 10 November 2023 at 15:07 GMT to mitigate a projected high-risk conjunction with SL-16 debris."
+      }
+    ]
+  },
+  "meta": {
+    "json_valid": true,
+    "finish_reason": "stop",
+    "error": null,
+    "latency_s": 19.134,
+    "prompt_tokens": 2240,
+    "completion_tokens": 862
+  },
+  "raw_output": "```json\n{\n  \"events\": [\n    {\n      \"local_id\": \"e1\",\n      \"class\": \"OrbitManeuverEvent\",\n      \"slots\": {\n        \"affectsObject\": \"iss\",\n        \"changesOrbit\": \"orbit1\",\n        \"hasEventID\": \"PDAM_10_November_2023\",\n        \"hasManeuverType\": \"posigrade\",\n        \"hasOccurrenceTime\": \"2023-11-10T15:07:00Z\",\n        \"hasStartTime\": \"2023-11-10T15:07:00Z\",\n        \"hasEndTime\": \"2023-11-10T15:07:00Z\",\n        \"involvesObject\": \"progress_vehicle\",\n        \"occursInOrbit\": \"orbit1\"\n      },\n      \"evidence_quote\": \"The International Space Station (ISS) performed a Predetermined Debris Avoidance Maneuver (PDAM) on 10 November 2023 at 15:07 GMT to mitigate a projected high-risk conjunction with SL-16 debris.\"\n    },\n    {\n      \"local_id\": \"e2\",\n      \"class\": \"CollisionRiskEvent\",\n      \"slots\": {\n        \"affectsObject\": \"iss\",\n        \"hasCollisionProbability\": 0.9,\n        \"hasEncounterID\": \"encounter_10_November_2023\",\n        \"hasPredictedMissDistance\": 0,\n        \"hasPrimaryObject\": \"iss\",\n        \"hasSecondaryObject\": \"sl-16_debris\",\n        \"hasSpatialRelationship\": \"high-risk conjunction\",\n        \"hasOccurrenceTime\": \"2023-11-10T15:07:00Z\",\n        \"hasStartTime\": \"2023-11-10T15:07:00Z\",\n        \"hasEndTime\": \"2023-11-10T15:07:00Z\",\n        \"involvesObject\": \"sl-16_debris\",\n        \"occursInOrbit\": \"orbit1\"\n      },\n      \"evidence_quote\": \"to mitigate a projected high-risk conjunction with SL-16 debris (International Designator 1992-093KT, U.S. Satellite Catalog Number 39841)\"\n    }\n  ],\n  \"entities\": [\n    {\n      \"local_id\": \"iss\",\n      \"class\": \"Satellite\",\n      \"slots\": {\n        \"hasObjectName\": \"International Space Station (ISS)\",\n        \"hasObjectID\": \"ISS\"\n      }\n    },\n    {\n      \"local_id\": \"sl-16_debris\",\n      \"class\": \"SpaceDebris\",\n      \"slots\": {\n        \"hasObjectName\": \"SL-16 debris\",\n        \"hasObjectID\": \"SL-16 debris\"\n      }\n    },\n    {\n      \"local_id\": \"orbit1\",\n      \"class\": \"Orbit\",\n      \"slots\": {\n        \"hasObjectName\": \"Orbit of ISS\",\n        \"hasObjectID\": \"ISS orbit\"\n      }\n    }\n  ],\n  \"causal_assertions\": [\n    {\n      \"local_id\": \"c1\",\n      \"class\": \"DirectCausalAssertion\",\n      \"cause\": \"e2\",\n      \"effect\": \"e1\",\n      \"slots\": {\n        \"hasCausalConfidence\": 0.9,\n        \"hasCausalEvidence\": \"evidence_quote\",\n        \"hasCause\": \"e2\",\n        \"hasEffect\": \"e1\"\n      },\n      \"evidence_quote\": \"The International Space Station (ISS) performed a Predetermined Debris Avoidance Maneuver (PDAM) on 10 November 2023 at 15:07 GMT to mitigate a projected high-risk conjunction with SL-16 debris.\"\n    }\n  ]\n}\n```"
+}

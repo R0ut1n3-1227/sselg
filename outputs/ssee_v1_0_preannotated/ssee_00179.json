@@ -1,0 +1,194 @@
+{
+  "text_id": "ssee_00179",
+  "issue": "ODQNv21i4",
+  "page": 8,
+  "split": "train",
+  "tags": [
+    "DetectionEvent"
+  ],
+  "text": "The SDS is to be launched to the International Space Station (ISS) aboard the Space-X 13 COTS mission and will be mounted on the External Payload Facility’s Starboard Overhead-X location on the European Space Agency’s Columbus module. This sensor continued on page 9 CONFERENCE AND MEETING REPORTS The 14th Hypervelocity Impact Symposium, 24-28 April, University of Kent, Canterbury, UK Failure Mechanisms of Ni-H2 and Li-Ion Batteries under Hypervelocity Impacts J.E. MILLER, F. LYONS, E.L. CHRISTIANSEN, AND D.M. LEAR Lithium-Ion (Li-Ion) batteries have yielded significant performance advantages for many industries, including the aerospace industry, and have been selected to replace nickel hydrogen (NiH2) batteries for the International Space Station (ISS) to meet the energy storage demands. As the ISS uses its vast solar arrays to generate its power, the solar arrays meet their sunlit power demands and supply excess power to battery packs for power delivery on the sun obscured phase of the approximate 90 minute low Earth orbit. These large battery packs are located on the exterior of the ISS, and as such, the battery packs are exposed to external environment threats like naturally occurring micrometeoroids and artificial orbital debris (MMOD). While the risks from these solid particle environments has been known and addressed to an acceptable risk of failure through shield design, it is not possible to completely eliminate the risk of loss of these assets on orbit due to MMOD motivating a study into the failure consequences to the ISS. This paper documents the different failure modes for these two types of batteries under hypervelocity impact and the implications for spacecraft survivability when shielding is breached. ♦",
+  "link_details": [
+    {
+      "mention": "c5_o1",
+      "old_id": "c5_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 8,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 82,
+        "latency_s": 1.49
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 56,
+        "latency_s": 1.06
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 82,
+        "latency_s": 1.53
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 100,
+        "latency_s": 1.77
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 78,
+        "latency_s": 1.41
+      },
+      {
+        "chunk": 5,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 521,
+        "latency_s": 9.46
+      },
+      {
+        "chunk": 6,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 78,
+        "latency_s": 1.43
+      },
+      {
+        "chunk": 7,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 46,
+        "latency_s": 0.82
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00179",
+    "b_v1": {
+      "triples": 20,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DebrisRiskEvent": 1,
+        "provenance:ObservationData": 1,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 20,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DebrisRiskEvent": 1,
+        "provenance:ObservationData": 1,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "c_full": {
+      "triples": 20,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DebrisRiskEvent": 1,
+        "provenance:ObservationData": 1,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c5_e1",
+          "class": "DebrisRiskEvent",
+          "slots": {
+            "affectsObject": "c5_o1",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z",
+            "hasStartTime": "2023-01-01T00:00:00Z",
+            "hasEndTime": "2023-01-01T00:00:00Z",
+            "occursInOrbit": "c5_o_orbit"
+          },
+          "evidence_quote": "While the risks from these solid particle environments has been known and addressed to an acceptable risk of failure through shield design, it is not possible to completely eliminate the risk of loss of these assets on orbit due to MMOD motiv"
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c5_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasOrbit": "c5_o_orbit"
+          }
+        },
+        {
+          "local_id": "c5_o_orbit",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

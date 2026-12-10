@@ -1,0 +1,23 @@
+@prefix tc: <https://w3id.org/tc-sssao#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv28i1_p07/o1> a tc:Orbit ;
+    tc:hasObjectName "LEO"^^xsd:string ;
+    tc:hasOperatorName "NASA"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv28i1_p07/o2> a tc:Orbit ;
+    tc:hasObjectName "ISS orbit"^^xsd:string ;
+    tc:hasOperatorName "NASA"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv28i1_p07/s1> a tc:Satellite ;
+    tc:hasObjectName "International Space Station (ISS)"^^xsd:string ;
+    tc:hasOperatorName "NASA"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv28i1_p07/s2> a tc:Satellite ;
+    tc:hasObjectName "Hubble Space Telescope (HST)"^^xsd:string ;
+    tc:hasOperatorName "NASA"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv28i1_p07/s3> a tc:Satellite ;
+    tc:hasObjectName "Space Transportation System (STS or the Space Shuttle)"^^xsd:string ;
+    tc:hasOperatorName "NASA"^^xsd:string .
+

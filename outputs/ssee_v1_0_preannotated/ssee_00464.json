@@ -1,0 +1,219 @@
+{
+  "text_id": "ssee_00464",
+  "issue": "ODQNv28i1",
+  "page": 1,
+  "split": "train",
+  "tags": [
+    "OrbitManeuverEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "ISS Maneuvers to Avoid Potential November 2023 Collision 2 Goldstone Radar Measurements of the Orbital Debris Environment: 2022 3 ODPO Lab Updates 5 Conference and Workshop Reports 9 Upcoming Meetings 10 IOC II Conference Abstracts from the NASA HVIT 11 IOC II Conference Abstracts from the NASA ODPO 12 Space Missions and Satellite Box Score 14 Volume 28, Issue 1 February 2024 N A S A O R B ITAL DEBRIS PROGR A M O F F I C E M E A S U R E MENTS MODELING M I T I G A T I O N The Second International Orbital Debris Conference The Second International Orbital Debris Conference (IOC) was held on 04-07 December 2023 in Sugar Land, Texas. The NASA Orbital Debris Program Office (ODPO) established this new NASA tradition to celebrate the 40th anniversary of the ODPO in 2019. This onceevery-four-year event aims to provide a focus point for information exchange and networking for the international community to address the orbital debris problem. IOC II attracted 243 registered participants from 14 countries. Opening remarks for IOC II were provided by members of the ODPO, including Dr. J.-C. Liou, the NASA Chief Scientist for Orbital Debris and the Convenor of IOC II.",
+  "link_details": [
+    {
+      "mention": "ISS",
+      "old_id": "c0_o1",
+      "method": "alias",
+      "norad": 25544,
+      "cospar": "1998-067A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=92.93min",
+      "global_id": "obj_norad_25544"
+    },
+    {
+      "mention": "Orbital Debris",
+      "old_id": "c0_o2",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 406,
+        "latency_s": 7.89
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 66,
+        "latency_s": 1.26
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 69,
+        "latency_s": 1.23
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.48
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 82,
+        "latency_s": 1.54
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00464",
+    "b_v1": {
+      "triples": 28,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:CollisionRiskEvent": 1,
+        "coercion_failure": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "provenance:ObservationData": 1,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 28,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:CollisionRiskEvent": 1,
+        "coercion_failure": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "provenance:ObservationData": 1,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "c_full": {
+      "triples": 28,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:CollisionRiskEvent": 1,
+        "coercion_failure": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "provenance:ObservationData": 1,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 非法数值移除: c0_e1.hasCollisionProbability=None",
+      "L1 非法数值移除: c0_e1.hasPredictedMissDistance=None",
+      "L1 非法数值移除: c0_e1.hasCombinedHardBodyRadius=None"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "CollisionRiskEvent",
+          "slots": {
+            "hasOccurrenceTime": "2023-11",
+            "hasPrimaryObject": "obj_norad_25544",
+            "hasSecondaryObject": "c0_o2",
+            "hasSpatialRelationship": "potential collision",
+            "hasEncounterID": "2023-11-ISS"
+          },
+          "evidence_quote": "ISS Maneuvers to Avoid Potential November 2023 Collision"
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_25544",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 92.93
+          }
+        },
+        {
+          "local_id": "obj_norad_25544",
+          "class": "Payload",
+          "slots": {
+            "hasObjectName": "ISS (ZARYA)",
+            "hasOrbit": "orbit_norad_25544",
+            "hasObjectID": "1998-067A"
+          },
+          "_linked": {
+            "norad": 25544,
+            "method": "alias",
+            "satcat_name": "ISS (ZARYA)",
+            "object_type": "PAY",
+            "launch_date": "1998-11-20"
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasObjectName": "Orbital Debris",
+            "hasOrbit": "c0_o3"
+          }
+        },
+        {
+          "local_id": "c0_o3",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

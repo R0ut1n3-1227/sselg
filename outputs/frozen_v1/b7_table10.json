@@ -1,0 +1,138 @@
+{
+ "Full (loop)": {
+  "Event_microF1": 0.4621,
+  "Event_macroF1": 0.3238,
+  "ArgC": 0.1444,
+  "CausalPair": 0.069,
+  "TIR": 0.0,
+  "n_pred_causals": 17,
+  "shacl": {
+   "n": 233,
+   "formal_ran": 233,
+   "preflight_pass": 233,
+   "triples": 2795,
+   "violations": 0,
+   "VPD": 0.0,
+   "VPT": 0.0
+  }
+ },
+ "w/o L2 (L1 only)": {
+  "Event_microF1": 0.4748,
+  "Event_macroF1": 0.3297,
+  "ArgC": 0.1421,
+  "CausalPair": 0.069,
+  "TIR": 0.0,
+  "n_pred_causals": 17,
+  "shacl": {
+   "n": 233,
+   "formal_ran": 233,
+   "preflight_pass": 233,
+   "triples": 2808,
+   "violations": 0,
+   "VPD": 0.0,
+   "VPT": 0.0
+  }
+ },
+ "w/o L1+L2 (raw)": {
+  "Event_microF1": 0.4748,
+  "Event_macroF1": 0.3297,
+  "ArgC": 0.1183,
+  "CausalPair": 0.1212,
+  "TIR": 0.2381,
+  "n_pred_causals": 21,
+  "shacl": {
+   "n": 233,
+   "formal_ran": 233,
+   "preflight_pass": 229,
+   "triples": 2837,
+   "violations": 5,
+   "VPD": 0.02,
+   "VPT": 0.18
+  }
+ },
+ "L1-hard-ON": {
+  "Event_microF1": 0.4731,
+  "Event_macroF1": 0.328,
+  "ArgC": 0.1505,
+  "CausalPair": 0.0,
+  "TIR": 0.0,
+  "n_pred_causals": 12,
+  "shacl": {
+   "n": 233,
+   "formal_ran": 233,
+   "preflight_pass": 233,
+   "triples": 2745,
+   "violations": 0,
+   "VPD": 0.0,
+   "VPT": 0.0
+  }
+ },
+ "3-shot": {
+  "Event_microF1": 0.3584,
+  "Event_macroF1": 0.2479,
+  "ArgC": 0.1471,
+  "CausalPair": 0.0769,
+  "TIR": 0.3571,
+  "n_pred_causals": 14,
+  "shacl": {
+   "n": 233,
+   "formal_ran": 231,
+   "preflight_pass": 225,
+   "triples": 2729,
+   "violations": 9,
+   "VPD": 0.04,
+   "VPT": 0.33
+  }
+ },
+ "w/o QLoRA (7B zs)": {
+  "Event_microF1": 0.3393,
+  "Event_macroF1": 0.2134,
+  "ArgC": 0.0,
+  "CausalPair": 0.0,
+  "TIR": 0.375,
+  "n_pred_causals": 8,
+  "shacl": {
+   "n": 233,
+   "formal_ran": 230,
+   "preflight_pass": 186,
+   "triples": 3292,
+   "violations": 136,
+   "VPD": 0.58,
+   "VPT": 4.13
+  }
+ },
+ "w/o SATCAT": {
+  "Event_microF1": 0.4714,
+  "Event_macroF1": 0.3239,
+  "ArgC": 0.129,
+  "CausalPair": 0.069,
+  "TIR": 0.0,
+  "n_pred_causals": 17,
+  "shacl": {
+   "n": 233,
+   "formal_ran": 233,
+   "preflight_pass": 233,
+   "triples": 2791,
+   "violations": 0,
+   "VPD": 0.0,
+   "VPT": 0.0
+  }
+ },
+ "NL-Schema (14B)": {
+  "Event_microF1": 0.4427,
+  "Event_macroF1": 0.3124,
+  "ArgC": 0.0,
+  "CausalPair": 0.0,
+  "TIR": 0.0,
+  "n_pred_causals": 5,
+  "shacl": {
+   "n": 233,
+   "formal_ran": 225,
+   "preflight_pass": 193,
+   "triples": 1088,
+   "violations": 95,
+   "VPD": 0.41,
+   "VPT": 8.73
+  }
+ }
+}

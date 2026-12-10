@@ -1,0 +1,126 @@
+{
+  "n_iaa": 70,
+  "classes": [
+    "OrbitManeuverEvent",
+    "FragmentationEvent",
+    "DetectionEvent",
+    "TrackingEvent",
+    "ApproachEvent",
+    "CollisionRiskEvent",
+    "DebrisRiskEvent"
+  ],
+  "user_vs_silver": {
+    "per_class_kappa": {
+      "OrbitManeuverEvent": {
+        "po": 0.9,
+        "kappa": 0.734,
+        "prevalence_a": 0.2286,
+        "prevalence_b": 0.2714
+      },
+      "FragmentationEvent": {
+        "po": 0.7714,
+        "kappa": 0.4872,
+        "prevalence_a": 0.4,
+        "prevalence_b": 0.2286
+      },
+      "DetectionEvent": {
+        "po": 0.8429,
+        "kappa": 0.0723,
+        "prevalence_a": 0.0714,
+        "prevalence_b": 0.1143
+      },
+      "TrackingEvent": {
+        "po": 0.9571,
+        "kappa": 0.5532,
+        "prevalence_a": 0.0714,
+        "prevalence_b": 0.0286
+      },
+      "ApproachEvent": {
+        "po": 1.0,
+        "kappa": null,
+        "prevalence_a": 0.0,
+        "prevalence_b": 0.0
+      },
+      "CollisionRiskEvent": {
+        "po": 0.9286,
+        "kappa": 0.7706,
+        "prevalence_a": 0.2,
+        "prevalence_b": 0.1857
+      },
+      "DebrisRiskEvent": {
+        "po": 0.9429,
+        "kappa": 0.5692,
+        "prevalence_a": 0.0714,
+        "prevalence_b": 0.0714
+      },
+      "_macro_kappa": 0.5311,
+      "_n_classes_scored": 6
+    },
+    "iaa_f1": {
+      "micro_P": 0.6164,
+      "micro_R": 0.7143,
+      "micro_F1": 0.6618,
+      "tp": 45,
+      "fp": 28,
+      "fn": 18
+    }
+  },
+  "user_vs_second": {
+    "annotator_file": "manual_review_workbook_ai_second_70.xlsx",
+    "n_covered": 70,
+    "per_class_kappa": {
+      "OrbitManeuverEvent": {
+        "po": 0.8429,
+        "kappa": 0.6412,
+        "prevalence_a": 0.2286,
+        "prevalence_b": 0.3857
+      },
+      "FragmentationEvent": {
+        "po": 0.8429,
+        "kappa": 0.6784,
+        "prevalence_a": 0.4,
+        "prevalence_b": 0.4429
+      },
+      "DetectionEvent": {
+        "po": 0.6429,
+        "kappa": 0.0838,
+        "prevalence_a": 0.0714,
+        "prevalence_b": 0.3714
+      },
+      "TrackingEvent": {
+        "po": 0.6286,
+        "kappa": 0.1765,
+        "prevalence_a": 0.0714,
+        "prevalence_b": 0.4429
+      },
+      "ApproachEvent": {
+        "po": 0.9,
+        "kappa": 0.0,
+        "prevalence_a": 0.0,
+        "prevalence_b": 0.1
+      },
+      "CollisionRiskEvent": {
+        "po": 0.8714,
+        "kappa": 0.5872,
+        "prevalence_a": 0.2,
+        "prevalence_b": 0.1857
+      },
+      "DebrisRiskEvent": {
+        "po": 0.8,
+        "kappa": 0.216,
+        "prevalence_a": 0.0714,
+        "prevalence_b": 0.2143
+      },
+      "_macro_kappa": 0.3404,
+      "_n_classes_scored": 7
+    },
+    "iaa_f1": {
+      "micro_P": 0.8219,
+      "micro_R": 0.4,
+      "micro_F1": 0.5381,
+      "tp": 60,
+      "fp": 13,
+      "fn": 90
+    }
+  }
+}

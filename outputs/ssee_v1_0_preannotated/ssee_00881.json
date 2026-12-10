@@ -1,0 +1,310 @@
+{
+  "text_id": "ssee_00881",
+  "issue": "ODQNv21i4",
+  "page": 12,
+  "split": "train",
+  "tags": [
+    "TrackingEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "91 0 0 2017-049A FORMOSAT-5 TAIWAN 715 732 98.29 0 0 2017-050A ORS 5 SENSORSAT USA NO ELEMENTS AVAILABLE 2 4 2017-051A IRNSS 1H/PSLV* INDIA 157 6268 19.17 1 2 2017-052A OTV 5 (USA 277) USA NO ELEMENTS AVAILABLE 1 0 2017-053A AMAZONAS 5 SPAIN 35784 35789 0.06 1 1 2017-054A SOYUZ MS-06 RUSSIA 402 408 51.64 1 0 2017-055A COSMOS 2522 (GLONASS) RUSSIA 19154 19208 64.81 1 0 2017-056A USA 278 USA NO ELEMENTS AVAILABLE 0 0 2017-057A ASIASAT 9 ASIASAT 35783 35792 0.02 1 1 2017-058A YAOGAN-30A CHINA 592 600 35 1 0 2017-058B YAOGAN-30B CHINA 593 601 35 2017-058C YAOGAN-30C CHINA 594 601 35 2017-059A INTELSAT 37E INTELSAT 35775 35795 0.02 1 1 2017-059B BSAT-4A JAPAN 35775 35798 0.02 SATELLITE BOX SCORE (as of 04 October 2017, cataloged by the U.S. SPACE SURVEILLANCE NETWORK) Country/ Organization Payloads* Rocket Bodies & Debris Total CHINA 254 3583 3837 CIS 1519 4994 6513 ESA 76 57 133 FRANCE 64 481 545 INDIA 85 118 203 JAPAN 166 97 263 USA 1594 4689 6283 OTHER 856 114 970 TOTAL 4614 14133 18747 * Payload and upper stage left in useless orbit due to malfunction. Technical Editor PhillipAnz-Meador, Ph.D.",
+  "link_details": [
+    {
+      "mention": "USA 278",
+      "old_id": "c1_o1",
+      "method": "name",
+      "norad": 42941,
+      "cospar": "2017-056A",
+      "class": "SpaceObject→Payload",
+      "orbit": "MEO/EarthOrbit/T=717.78min",
+      "global_id": "obj_norad_42941"
+    },
+    {
+      "mention": "ASIASAT 9",
+      "old_id": "c1_o3",
+      "method": "name",
+      "norad": 42942,
+      "cospar": "2017-057A",
+      "class": "SpaceObject→Payload",
+      "orbit": "GEO/EarthOrbit/T=1436.11min",
+      "global_id": "obj_norad_42942"
+    },
+    {
+      "mention": "YAOGAN-30A",
+      "old_id": "c1_o5",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "YAOGAN-30B",
+      "old_id": "c1_o7",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "YAOGAN-30C",
+      "old_id": "c1_o8",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "INTELSAT 37E",
+      "old_id": "c1_o9",
+      "method": "name",
+      "norad": 42950,
+      "cospar": "2017-059A",
+      "class": "SpaceObject→Payload",
+      "orbit": "GEO/EarthOrbit/T=1436.1min",
+      "global_id": "obj_norad_42950"
+    },
+    {
+      "mention": "BSAT-4A",
+      "old_id": "c1_o11",
+      "method": "name",
+      "norad": 42951,
+      "cospar": "2017-059B",
+      "class": "SpaceObject→Payload",
+      "orbit": "GEO/EarthOrbit/T=1436.11min",
+      "global_id": "obj_norad_42951"
+    },
+    {
+      "mention": "(清理未引用占位轨道 ×3)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 118,
+        "latency_s": 2.43
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 716,
+        "latency_s": 13.03
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 87,
+        "latency_s": 1.68
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00881",
+    "b_v1": {
+      "triples": 46,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:EarthOrbit": 4,
+        "entity_typed:Payload": 4,
+        "entity_typed:SpaceObject": 3,
+        "entity_typed:Orbit": 1
+      }
+    },
+    "c_l1": {
+      "triples": 46,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:EarthOrbit": 4,
+        "entity_typed:Payload": 4,
+        "entity_typed:SpaceObject": 3,
+        "entity_typed:Orbit": 1
+      }
+    },
+    "c_full": {
+      "triples": 46,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:EarthOrbit": 4,
+        "entity_typed:Payload": 4,
+        "entity_typed:SpaceObject": 3,
+        "entity_typed:Orbit": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [
+        {
+          "local_id": "orbit_norad_42941",
+          "class": "EarthOrbit",
+          "slots": {
+            "hasOrbitType": "MEO",
+            "hasOrbitalPeriod": 717.78
+          }
+        },
+        {
+          "local_id": "obj_norad_42941",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2017-056A",
+            "hasOperatorName": "USA",
+            "hasOrbit": "orbit_norad_42941",
+            "hasObjectName": "USA 278"
+          },
+          "_linked": {
+            "norad": 42941,
+            "method": "name",
+            "satcat_name": "USA 278",
+            "object_type": "PAY",
+            "launch_date": "2017-09-24"
+          }
+        },
+        {
+          "local_id": "orbit_norad_42942",
+          "class": "EarthOrbit",
+          "slots": {
+            "hasOrbitType": "GEO",
+            "hasOrbitalPeriod": 1436.11
+          }
+        },
+        {
+          "local_id": "obj_norad_42942",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2017-057A",
+            "hasOperatorName": "ASIASAT",
+            "hasOrbit": "orbit_norad_42942",
+            "hasObjectName": "ASIASAT 9"
+          },
+          "_linked": {
+            "norad": 42942,
+            "method": "name",
+            "satcat_name": "ASIASAT 9",
+            "object_type": "PAY",
+            "launch_date": "2017-09-28"
+          }
+        },
+        {
+          "local_id": "c1_o5",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "YAOGAN-30A",
+            "hasOperatorName": "CHINA",
+            "hasOrbit": "c1_o6"
+          }
+        },
+        {
+          "local_id": "c1_o6",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c1_o7",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "YAOGAN-30B",
+            "hasOperatorName": "CHINA",
+            "hasOrbit": "c1_o6"
+          }
+        },
+        {
+          "local_id": "c1_o8",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "YAOGAN-30C",
+            "hasOperatorName": "CHINA",
+            "hasOrbit": "c1_o6"
+          }
+        },
+        {
+          "local_id": "orbit_norad_42950",
+          "class": "EarthOrbit",
+          "slots": {
+            "hasOrbitType": "GEO",
+            "hasOrbitalPeriod": 1436.1
+          }
+        },
+        {
+          "local_id": "obj_norad_42950",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2017-059A",
+            "hasOperatorName": "INTELSAT",
+            "hasOrbit": "orbit_norad_42950",
+            "hasObjectName": "INTELSAT 37E (IS-37E)"
+          },
+          "_linked": {
+            "norad": 42950,
+            "method": "name",
+            "satcat_name": "INTELSAT 37E (IS-37E)",
+            "object_type": "PAY",
+            "launch_date": "2017-09-29"
+          }
+        },
+        {
+          "local_id": "orbit_norad_42951",
+          "class": "EarthOrbit",
+          "slots": {
+            "hasOrbitType": "GEO",
+            "hasOrbitalPeriod": 1436.11
+          }
+        },
+        {
+          "local_id": "obj_norad_42951",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2017-059B",
+            "hasOperatorName": "JAPAN",
+            "hasOrbit": "orbit_norad_42951",
+            "hasObjectName": "BSAT-4A"
+          },
+          "_linked": {
+            "norad": 42951,
+            "method": "name",
+            "satcat_name": "BSAT-4A",
+            "object_type": "PAY",
+            "launch_date": "2017-09-29"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

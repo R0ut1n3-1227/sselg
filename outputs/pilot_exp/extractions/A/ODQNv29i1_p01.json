@@ -1,0 +1,58 @@
+{
+  "text_id": "ODQNv29i1_p01",
+  "group": "A",
+  "extraction": {
+    "events": [
+      {
+        "local_id": "e1",
+        "class": "FragmentationEvent",
+        "slots": {
+          "hasOccurrenceTime": "2024-09-06",
+          "hasObjectType": "RocketBody",
+          "hasDestroyedObject": "Atlas V Centaur (International Designator 2018-022B, U.S. Satellite Catalog Number 43227)",
+          "hasGeneratedFragments": "More than 10 fragments",
+          "hasOrbitType": "Medium Earth Orbit (MEO)"
+        },
+        "evidence_quote": "The first breakup was an Atlas V Centaur (International Designator 2018-022B, U.S. Satellite Catalog Number 43227) on 6 September 2024."
+      },
+      {
+        "local_id": "e2",
+        "class": "FragmentationEvent",
+        "slots": {
+          "hasOccurrenceTime": "2024-10-19",
+          "hasObjectType": "Satellite",
+          "hasDestroyedObject": "Intelsat 33E (International Designator 2016-053B, U.S. Satellite Catalog Number 41748)",
+          "hasGeneratedFragments": "18 fragments",
+          "hasOrbitType": "Geosynchronous Orbit (GEO)"
+        },
+        "evidence_quote": "The second breakup was associated with Intelsat 33E (International Designator 2016-053B, U.S. Satellite Catalog Number 41748) in geosynchronous orbit (GEO) at approximately 04:30 UTC on 19 October 2024."
+      }
+    ],
+    "entities": [
+      {
+        "local_id": "o1",
+        "class": "RocketBody",
+        "slots": {
+          "hasObjectName": "Atlas V Centaur (International Designator 2018-022B, U.S. Satellite Catalog Number 43227)"
+        }
+      },
+      {
+        "local_id": "o2",
+        "class": "Satellite",
+        "slots": {
+          "hasObjectName": "Intelsat 33E (International Designator 2016-053B, U.S. Satellite Catalog Number 41748)"
+        }
+      }
+    ],
+    "causal_assertions": []
+  },
+  "meta": {
+    "json_valid": true,
+    "finish_reason": "stop",
+    "error": null,
+    "latency_s": 12.11,
+    "prompt_tokens": 1482,
+    "completion_tokens": 548
+  },
+  "raw_output": "```json\n{\n  \"events\": [\n    {\n      \"local_id\": \"e1\",\n      \"class\": \"FragmentationEvent\",\n      \"slots\": {\n        \"hasOccurrenceTime\": \"2024-09-06\",\n        \"hasObjectType\": \"RocketBody\",\n        \"hasDestroyedObject\": \"Atlas V Centaur (International Designator 2018-022B, U.S. Satellite Catalog Number 43227)\",\n        \"hasGeneratedFragments\": \"More than 10 fragments\",\n        \"hasOrbitType\": \"Medium Earth Orbit (MEO)\"\n      },\n      \"evidence_quote\": \"The first breakup was an Atlas V Centaur (International Designator 2018-022B, U.S. Satellite Catalog Number 43227) on 6 September 2024.\"\n    },\n    {\n      \"local_id\": \"e2\",\n      \"class\": \"FragmentationEvent\",\n      \"slots\": {\n        \"hasOccurrenceTime\": \"2024-10-19\",\n        \"hasObjectType\": \"Satellite\",\n        \"hasDestroyedObject\": \"Intelsat 33E (International Designator 2016-053B, U.S. Satellite Catalog Number 41748)\",\n        \"hasGeneratedFragments\": \"18 fragments\",\n        \"hasOrbitType\": \"Geosynchronous Orbit (GEO)\"\n      },\n      \"evidence_quote\": \"The second breakup was associated with Intelsat 33E (International Designator 2016-053B, U.S. Satellite Catalog Number 41748) in geosynchronous orbit (GEO) at approximately 04:30 UTC on 19 October 2024.\"\n    }\n  ],\n  \"entities\": [\n    {\n      \"local_id\": \"o1\",\n      \"class\": \"RocketBody\",\n      \"slots\": {\n        \"hasObjectName\": \"Atlas V Centaur (International Designator 2018-022B, U.S. Satellite Catalog Number 43227)\"\n      }\n    },\n    {\n      \"local_id\": \"o2\",\n      \"class\": \"Satellite\",\n      \"slots\": {\n        \"hasObjectName\": \"Intelsat 33E (International Designator 2016-053B, U.S. Satellite Catalog Number 41748)\"\n      }\n    }\n  ],\n  \"causal_assertions\": []\n}\n```"
+}

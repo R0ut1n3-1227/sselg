@@ -1,0 +1,127 @@
+{
+  "text_id": "ssee_00606",
+  "issue": "ODQNv22i1",
+  "page": 2,
+  "split": "train",
+  "tags": [
+    "DetectionEvent"
+  ],
+  "text": "Orbital Debris Quarterly News 2 The NASA Orbital Debris Program Office (ODPO) Space Debris Sensor (SDS) was launched to the International Space Station (ISS) aboard the Commercial Resupply mission CRS13 (or SpaceX-13, SpX-13) vehicle on Friday, 15 December 2017, from Cape Canaveral Air Force Station's (CCAFS's) Launch Complex 40. Following the launch of a Space Exploration Technologies Corp.",
+  "link_details": [
+    {
+      "mention": "Space Debris Sensor (SDS)",
+      "old_id": "o2",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 1,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 383,
+        "latency_s": 6.93
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00606",
+    "b_v1": {
+      "triples": 15,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Orbit": 1,
+        "entity_typed:SpaceObject": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 15,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Orbit": 1,
+        "entity_typed:SpaceObject": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 15,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Orbit": 1,
+        "entity_typed:SpaceObject": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "occursInOrbit": "o1",
+            "involvesObject": "o2",
+            "hasOccurrenceTime": "2017-12-15T00:00:00Z"
+          },
+          "evidence_quote": "The NASA Orbital Debris Program Office (ODPO) Space Debris Sensor (SDS) was launched to the International Space Station (ISS) aboard the Commercial Resupply mission CRS13 (or SpaceX-13, SpX-13) vehicle on Friday, 15 December 2017, from Cape Canaveral Air Force Station's (CCAFS's) Launch Complex 40."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "o1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "o2",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectName": "Space Debris Sensor (SDS)",
+            "hasOrbit": "o1"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

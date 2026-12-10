@@ -1,0 +1,103 @@
+{
+  "text_id": "ssee_00915",
+  "issue": "ODQNv27i4",
+  "page": 3,
+  "split": "train",
+  "tags": [
+    "DetectionEvent",
+    "TrackingEvent"
+  ],
+  "text": "In concert with other ODPO staff members, he facilitated optical measurements of the near Earth and deep space regions for surveys and special projects, particularly those efforts using the Department of Defense’s Ground-based Electro-optical Deep Space Surveillance (GEODSS) instruments, and was a strong advocate of optical measurement programs, including the ODPO’s long-running observation campaigns using the 0.6-m Michigan Orbital Debris Survey Telescope (MODEST) located at the Cerro Tololo Inter-America Observatory and 6.5-m Magellan telescopes located at the Las Campanas Observatory, both in Chile. As a possible alternative or adjunct to radars, Gene also supported the development and deployment of the ODPO Liquid Mirror Telescope in New Mexico, USA, for observing LEO debris. In 2000, Gene conceived the idea of a meter-class",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 69,
+        "latency_s": 1.28
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 310,
+        "latency_s": 5.53
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 57,
+        "latency_s": 1.21
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00915",
+    "b_v1": {
+      "triples": 9,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ObservationSystem": 3
+      }
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 删除无数据观测系统: c1_o1（页面无事件）",
+      "L1 删除无数据观测系统: c1_o2（页面无事件）",
+      "L1 删除无数据观测系统: c1_o3（页面无事件）"
+    ],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

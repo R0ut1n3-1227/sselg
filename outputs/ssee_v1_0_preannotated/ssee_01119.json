@@ -1,0 +1,97 @@
+{
+  "text_id": "ssee_01119",
+  "issue": "ODQNv25i2",
+  "page": 4,
+  "split": "train",
+  "tags": [
+    "DetectionEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "A summary of the hours for orbital debris data collection on an annual basis from 2007 to 2017 are presented inTable 1.Also shown in Table 1 are the total number of orbital debris detections observed in each year for the 75E pointing, the average detection count-rate from each year, and the SEM size at which the collection is considered complete at 1000 km altitude this may also be referred to as completeness size. This is computed empirically for each data set by determiningatwhatpointthecumulativeRCS curve begins to “roll over” from a power-law distribution due to the drop in the detection probability. There are still detections below this threshold, though the lower detection rate means these counts will be incomplete.A more in-depth review of the process by which these sizes were estimated can be found in [1]. Analysis by ODPO of the Goldstone data in 2014 indicated anomalies in the data collected, which continues to be investigated by JPL and ODPO to determine if the issue is correctable. As a result, data from 2014 is not included in further analysis in this article.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 74,
+        "latency_s": 1.44
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 70,
+        "latency_s": 1.35
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.51
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_01119",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

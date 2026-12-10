@@ -1,0 +1,105 @@
+{
+  "text_id": "ssee_01001",
+  "issue": "ODQNv19i4",
+  "page": 8,
+  "split": "test",
+  "tags": [
+    "TrackingEvent"
+  ],
+  "text": "The 16th Advanced Maui Optical and Space Surveillance Technologies Conference (AMOS) 15-18 September 2015, Maui, Hawaii Infrared Telescope Facility’s Spectrograph Observations of Human-Made Space Objects K. ABERCROMBY, B. BUCKALEW, P. ABELL, AND H. COWARDIN Presented here are the results of the Infrared Telescope Facility (IRTF) spectral observations of human-made space objects taken from 2006 to 2008. The data collected using the SpeX infrared spectrograph cover the wavelength range 0.72.5 µm. Overall, data were collected on 20 different orbiting objects at or near the geosynchronous (GEO) regime. Four of the objects are controlled spacecraft, seven are non-controlled spacecraft, five are rocket bodies, and four are cataloged as debris pieces. The remotely collected data are compared to the laboratory-collected reflectance data on typical spacecraft materials; thereby general materials are identified but not specific types. These results highlight the usefulness of observations in the infrared by focusing on features from hydrocarbons and silicon.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.59
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 98,
+        "latency_s": 1.75
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 74,
+        "latency_s": 1.33
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 55,
+        "latency_s": 1.01
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_01001",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

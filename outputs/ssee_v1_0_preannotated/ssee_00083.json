@@ -1,0 +1,130 @@
+{
+  "text_id": "ssee_00083",
+  "issue": "ODQNv24i3",
+  "page": 6,
+  "split": "train",
+  "tags": [],
+  "text": "Next to the experimental record is a density contour showing the same viewpoint from a numerical simulation that used the initial impact parameters from the experiment.The two images are approximately at the same scale.As can be seen in the experimental image and the simulation contour,the simulation accurately reproduced the approximately 1.5 cmwidth hole; although, at 30 µs after impact when this density contour was captured, some of the spalled aluminum material is still in view at the center of the hole as it moves away from the rear wall. In contrast, the L:D of 1:2.5 shot shown in Figure 5 (bottom left) used a cylindrical CFRP projectile from the same sheet-stock, but the diameter has been reduced to 4.0 mm.This smaller projectile impacted with its cylindrical axis rotated 14.9° from the velocity vector and did not perforate the 2.0 mm-Al5456-O rear wall.The impact only produced craters in the front surface of the rear wall.This experimental record is also compared to the numerical simulation, which accurately reproduced that the rear wall would remain intact.The lighter orange region in the numerical simulation is where aluminum material is pushed out of a cell of the simulation space with each alternating lighter and darker band representing 0.3 mm of depth.The combination of these two conditions of one perforated and one intact shield wall bracket the ballistic limit. Figure 5 (top and bottom,center images) shows similar comparisons for the experimental conditions with a cylinder length-to-diameter Impact Capabilities",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 7,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.47
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 61,
+        "latency_s": 1.13
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 72,
+        "latency_s": 1.32
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 83,
+        "latency_s": 1.48
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 77,
+        "latency_s": 1.37
+      },
+      {
+        "chunk": 5,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 56,
+        "latency_s": 1.32
+      },
+      {
+        "chunk": 6,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 65,
+        "latency_s": 1.17
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00083",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

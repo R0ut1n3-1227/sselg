@@ -1,0 +1,163 @@
+{
+  "text_id": "ssee_00208",
+  "issue": "ODQNv19i1",
+  "page": 1,
+  "split": "train",
+  "tags": [
+    "OrbitManeuverEvent",
+    "ApproachEvent",
+    "ResponseMeasure"
+  ],
+  "text": "The maneuver burn was performed by the European Space Agency (ESA) Automated Transfer Vehicle no. 5 (ATV-5), Georges Lemaître. Ground teams commanded a predetermined debris avoidance maneuver (PDAM) and the ATV-5 performed a 4-minute thrust at 17:42 UTC, with a total Δv of 0.5 m/s, sufficient to raise the ISS by 1 km and thereby avoid the conjunction.",
+  "link_details": [
+    {
+      "mention": "ATV-5",
+      "old_id": "o2",
+      "method": "name",
+      "norad": 40103,
+      "cospar": "2014-044A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=88.66min",
+      "global_id": "obj_norad_40103"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 1,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 395,
+        "latency_s": 7.24
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00208",
+    "b_v1": {
+      "triples": 27,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Orbit": 1,
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 28,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Orbit": 1,
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 28,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Orbit": 1,
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 补齐 affectsObject: e1"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "o1",
+            "hasManeuverType": "debris avoidance maneuver",
+            "hasOccurrenceTime": "2023-01-01T17:42:00Z",
+            "hasStartTime": "2023-01-01T17:42:00Z",
+            "hasEndTime": "2023-01-01T17:46:00Z",
+            "involvesObject": "obj_norad_40103",
+            "occursInOrbit": "o1",
+            "affectsObject": "obj_norad_40103"
+          },
+          "evidence_quote": "Ground teams commanded a predetermined debris avoidance maneuver (PDAM) and the ATV-5 performed a 4-minute thrust at 17:42 UTC, with a total Δv of 0.5 m/s, sufficient to raise the ISS by 1 km and thereby avoid the conjunction."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "o1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "orbit_norad_40103",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 88.66
+          }
+        },
+        {
+          "local_id": "obj_norad_40103",
+          "class": "Payload",
+          "slots": {
+            "hasLaunchCountry": "European Union",
+            "hasObjectID": "2014-044A",
+            "hasObjectName": "ATV-5 (GEORGES LEMAITRE)",
+            "hasOperatorName": "European Space Agency (ESA)",
+            "hasOrbit": "orbit_norad_40103",
+            "hasSize": 10,
+            "hasMass": 10000
+          },
+          "_linked": {
+            "norad": 40103,
+            "method": "name",
+            "satcat_name": "ATV-5 (GEORGES LEMAITRE)",
+            "object_type": "PAY",
+            "launch_date": "2014-07-29"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

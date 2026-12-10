@@ -1,0 +1,117 @@
+{
+  "text_id": "ssee_00117",
+  "issue": "ODQNv25i1",
+  "page": 1,
+  "split": "train",
+  "tags": [
+    "DetectionEvent",
+    "ApproachEvent",
+    "DebrisRiskEvent",
+    "ResponseMeasure"
+  ],
+  "text": "• Continue leading the development and adoption of international and industry standards and policies, such as the Guidelines for the Long-term Sustainability of Outer Space Activities and the Space Debris Mitigation Guidelines of the United Nations Committee on the Peaceful Uses of Outer Space; • Continue to make available basic space situational awareness (SSA) data, and provide for basic space traffic coordination (including conjunction and reentry notifications), free of direct user fees while supporting new opportunities for United States commercial and non-profit products and services; • Develop, maintain, and use SSA information from commercial, civil, and national security sources in an open architecture data repository to detect, identify, and attribute actions in space that are inconsistent with the safety,stability, security,and the long-term sustainability of space activities; • Develop and maintain space flight safety standards and best practices to coordinate space traffic; • Ensure that, consistent with international obligations, timely and accurate information concerning United States space objects launched into Earth orbit or beyond is entered into the United States",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 80,
+        "latency_s": 1.43
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 77,
+        "latency_s": 1.46
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 80,
+        "latency_s": 1.86
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 75,
+        "latency_s": 1.35
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 77,
+        "latency_s": 1.42
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00117",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

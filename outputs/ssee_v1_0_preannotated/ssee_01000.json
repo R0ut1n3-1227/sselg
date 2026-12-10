@@ -1,0 +1,271 @@
+{
+  "text_id": "ssee_01000",
+  "issue": "ODQNv24i1",
+  "page": 3,
+  "split": "dev",
+  "tags": [
+    "OrbitManeuverEvent",
+    "FragmentationEvent",
+    "DetectionEvent"
+  ],
+  "text": "The configuration of the spacecraft is unknown, though certain characteristics may be inferred.A reasonable hypothesis regarding stored energy is that the spacecraft is equipped with solar panels and an associated battery/power distribution system, at a minimum to support the RS 46 payload.Furthermore,given the demonstrated maneuvering capability of the next spacecraft in this previously-unknown series, Cosmos 2499 and Cosmos 2504, it is reasonable to surmise that Cosmos 2491 was outfitted with a thruster and on-board propellant/pressurization systems. At the present time,the cause of this fragmentation is unknown.Two new objects (SSN #44912 and #44913) associated with this launch have entered the satellite catalog as of this writing, and the ODQN readership will be advised of developments as they arise.",
+  "link_details": [
+    {
+      "mention": "Cosmos 2491",
+      "old_id": "c1_o1",
+      "method": "name",
+      "norad": 39497,
+      "cospar": "2013-076E",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=115.8min",
+      "global_id": "obj_norad_39497"
+    },
+    {
+      "mention": "unknown",
+      "old_id": "c2_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "SSN #44912",
+      "old_id": "c2_o2",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "SSN #44913",
+      "old_id": "c2_o3",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "(清理未引用占位轨道 ×1)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 64,
+        "latency_s": 1.12
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 480,
+        "latency_s": 8.53
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 279,
+        "latency_s": 5.02
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 0,
+      "tok": 128,
+      "latency_s": 2.6
+    }
+  },
+  "repair": {
+    "text_id": "ssee_01000",
+    "b_v1": {
+      "triples": 39,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 3,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 3
+      },
+      "violation_details": [
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_01000/c2_o1",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        },
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_01000/c2_o2",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        },
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_01000/c2_o3",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:SpaceObject": 3,
+        "event_typed:OrbitManeuverEvent": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_l1": {
+      "triples": 42,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:SpaceObject": 3,
+        "event_typed:OrbitManeuverEvent": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_full": {
+      "triples": 42,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:SpaceObject": 3,
+        "event_typed:OrbitManeuverEvent": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 2
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 悬空对象引用删除: c2_e1.occursInOrbit ['']",
+      "L1 悬空对象引用删除: c2_o1.hasOrbit ['']",
+      "L1 悬空对象引用删除: c2_o2.hasOrbit ['']",
+      "L1 悬空对象引用删除: c2_o3.hasOrbit ['']",
+      "L1 R16 补轨道链接: c2_o1→orbit_norad_39497",
+      "L1 R16 补轨道链接: c2_o2→orbit_norad_39497",
+      "L1 R16 补轨道链接: c2_o3→orbit_norad_39497"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c1_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "obj_norad_39497",
+            "hasManeuverType": "轨道机动",
+            "affectsObject": "obj_norad_39497",
+            "hasEndTime": "2023-01-01T00:00:00Z",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z",
+            "hasStartTime": "2023-01-01T00:00:00Z",
+            "involvesObject": "obj_norad_39497",
+            "occursInOrbit": "obj_norad_39497"
+          },
+          "evidence_quote": "it is reasonable to surmise that Cosmos 2491 was outfitted with a thruster and on-board propellant/pressurization systems."
+        },
+        {
+          "local_id": "c2_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c2_o1",
+            "hasEndTime": "",
+            "hasEventID": "fragmentation_unknown_cause",
+            "hasOccurrenceTime": "",
+            "hasStartTime": "",
+            "involvesObject": "c2_o1"
+          },
+          "evidence_quote": "At the present time, the cause of this fragmentation is unknown."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_39497",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 115.8
+          }
+        },
+        {
+          "local_id": "obj_norad_39497",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2013-076E",
+            "hasOrbit": "orbit_norad_39497",
+            "hasOrbitType": "LEO",
+            "hasObjectName": "COSMOS 2491 (RS46)"
+          },
+          "_linked": {
+            "norad": 39497,
+            "method": "name",
+            "satcat_name": "COSMOS 2491 (RS46)",
+            "object_type": "PAY",
+            "launch_date": "2013-12-25"
+          }
+        },
+        {
+          "local_id": "c2_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "unknown",
+            "hasOrbit": "orbit_norad_39497"
+          }
+        },
+        {
+          "local_id": "c2_o2",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "SSN #44912",
+            "hasOrbit": "orbit_norad_39497"
+          }
+        },
+        {
+          "local_id": "c2_o3",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "SSN #44913",
+            "hasOrbit": "orbit_norad_39497"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

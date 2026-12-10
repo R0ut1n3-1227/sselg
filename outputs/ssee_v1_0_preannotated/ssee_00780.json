@@ -1,0 +1,96 @@
+{
+  "text_id": "ssee_00780",
+  "issue": "ODQNv28i3",
+  "page": 1,
+  "split": "train",
+  "tags": [
+    "ResponseMeasure"
+  ],
+  "text": "Updates to NASA Requirements for OD Mitigation 2 Radar Cross Section Measurements 3 Experimental Hypervelocity Impacts on Whipple Shields 6 Meeting Report 8 Upcoming Meetings 9 Plots 10 Space Missions 12 Satellite Box Score 12 Volume 28, Issue 3 July 2024 N A S A O R B ITAL DEBRIS PROGR A M O F F I C E M E A S U R E MENTS MODELING M I T I G A T I O N NASA Deputy Administrator Pam Melroy announced the release of Volume 1: Earth Orbit, of NASA’s Space Sustainability Strategy during the Space Symposium on 9 April 2024. NASA’s Space Sustainability Strategy aims to cover four domains: on Earth, in Earth orbit, in cislunar space (including the Lagrange points and the lunar surface), and in deep space. The purpose of the strategy is to focus on advancements the Agency can make that address the mounting space sustainability challenges posed by the rapidly changing space environment and that are aligned with NASA’s mission as a science and technology organization.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.46
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 71,
+        "latency_s": 1.37
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 77,
+        "latency_s": 1.55
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00780",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

@@ -1,0 +1,582 @@
+{
+  "text_id": "ssee_00645",
+  "issue": "ODQNv26i4",
+  "page": 5,
+  "split": "dev",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent",
+    "ResponseMeasure"
+  ],
+  "text": "Relative to long-term risk, as presented on the table’s right side, the sources of 3 of these 10 fragmentations were discarded R/Bs or separated fuel tanks that had operated as designed, but later broke up. Modern debris mitigation best practices such as passivationmayhavepreventedthesethreeevents.Theremaining seven fragmentations are diverse in character. The oldest to date is the fragmentation of Cosmos 1275, which Russian authorities report was caused by a battery fragmentation. Two fragmentation events, USA 109 and NOAA 16, share a similar spacecraft bus, and may share a root cause (ODQN, vol. 25, no. 4, December 2021, pp. 5-7). Again, modern design and debris mitigation best practices may have prevented these three events. More recently, the intentional FY-1C and Cosmos 1408 ASAT tests and the first accidental collision of large intact spacecraft, Cosmos 2251 and Iridium 33, account for about 21% of all cataloged RSOs on-orbit. The breakup fragments associated with these four spacecraft account for almost 15% of all objects cataloged since the launch of Sputnik 1 on 04 October 1957.",
+  "link_details": [
+    {
+      "mention": "discarded R/Bs or separated fuel tanks",
+      "old_id": "c0_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "Cosmos 1275",
+      "old_id": "c1_o1",
+      "method": "name",
+      "norad": 12504,
+      "cospar": "1981-053A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=104.76min",
+      "global_id": "obj_norad_12504"
+    },
+    {
+      "mention": "USA 109",
+      "old_id": "c1_o3",
+      "method": "name",
+      "norad": 23533,
+      "cospar": "1995-015A",
+      "class": "Satellite→Payload",
+      "orbit": "SSO/LowEarthOrbit/T=101.62min",
+      "global_id": "obj_norad_23533"
+    },
+    {
+      "mention": "NOAA 16",
+      "old_id": "c1_o5",
+      "method": "name",
+      "norad": 26536,
+      "cospar": "2000-055A",
+      "class": "Satellite→Payload",
+      "orbit": "SSO/LowEarthOrbit/T=101.84min",
+      "global_id": "obj_norad_26536"
+    },
+    {
+      "mention": "Cosmos 2251",
+      "old_id": "c2_c2251",
+      "method": "name",
+      "norad": 22675,
+      "cospar": "1993-036A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=100.47min",
+      "global_id": "obj_norad_22675"
+    },
+    {
+      "mention": "Iridium 33",
+      "old_id": "c2_i33",
+      "method": "name",
+      "norad": 24946,
+      "cospar": "1997-051C",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=100.33min",
+      "global_id": "obj_norad_24946"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 377,
+        "latency_s": 6.86
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 883,
+        "latency_s": 15.39
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 392,
+        "latency_s": 7.23
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 104,
+        "latency_s": 2.0
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 4,
+      "tok": 527,
+      "latency_s": 9.81
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00645",
+    "b_v1": {
+      "triples": 153,
+      "formal_ran": false,
+      "p_codes": [
+        "P16",
+        "P18"
+      ],
+      "formal_error": "Formal RDF input refused: P16-P18: https://w3id.org/tc-sssao/inst/ssee_00645/c2_e1: invalid cardinality for https://w3id.org/tc-sssao#hasPrimaryObject: 0; P16-P18: https://w3id.org/tc-sssao/inst/ssee_00645/c2_e1: invalid cardinality for https://w3id.org/tc-sssao#hasSecondaryObject: 0",
+      "n_violations": 4,
+      "violations_by_shape": {
+        "CollisionRiskEventSpatialPairShape": 2,
+        "CauseBeforeEffectShape": 1,
+        "MultiCauseMinShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "CauseBeforeEffectShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00645/c0_e1",
+          "message": "原因事件的发生时间晚于结果事件",
+          "path": null,
+          "value": "https://w3id.org/tc-sssao/inst/ssee_00645/c0_e1",
+          "severity": "Violation"
+        },
+        {
+          "shape": "MultiCauseMinShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00645/c1_a4",
+          "message": "MultiCauseAssertion 至少需要两个 hasCause",
+          "path": "hasCause",
+          "value": null,
+          "severity": "Violation"
+        },
+        {
+          "shape": "CollisionRiskEventSpatialPairShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00645/c2_e1",
+          "message": "碰撞风险事件的主要目标（hasPrimaryObject）必须恰好一个且为 IRI",
+          "path": "hasPrimaryObject",
+          "value": null,
+          "severity": "Violation"
+        },
+        {
+          "shape": "CollisionRiskEventSpatialPairShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00645/c2_e1",
+          "message": "碰撞风险事件的次要目标（hasSecondaryObject）必须恰好一个且为 IRI",
+          "path": "hasSecondaryObject",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {
+        "precedesEvent": 9,
+        "followsEvent": 9,
+        "causesEvent": 4
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 4,
+        "entity_typed:LowEarthOrbit": 5,
+        "entity_typed:Payload": 5,
+        "event_typed:FragmentationEvent": 4,
+        "event_typed:CollisionRiskEvent": 1,
+        "provenance:ObservationData": 5,
+        "provenance:AssessmentData": 1,
+        "causal_typed:InhibitingCausalAssertion": 3,
+        "causal_typed:MultiCauseAssertion": 1
+      }
+    },
+    "c_l1": {
+      "triples": 152,
+      "formal_ran": false,
+      "p_codes": [
+        "P16",
+        "P18"
+      ],
+      "formal_error": "Formal RDF input refused: P16-P18: https://w3id.org/tc-sssao/inst/ssee_00645/c2_e1: invalid cardinality for https://w3id.org/tc-sssao#hasPrimaryObject: 0; P16-P18: https://w3id.org/tc-sssao/inst/ssee_00645/c2_e1: invalid cardinality for https://w3id.org/tc-sssao#hasSecondaryObject: 0",
+      "n_violations": 3,
+      "violations_by_shape": {
+        "CollisionRiskEventSpatialPairShape": 2,
+        "CauseBeforeEffectShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "CauseBeforeEffectShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00645/c0_e1",
+          "message": "原因事件的发生时间晚于结果事件",
+          "path": null,
+          "value": "https://w3id.org/tc-sssao/inst/ssee_00645/c0_e1",
+          "severity": "Violation"
+        },
+        {
+          "shape": "CollisionRiskEventSpatialPairShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00645/c2_e1",
+          "message": "碰撞风险事件的主要目标（hasPrimaryObject）必须恰好一个且为 IRI",
+          "path": "hasPrimaryObject",
+          "value": null,
+          "severity": "Violation"
+        },
+        {
+          "shape": "CollisionRiskEventSpatialPairShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00645/c2_e1",
+          "message": "碰撞风险事件的次要目标（hasSecondaryObject）必须恰好一个且为 IRI",
+          "path": "hasSecondaryObject",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {
+        "precedesEvent": 9,
+        "followsEvent": 9,
+        "causesEvent": 4
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 4,
+        "entity_typed:LowEarthOrbit": 5,
+        "entity_typed:Payload": 5,
+        "event_typed:FragmentationEvent": 4,
+        "event_typed:CollisionRiskEvent": 1,
+        "provenance:ObservationData": 5,
+        "provenance:AssessmentData": 1,
+        "causal_typed:InhibitingCausalAssertion": 3,
+        "causal_typed:DirectCausalAssertion": 1
+      }
+    },
+    "c_full": {
+      "triples": 154,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 9,
+        "followsEvent": 9,
+        "causesEvent": 4
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 4,
+        "entity_typed:LowEarthOrbit": 5,
+        "entity_typed:Payload": 5,
+        "event_typed:FragmentationEvent": 4,
+        "event_typed:CollisionRiskEvent": 1,
+        "provenance:ObservationData": 5,
+        "provenance:AssessmentData": 1,
+        "causal_typed:InhibitingCausalAssertion": 3,
+        "causal_typed:DirectCausalAssertion": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 3,
+        "formal_ran": false,
+        "p_codes": [
+          "P16",
+          "P18"
+        ]
+      },
+      {
+        "k": 1,
+        "n_violations": 1,
+        "formal_ran": false,
+        "p_codes": [
+          "P16",
+          "P18"
+        ],
+        "n_instructions": 3
+      },
+      {
+        "k": 2,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": [],
+        "n_instructions": 2
+      }
+    ],
+    "repair_log": [
+      "L1 因果证据锚定放宽(端点证据含机制词): c1_a4",
+      "L1 MultiCause单因降级Direct: c1_a4",
+      "L1 悬空对象引用删除: c2_e1.occursInOrbit ['leo']",
+      "L2 轮次: targets=['c1_a1', 'c1_a2', 'c1_a3', 'c2_e1'] finish=stop 8.7s patched=OK",
+      "L1 因果证据锚定放宽(端点证据含机制词): c1_a4",
+      "L2 轮次: targets=['c2_e1'] finish=stop 3.5s patched=OK",
+      "L1 因果证据锚定放宽(端点证据含机制词): c1_a4"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "involvesObject": "c0_o1",
+            "occursInOrbit": "c0_o2",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z"
+          },
+          "evidence_quote": "the sources of 3 of these 10 fragmentations were discarded R/Bs or separated fuel tanks that had operated as designed, but later broke up."
+        },
+        {
+          "local_id": "c1_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_12504",
+            "hasEndTime": "1991-01-01T00:00:00Z",
+            "hasEventID": "fragmentation-of-cosmos-1275",
+            "hasOccurrenceTime": "1991-01-01T00:00:00Z",
+            "hasStartTime": "1991-01-01T00:00:00Z",
+            "involvesObject": "obj_norad_12504",
+            "occursInOrbit": "c1_o2"
+          },
+          "evidence_quote": "The oldest to date is the fragmentation of Cosmos 1275, which Russian authorities report was caused by a battery fragmentation."
+        },
+        {
+          "local_id": "c1_e2",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_23533",
+            "hasEndTime": "2021-12-01T00:00:00Z",
+            "hasEventID": "fragmentation-of-usa-109",
+            "hasOccurrenceTime": "2021-12-01T00:00:00Z",
+            "hasStartTime": "2021-12-01T00:00:00Z",
+            "involvesObject": "obj_norad_23533",
+            "occursInOrbit": "c1_o4"
+          },
+          "evidence_quote": "Two fragmentation events, USA 109 and NOAA 16, share a similar spacecraft bus, and may share a root cause"
+        },
+        {
+          "local_id": "c1_e3",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_26536",
+            "hasEndTime": "2021-12-01T00:00:00Z",
+            "hasEventID": "fragmentation-of-noaa-16",
+            "hasOccurrenceTime": "2021-12-01T00:00:00Z",
+            "hasStartTime": "2021-12-01T00:00:00Z",
+            "involvesObject": "obj_norad_26536",
+            "occursInOrbit": "c1_o6"
+          },
+          "evidence_quote": "Two fragmentation events, USA 109 and NOAA 16, share a similar spacecraft bus, and may share a root cause"
+        },
+        {
+          "local_id": "c2_e1",
+          "class": "CollisionRiskEvent",
+          "slots": {
+            "hasOccurrenceTime": "2009-02-12T00:00:00Z",
+            "involvesObject": [
+              "obj_norad_22675",
+              "obj_norad_24946"
+            ],
+            "hasPrimaryObject": "obj_norad_22675",
+            "hasSecondaryObject": "obj_norad_24946"
+          },
+          "evidence_quote": "More recently, the intentional FY-1C and Cosmos 1408 ASAT tests and the first accidental collision of large intact spacecraft, Cosmos 2251 and Iridium 33, account for about 21% of all cataloged RSOs on-orbit."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectName": "discarded R/Bs or separated fuel tanks",
+            "hasOrbit": "c0_o2"
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "orbit_norad_12504",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 104.76
+          }
+        },
+        {
+          "local_id": "obj_norad_12504",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "1981-053A",
+            "hasOrbit": "orbit_norad_12504",
+            "hasObjectName": "COSMOS 1275"
+          },
+          "_linked": {
+            "norad": 12504,
+            "method": "name",
+            "satcat_name": "COSMOS 1275",
+            "object_type": "PAY",
+            "launch_date": "1981-06-04"
+          }
+        },
+        {
+          "local_id": "c1_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "orbit_norad_23533",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 101.62
+          }
+        },
+        {
+          "local_id": "obj_norad_23533",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "1995-015A",
+            "hasOrbit": "orbit_norad_23533",
+            "hasObjectName": "DMSP 5D-2 F13 (USA 109)"
+          },
+          "_linked": {
+            "norad": 23533,
+            "method": "name",
+            "satcat_name": "DMSP 5D-2 F13 (USA 109)",
+            "object_type": "PAY",
+            "launch_date": "1995-03-24"
+          }
+        },
+        {
+          "local_id": "c1_o4",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "orbit_norad_26536",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 101.84
+          }
+        },
+        {
+          "local_id": "obj_norad_26536",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2000-055A",
+            "hasOrbit": "orbit_norad_26536",
+            "hasObjectName": "NOAA 16"
+          },
+          "_linked": {
+            "norad": 26536,
+            "method": "name",
+            "satcat_name": "NOAA 16",
+            "object_type": "PAY",
+            "launch_date": "2000-09-21"
+          }
+        },
+        {
+          "local_id": "c1_o6",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "orbit_norad_22675",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 100.47
+          }
+        },
+        {
+          "local_id": "obj_norad_22675",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "1993-036A",
+            "hasOrbit": "orbit_norad_22675",
+            "hasObjectName": "COSMOS 2251"
+          },
+          "_linked": {
+            "norad": 22675,
+            "method": "name",
+            "satcat_name": "COSMOS 2251",
+            "object_type": "PAY",
+            "launch_date": "1993-06-16"
+          }
+        },
+        {
+          "local_id": "orbit_norad_24946",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 100.33
+          }
+        },
+        {
+          "local_id": "obj_norad_24946",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "1997-051C",
+            "hasOrbit": "orbit_norad_24946",
+            "hasObjectName": "IRIDIUM 33"
+          },
+          "_linked": {
+            "norad": 24946,
+            "method": "name",
+            "satcat_name": "IRIDIUM 33",
+            "object_type": "PAY",
+            "launch_date": "1997-09-14"
+          }
+        }
+      ],
+      "causal_assertions": [
+        {
+          "local_id": "c1_a1",
+          "class": "InhibitingCausalAssertion",
+          "cause": "c1_e1",
+          "effect": "c0_e1",
+          "slots": {
+            "hasCausalMechanism": "modern debris mitigation best practices such as passivation may have prevented these events",
+            "hasCausalConfidence": 0.8
+          },
+          "evidence_quote": "Modern debris mitigation best practices such as passivation may have prevented these three events."
+        },
+        {
+          "local_id": "c1_a2",
+          "class": "InhibitingCausalAssertion",
+          "cause": "c1_e2",
+          "effect": "c0_e1",
+          "slots": {
+            "hasCausalMechanism": "modern debris mitigation best practices such as passivation may have prevented these events",
+            "hasCausalConfidence": 0.8
+          },
+          "evidence_quote": "Modern debris mitigation best practices such as passivation may have prevented these three events."
+        },
+        {
+          "local_id": "c1_a3",
+          "class": "InhibitingCausalAssertion",
+          "cause": "c1_e3",
+          "effect": "c0_e1",
+          "slots": {
+            "hasCausalMechanism": "modern debris mitigation best practices such as passivation may have prevented these events",
+            "hasCausalConfidence": 0.8
+          },
+          "evidence_quote": "Modern debris mitigation best practices such as passivation may have prevented these three events."
+        },
+        {
+          "local_id": "c1_a4",
+          "class": "DirectCausalAssertion",
+          "cause": "c1_e1",
+          "effect": "c2_e1",
+          "slots": {
+            "hasCausalMechanism": "the fragmentation of Cosmos 1275 and the collision between Cosmos 2251 and Iridium 33",
+            "hasCausalConfidence": 0.9
+          },
+          "evidence_quote": "More recently, the intentional FY-1C and Cosmos 1408 ASAT tests and the first accidental collision of large intact spacecraft, Cosmos 2251 and Iridium 33, account for about 21% of all cataloged RSOs on-orbit."
+        }
+      ]
+    }
+  }
+}

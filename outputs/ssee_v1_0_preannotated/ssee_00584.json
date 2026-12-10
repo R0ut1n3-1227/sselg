@@ -1,0 +1,569 @@
+{
+  "text_id": "ssee_00584",
+  "issue": "ODQNv24i4",
+  "page": 12,
+  "split": "train",
+  "tags": [
+    "TrackingEvent"
+  ],
+  "text": "-15 RUSSIA 419 421 51.6 0 1 0 2020-051A OBJECTA CHINA 492 512 97.5 0 2020-051B OBJECT B CHINA 481 499 97.5 2020-051C OBJECT C CHINA 481 500 97.5 2020-051D OBJECT D CHINA 279 481 97.6 2020-051E OBJECT E CHINA 458 512 97.6 2020-052A MARS 2020 USA EN ROUTETO MARS 0 0 0 2020-053A OBJECTA RUSSIA EN ROUTETO GEO 0 1 1 2020-053B OBJECT B RUSSIA EN ROUTETO GEO 2020-054A GAOFEN 9 04 CHINA 485 506 97.5 0 0 0 2020-054B TSINGHUA SCIENCE CHINA 481 507 97.5 2020-055A STARLINK-1522 USA 549 550 53.0 58 0 5 2020-056A BSAT-4B JAPAN 35773 35800 0.1 0 1 1 2020-056B MEV-2 USA EN ROUTETO GEO 2020-056C GALAXY 30 USA 35782 35792 0.0 2020-057A STARLINK-1585 USA 374 386 53.0 60 0 5 2020-058A OBJECTA CHINA 481 507 97.5 0 0 0 2020-058B OBJECT B TBD 481 506 97.5 2020-058C OBJECT C TBD 481 506 97.5 2020-059A SAOCOM 1-B ARGENTINA 609 613 97.9 0 0 0 2020-059B GNOMES-1 USA 600 609 97.9 2020-059C TYVAK-0172 USA 598 609 97.9 2020-060A RLFL14 USA 530 545 45.1 0 1 0 2020-060B CAPELLA-2 USA 532 545 45.1 (as of 04 October 2020, cataloged by the U.S. SPACE SURVEILLANCE NETWORK)",
+  "link_details": [
+    {
+      "mention": "2020-053A",
+      "old_id": "c1_o1",
+      "method": "cospar",
+      "norad": 45985,
+      "cospar": "2020-053A",
+      "class": "SpaceObject→Payload",
+      "orbit": "GEO/EarthOrbit/T=1436.1min",
+      "global_id": "obj_norad_45985"
+    },
+    {
+      "mention": "2020-053B",
+      "old_id": "c1_o2",
+      "method": "cospar",
+      "norad": 45986,
+      "cospar": "2020-053B",
+      "class": "SpaceObject→Payload",
+      "orbit": "GEO/EarthOrbit/T=1436.1min",
+      "global_id": "obj_norad_45986"
+    },
+    {
+      "mention": "2020-054A",
+      "old_id": "c1_o3",
+      "method": "cospar",
+      "norad": 46025,
+      "cospar": "2020-054A",
+      "class": "Satellite→Payload",
+      "orbit": "SSO/LowEarthOrbit/T=93.47min",
+      "global_id": "obj_norad_46025"
+    },
+    {
+      "mention": "2020-054B",
+      "old_id": "c1_o4",
+      "method": "cospar",
+      "norad": 46026,
+      "cospar": "2020-054B",
+      "class": "Satellite→Payload",
+      "orbit": "SSO/LowEarthOrbit/T=87.69min",
+      "global_id": "obj_norad_46026"
+    },
+    {
+      "mention": "2020-055A",
+      "old_id": "c1_o5",
+      "method": "cospar",
+      "norad": 46027,
+      "cospar": "2020-055A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=94.7min",
+      "global_id": "obj_norad_46027"
+    },
+    {
+      "mention": "2020-056A",
+      "old_id": "c2_o1",
+      "method": "cospar",
+      "norad": 46112,
+      "cospar": "2020-056A",
+      "class": "Satellite→Payload",
+      "orbit": "GEO/EarthOrbit/T=1436.1min",
+      "global_id": "obj_norad_46112"
+    },
+    {
+      "mention": "2020-056B",
+      "old_id": "c2_o3",
+      "method": "cospar",
+      "norad": 46113,
+      "cospar": "2020-056B",
+      "class": "Satellite→Payload",
+      "orbit": "GEO/EarthOrbit/T=1436.12min",
+      "global_id": "obj_norad_46113"
+    },
+    {
+      "mention": "2020-056C",
+      "old_id": "c2_o5",
+      "method": "cospar",
+      "norad": 46114,
+      "cospar": "2020-056C",
+      "class": "Satellite→Payload",
+      "orbit": "GEO/EarthOrbit/T=1436.09min",
+      "global_id": "obj_norad_46114"
+    },
+    {
+      "mention": "2020-057A",
+      "old_id": "c2_o7",
+      "method": "cospar",
+      "norad": 46117,
+      "cospar": "2020-057A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=87.64min",
+      "global_id": "obj_norad_46117"
+    },
+    {
+      "mention": "2020-058A",
+      "old_id": "c2_o9",
+      "method": "cospar",
+      "norad": 46232,
+      "cospar": "2020-058A",
+      "class": "Payload",
+      "orbit": "SSO/LowEarthOrbit/T=93.85min",
+      "global_id": "obj_norad_46232"
+    },
+    {
+      "mention": "2020-058B",
+      "old_id": "c2_o11",
+      "method": "cospar",
+      "norad": 46233,
+      "cospar": "2020-058B",
+      "class": "Payload",
+      "orbit": "SSO/LowEarthOrbit/T=90.77min",
+      "global_id": "obj_norad_46233"
+    },
+    {
+      "mention": "USA 532 545 45.1",
+      "old_id": "c4_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "(清理未引用占位轨道 ×6)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 96,
+        "latency_s": 1.85
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 556,
+        "latency_s": 9.88
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 845,
+        "latency_s": 15.35
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 66,
+        "latency_s": 1.3
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 392,
+        "latency_s": 7.54
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00584",
+    "b_v1": {
+      "triples": 111,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:EarthOrbit": 5,
+        "entity_typed:Payload": 11,
+        "entity_typed:LowEarthOrbit": 6,
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 111,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:EarthOrbit": 5,
+        "entity_typed:Payload": 11,
+        "entity_typed:LowEarthOrbit": 6,
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 111,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:EarthOrbit": 5,
+        "entity_typed:Payload": 11,
+        "entity_typed:LowEarthOrbit": 6,
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c4_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "affectsObject": "c4_o1",
+            "hasOccurrenceTime": "2020-10-04T00:00:00Z"
+          },
+          "evidence_quote": "USA 532 545 45.1 (as of 04 October 2020, cataloged by the U.S. SPACE SURVEILLANCE NETWORK)"
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_45985",
+          "class": "EarthOrbit",
+          "slots": {
+            "hasOrbitType": "GEO",
+            "hasOrbitalPeriod": 1436.1
+          }
+        },
+        {
+          "local_id": "obj_norad_45985",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2020-053A",
+            "hasObjectName": "EXPRESS 103",
+            "hasLaunchCountry": "RUSSIA",
+            "hasOrbit": "orbit_norad_45985"
+          },
+          "_linked": {
+            "norad": 45985,
+            "method": "cospar",
+            "satcat_name": "EXPRESS 103",
+            "object_type": "PAY",
+            "launch_date": "2020-07-30"
+          }
+        },
+        {
+          "local_id": "orbit_norad_45986",
+          "class": "EarthOrbit",
+          "slots": {
+            "hasOrbitType": "GEO",
+            "hasOrbitalPeriod": 1436.1
+          }
+        },
+        {
+          "local_id": "obj_norad_45986",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2020-053B",
+            "hasObjectName": "EXPRESS 80",
+            "hasLaunchCountry": "RUSSIA",
+            "hasOrbit": "orbit_norad_45986"
+          },
+          "_linked": {
+            "norad": 45986,
+            "method": "cospar",
+            "satcat_name": "EXPRESS 80",
+            "object_type": "PAY",
+            "launch_date": "2020-07-30"
+          }
+        },
+        {
+          "local_id": "orbit_norad_46025",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 93.47
+          }
+        },
+        {
+          "local_id": "obj_norad_46025",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2020-054A",
+            "hasObjectName": "GAOFEN-9 04",
+            "hasLaunchCountry": "CHINA",
+            "hasMass": 485,
+            "hasSize": 506,
+            "hasOperatorName": "CHINA",
+            "hasOrbit": "orbit_norad_46025"
+          },
+          "_linked": {
+            "norad": 46025,
+            "method": "cospar",
+            "satcat_name": "GAOFEN-9 04",
+            "object_type": "PAY",
+            "launch_date": "2020-08-06"
+          }
+        },
+        {
+          "local_id": "orbit_norad_46026",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 87.69
+          }
+        },
+        {
+          "local_id": "obj_norad_46026",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2020-054B",
+            "hasObjectName": "Q-SAT",
+            "hasLaunchCountry": "CHINA",
+            "hasMass": 481,
+            "hasSize": 507,
+            "hasOperatorName": "CHINA",
+            "hasOrbit": "orbit_norad_46026"
+          },
+          "_linked": {
+            "norad": 46026,
+            "method": "cospar",
+            "satcat_name": "Q-SAT",
+            "object_type": "PAY",
+            "launch_date": "2020-08-06"
+          }
+        },
+        {
+          "local_id": "orbit_norad_46027",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 94.7
+          }
+        },
+        {
+          "local_id": "obj_norad_46027",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2020-055A",
+            "hasObjectName": "STARLINK-1522",
+            "hasLaunchCountry": "USA",
+            "hasMass": 549,
+            "hasSize": 550,
+            "hasOperatorName": "USA",
+            "hasOrbit": "orbit_norad_46027"
+          },
+          "_linked": {
+            "norad": 46027,
+            "method": "cospar",
+            "satcat_name": "STARLINK-1522",
+            "object_type": "PAY",
+            "launch_date": "2020-08-07"
+          }
+        },
+        {
+          "local_id": "orbit_norad_46112",
+          "class": "EarthOrbit",
+          "slots": {
+            "hasOrbitType": "GEO",
+            "hasOrbitalPeriod": 1436.1
+          }
+        },
+        {
+          "local_id": "obj_norad_46112",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2020-056A",
+            "hasObjectName": "BSAT-4B",
+            "hasLaunchCountry": "JAPAN",
+            "hasOrbit": "orbit_norad_46112"
+          },
+          "_linked": {
+            "norad": 46112,
+            "method": "cospar",
+            "satcat_name": "BSAT-4B",
+            "object_type": "PAY",
+            "launch_date": "2020-08-15"
+          }
+        },
+        {
+          "local_id": "orbit_norad_46113",
+          "class": "EarthOrbit",
+          "slots": {
+            "hasOrbitType": "GEO",
+            "hasOrbitalPeriod": 1436.12
+          }
+        },
+        {
+          "local_id": "obj_norad_46113",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2020-056B",
+            "hasObjectName": "MEV-2",
+            "hasLaunchCountry": "USA",
+            "hasOrbit": "orbit_norad_46113"
+          },
+          "_linked": {
+            "norad": 46113,
+            "method": "cospar",
+            "satcat_name": "MEV-2",
+            "object_type": "PAY",
+            "launch_date": "2020-08-15"
+          }
+        },
+        {
+          "local_id": "orbit_norad_46114",
+          "class": "EarthOrbit",
+          "slots": {
+            "hasOrbitType": "GEO",
+            "hasOrbitalPeriod": 1436.09
+          }
+        },
+        {
+          "local_id": "obj_norad_46114",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2020-056C",
+            "hasObjectName": "GALAXY 30 (G-30)",
+            "hasLaunchCountry": "USA",
+            "hasOrbit": "orbit_norad_46114"
+          },
+          "_linked": {
+            "norad": 46114,
+            "method": "cospar",
+            "satcat_name": "GALAXY 30 (G-30)",
+            "object_type": "PAY",
+            "launch_date": "2020-08-15"
+          }
+        },
+        {
+          "local_id": "orbit_norad_46117",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 87.64
+          }
+        },
+        {
+          "local_id": "obj_norad_46117",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2020-057A",
+            "hasObjectName": "STARLINK-1585",
+            "hasLaunchCountry": "USA",
+            "hasOrbit": "orbit_norad_46117"
+          },
+          "_linked": {
+            "norad": 46117,
+            "method": "cospar",
+            "satcat_name": "STARLINK-1585",
+            "object_type": "PAY",
+            "launch_date": "2020-08-18"
+          }
+        },
+        {
+          "local_id": "orbit_norad_46232",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 93.85
+          }
+        },
+        {
+          "local_id": "obj_norad_46232",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2020-058A",
+            "hasObjectName": "GAOFEN-9 05",
+            "hasLaunchCountry": "CHINA",
+            "hasOrbit": "orbit_norad_46232"
+          },
+          "_linked": {
+            "norad": 46232,
+            "method": "cospar",
+            "satcat_name": "GAOFEN-9 05",
+            "object_type": "PAY",
+            "launch_date": "2020-08-23"
+          }
+        },
+        {
+          "local_id": "orbit_norad_46233",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 90.77
+          }
+        },
+        {
+          "local_id": "obj_norad_46233",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2020-058B",
+            "hasObjectName": "MULTIFUNCTION TEST SAT",
+            "hasLaunchCountry": "CHINA",
+            "hasOrbit": "orbit_norad_46233"
+          },
+          "_linked": {
+            "norad": 46233,
+            "method": "cospar",
+            "satcat_name": "MULTIFUNCTION TEST SAT",
+            "object_type": "PAY",
+            "launch_date": "2020-08-23"
+          }
+        },
+        {
+          "local_id": "c4_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "USA 532 545 45.1",
+            "hasOrbit": "c4_o_orbit_1"
+          }
+        },
+        {
+          "local_id": "c4_o_orbit_1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

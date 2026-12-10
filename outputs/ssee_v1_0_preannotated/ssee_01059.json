@@ -1,0 +1,157 @@
+{
+  "text_id": "ssee_01059",
+  "issue": "ODQNv21i2",
+  "page": 9,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "Minimum DV forTargeted Spacecraft Disposal E.AUSAY, B. BLAKE, C. BOYLE,A. CORNEJO, A. HORN, K. PALMA, F. PISTELLA, T. SATO, N. TODD, J. ZIMMERMAN, N. FITZ-COY, J.-C. LIOU, M. SORGE,T. HUYNH, J. OPIELA, P. KRISKO,AND H. COWARDIN This paper explores the differences between, and shares the lessons learned from, two hypervelocity impact experiments critical to the update of orbital debris environment models. The procedures and processes of the fourth Satellite Orbital Debris Characterization Impact Test (SOCIT) were analyzed and related to the ongoing DebriSat experiment. SOCIT was the first hypervelocity impact test designed specifically for satellites in Low Earth Orbit (LEO). It targeted a 1960’s U.S. Navy satellite, from which data was obtained to update pre-existing NASA and DoD breakup models. DebriSat is a comprehensive update to these satellite breakup models— necessary since the material composition and design of satellites have evolved from the time of SOCIT. Specifically, DebriSat utilized carbon fiber, a composite not commonly used in satellites during the construction of the US Navy Transit satellite used in SOCIT.",
+  "link_details": [
+    {
+      "mention": "c2_satellite1",
+      "old_id": "c2_satellite1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 72,
+        "latency_s": 1.31
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 74,
+        "latency_s": 1.32
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 273,
+        "latency_s": 4.83
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 89,
+        "latency_s": 1.7
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_01059",
+    "b_v1": {
+      "triples": 17,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Orbit": 1,
+        "entity_typed:Satellite": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 17,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Orbit": 1,
+        "entity_typed:Satellite": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 17,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Orbit": 1,
+        "entity_typed:Satellite": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c2_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "occursInOrbit": "c2_leo1",
+            "involvesObject": "c2_satellite1",
+            "affectsObject": "c2_satellite1",
+            "hasOccurrenceTime": "1960-01-01T00:00:00Z"
+          },
+          "evidence_quote": "SOCIT was the first hypervelocity impact test designed specifically for satellites in Low Earth Orbit (LEO). It targeted a 1960’s U.S. Navy satellite, from which data was obtained to update pre-existing NASA and DoD breakup models."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c2_leo1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c2_satellite1",
+          "class": "Satellite",
+          "slots": {
+            "hasLaunchCountry": "United States",
+            "hasOrbit": "c2_leo1",
+            "hasOperatorName": "U.S. Navy"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

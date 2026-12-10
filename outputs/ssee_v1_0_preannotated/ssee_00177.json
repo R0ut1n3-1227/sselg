@@ -1,0 +1,96 @@
+{
+  "text_id": "ssee_00177",
+  "issue": "ODQNv28i4",
+  "page": 5,
+  "split": "test",
+  "tags": [
+    "DebrisRiskEvent"
+  ],
+  "text": "3. Molczan, T., “Re-entry Sightings and Debris Recovery of 2008-010B Spain-2015 November 03 UTC,” Journal of Space Safety Engineering, vol. 2 issue 2, pp. 83-90, (2015).",
+  "link_details": [
+    {
+      "mention": "2008-010B",
+      "old_id": "o1",
+      "method": "cospar",
+      "norad": 32707,
+      "cospar": "2008-010B",
+      "class": "SpaceObject→RocketBody",
+      "orbit": "?/Orbit/T=?min",
+      "global_id": "obj_norad_32707"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 1,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 455,
+        "latency_s": 8.23
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00177",
+    "b_v1": {
+      "triples": 21,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Orbit": 2,
+        "entity_typed:RocketBody": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 参考文献条目段清空: 事件1 实体3 因果0"
+    ],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

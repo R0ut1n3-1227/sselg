@@ -1,0 +1,185 @@
+{
+  "text_id": "ssee_00340",
+  "issue": "ODQNv26i1",
+  "page": 7,
+  "split": "dev",
+  "tags": [
+    "OrbitManeuverEvent",
+    "FragmentationEvent",
+    "DetectionEvent"
+  ],
+  "text": "Though spacecraft details are unknown, the launch configuration suggests a compact vehicle with a mass on the order of 100 kg or less.This type of spacecraft has exhibited a significant maneuver capability and so likely featured batteries and power distribution subsystems, thrusters and associated propellant(s), and fine motion control subsystems in the inventory of stored energy, which could contribute to breakup processes.",
+  "link_details": [
+    {
+      "mention": "c0_o1",
+      "old_id": "c0_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "未指定名称的卫星组件",
+      "old_id": "c1_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 342,
+        "latency_s": 6.0
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 238,
+        "latency_s": 4.17
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00340",
+    "b_v1": {
+      "triples": 15,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 2,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 2
+      },
+      "violation_details": [
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00340/c0_o1",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        },
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00340/c1_o1",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 2,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 18,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 2,
+        "entity_typed:Orbit": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 18,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 2,
+        "entity_typed:Orbit": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 悬空对象引用删除: c0_o1.hasOrbit [None]",
+      "L1 悬空对象引用删除: c1_o1.hasOrbit [None]",
+      "L1 R16 造占位轨道: c0_o1→orbit_c0_o1",
+      "L1 R16 补轨道链接: c1_o1→orbit_c0_o1"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "c0_o1",
+            "hasManeuverType": "significant maneuver capability",
+            "affectsObject": "c0_o1",
+            "occursInOrbit": "c0_o1",
+            "hasOccurrenceTime": null,
+            "hasStartTime": null,
+            "hasEndTime": null
+          },
+          "evidence_quote": "This type of spacecraft has exhibited a significant maneuver capability"
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasMass": 100,
+            "hasObjectID": null,
+            "hasObjectName": null,
+            "hasOperatorName": null,
+            "hasSize": null,
+            "hasOrbit": "orbit_c0_o1"
+          }
+        },
+        {
+          "local_id": "c1_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectName": "未指定名称的卫星组件",
+            "hasOperatorName": null,
+            "hasLaunchCountry": null,
+            "hasSize": null,
+            "hasMass": null,
+            "hasOrbit": "orbit_c0_o1"
+          }
+        },
+        {
+          "local_id": "orbit_c0_o1",
+          "class": "Orbit",
+          "slots": {}
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

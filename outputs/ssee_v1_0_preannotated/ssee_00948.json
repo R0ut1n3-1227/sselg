@@ -1,0 +1,96 @@
+{
+  "text_id": "ssee_00948",
+  "issue": "ODQNv25i1",
+  "page": 1,
+  "split": "train",
+  "tags": [
+    "ResponseMeasure"
+  ],
+  "text": "“The directive further states that all space sectors will seek to minimize the creation of space debris. Design and operations of space tests, experiments and systems will strive to minimize or reduce accumulation of space debris consistent with mission requirements and cost effectiveness.” Every U.S. National Space Policy since that time has followed the same intent to focus on limiting the generation of new debris, with a somewhat expanded scope over time. For example, the 2010 U.S. National Space Policy also recognized the need to pursue research and development of technologies and techniques to mitigate and remove on-orbit debris (ODQN, vol.14, issue 3, p.1). The new U.S. National Space Policy, released in December 2020, continued that tradition with the following section on “Preserving the Space Environment to Enhance the Long-term Sustainability of Space Activities.” Preserve the Space Environment.To preserve the space environment for responsible,peaceful,and safe use,and with a focus on minimizing space debris the United States shall:",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 76,
+        "latency_s": 1.36
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 69,
+        "latency_s": 1.28
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 67,
+        "latency_s": 1.21
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00948",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

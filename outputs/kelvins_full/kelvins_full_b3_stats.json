@@ -1,0 +1,153 @@
+{
+  "baseline": {
+    "theta_A": 1e-07,
+    "theta_M": 0.0001,
+    "n_events": 13154,
+    "n_snapshots": 162634,
+    "state_distribution_snapshots": {
+      "Normal": 141471,
+      "Attention": 20447,
+      "Warning": 716,
+      "Dangerous": 0
+    },
+    "b3_totals": {
+      "transitsTo": 5179,
+      "degradesTo": 0,
+      "recoversTo": 3574
+    },
+    "b3_multi_snapshot_events_only": {
+      "transitsTo": 5179,
+      "degradesTo": 0,
+      "recoversTo": 3574,
+      "n_multi_events": 12929,
+      "n_single_events": 225
+    },
+    "transition_count_matrix": {
+      "states_order": [
+        "Normal",
+        "Attention",
+        "Warning",
+        "Dangerous"
+      ],
+      "matrix": [
+        [
+          127775,
+          1486,
+          15,
+          0
+        ],
+        [
+          3391,
+          16006,
+          104,
+          0
+        ],
+        [
+          50,
+          133,
+          520,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "transition_prob_matrix": {
+      "states_order": [
+        "Normal",
+        "Attention",
+        "Warning",
+        "Dangerous"
+      ],
+      "matrix": [
+        [
+          0.9884,
+          0.0115,
+          0.0001,
+          0.0
+        ],
+        [
+          0.1739,
+          0.8208,
+          0.0053,
+          0.0
+        ],
+        [
+          0.0711,
+          0.1892,
+          0.7397,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "cross_check_100_vs_pyshacl": {
+      "n_events": 100,
+      "state_match": 100,
+      "b3_match": 100,
+      "mismatches": [],
+      "total_snapshots_ref": 1429
+    },
+    "full_snapshot_state_agreement": 1.0
+  },
+  "theta_M_sweep": [
+    {
+      "theta_M": 0.0001,
+      "state_distribution": {
+        "Normal": 141471,
+        "Attention": 20447,
+        "Warning": 716,
+        "Dangerous": 0
+      },
+      "n_miss_lt_hbr": 0,
+      "b3": {
+        "transitsTo": 5179,
+        "degradesTo": 0,
+        "recoversTo": 3574
+      }
+    },
+    {
+      "theta_M": 1e-05,
+      "state_distribution": {
+        "Normal": 141471,
+        "Attention": 17782,
+        "Warning": 3381,
+        "Dangerous": 0
+      },
+      "n_miss_lt_hbr": 0,
+      "b3": {
+        "transitsTo": 5733,
+        "degradesTo": 0,
+        "recoversTo": 3902
+      }
+    },
+    {
+      "theta_M": 1e-06,
+      "state_distribution": {
+        "Normal": 141471,
+        "Attention": 10981,
+        "Warning": 10182,
+        "Dangerous": 0
+      },
+      "n_miss_lt_hbr": 0,
+      "b3": {
+        "transitsTo": 6255,
+        "degradesTo": 0,
+        "recoversTo": 4212
+      }
+    }
+  ],
+  "dangerous_verification": {
+    "min_miss_over_hbr": 2.4637681159420293,
+    "runs": []
+  }
+}

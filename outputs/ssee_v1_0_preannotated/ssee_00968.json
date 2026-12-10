@@ -1,0 +1,294 @@
+{
+  "text_id": "ssee_00968",
+  "issue": "ODQNv27i1",
+  "page": 2,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent"
+  ],
+  "text": "The table below ranks the top-10 worst historical breakups by the number of cataloged fragments generated from each event, based on the catalog data as of 31 January 2023. The total of 533 fragments places the breakup of the 2022-151B CZ-6A upper stage among the worst in history. This severity underlines the importance of minimizing the probability of accidental explosions associated with upper stages and spacecraft to limit the generation of new fragmentation debris. The final on-orbit fragmentation of the year was the breakup of mission-related debris (International Designator 2012-025F, Catalog Number 38345) at 23:36 ± 0:15 GMT on 17 November 2022. This mission-related debris was a cylindrical payload lower fairing panel from a Japanese H-2A upper stage for the deployment of Japan’s Global Change Observation Mission (GCOM) W1 Earth observation satellite in 2012. At the time of the breakup, the component’s apogee and perigee altitudes were approximately 633 km and 609 km, respectively, with an inclination of 98.2 degrees. The mass of the component is estimated to be more than 100 kg. The 18 SDS had identified and cataloged 30 fragments associated with the breakup at the end of December 2022. Similar breakups associated with other H-2A payload encapsulation system components have been observed before, including one in July 2020 (ODQN, vol. 24, issue 4, November 2020, pp. 1-2) and another in July 2022 (ODQN, vol. 26, issue 3, September 2022, pp. 2). ♦",
+  "link_details": [
+    {
+      "mention": "2012-025F",
+      "old_id": "c2_o1",
+      "method": "cospar",
+      "norad": 38345,
+      "cospar": "2012-025F",
+      "class": "Payload→SpaceDebris",
+      "orbit": "SSO/LowEarthOrbit/T=87.82min",
+      "global_id": "obj_norad_38345"
+    },
+    {
+      "mention": "c3_o1",
+      "old_id": "c3_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "H-2A_payload_encapsulation_system_components",
+      "old_id": "c4_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 95,
+        "latency_s": 1.72
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 114,
+        "latency_s": 2.16
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 393,
+        "latency_s": 7.08
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 282,
+        "latency_s": 5.16
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 314,
+        "latency_s": 5.37
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 1,
+      "tok": 349,
+      "latency_s": 6.78
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00968",
+    "b_v1": {
+      "triples": 69,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 3,
+        "followsEvent": 3,
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:Orbit": 3,
+        "entity_typed:SpaceObject": 2,
+        "unknown_slot:hasPerigeeAltitude": 1,
+        "unknown_slot:hasApogeeAltitude": 1,
+        "unknown_slot:hasInclination": 1,
+        "event_typed:FragmentationEvent": 3,
+        "provenance:ObservationData": 3,
+        "causal_typed:DirectCausalAssertion": 1
+      }
+    },
+    "c_l1": {
+      "triples": 59,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 3,
+        "followsEvent": 3
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:Orbit": 3,
+        "entity_typed:SpaceObject": 2,
+        "unknown_slot:hasPerigeeAltitude": 1,
+        "unknown_slot:hasApogeeAltitude": 1,
+        "unknown_slot:hasInclination": 1,
+        "event_typed:FragmentationEvent": 3,
+        "provenance:ObservationData": 3
+      }
+    },
+    "c_full": {
+      "triples": 59,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 3,
+        "followsEvent": 3
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:Orbit": 3,
+        "entity_typed:SpaceObject": 2,
+        "unknown_slot:hasPerigeeAltitude": 1,
+        "unknown_slot:hasApogeeAltitude": 1,
+        "unknown_slot:hasInclination": 1,
+        "event_typed:FragmentationEvent": 3,
+        "provenance:ObservationData": 3
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 因果证据无机制词支撑删除: c1 quote='The 18 SDS had identified and cataloged 30 fragments associa'"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c2_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_38345",
+            "hasEndTime": "2022-11-17T23:51Z",
+            "hasEventID": "2012-025F",
+            "hasOccurrenceTime": "2022-11-17T23:36Z",
+            "hasStartTime": "2022-11-17T23:36Z",
+            "involvesObject": "obj_norad_38345",
+            "occursInOrbit": "c2_o2"
+          },
+          "evidence_quote": "The final on-orbit fragmentation of the year was the breakup of mission-related debris (International Designator 2012-025F, Catalog Number 38345) at 23:36 ± 0:15 GMT on 17 November 2022."
+        },
+        {
+          "local_id": "c3_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c3_o1",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z",
+            "occursInOrbit": "c3_o2"
+          },
+          "evidence_quote": "At the time of the breakup, the component’s apogee and perigee altitudes were approximately 633 km and 609 km, respectively, with an inclination of 98.2 degrees."
+        },
+        {
+          "local_id": "c4_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c4_o1",
+            "hasEndTime": "2022-12-31T23:59:59Z",
+            "hasEventID": "fragmentation_2022_12",
+            "hasOccurrenceTime": "2022-12-31T00:00:00Z",
+            "hasStartTime": "2022-12-31T00:00:00Z",
+            "involvesObject": "c4_o1",
+            "occursInOrbit": "c4_o2"
+          },
+          "evidence_quote": "The 18 SDS had identified and cataloged 30 fragments associated with the breakup at the end of December 2022."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_38345",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 87.82
+          }
+        },
+        {
+          "local_id": "obj_norad_38345",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasLaunchCountry": "Japan",
+            "hasObjectID": "2012-025F",
+            "hasObjectName": "H-2A DEB",
+            "hasOperatorName": "Japan Aerospace Exploration Agency (JAXA)",
+            "hasOrbit": "orbit_norad_38345",
+            "hasSize": null,
+            "hasMass": null
+          },
+          "_linked": {
+            "norad": 38345,
+            "method": "cospar",
+            "satcat_name": "H-2A DEB",
+            "object_type": "DEB",
+            "launch_date": "2012-05-17"
+          }
+        },
+        {
+          "local_id": "c2_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c3_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasMass": 100,
+            "hasOrbit": "c3_o2"
+          }
+        },
+        {
+          "local_id": "c3_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasPerigeeAltitude": 609,
+            "hasApogeeAltitude": 633,
+            "hasInclination": 98.2
+          }
+        },
+        {
+          "local_id": "c4_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "H-2A_payload_encapsulation_system_components",
+            "hasOrbit": "c4_o2"
+          }
+        },
+        {
+          "local_id": "c4_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

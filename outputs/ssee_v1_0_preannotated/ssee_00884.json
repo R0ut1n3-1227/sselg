@@ -1,0 +1,133 @@
+{
+  "text_id": "ssee_00884",
+  "issue": "ODQNv27i3",
+  "page": 12,
+  "split": "dev",
+  "tags": [
+    "TrackingEvent"
+  ],
+  "text": "Orbital debris is a major threat to human spaceflight and robotic missions in the near-Earth space environment. The ODPO has led the Agency to monitor orbital debris with measurement data collected by ground-based radars, optical telescopes, in-situ returned surfaces, and laboratory experiments for more than four decades.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 1,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 477,
+        "latency_s": 8.67
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00884",
+    "b_v1": {
+      "triples": 15,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 1,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00884/odpo",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Orbit": 1,
+        "entity_typed:ObservationSystem": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 14,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Orbit": 1,
+        "entity_typed:ObservationSystem": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 14,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Orbit": 1,
+        "entity_typed:ObservationSystem": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 类型错配引用移除: e1.involvesObject odpo(ObservationSystem 非 SpaceObject 族)",
+      "L1 观测系统数据挂载: odpo.generatesData→data_e1（原值 ['orbit1']）"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "occursInOrbit": "orbit1",
+            "hasOccurrenceTime": "1980-01-01T00:00:00Z"
+          },
+          "evidence_quote": "The ODPO has led the Agency to monitor orbital debris with measurement data collected by ground-based radars, optical telescopes, in-situ returned surfaces, and laboratory experiments for more than four decades."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "near-Earth"
+          }
+        },
+        {
+          "local_id": "odpo",
+          "class": "ObservationSystem",
+          "slots": {
+            "generatesData": "data_e1",
+            "hasLocation": "ground-based"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

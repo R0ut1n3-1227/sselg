@@ -1,0 +1,96 @@
+{
+  "text_id": "ssee_00009",
+  "issue": "ODQNv25i2",
+  "page": 10,
+  "split": "train",
+  "tags": [
+    "TrackingEvent"
+  ],
+  "text": "The 1st MASTERWorkshop 2021, hosted by the European Space Agency (ESA) Space Debris Office, was held virtually 2-4 March 2021.This virtual workshop was developed to initiate the discussion on how collaborative approaches can be established to facilitate exchange of data and measurement collection (including groundbased measurements, in-situ detectors, returned surfaces, and novel measurements), its interpretation and application in the context of ESA’s Meteoroid and Space DebrisTerrestrial Environment Reference (MASTER) model, the use-cases of the model, and its relevance in mission design. The workshop consisted of daily technical sessions, followed by small-group break-out sessions and a final wrap-up session to review topics discussed during the break-out sessions. Technical sessions included Measurements and Model Validation,Working with MASTER, and A Future Scenario.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.44
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 80,
+        "latency_s": 1.43
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 50,
+        "latency_s": 0.91
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00009",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

@@ -1,0 +1,224 @@
+{
+  "text_id": "ssee_00257",
+  "issue": "ODQNv19i2",
+  "page": 6,
+  "split": "test",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent"
+  ],
+  "text": "Orbital Debris Quarterly News 6 J. HYDE, E. CHRISTIANSEN AND D. LEAR The Orion EFT-1 mission launched from Cape Canaveral on 05 December 2014 and ended nearly 4.5 hours later with a successful recovery in the Pacific Ocean off of San Diego. As shown in Fig. 1, the first orbit had an apogee altitude of 890 km and a perigee of 200 km. The second orbit reached an apogee of 5,808 km. NASA civil servants and contractors from the Hypervelocity Impact Technology (HVIT) Group at the Johnson Space Center as well as Lockheed Martin personnel from Denver performed postflight inspections for micrometeoroid and orbital debris (MMOD) damage on the EFT-1 capsule at the Naval Base San Diego Mole Pier and the Launch Abort System Facility at the Kennedy Space Center. The Orion capsule was recovered in good shape, but the forward bay cover (jettisoned during the main parachute deployment) sank before it could be recovered. Capsule areas that were examined during the inspection campaign include the back shell thermal protection system tiles, back shell thermal barriers, reaction control system thruster nozzles, base heat shield acreage, the smaller debris in ORDEM 3.0 GEO orbits since there is no available data on these objects. In Fig. 4 it appears likely that an addition to the ORDEM 3.0 GEO population of less than 10 cm fragments would result in a flux higher than that of MASTER-2009, the same conclusion as all other orbits.",
+  "link_details": [
+    {
+      "mention": "Orion EFT-1",
+      "old_id": "c0_o1",
+      "method": "name",
+      "norad": 40329,
+      "cospar": "2014-077A",
+      "class": "Satellite→Payload",
+      "orbit": "?/Orbit/T=?min",
+      "global_id": "obj_norad_40329"
+    },
+    {
+      "mention": "(清理未引用占位轨道 ×3)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 803,
+        "latency_s": 14.73
+      },
+      {
+        "chunk": 1,
+        "json_valid": false,
+        "finish": "stop",
+        "err": null,
+        "retried": true,
+        "tok": 585,
+        "latency_s": 10.62
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 73,
+        "latency_s": 1.32
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 82,
+        "latency_s": 1.48
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 50,
+        "latency_s": 0.99
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 0,
+      "tok": 77,
+      "latency_s": 1.65
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00257",
+    "b_v1": {
+      "triples": 49,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "overlapsWithEvent": 6
+      },
+      "map_stats": {
+        "entity_typed:Orbit": 1,
+        "entity_typed:Payload": 1,
+        "event_typed:OrbitManeuverEvent": 3,
+        "provenance:ObservationData": 3
+      }
+    },
+    "c_l1": {
+      "triples": 46,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "overlapsWithEvent": 6
+      },
+      "map_stats": {
+        "entity_typed:Orbit": 1,
+        "entity_typed:Payload": 1,
+        "event_typed:OrbitManeuverEvent": 3,
+        "provenance:ObservationData": 3
+      }
+    },
+    "c_full": {
+      "triples": 46,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "overlapsWithEvent": 6
+      },
+      "map_stats": {
+        "entity_typed:Orbit": 1,
+        "entity_typed:Payload": 1,
+        "event_typed:OrbitManeuverEvent": 3,
+        "provenance:ObservationData": 3
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 悬空对象引用删除: c0_e1.changesOrbit ['c0_o2']",
+      "L1 悬空对象引用删除: c0_e2.changesOrbit ['c0_o3']",
+      "L1 悬空对象引用删除: c0_e3.changesOrbit ['c0_o4']"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "hasManeuverType": "orbit change",
+            "affectsObject": "obj_norad_40329",
+            "hasOccurrenceTime": "2014-12-05T00:00:00Z",
+            "hasStartTime": "2014-12-05T00:00:00Z",
+            "hasEndTime": "2014-12-05T04:30:00Z",
+            "occursInOrbit": "obj_norad_40329"
+          },
+          "evidence_quote": "The Orion EFT-1 mission launched from Cape Canaveral on 05 December 2014 and ended nearly 4.5 hours later with a successful recovery in the Pacific Ocean off of San Diego."
+        },
+        {
+          "local_id": "c0_e2",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "hasManeuverType": "orbit change",
+            "affectsObject": "obj_norad_40329",
+            "hasOccurrenceTime": "2014-12-05T00:00:00Z",
+            "hasStartTime": "2014-12-05T00:00:00Z",
+            "hasEndTime": "2014-12-05T04:30:00Z",
+            "occursInOrbit": "obj_norad_40329"
+          },
+          "evidence_quote": "As shown in Fig. 1, the first orbit had an apogee altitude of 890 km and a perigee of 200 km."
+        },
+        {
+          "local_id": "c0_e3",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "hasManeuverType": "orbit change",
+            "affectsObject": "obj_norad_40329",
+            "hasOccurrenceTime": "2014-12-05T00:00:00Z",
+            "hasStartTime": "2014-12-05T00:00:00Z",
+            "hasEndTime": "2014-12-05T04:30:00Z",
+            "occursInOrbit": "obj_norad_40329"
+          },
+          "evidence_quote": "The second orbit reached an apogee of 5,808 km."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_40329",
+          "class": "Orbit",
+          "slots": {}
+        },
+        {
+          "local_id": "obj_norad_40329",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2014-077A",
+            "hasLaunchCountry": "USA",
+            "hasOperatorName": "NASA",
+            "hasOrbit": "orbit_norad_40329",
+            "hasObjectName": "ORION EFT-1"
+          },
+          "_linked": {
+            "norad": 40329,
+            "method": "name",
+            "satcat_name": "ORION EFT-1",
+            "object_type": "PAY",
+            "launch_date": "2014-12-05"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

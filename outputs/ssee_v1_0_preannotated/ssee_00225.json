@@ -1,0 +1,115 @@
+{
+  "text_id": "ssee_00225",
+  "issue": "ODQNv21i4",
+  "page": 10,
+  "split": "train",
+  "tags": [
+    "TrackingEvent",
+    "ResponseMeasure"
+  ],
+  "text": "He noted the implementation of the SSA Information Sharing Act that took place in May 2013 and how that has helped the U.S. and Japan coordinate their SSA efforts. Following Colonel Tsui’s talk, a Space Policy Forum was held with the topic being “Challenges and Opportunities from Large Commercial Constellations.” Tim Flohrer (ESA/ ESOC), Cyrus Foster (Planet), Gary Henry (Director of Space Defense and Intelligence, Boeing),andDianaMcKissock(18thSpaceControl Squadron) all participated. Improvements to the Space Surveillance Network were discussed as well as many topics about how to protect the space environment via policy and mitigation techniques. Dr. Heather Cowardin (Project Manager, Jacobs-JETS Orbital Debris Research and Science Operations) co-chaired the Non-Resolved Object Characterization session, which focused on topics such as applying polarimetry to space object identification, shape studies, and light curve analysis. Additionally, Dr. Ryan Hoffman (Air Force Research Laboratory [AFRL]) presented work that was done in collaboration with Dr. Cowardin on how space aging can change the reflective properties of materials.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 77,
+        "latency_s": 1.45
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 86,
+        "latency_s": 1.77
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 73,
+        "latency_s": 1.38
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 83,
+        "latency_s": 1.51
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 75,
+        "latency_s": 1.34
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00225",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

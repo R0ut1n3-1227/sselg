@@ -1,0 +1,336 @@
+{
+  "text_id": "ssee_01048",
+  "issue": "ODQNv27i1",
+  "page": 14,
+  "split": "train",
+  "tags": [],
+  "text": "5 CIS 1478 1511 82.5 2022-139D SKIF-D CIS 8050 8069 90.0 2022-140A PROGRESS MS-21 CIS 412 423 51.6 0 1 0 2022-141A STARLINK-5290 US 539 541 53.2 52 0 4 2022-142A SHIYAN 20C (SY-20C) PRC 781 812 60.0 0 1 0 2022-143A CSS (MENGTIAN) PRC 383 386 41.5 0 1 0 2022-144A LDPE-2 US NO ELEMS AVAILABLE 5 1 1 2022-145A COSMOS 2563 CIS 1499 38860 63.8 0 1 0 2022-146A HOTBIRD 13G EUTE EN ROUTE TO GEO 0 1 0 2022-147A MATS SWED 579 598 97.7 0 2 0 2022-148A CHINASAT 19 PRC 35757 35817 0.0 0 1 0 2022-149A CYGNUS NG-18 US 412 423 51.6 0 1 0 2022-150A NOAA 21 US 826 828 98.7 0 0 0 2022-151A YUNHAI 3 PRC 847 849 98.8 0 1 0 2022-152A TIANZHOU 5 PRC 383 386 41.5 0 1 4 2022-152D CZ-7 R/B PRC 143 152 41.5 2022-153A GALAXY 31 US 35772 35800 0.1 0 1 0 2022-153B GALAXY 32 US 35655 35681 0.0 2022-154A YAOGAN-34 03 PRC 1082 1097 63.4 0 0 0 2022-155A OBJECT A PRC 525 545 97.5 0 0 0 2022-155B OBJECT B PRC 525 545 97.5 2022-155C OBJECT C PRC 526 546 97.5 2022-155D OBJECT D PRC 525 545 97.5 2022-155E OBJECT E PRC 525 544 97.5 2022-156A ORION US LUNAR & RETURN ORBIT 2022-157A EUTELSAT 10B EUTE EN ROUTE TO GEO 0 1 0 2022-158A EOS-6 IND 734 737 98.4 8 0 0 2022-158B OBJECT B TBD 497 530 97.5 2022-159A DRAGON CRS-26 US 21",
+  "link_details": [
+    {
+      "mention": "2022-155E",
+      "old_id": "c4_o1",
+      "method": "cospar",
+      "norad": 54255,
+      "cospar": "2022-155E",
+      "class": "Satellite→Payload",
+      "orbit": "SSO/LowEarthOrbit/T=91.21min",
+      "global_id": "obj_norad_54255"
+    },
+    {
+      "mention": "2022-156A",
+      "old_id": "c4_o2",
+      "method": "cospar",
+      "norad": 54257,
+      "cospar": "2022-156A",
+      "class": "Satellite→Payload",
+      "orbit": "?/Orbit/T=?min",
+      "global_id": "obj_norad_54257"
+    },
+    {
+      "mention": "2022-157A",
+      "old_id": "c4_o3",
+      "method": "cospar",
+      "norad": 54259,
+      "cospar": "2022-157A",
+      "class": "Satellite→Payload",
+      "orbit": "GEO/EarthOrbit/T=1436.11min",
+      "global_id": "obj_norad_54259"
+    },
+    {
+      "mention": "2022-158A",
+      "old_id": "c4_o4",
+      "method": "cospar",
+      "norad": 54361,
+      "cospar": "2022-158A",
+      "class": "Satellite→Payload",
+      "orbit": "SSO/LowEarthOrbit/T=99.52min",
+      "global_id": "obj_norad_54361"
+    },
+    {
+      "mention": "2022-158B",
+      "old_id": "c4_o5",
+      "method": "cospar",
+      "norad": 54362,
+      "cospar": "2022-158B",
+      "class": "SpaceObject→Payload",
+      "orbit": "SSO/LowEarthOrbit/T=92.27min",
+      "global_id": "obj_norad_54362"
+    },
+    {
+      "mention": "2022-159A",
+      "old_id": "c4_o6",
+      "method": "cospar",
+      "norad": 54371,
+      "cospar": "2022-159A",
+      "class": "SpaceObject→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=90.35min",
+      "global_id": "obj_norad_54371"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 66,
+        "latency_s": 1.27
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 99,
+        "latency_s": 1.9
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 69,
+        "latency_s": 1.38
+      },
+      {
+        "chunk": 3,
+        "json_valid": false,
+        "finish": "length",
+        "err": null,
+        "retried": true,
+        "tok": 1200,
+        "latency_s": 21.52
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 651,
+        "latency_s": 12.38
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_01048",
+    "b_v1": {
+      "triples": 46,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 4,
+        "entity_typed:Payload": 6,
+        "entity_typed:Orbit": 1,
+        "entity_typed:EarthOrbit": 1
+      }
+    },
+    "c_l1": {
+      "triples": 46,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 4,
+        "entity_typed:Payload": 6,
+        "entity_typed:Orbit": 1,
+        "entity_typed:EarthOrbit": 1
+      }
+    },
+    "c_full": {
+      "triples": 46,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 4,
+        "entity_typed:Payload": 6,
+        "entity_typed:Orbit": 1,
+        "entity_typed:EarthOrbit": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [
+        {
+          "local_id": "orbit_norad_54255",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 91.21
+          }
+        },
+        {
+          "local_id": "obj_norad_54255",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2022-155E",
+            "hasObjectName": "JILIN-1 GAOFEN 03D52",
+            "hasOperatorName": "PRC",
+            "hasOrbit": "orbit_norad_54255"
+          },
+          "_linked": {
+            "norad": 54255,
+            "method": "cospar",
+            "satcat_name": "JILIN-1 GAOFEN 03D52",
+            "object_type": "PAY",
+            "launch_date": "2022-11-16"
+          }
+        },
+        {
+          "local_id": "orbit_norad_54257",
+          "class": "Orbit",
+          "slots": {}
+        },
+        {
+          "local_id": "obj_norad_54257",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2022-156A",
+            "hasObjectName": "ORION",
+            "hasOperatorName": "US",
+            "hasOrbit": "orbit_norad_54257"
+          },
+          "_linked": {
+            "norad": 54257,
+            "method": "cospar",
+            "satcat_name": "ORION",
+            "object_type": "PAY",
+            "launch_date": "2022-11-16"
+          }
+        },
+        {
+          "local_id": "orbit_norad_54259",
+          "class": "EarthOrbit",
+          "slots": {
+            "hasOrbitType": "GEO",
+            "hasOrbitalPeriod": 1436.11
+          }
+        },
+        {
+          "local_id": "obj_norad_54259",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2022-157A",
+            "hasObjectName": "EUTELSAT 10B",
+            "hasOperatorName": "EUTE",
+            "hasOrbit": "orbit_norad_54259"
+          },
+          "_linked": {
+            "norad": 54259,
+            "method": "cospar",
+            "satcat_name": "EUTELSAT 10B",
+            "object_type": "PAY",
+            "launch_date": "2022-11-23"
+          }
+        },
+        {
+          "local_id": "orbit_norad_54361",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 99.52
+          }
+        },
+        {
+          "local_id": "obj_norad_54361",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2022-158A",
+            "hasObjectName": "EOS-6 (OCEANSAT-3)",
+            "hasOperatorName": "IND",
+            "hasOrbit": "orbit_norad_54361"
+          },
+          "_linked": {
+            "norad": 54361,
+            "method": "cospar",
+            "satcat_name": "EOS-6 (OCEANSAT-3)",
+            "object_type": "PAY",
+            "launch_date": "2022-11-26"
+          }
+        },
+        {
+          "local_id": "orbit_norad_54362",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 92.27
+          }
+        },
+        {
+          "local_id": "obj_norad_54362",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2022-158B",
+            "hasObjectName": "OBJECT B",
+            "hasOperatorName": "TBD",
+            "hasOrbit": "orbit_norad_54362"
+          },
+          "_linked": {
+            "norad": 54362,
+            "method": "cospar",
+            "satcat_name": "OBJECT B",
+            "object_type": "PAY",
+            "launch_date": "2022-11-26"
+          }
+        },
+        {
+          "local_id": "orbit_norad_54371",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 90.35
+          }
+        },
+        {
+          "local_id": "obj_norad_54371",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2022-159A",
+            "hasObjectName": "DRAGON CRS-26",
+            "hasOperatorName": "US",
+            "hasOrbit": "orbit_norad_54371"
+          },
+          "_linked": {
+            "norad": 54371,
+            "method": "cospar",
+            "satcat_name": "DRAGON CRS-26",
+            "object_type": "PAY",
+            "launch_date": "2022-11-26"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

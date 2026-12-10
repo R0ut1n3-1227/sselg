@@ -1,0 +1,78 @@
+{
+  "text_id": "ssee_01067",
+  "issue": "ODQNv22i1",
+  "page": 2,
+  "split": "train",
+  "tags": [
+    "DetectionEvent"
+  ],
+  "text": "35500 35550 35600 35650 35700 35750 35800 35850 35900 35950 36000 80 90 100 110 120 2017.00 2017.08 2017.17 2017.25 2017.33 2017.42 2017.50 2017.58 2017.67 2017.75 2017.83 2017.92 2018.00 altitude [km] subsatellite longitude [°] time [YYYY.Y] TELKOM‐1 (SSN 25880, 1999‐042A) subsatellite longitude [o] apogee alt [km] perigee alt. [km] Space Debris Sensor Launches Aboard SpaceX-13 continued on page 3",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 1,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.54
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_01067",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

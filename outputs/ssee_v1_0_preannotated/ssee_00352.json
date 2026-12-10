@@ -1,0 +1,114 @@
+{
+  "text_id": "ssee_00352",
+  "issue": "ODQNv27i3",
+  "page": 9,
+  "split": "dev",
+  "tags": [
+    "OrbitManeuverEvent"
+  ],
+  "text": "The resident spacecraft occupied these bands as of 01 June 2023, though maneuvers and natural decay for spacecraft incapable of station keeping maneuvers mean that these spacecraft have occupied other or adjacent altitude continued from page 8 Debris Evolution Altitude Band Name Altitude Band Range [km] Noteworthy Residents International Designator Satellite Catalog Number Satellite Owner(s) HSF low 380-400 Chinese Space Station (CSS, Tianhe-1) 2021-035A 48274 PRC HSF high 400-420 International Space Station (ISS) 1998-067A 25544 USA, Canada, ESA, Japan, CIS HST 520-540 Hubble Space Station 1990-037B 20580 USA “C-Train” 680-700 CloudSat, CALIPSO 2006-016A, B 29107, 29108 USA “A-Train” 700-720 Aqua, Aura, OCO-2, GCOM-W1 Various Various USA, Japan Table 2. High value human spaceflight and robotic mission operational altitude bands (01 June 2023). Note Human Spaceflight (HSF) bands; the “A-Train” is the common nickname of the Afternoon Earth observer constellation. The colloquial “C-Train” acknowledges the first letter of the names of the Earth observing spacecraft resident in this slightly lower orbit. Figure 3.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 103,
+        "latency_s": 1.81
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 50,
+        "latency_s": 1.0
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 75,
+        "latency_s": 1.43
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 69,
+        "latency_s": 1.27
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 83,
+        "latency_s": 1.52
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00352",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

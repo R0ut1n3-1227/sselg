@@ -1,0 +1,1752 @@
+[
+ {
+  "u": "FragmentationEvent⟨Payload⟩",
+  "v": "CollisionRiskEvent⟨Payload⟩[Warning]",
+  "type": "E_pos",
+  "weight": 2,
+  "n_source_docs": 2,
+  "source_doc_ids": "ssee_00081,ssee_00645",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "direct_extraction"
+ },
+ {
+  "u": "FragmentationEvent⟨Payload⟩",
+  "v": "CollisionRiskEvent⟨Payload⟩[Warning]",
+  "type": "E_seq",
+  "weight": 2,
+  "n_source_docs": 2,
+  "source_doc_ids": "ssee_00645,ssee_00912",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "FragmentationEvent⟨Payload⟩",
+  "v": "DetectionEvent⟨Payload×SpaceDebris⟩",
+  "type": "E_pos",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00216",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "direct_extraction"
+ },
+ {
+  "u": "FragmentationEvent⟨Payload⟩",
+  "v": "DetectionEvent⟨Payload×SpaceDebris⟩",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00216",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "FragmentationEvent⟨Payload⟩",
+  "v": "FragmentationEvent⟨Orbit⟩",
+  "type": "E_pos",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00256",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "direct_extraction"
+ },
+ {
+  "u": "FragmentationEvent⟨Payload⟩",
+  "v": "FragmentationEvent⟨SpaceObject⟩",
+  "type": "E_pos",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00415",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "direct_extraction"
+ },
+ {
+  "u": "FragmentationEvent⟨Payload⟩",
+  "v": "FragmentationEvent⟨SpaceObject⟩",
+  "type": "E_inh",
+  "weight": 3,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00645",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "direct_extraction"
+ },
+ {
+  "u": "FragmentationEvent⟨Payload⟩",
+  "v": "FragmentationEvent⟨SpaceObject⟩",
+  "type": "E_seq",
+  "weight": 4,
+  "n_source_docs": 4,
+  "source_doc_ids": "ssee_00174,ssee_00645,ssee_01084,ssee_01094",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "FragmentationEvent⟨Payload⟩",
+  "v": "FragmentationEvent⟨SpaceDebris⟩",
+  "type": "E_pos",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_01084",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "direct_extraction"
+ },
+ {
+  "u": "FragmentationEvent⟨Payload⟩",
+  "v": "OrbitManeuverEvent⟨SpaceObject⟩[Avoidance]",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00054",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "FragmentationEvent⟨Payload⟩",
+  "v": "FragmentationEvent⟨RocketBody⟩",
+  "type": "E_seq",
+  "weight": 4,
+  "n_source_docs": 3,
+  "source_doc_ids": "ssee_00081,ssee_00095,ssee_00235",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "FragmentationEvent⟨Payload⟩",
+  "v": "OrbitManeuverEvent⟨Payload⟩",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00998",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "FragmentationEvent⟨Payload⟩",
+  "v": "DetectionEvent⟨SpaceObject⟩",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00159",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "FragmentationEvent⟨Payload⟩",
+  "v": "FragmentationEvent⟨Satellite⟩",
+  "type": "E_seq",
+  "weight": 2,
+  "n_source_docs": 2,
+  "source_doc_ids": "ssee_00192,ssee_00459",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "FragmentationEvent⟨Payload⟩",
+  "v": "DetectionEvent⟨Payload⟩",
+  "type": "E_seq",
+  "weight": 2,
+  "n_source_docs": 2,
+  "source_doc_ids": "ssee_00220,ssee_00446",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "FragmentationEvent⟨Payload⟩",
+  "v": "DetectionEvent⟨Satellite⟩",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00387",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "FragmentationEvent⟨Payload⟩",
+  "v": "TrackingEvent⟨SpaceObject⟩",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00503",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "FragmentationEvent⟨Payload⟩",
+  "v": "DetectionEvent⟨SpaceDebris⟩",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00583",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "OrbitManeuverEvent⟨Payload⟩[Avoidance]",
+  "v": "CollisionRiskEvent⟨Payload×SpaceDebris⟩[Warning]",
+  "type": "E_inh",
+  "weight": 2,
+  "n_source_docs": 2,
+  "source_doc_ids": "ssee_00054,ssee_01103",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "direct_extraction"
+ },
+ {
+  "u": "OrbitManeuverEvent⟨Payload⟩[Avoidance]",
+  "v": "CollisionRiskEvent⟨Payload×SpaceDebris⟩[Warning]",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_01103",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "OrbitManeuverEvent⟨Payload⟩[Avoidance]",
+  "v": "CollisionRiskEvent⟨Satellite×SpaceObject⟩[Warning]",
+  "type": "E_pos",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00069",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "direct_extraction"
+ },
+ {
+  "u": "OrbitManeuverEvent⟨Payload⟩[Avoidance]",
+  "v": "CollisionRiskEvent⟨Payload×SpaceObject⟩[Warning]",
+  "type": "E_inh",
+  "weight": 2,
+  "n_source_docs": 2,
+  "source_doc_ids": "ssee_00081,ssee_00132",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "direct_extraction"
+ },
+ {
+  "u": "OrbitManeuverEvent⟨Payload⟩[Avoidance]",
+  "v": "CollisionRiskEvent⟨Payload×SpaceObject⟩[Warning]",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00132",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "OrbitManeuverEvent⟨Payload⟩[Avoidance]",
+  "v": "OrbitManeuverEvent⟨Payload⟩",
+  "type": "E_inh",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00260",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "direct_extraction"
+ },
+ {
+  "u": "OrbitManeuverEvent⟨Payload⟩[Avoidance]",
+  "v": "OrbitManeuverEvent⟨Payload⟩",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00260",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "OrbitManeuverEvent⟨Payload⟩[Avoidance]",
+  "v": "FragmentationEvent⟨SpaceDebris⟩",
+  "type": "E_inh",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00634",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "direct_extraction"
+ },
+ {
+  "u": "OrbitManeuverEvent⟨Payload⟩[Avoidance]",
+  "v": "CollisionRiskEvent⟨Payload⟩[Warning]",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00006",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "OrbitManeuverEvent⟨Payload⟩[Avoidance]",
+  "v": "OrbitManeuverEvent⟨Satellite⟩[Avoidance]",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_01147",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "OrbitManeuverEvent⟨Payload⟩[Avoidance]",
+  "v": "FragmentationEvent⟨Payload⟩",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00054",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "OrbitManeuverEvent⟨Payload⟩[Avoidance]",
+  "v": "OrbitManeuverEvent⟨Satellite⟩[Reboost]",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00069",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "OrbitManeuverEvent⟨Payload⟩[Avoidance]",
+  "v": "CollisionRiskEvent⟨Orbit×SpaceDebris⟩[Warning]",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_01099",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "CollisionRiskEvent⟨Payload⟩[Warning]",
+  "v": "OrbitManeuverEvent⟨SpaceDebris⟩",
+  "type": "E_pos",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00175",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "direct_extraction"
+ },
+ {
+  "u": "CollisionRiskEvent⟨Payload⟩[Warning]",
+  "v": "DebrisRiskEvent⟨SpaceDebris⟩",
+  "type": "E_pos",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00861",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "direct_extraction"
+ },
+ {
+  "u": "CollisionRiskEvent⟨Payload⟩[Warning]",
+  "v": "CollisionRiskEvent⟨Payload×SpaceObject⟩[Warning]",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00081",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "CollisionRiskEvent⟨Payload⟩[Warning]",
+  "v": "FragmentationEvent⟨SpaceObject⟩",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00378",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "CollisionRiskEvent⟨Payload⟩[Warning]",
+  "v": "FragmentationEvent⟨Payload⟩",
+  "type": "E_seq",
+  "weight": 2,
+  "n_source_docs": 2,
+  "source_doc_ids": "ssee_00645,ssee_00912",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "OrbitManeuverEvent⟨Payload⟩",
+  "v": "CollisionRiskEvent⟨Payload×SpaceObject⟩[Warning]",
+  "type": "E_inh",
+  "weight": 2,
+  "n_source_docs": 2,
+  "source_doc_ids": "ssee_00037,ssee_00132",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "direct_extraction"
+ },
+ {
+  "u": "OrbitManeuverEvent⟨Payload⟩",
+  "v": "CollisionRiskEvent⟨Payload×SpaceObject⟩[Warning]",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00037",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "OrbitManeuverEvent⟨Payload⟩",
+  "v": "DebrisRiskEvent⟨SpaceObject⟩",
+  "type": "E_inh",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00037",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "direct_extraction"
+ },
+ {
+  "u": "OrbitManeuverEvent⟨Payload⟩",
+  "v": "OrbitManeuverEvent⟨SpaceObject⟩",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00011",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "OrbitManeuverEvent⟨Payload⟩",
+  "v": "OrbitManeuverEvent⟨Payload⟩[Avoidance]",
+  "type": "E_seq",
+  "weight": 2,
+  "n_source_docs": 2,
+  "source_doc_ids": "ssee_00132,ssee_01145",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "OrbitManeuverEvent⟨Payload⟩",
+  "v": "DetectionEvent⟨Orbit⟩",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00752",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "OrbitManeuverEvent⟨Payload⟩",
+  "v": "DetectionEvent⟨Payload⟩",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_01085",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "OrbitManeuverEvent⟨SpaceObject⟩",
+  "v": "FragmentationEvent⟨RocketBody⟩",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00160",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "OrbitManeuverEvent⟨SpaceObject⟩",
+  "v": "DetectionEvent⟨SpaceObject⟩",
+  "type": "E_seq",
+  "weight": 2,
+  "n_source_docs": 2,
+  "source_doc_ids": "ssee_00386,ssee_00897",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "OrbitManeuverEvent⟨SpaceObject⟩",
+  "v": "OrbitManeuverEvent⟨Payload⟩[Avoidance]",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00466",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "OrbitManeuverEvent⟨SpaceObject⟩",
+  "v": "DetectionEvent⟨Payload⟩",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00557",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "OrbitManeuverEvent⟨SpaceObject⟩",
+  "v": "OrbitManeuverEvent⟨Payload⟩",
+  "type": "E_seq",
+  "weight": 2,
+  "n_source_docs": 2,
+  "source_doc_ids": "ssee_00680,ssee_00726",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "OrbitManeuverEvent⟨SpaceObject⟩",
+  "v": "OrbitManeuverEvent⟨SpaceDebris⟩",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_01061",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "OrbitManeuverEvent⟨SpaceObject⟩",
+  "v": "DebrisRiskEvent⟨SpaceObject⟩",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_01073",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "DetectionEvent⟨SpaceObject⟩",
+  "v": "DetectionEvent⟨Satellite⟩",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00097",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "DetectionEvent⟨SpaceObject⟩",
+  "v": "DetectionEvent⟨RocketBody⟩",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00241",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "DetectionEvent⟨SpaceObject⟩",
+  "v": "TrackingEvent⟨SpaceObject⟩",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00273",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "DetectionEvent⟨SpaceObject⟩",
+  "v": "FragmentationEvent⟨Satellite⟩",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00832",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "DetectionEvent⟨SpaceObject⟩",
+  "v": "DetectionEvent⟨SpaceDebris⟩",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00833",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "DetectionEvent⟨SpaceObject⟩",
+  "v": "DetectionEvent⟨Orbit⟩",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00873",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "CollisionRiskEvent⟨SpaceObject⟩[Warning]",
+  "v": "OrbitManeuverEvent⟨SpaceObject⟩[Avoidance]",
+  "type": "E_inh",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00999",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "direct_extraction"
+ },
+ {
+  "u": "CollisionRiskEvent⟨SpaceObject⟩[Warning]",
+  "v": "OrbitManeuverEvent⟨SpaceObject⟩[Avoidance]",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00999",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "FragmentationEvent⟨RocketBody⟩",
+  "v": "DetectionEvent⟨SpaceDebris⟩",
+  "type": "E_pos",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00021",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "direct_extraction"
+ },
+ {
+  "u": "FragmentationEvent⟨RocketBody⟩",
+  "v": "DetectionEvent⟨SpaceDebris⟩",
+  "type": "E_seq",
+  "weight": 4,
+  "n_source_docs": 4,
+  "source_doc_ids": "ssee_00021,ssee_00111,ssee_00160,ssee_00322",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "FragmentationEvent⟨RocketBody⟩",
+  "v": "FragmentationEvent⟨SpaceDebris⟩",
+  "type": "E_pos",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00373",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "direct_extraction"
+ },
+ {
+  "u": "FragmentationEvent⟨RocketBody⟩",
+  "v": "FragmentationEvent⟨SpaceDebris⟩",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00373",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "FragmentationEvent⟨RocketBody⟩",
+  "v": "FragmentationEvent⟨SpaceObject⟩",
+  "type": "E_pos",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_01084",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "direct_extraction"
+ },
+ {
+  "u": "FragmentationEvent⟨RocketBody⟩",
+  "v": "FragmentationEvent⟨SpaceObject⟩",
+  "type": "E_seq",
+  "weight": 3,
+  "n_source_docs": 3,
+  "source_doc_ids": "ssee_00140,ssee_00734,ssee_01106",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "FragmentationEvent⟨RocketBody⟩",
+  "v": "OrbitManeuverEvent⟨Payload⟩[Avoidance]",
+  "type": "E_pos",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_01103",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "direct_extraction"
+ },
+ {
+  "u": "FragmentationEvent⟨RocketBody⟩",
+  "v": "OrbitManeuverEvent⟨Payload⟩[Avoidance]",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_01103",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "FragmentationEvent⟨RocketBody⟩",
+  "v": "FragmentationEvent⟨Payload⟩",
+  "type": "E_seq",
+  "weight": 3,
+  "n_source_docs": 2,
+  "source_doc_ids": "ssee_00081,ssee_01084",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "FragmentationEvent⟨RocketBody⟩",
+  "v": "CollisionRiskEvent⟨Payload⟩[Warning]",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00081",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "FragmentationEvent⟨RocketBody⟩",
+  "v": "FragmentationEvent⟨Orbit⟩",
+  "type": "E_seq",
+  "weight": 3,
+  "n_source_docs": 3,
+  "source_doc_ids": "ssee_00095,ssee_00972,ssee_01054",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "FragmentationEvent⟨RocketBody⟩",
+  "v": "DetectionEvent⟨RocketBody⟩",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00492",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "FragmentationEvent⟨RocketBody⟩",
+  "v": "FragmentationEvent⟨Satellite⟩",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_01016",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "DetectionEvent⟨SpaceDebris⟩",
+  "v": "DetectionEvent⟨SpaceObject⟩",
+  "type": "E_seq",
+  "weight": 2,
+  "n_source_docs": 2,
+  "source_doc_ids": "ssee_00025,ssee_01065",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "DetectionEvent⟨SpaceDebris⟩",
+  "v": "DebrisRiskEvent⟨SpaceDebris⟩",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00111",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "DetectionEvent⟨SpaceDebris⟩",
+  "v": "FragmentationEvent⟨Payload⟩",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00192",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "DetectionEvent⟨SpaceDebris⟩",
+  "v": "FragmentationEvent⟨SpaceDebris⟩",
+  "type": "E_seq",
+  "weight": 2,
+  "n_source_docs": 2,
+  "source_doc_ids": "ssee_00392,ssee_00738",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "DetectionEvent⟨SpaceDebris⟩",
+  "v": "SpaceEvent⟨SpaceObject⟩",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00729",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "DebrisRiskEvent⟨SpaceObject⟩",
+  "v": "DetectionEvent⟨SpaceObject⟩",
+  "type": "E_pos",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00188",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "direct_extraction"
+ },
+ {
+  "u": "DebrisRiskEvent⟨SpaceObject⟩",
+  "v": "DetectionEvent⟨SpaceObject⟩",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00188",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "CollisionRiskEvent⟨Payload×SpaceObject⟩[Warning]",
+  "v": "DebrisRiskEvent⟨SpaceObject⟩",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00037",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "CollisionRiskEvent⟨Payload×SpaceObject⟩[Warning]",
+  "v": "OrbitManeuverEvent⟨Payload⟩[Avoidance]",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00081",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "CollisionRiskEvent⟨Payload×SpaceObject⟩[Warning]",
+  "v": "OrbitManeuverEvent⟨SpaceObject⟩[Avoidance]",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00391",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "CollisionRiskEvent⟨Payload×SpaceObject⟩[Warning]",
+  "v": "OrbitManeuverEvent⟨Payload⟩",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_01145",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "CollisionRiskEvent⟨Payload×SpaceObject⟩[Warning]",
+  "v": "OrbitManeuverEvent⟨Payload⟩[Reboost]",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ms_52960_2023-07-03",
+  "source_channel": "ODQN_text|TLE_maneuver",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "OrbitManeuverEvent⟨SpaceObject⟩[Avoidance]",
+  "v": "OrbitManeuverEvent⟨SpaceObject⟩",
+  "type": "E_inh",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00249",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "direct_extraction"
+ },
+ {
+  "u": "OrbitManeuverEvent⟨SpaceObject⟩[Avoidance]",
+  "v": "OrbitManeuverEvent⟨SpaceObject⟩",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00249",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "OrbitManeuverEvent⟨Satellite⟩",
+  "v": "OrbitManeuverEvent⟨SpaceObject⟩",
+  "type": "E_inh",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00051",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "direct_extraction"
+ },
+ {
+  "u": "OrbitManeuverEvent⟨Satellite⟩",
+  "v": "OrbitManeuverEvent⟨SpaceObject⟩",
+  "type": "E_seq",
+  "weight": 2,
+  "n_source_docs": 2,
+  "source_doc_ids": "ssee_00051,ssee_00194",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "OrbitManeuverEvent⟨Satellite⟩",
+  "v": "FragmentationEvent⟨SpaceObject⟩",
+  "type": "E_pos",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_01058",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "direct_extraction"
+ },
+ {
+  "u": "OrbitManeuverEvent⟨Satellite⟩",
+  "v": "DebrisRiskEvent⟨Satellite⟩",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00082",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "FragmentationEvent⟨SpaceObject⟩",
+  "v": "FragmentationEvent⟨Payload⟩",
+  "type": "E_pos",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00112",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "direct_extraction"
+ },
+ {
+  "u": "FragmentationEvent⟨SpaceObject⟩",
+  "v": "FragmentationEvent⟨Payload⟩",
+  "type": "E_seq",
+  "weight": 2,
+  "n_source_docs": 2,
+  "source_doc_ids": "ssee_00112,ssee_00623",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "FragmentationEvent⟨SpaceObject⟩",
+  "v": "FragmentationEvent⟨RocketBody⟩",
+  "type": "E_inh",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00160",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "direct_extraction"
+ },
+ {
+  "u": "FragmentationEvent⟨SpaceObject⟩",
+  "v": "FragmentationEvent⟨RocketBody⟩",
+  "type": "E_seq",
+  "weight": 2,
+  "n_source_docs": 2,
+  "source_doc_ids": "ssee_00692,ssee_00972",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "FragmentationEvent⟨SpaceObject⟩",
+  "v": "DetectionEvent⟨SpaceObject⟩",
+  "type": "E_pos",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_01020",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "direct_extraction"
+ },
+ {
+  "u": "FragmentationEvent⟨SpaceObject⟩",
+  "v": "DetectionEvent⟨SpaceObject⟩",
+  "type": "E_seq",
+  "weight": 2,
+  "n_source_docs": 2,
+  "source_doc_ids": "ssee_00107,ssee_01020",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "FragmentationEvent⟨SpaceObject⟩",
+  "v": "OrbitManeuverEvent⟨Satellite⟩",
+  "type": "E_seq",
+  "weight": 2,
+  "n_source_docs": 2,
+  "source_doc_ids": "ssee_00917,ssee_01058",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "FragmentationEvent⟨SpaceObject⟩",
+  "v": "CollisionRiskEvent⟨Payload⟩[Warning]",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00771",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "FragmentationEvent⟨SpaceObject⟩",
+  "v": "FragmentationEvent⟨Orbit⟩",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00968",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "FragmentationEvent⟨SpaceObject⟩",
+  "v": "FragmentationEvent⟨SpaceDebris⟩",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_01084",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "FragmentationEvent⟨SpaceDebris⟩",
+  "v": "CollisionRiskEvent⟨Payload×SpaceDebris⟩[Warning]",
+  "type": "E_pos",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00054",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "direct_extraction"
+ },
+ {
+  "u": "FragmentationEvent⟨SpaceDebris⟩",
+  "v": "CollisionRiskEvent⟨Payload×SpaceDebris⟩[Warning]",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00054",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "FragmentationEvent⟨SpaceDebris⟩",
+  "v": "CollisionRiskEvent⟨Satellite×SpaceObject⟩[Warning]",
+  "type": "E_pos",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00069",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "direct_extraction"
+ },
+ {
+  "u": "FragmentationEvent⟨SpaceDebris⟩",
+  "v": "OrbitManeuverEvent⟨Payload⟩[Avoidance]",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00069",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "FragmentationEvent⟨SpaceDebris⟩",
+  "v": "DetectionEvent⟨SpaceObject⟩",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00392",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "FragmentationEvent⟨SpaceDebris⟩",
+  "v": "OrbitManeuverEvent⟨SpaceDebris⟩[Avoidance]",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00634",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "FragmentationEvent⟨SpaceDebris⟩",
+  "v": "DetectionEvent⟨SpaceDebris⟩",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00671",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "FragmentationEvent⟨SpaceDebris⟩",
+  "v": "FragmentationEvent⟨SpaceObject⟩",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00968",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "CollisionRiskEvent⟨Payload×SpaceDebris⟩[Warning]",
+  "v": "OrbitManeuverEvent⟨Payload⟩[Avoidance]",
+  "type": "E_pos",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_01103",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "direct_extraction"
+ },
+ {
+  "u": "CollisionRiskEvent⟨Payload×SpaceDebris⟩[Warning]",
+  "v": "OrbitManeuverEvent⟨Payload⟩[Avoidance]",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00054",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "CollisionRiskEvent⟨Payload×SpaceDebris⟩[Warning]",
+  "v": "CollisionRiskEvent⟨Payload⟩[Warning]",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00602",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "CollisionRiskEvent⟨Payload×SpaceDebris⟩[Warning]",
+  "v": "FragmentationEvent⟨SpaceObject⟩",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_01103",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "CollisionRiskEvent⟨Payload×SpaceDebris⟩[Warning]",
+  "v": "OrbitManeuverEvent⟨Payload⟩[Reboost]",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ms_35114_2021-12-03",
+  "source_channel": "ODQN_text|TLE_maneuver",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "CollisionRiskEvent⟨Payload×SpaceDebris⟩[Warning]",
+  "v": "ApproachEvent⟨Payload×SpaceDebris⟩",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ms_35114_2022-03-17",
+  "source_channel": "ODQN_text|SGP4_approach",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "FragmentationEvent⟨Satellite⟩",
+  "v": "DetectionEvent⟨Payload⟩",
+  "type": "E_pos",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00446",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "direct_extraction"
+ },
+ {
+  "u": "FragmentationEvent⟨Satellite⟩",
+  "v": "CollisionRiskEvent⟨Orbit⟩[Warning]",
+  "type": "E_pos",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00849",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "direct_extraction"
+ },
+ {
+  "u": "FragmentationEvent⟨Satellite⟩",
+  "v": "FragmentationEvent⟨SpaceObject⟩",
+  "type": "E_pos",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00911",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "direct_extraction"
+ },
+ {
+  "u": "FragmentationEvent⟨Satellite⟩",
+  "v": "FragmentationEvent⟨SpaceObject⟩",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00911",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "FragmentationEvent⟨Satellite⟩",
+  "v": "DetectionEvent⟨SpaceDebris⟩",
+  "type": "E_seq",
+  "weight": 2,
+  "n_source_docs": 2,
+  "source_doc_ids": "ssee_00192,ssee_00392",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "OrbitManeuverEvent⟨Satellite⟩[Reboost]",
+  "v": "CollisionRiskEvent⟨Satellite×SpaceObject⟩[Warning]",
+  "type": "E_inh",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00069",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "direct_extraction"
+ },
+ {
+  "u": "OrbitManeuverEvent⟨Satellite⟩[Reboost]",
+  "v": "CollisionRiskEvent⟨Satellite×SpaceObject⟩[Warning]",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00069",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "DebrisRiskEvent⟨Satellite⟩",
+  "v": "DebrisRiskEvent⟨SpaceObject⟩",
+  "type": "E_pos",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00082",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "direct_extraction"
+ },
+ {
+  "u": "DebrisRiskEvent⟨SpaceDebris⟩",
+  "v": "FragmentationEvent⟨RocketBody⟩",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00111",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "FragmentationEvent⟨Orbit⟩",
+  "v": "CollisionRiskEvent⟨Orbit×Payload⟩[Warning]",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00567",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "DetectionEvent⟨Satellite⟩",
+  "v": "DetectionEvent⟨Orbit⟩",
+  "type": "E_pos",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00752",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "direct_extraction"
+ },
+ {
+  "u": "DetectionEvent⟨Satellite⟩",
+  "v": "OrbitManeuverEvent⟨Payload⟩",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00752",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "CollisionRiskEvent⟨Orbit×SpaceObject⟩[Warning]",
+  "v": "CollisionRiskEvent⟨SpaceObject⟩[Warning]",
+  "type": "E_pos",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00106",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "direct_extraction"
+ },
+ {
+  "u": "DebrisRiskEvent⟨Payload⟩",
+  "v": "TrackingEvent⟨SpaceObject⟩",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00975",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "DebrisRiskEvent⟨Payload⟩",
+  "v": "FragmentationEvent⟨Satellite⟩",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_01128",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "TrackingEvent⟨SpaceObject⟩",
+  "v": "OrbitManeuverEvent⟨SpaceDebris⟩",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00503",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "DetectionEvent⟨Payload⟩",
+  "v": "TrackingEvent⟨Payload⟩",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00133",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "DetectionEvent⟨Payload⟩",
+  "v": "FragmentationEvent⟨Payload⟩",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00256",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "DetectionEvent⟨Payload⟩",
+  "v": "FragmentationEvent⟨Satellite⟩",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00446",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "OrbitManeuverEvent⟨SpaceDebris⟩",
+  "v": "TrackingEvent⟨SpaceObject⟩",
+  "type": "E_inh",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00503",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "direct_extraction"
+ },
+ {
+  "u": "OrbitManeuverEvent⟨SpaceDebris⟩",
+  "v": "CollisionRiskEvent⟨Satellite×SpaceDebris⟩[Warning]",
+  "type": "E_inh",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_01099",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "direct_extraction"
+ },
+ {
+  "u": "OrbitManeuverEvent⟨SpaceDebris⟩",
+  "v": "OrbitManeuverEvent⟨Payload⟩[Avoidance]",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_01099",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "OrbitManeuverEvent⟨SpaceDebris⟩",
+  "v": "CollisionRiskEvent⟨SpaceDebris⟩[Warning]",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_01061",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "DetectionEvent⟨Orbit⟩",
+  "v": "DetectionEvent⟨SpaceObject⟩",
+  "type": "E_seq",
+  "weight": 2,
+  "n_source_docs": 2,
+  "source_doc_ids": "ssee_00357,ssee_00838",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "DetectionEvent⟨Orbit⟩",
+  "v": "OrbitManeuverEvent⟨Payload⟩[Avoidance]",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00893",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "DetectionEvent⟨RocketBody⟩",
+  "v": "FragmentationEvent⟨SpaceObject⟩",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00241",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "DetectionEvent⟨RocketBody⟩",
+  "v": "FragmentationEvent⟨RocketBody⟩",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00492",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "CollisionRiskEvent⟨Orbit⟩[Warning]",
+  "v": "OrbitManeuverEvent⟨Orbit⟩",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_01099",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "OrbitManeuverEvent⟨Orbit⟩",
+  "v": "OrbitManeuverEvent⟨SpaceDebris⟩",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_01099",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "CollisionRiskEvent⟨Satellite⟩[Warning]",
+  "v": "FragmentationEvent⟨RocketBody⟩",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00381",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "CollisionRiskEvent⟨Satellite⟩[Warning]",
+  "v": "CollisionRiskEvent⟨Payload×SpaceDebris⟩[Warning]",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_01071",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "CollisionRiskEvent⟨Orbit×SpaceDebris⟩[Warning]",
+  "v": "CollisionRiskEvent⟨Orbit⟩[Warning]",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_01099",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "OrbitManeuverEvent⟨SpaceDebris⟩[Avoidance]",
+  "v": "CollisionRiskEvent⟨Payload×Satellite⟩[Warning]",
+  "type": "E_inh",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_01147",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "direct_extraction"
+ },
+ {
+  "u": "OrbitManeuverEvent⟨SpaceDebris⟩[Avoidance]",
+  "v": "OrbitManeuverEvent⟨Payload⟩[Avoidance]",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00634",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "OrbitManeuverEvent⟨Satellite⟩[Avoidance]",
+  "v": "CollisionRiskEvent⟨Payload×Satellite⟩[Warning]",
+  "type": "E_inh",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_01147",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "direct_extraction"
+ },
+ {
+  "u": "OrbitManeuverEvent⟨Satellite⟩[Avoidance]",
+  "v": "OrbitManeuverEvent⟨SpaceDebris⟩[Avoidance]",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_01147",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "OrbitManeuverEvent⟨Payload⟩[Reboost]",
+  "v": "ApproachEvent⟨Payload×SpaceDebris⟩",
+  "type": "E_pos",
+  "weight": 4,
+  "n_source_docs": 4,
+  "source_doc_ids": "ms_35114_2021-11-10,ms_35114_2021-12-03,ms_35114_2022-03-17,ms_35114_2022-10-24",
+  "source_channel": "SGP4_approach|TLE_maneuver",
+  "derived_by_rule": "R3"
+ },
+ {
+  "u": "OrbitManeuverEvent⟨Payload⟩[Reboost]",
+  "v": "ApproachEvent⟨Payload×SpaceDebris⟩",
+  "type": "E_seq",
+  "weight": 3,
+  "n_source_docs": 3,
+  "source_doc_ids": "ms_35114_2021-11-10,ms_35114_2021-12-03,ms_35114_2022-10-24",
+  "source_channel": "SGP4_approach|TLE_maneuver",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "OrbitManeuverEvent⟨Payload⟩[Reboost]",
+  "v": "ApproachEvent⟨Payload×SpaceObject⟩",
+  "type": "E_pos",
+  "weight": 5,
+  "n_source_docs": 5,
+  "source_doc_ids": "ms_52960_2022-10-24,ms_52960_2022-12-21,ms_52960_2023-04-19,ms_52960_2023-07-03,ms_52960_2023-07-26",
+  "source_channel": "SGP4_approach|TLE_maneuver",
+  "derived_by_rule": "R3"
+ },
+ {
+  "u": "OrbitManeuverEvent⟨Payload⟩[Reboost]",
+  "v": "ApproachEvent⟨Payload×SpaceObject⟩",
+  "type": "E_seq",
+  "weight": 5,
+  "n_source_docs": 5,
+  "source_doc_ids": "ms_52960_2022-10-24,ms_52960_2022-12-21,ms_52960_2023-04-19,ms_52960_2023-07-03,ms_52960_2023-07-26",
+  "source_channel": "SGP4_approach|TLE_maneuver",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "OrbitManeuverEvent⟨Payload⟩[Reboost]",
+  "v": "CollisionRiskEvent⟨Payload×SpaceDebris⟩[Warning]",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ms_35114_2022-03-17",
+  "source_channel": "ODQN_text|TLE_maneuver",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "ApproachEvent⟨Payload×SpaceDebris⟩",
+  "v": "CollisionRiskEvent⟨Payload×SpaceDebris⟩[Warning]",
+  "type": "E_pos",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ms_35114_2021-11-10",
+  "source_channel": "ODQN_text|SGP4_approach",
+  "derived_by_rule": "R4"
+ },
+ {
+  "u": "ApproachEvent⟨Payload×SpaceDebris⟩",
+  "v": "CollisionRiskEvent⟨Payload×SpaceDebris⟩[Warning]",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ms_35114_2021-11-10",
+  "source_channel": "ODQN_text|SGP4_approach",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "ApproachEvent⟨Payload×SpaceDebris⟩",
+  "v": "CollisionRiskEvent⟨Payload×SpaceDebris×SpaceObject⟩[Warning]",
+  "type": "E_pos",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ms_35114_2022-10-24",
+  "source_channel": "ODQN_text|SGP4_approach",
+  "derived_by_rule": "R4"
+ },
+ {
+  "u": "ApproachEvent⟨Payload×SpaceDebris⟩",
+  "v": "CollisionRiskEvent⟨Payload×SpaceDebris×SpaceObject⟩[Warning]",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ms_35114_2022-10-24",
+  "source_channel": "ODQN_text|SGP4_approach",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "ApproachEvent⟨Payload×SpaceObject⟩",
+  "v": "CollisionRiskEvent⟨Payload×SpaceDebris×SpaceObject⟩[Warning]",
+  "type": "E_pos",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ms_52960_2022-10-24",
+  "source_channel": "ODQN_text|SGP4_approach",
+  "derived_by_rule": "R4"
+ },
+ {
+  "u": "ApproachEvent⟨Payload×SpaceObject⟩",
+  "v": "CollisionRiskEvent⟨Payload×SpaceDebris×SpaceObject⟩[Warning]",
+  "type": "E_seq",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ms_52960_2022-10-24",
+  "source_channel": "ODQN_text|SGP4_approach",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "ApproachEvent⟨Payload×SpaceObject⟩",
+  "v": "CollisionRiskEvent⟨Payload×SpaceObject⟩[Warning]",
+  "type": "E_pos",
+  "weight": 4,
+  "n_source_docs": 4,
+  "source_doc_ids": "ms_52960_2022-12-21,ms_52960_2023-04-19,ms_52960_2023-07-26,ms_52960_2023-08-06",
+  "source_channel": "ODQN_text|SGP4_approach",
+  "derived_by_rule": "R4"
+ },
+ {
+  "u": "ApproachEvent⟨Payload×SpaceObject⟩",
+  "v": "CollisionRiskEvent⟨Payload×SpaceObject⟩[Warning]",
+  "type": "E_seq",
+  "weight": 4,
+  "n_source_docs": 4,
+  "source_doc_ids": "ms_52960_2022-12-21,ms_52960_2023-04-19,ms_52960_2023-07-26,ms_52960_2023-08-06",
+  "source_channel": "ODQN_text|SGP4_approach",
+  "derived_by_rule": "R1/R2"
+ },
+ {
+  "u": "ResponseMeasure⟨ResponseMeasure⟩",
+  "v": "DebrisRiskEvent⟨SpaceObject⟩",
+  "type": "E_inh",
+  "weight": 2,
+  "n_source_docs": 2,
+  "source_doc_ids": "ssee_00033,ssee_00327",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "direct_extraction"
+ },
+ {
+  "u": "ResponseMeasure⟨ResponseMeasure⟩",
+  "v": "FragmentationEvent⟨SpaceObject⟩",
+  "type": "E_inh",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00107",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "direct_extraction"
+ },
+ {
+  "u": "ResponseMeasure⟨ResponseMeasure⟩",
+  "v": "DetectionEvent⟨Payload⟩",
+  "type": "E_inh",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00519",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "direct_extraction"
+ },
+ {
+  "u": "ResponseMeasure⟨ResponseMeasure⟩",
+  "v": "CollisionRiskEvent⟨Payload×SpaceDebris⟩[Warning]",
+  "type": "E_inh",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_01103",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "direct_extraction"
+ },
+ {
+  "u": "AvoidanceMeasure⟨ResponseMeasure⟩",
+  "v": "CollisionRiskEvent⟨Payload⟩[Warning]",
+  "type": "E_inh",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00081",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "direct_extraction"
+ },
+ {
+  "u": "AvoidanceMeasure⟨ResponseMeasure⟩",
+  "v": "CollisionRiskEvent⟨Orbit×SpaceDebris⟩[Warning]",
+  "type": "E_inh",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00403",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "direct_extraction"
+ },
+ {
+  "u": "AvoidanceMeasure⟨ResponseMeasure⟩",
+  "v": "DetectionEvent⟨Orbit⟩",
+  "type": "E_inh",
+  "weight": 1,
+  "n_source_docs": 1,
+  "source_doc_ids": "ssee_00893",
+  "source_channel": "ODQN_text",
+  "derived_by_rule": "direct_extraction"
+ },
+ {
+  "u": "State:Normal",
+  "v": "State:Attention",
+  "type": "E_state",
+  "weight": 1486,
+  "n_source_docs": 1,
+  "source_doc_ids": "kelvins_full_13154",
+  "source_channel": "Kelvins_CDM",
+  "derived_by_rule": "B3"
+ },
+ {
+  "u": "State:Normal",
+  "v": "State:Warning",
+  "type": "E_state",
+  "weight": 15,
+  "n_source_docs": 1,
+  "source_doc_ids": "kelvins_full_13154",
+  "source_channel": "Kelvins_CDM",
+  "derived_by_rule": "B3"
+ },
+ {
+  "u": "State:Attention",
+  "v": "State:Normal",
+  "type": "E_state",
+  "weight": 3391,
+  "n_source_docs": 1,
+  "source_doc_ids": "kelvins_full_13154",
+  "source_channel": "Kelvins_CDM",
+  "derived_by_rule": "B3"
+ },
+ {
+  "u": "State:Attention",
+  "v": "State:Warning",
+  "type": "E_state",
+  "weight": 104,
+  "n_source_docs": 1,
+  "source_doc_ids": "kelvins_full_13154",
+  "source_channel": "Kelvins_CDM",
+  "derived_by_rule": "B3"
+ },
+ {
+  "u": "State:Warning",
+  "v": "State:Normal",
+  "type": "E_state",
+  "weight": 50,
+  "n_source_docs": 1,
+  "source_doc_ids": "kelvins_full_13154",
+  "source_channel": "Kelvins_CDM",
+  "derived_by_rule": "B3"
+ },
+ {
+  "u": "State:Warning",
+  "v": "State:Attention",
+  "type": "E_state",
+  "weight": 133,
+  "n_source_docs": 1,
+  "source_doc_ids": "kelvins_full_13154",
+  "source_channel": "Kelvins_CDM",
+  "derived_by_rule": "B3"
+ }
+]

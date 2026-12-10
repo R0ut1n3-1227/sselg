@@ -1,0 +1,114 @@
+{
+  "text_id": "ssee_00767",
+  "issue": "ODQNv18i3",
+  "page": 6,
+  "split": "test",
+  "tags": [
+    "TrackingEvent"
+  ],
+  "text": "The agenda on the first day focused on the difficulties and uncertainties in future After a one-year hiatus, NASA’s Orbital Debris Program Office (ODPO) and Department of Defense (DoD) stakeholders concerned with orbital debris resumed the annual NASA-DoD Orbital Debris Working Group (ODWG) meeting series on 21 April 2014. The ODWG originated in recommendations by interagency panels, who reviewed U.S. Government orbital debris activities in the late 1980s and early 1990s. The one-day meeting reviews activities and research in OD of mutual interest to both NASA and the DoD. Conducted in a virtual meeting setting, NASA was represented by ODPO civil servant, Jacobs, and subcontractor staff as well as other interested parties, Goddard Space Flight Center civil servants and contractors, Marshall Space Flight Center’s Meteoroid Environment Office, and NASA Headquarters’ Office of Safety and Mission Assurance (HQ OSMA). Participants from HQ Air Force Space Command (HQ AFSPC) and DoD contractors formed the DoD contingent. Following welcomes and introductions, the morning session featured four DoD presentations and one NASA presentation. The topics were: (1) the C-band Radar Relocation Project; (2) the Space Fence Program; (3) the Space Surveillance Telescope (SST); (4) Space Surveillance Network (SSN) Site Performance Metrics; and (5) the release of the NASA Orbital Debris Engineering Model (ORDEM) 3.0.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 71,
+        "latency_s": 1.56
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 46,
+        "latency_s": 0.84
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 72,
+        "latency_s": 1.33
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 72,
+        "latency_s": 1.33
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 73,
+        "latency_s": 1.4
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00767",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

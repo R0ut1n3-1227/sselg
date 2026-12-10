@@ -1,0 +1,159 @@
+{
+  "text_id": "ssee_00607",
+  "issue": "ODQNv19i1",
+  "page": 4,
+  "split": "train",
+  "tags": [
+    "DebrisRiskEvent",
+    "ResponseMeasure"
+  ],
+  "text": "The combination of this ground-based telescope with optical telescopes, including the Meter Class Autonomous Telescope (MCAT) on Ascension Island (under construction) and telescopes in Chile, yields spectral coverage ranging from 0.3 – 25 µm (Figure 3). Through access to these telescopes, orbital debris is now being studied in depth across a wider wavelength range in the visible and IR than ever previously studied by ODPO. When combined with either catalogued or simultaneously obtained visible photometry, changes in the objects’ albedo across the electromagnetic spectrum will provide further insight into material types and sizes. By expanding the methods for surveying, detecting, and characterizing orbital debris, we can better model the debris environment and ultimately gain insight into how to mitigate potential collisions for future missions [1].",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 83,
+        "latency_s": 2.66
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 303,
+        "latency_s": 5.14
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 92,
+        "latency_s": 1.61
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00607",
+    "b_v1": {
+      "triples": 6,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 1,
+      "violations_by_shape": {
+        "EventDataEvidenceShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "EventDataEvidenceShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00607/e1",
+          "message": "空间事件缺少数据证据（detectedFromData 或 supportedByData）",
+          "path": null,
+          "value": "https://w3id.org/tc-sssao/inst/ssee_00607/e1",
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ObservationSystem": 1,
+        "entity_typed:ResponseMeasure": 1
+      }
+    },
+    "c_l1": {
+      "triples": 2,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 1,
+      "violations_by_shape": {
+        "ResponseMeasureEventShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "ResponseMeasureEventShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00607/c1_rm1",
+          "message": "响应措施未响应任何空间事件（respondsToEvent）",
+          "path": "respondsToEvent",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ResponseMeasure": 1
+      }
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 1,
+        "formal_ran": true,
+        "p_codes": []
+      },
+      {
+        "k": 1,
+        "n_violations": 1,
+        "formal_ran": true,
+        "p_codes": [],
+        "n_instructions": 1
+      },
+      {
+        "k": 2,
+        "n_violations": 1,
+        "formal_ran": true,
+        "p_codes": [],
+        "n_instructions": 1
+      },
+      {
+        "k": 3,
+        "n_violations": 1,
+        "formal_ran": true,
+        "p_codes": [],
+        "n_instructions": 1
+      },
+      {
+        "k": "prune",
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 悬空对象引用删除: c1_rm1.respondsToEvent ['e1']",
+      "L1 删除无数据观测系统: c1_os1（页面无事件）",
+      "L2 轮次: targets=['c1_rm1'] finish=stop 3.7s patched=OK",
+      "L2 轮次: targets=['c1_rm1'] finish=stop 3.6s patched=OK",
+      "L2 轮次: targets=['c1_rm1'] finish=stop 3.7s patched=OK",
+      "确定性裁剪: 删无响应措施实体 ['c1_rm1']",
+      "确定性裁剪: 删因果 [] 删事件 []; 事件 0→0, 因果 0→0"
+    ],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

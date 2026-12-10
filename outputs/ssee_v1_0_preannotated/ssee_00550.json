@@ -1,0 +1,114 @@
+{
+  "text_id": "ssee_00550",
+  "issue": "ODQNv21i2",
+  "page": 2,
+  "split": "train",
+  "tags": [
+    "DetectionEvent"
+  ],
+  "text": "Gene started at the NASA Johnson Space Center (JSC) in 1982, working as a contractor for Lockheed Martin. In 1985,Gene received his M.S. in Physics at the University of Houston, and joined NASA the following year. His earliest work at JSC involved studying the Space Shuttle’s sonic boom for its environmental impact. During his 30 years supporting ODPO, Gene specialized in groundbased and in situ debris measurement activities. As Lead Scientist for Orbital Debris Measurements, he led development of the Haystack radar project to characterize sub-centimeter debris in low Earth orbit. Gene also was coinvestigator for the OD Radar Calibration Spheres (ODERACS) payload and principal investigator for ODERACS II, which deployed spheres and dipoles to verify calibration of Haystack and other radars and optical telescopes. In 2000, Gene conceived the idea of a meterclass autonomous telescope (MCAT) and spent the next 15 years shepherding the MCAT project, completed on Ascension Island in June 2015. To recognize his contribution, MCAT has been named the Eugene Stansbery telescope in his honor. On 30 June 2011, Gene received the NASA Exceptional Service Medal for “dedication, leadership, and creativity in establishing international preeminence in orbital debris observation, measurement, analysis, and modeling at NASA” (see Figure 2).",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 74,
+        "latency_s": 1.38
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 70,
+        "latency_s": 1.27
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 128,
+        "latency_s": 2.28
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.38
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 86,
+        "latency_s": 1.51
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00550",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

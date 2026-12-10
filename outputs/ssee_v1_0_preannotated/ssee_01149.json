@@ -1,0 +1,244 @@
+{
+  "text_id": "ssee_01149",
+  "issue": "ODQNv29i3",
+  "page": 1,
+  "split": "train",
+  "tags": [
+    "OrbitManeuverEvent",
+    "FragmentationEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "Overview of the Cataloged Population over the Past 20 Years 5 Meeting Reports 7 Upcoming Meetings 8 Monthly Effective Number of Objects in Earth Orbit 9 Space Missions and Satellite Box Score 10 Volume 29, Issue 3 September 2025 N A S A O R B ITAL DEBRIS PROGR A M O F F I C E M E A S U R E MENTS MODELING M I T I G A T I O N International Space Station Maneuvers Again to Avoid Debris continued on page 2 PROJECT REVIEW A. MANIS, M. MATNEY On-orbit accidental explosions are a significant contributor to the growth of the orbital debris population, comprising 214 of the 282 historical breakups that occurred as of the end of 2024 [1] (ODQNs: vol. 26, issue 3, September 2022, pp. 2; vol. 27, issue 1, March 2023, pp. 1-2; vol. 27, issue 2, June 2023, pp. 1-2; vol. 27, issue 4, October 2023, pp. 1-2; vol. 28, issue 4, October 2024, pp. 1-2; and vol. 29, issue 1, February 2025, pp. 1). A histogram of historical breakup events by year through 2024 is shown in Figure 1, including all breakup events and only accidental explosions. On average, approximately three explosions per year occurred from 1961 through 2024. In addition, fragments from accidental explosions have historically contributed over half of all cataloged fragments. Due to the historical significance of explosion events, it is important to realistically model their behavior when assessing the future evolution of the orbital debris environment. This project review summarizes a new time-dependent methodology for probabilistically assessing future explosion rates; full details are provided in [2].",
+  "link_details": [
+    {
+      "mention": "国际空间站",
+      "old_id": "c1_iss",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "c1_debris",
+      "old_id": "c1_debris",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 7,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 94,
+        "latency_s": 1.62
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 523,
+        "latency_s": 8.95
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 80,
+        "latency_s": 1.23
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.25
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 61,
+        "latency_s": 0.94
+      },
+      {
+        "chunk": 5,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 77,
+        "latency_s": 1.16
+      },
+      {
+        "chunk": 6,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 85,
+        "latency_s": 1.29
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_01149",
+    "b_v1": {
+      "triples": 20,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 2,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 1,
+        "EventDataEvidenceShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_01149/c1_debris",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        },
+        {
+          "shape": "EventDataEvidenceShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_01149/c1_e2",
+          "message": "空间事件缺少数据证据（detectedFromData 或 supportedByData）",
+          "path": null,
+          "value": "https://w3id.org/tc-sssao/inst/ssee_01149/c1_e2",
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:CollisionRiskEvent": 1,
+        "entity_typed:Satellite": 1,
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:AvoidanceMeasure": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 25,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Satellite": 1,
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:Orbit": 1,
+        "entity_typed:AvoidanceMeasure": 1,
+        "event_typed:CollisionRiskEvent": 1,
+        "provenance:ObservationData": 1,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "c_full": {
+      "triples": 25,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Satellite": 1,
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:Orbit": 1,
+        "entity_typed:AvoidanceMeasure": 1,
+        "event_typed:CollisionRiskEvent": 1,
+        "provenance:ObservationData": 1,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 类-集合归位: c1_e2(CollisionRiskEvent) entities→events",
+      "L1 类-集合归位: c1_e1(AvoidanceMeasure) events→entities",
+      "L1 非法数值移除: c1_e2.hasCollisionProbability=None",
+      "L1 非法数值移除: c1_e2.hasPredictedMissDistance=None",
+      "L1 非法数值移除: c1_e2.hasCombinedHardBodyRadius=None",
+      "L1 R16 补轨道链接: c1_debris→c1_leo"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c1_e2",
+          "class": "CollisionRiskEvent",
+          "slots": {
+            "hasPrimaryObject": "c1_iss",
+            "hasSecondaryObject": "c1_debris",
+            "hasSpatialRelationship": "接近",
+            "hasEncounterID": "2025-debris-avoidance"
+          },
+          "evidence_quote": "International Space Station Maneuvers Again to Avoid Debris"
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c1_iss",
+          "class": "Satellite",
+          "slots": {
+            "hasObjectName": "国际空间站",
+            "hasOrbit": "c1_leo"
+          },
+          "evidence_quote": "International Space Station Maneuvers Again to Avoid Debris"
+        },
+        {
+          "local_id": "c1_debris",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasOrbit": "c1_leo"
+          },
+          "evidence_quote": "International Space Station Maneuvers Again to Avoid Debris"
+        },
+        {
+          "local_id": "c1_leo",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          },
+          "evidence_quote": "International Space Station Maneuvers Again to Avoid Debris"
+        },
+        {
+          "local_id": "c1_e1",
+          "class": "AvoidanceMeasure",
+          "slots": {
+            "hasMeasureType": "轨道机动",
+            "respondsToEvent": "c1_e2"
+          },
+          "evidence_quote": "International Space Station Maneuvers Again to Avoid Debris"
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

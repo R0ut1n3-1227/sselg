@@ -1,0 +1,186 @@
+{
+  "text_id": "ssee_00631",
+  "issue": "ODQNv24i3",
+  "page": 1,
+  "split": "train",
+  "tags": [
+    "OrbitManeuverEvent",
+    "TrackingEvent"
+  ],
+  "text": "Orbital Debris Volume 24, Issue 3 August 2020 National Aeronautics and Space Administration A publication of the NASA Orbital Debris Program Office (ODPO) Quarterly News see figure on page 2 International Space Station Maneuvers to Avoid Debris The International Space Station (ISS) conducted two maneuvers to avoid potential collisions with large debris tracked by the U.S. Space Command (USSPACECOM) Space Surveillance Network (SSN) on 19April and 3 July.",
+  "link_details": [
+    {
+      "mention": "International Space Station (ISS)",
+      "old_id": "c1_o1",
+      "method": "alias",
+      "norad": 25544,
+      "cospar": "1998-067A",
+      "class": "SpaceObject→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=92.93min",
+      "global_id": "obj_norad_25544"
+    },
+    {
+      "mention": "(清理未引用占位轨道 ×1)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 76,
+        "latency_s": 1.37
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 538,
+        "latency_s": 9.3
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 0,
+      "tok": 139,
+      "latency_s": 2.72
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00631",
+    "b_v1": {
+      "triples": 35,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "event_typed:OrbitManeuverEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_l1": {
+      "triples": 35,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "event_typed:OrbitManeuverEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_full": {
+      "triples": 35,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "event_typed:OrbitManeuverEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c1_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "obj_norad_25544",
+            "hasManeuverType": "avoidance",
+            "affectsObject": "obj_norad_25544",
+            "hasOccurrenceTime": "2023-04-19T00:00:00Z",
+            "hasStartTime": "2023-04-19T00:00:00Z",
+            "hasEndTime": "2023-04-19T00:00:00Z",
+            "occursInOrbit": "obj_norad_25544"
+          },
+          "evidence_quote": "The International Space Station (ISS) conducted two maneuvers to avoid potential collisions with large debris tracked by the U.S. Space Command (USSPACECOM) Space Surveillance Network (SSN) on 19 April and 3 July."
+        },
+        {
+          "local_id": "c1_e2",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "obj_norad_25544",
+            "hasManeuverType": "avoidance",
+            "affectsObject": "obj_norad_25544",
+            "hasOccurrenceTime": "2023-07-03T00:00:00Z",
+            "hasStartTime": "2023-07-03T00:00:00Z",
+            "hasEndTime": "2023-07-03T00:00:00Z",
+            "occursInOrbit": "obj_norad_25544"
+          },
+          "evidence_quote": "The International Space Station (ISS) conducted two maneuvers to avoid potential collisions with large debris tracked by the U.S. Space Command (USSPACECOM) Space Surveillance Network (SSN) on 19 April and 3 July."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_25544",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 92.93
+          }
+        },
+        {
+          "local_id": "obj_norad_25544",
+          "class": "Payload",
+          "slots": {
+            "hasObjectName": "ISS (ZARYA)",
+            "hasOrbit": "orbit_norad_25544",
+            "hasObjectID": "1998-067A"
+          },
+          "_linked": {
+            "norad": 25544,
+            "method": "alias",
+            "satcat_name": "ISS (ZARYA)",
+            "object_type": "PAY",
+            "launch_date": "1998-11-20"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

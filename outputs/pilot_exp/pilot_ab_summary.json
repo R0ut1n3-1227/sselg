@@ -1,0 +1,2096 @@
+{
+  "groups": {
+    "A": {
+      "n_texts": 28,
+      "json_valid": 26,
+      "json_valid_rate": 0.929,
+      "total_events": 31,
+      "total_entities": 46,
+      "total_causals": 10,
+      "formal_pass": 26,
+      "formal_pass_rate": 0.929,
+      "p_code_dist": {
+        "P22": 2,
+        "P24": 2
+      },
+      "vpt_mean": 1.93,
+      "vpt_total": 54,
+      "top10_violation_shapes": {
+        "SpaceObjectOrbitShape": 49,
+        "EventDataEvidenceShape": 3,
+        "CausalAssertionIntegrityShape": 2
+      },
+      "map_stats_top": {
+        "provenance:ObservationData": 29,
+        "entity_typed:Satellite": 28,
+        "event_typed:FragmentationEvent": 21,
+        "coercion_failure": 13,
+        "coercion_failure:hasOccurrenceTime": 13,
+        "unknown_slot:hasInvolvedObject": 11,
+        "entity_typed:SpaceDebris": 10,
+        "causal_typed:DirectCausalAssertion": 10,
+        "unknown_slot:hasMechanism": 10,
+        "unknown_slot:hasGeneratedFragments": 8,
+        "unknown_slot:hasObjectType": 8,
+        "event_typed:OrbitManeuverEvent": 6,
+        "unknown_slot:hasAffectedObject": 6,
+        "entity_typed:Orbit": 5,
+        "unknown_slot:hasObject": 5
+      },
+      "rule_tracked_totals": {
+        "followsEvent": 18,
+        "precedesEvent": 18,
+        "causesEvent": 8
+      },
+      "derived_state_totals": {},
+      "mean_latency_s": 8.56,
+      "mean_completion_tokens": 384.0
+    },
+    "B": {
+      "n_texts": 28,
+      "json_valid": 25,
+      "json_valid_rate": 0.893,
+      "total_events": 24,
+      "total_entities": 93,
+      "total_causals": 1,
+      "formal_pass": 26,
+      "formal_pass_rate": 0.929,
+      "p_code_dist": {
+        "P13": 2,
+        "P14": 2,
+        "P15": 2,
+        "P8": 2
+      },
+      "vpt_mean": 3.5,
+      "vpt_total": 98,
+      "top10_violation_shapes": {
+        "SpaceObjectOrbitShape": 94,
+        "EventDataEvidenceShape": 4
+      },
+      "map_stats_top": {
+        "entity_typed:Orbit": 55,
+        "provenance:ObservationData": 20,
+        "entity_typed:SpaceDebris": 17,
+        "entity_typed:Satellite": 16,
+        "event_typed:FragmentationEvent": 16,
+        "event_typed:CollisionRiskEvent": 4,
+        "provenance:AssessmentData": 4,
+        "event_typed:OrbitManeuverEvent": 4,
+        "entity_typed:RocketBody": 3,
+        "unknown_slot:hasOrbitParameters": 3,
+        "entity_unknown_class": 2,
+        "unknown_class:Entity": 2,
+        "causal_typed:DirectCausalAssertion": 1,
+        "unknown_slot:dryMass": 1
+      },
+      "rule_tracked_totals": {
+        "precedesEvent": 22,
+        "followsEvent": 21,
+        "leadsToState": 2,
+        "causesEvent": 2
+      },
+      "derived_state_totals": {
+        "WarningSituationState": 2
+      },
+      "mean_latency_s": 11.14,
+      "mean_completion_tokens": 494.5
+    }
+  },
+  "typical_cases": [
+    {
+      "text_id": "ODQNv29i1_p09",
+      "A": {
+        "events": 0,
+        "event_classes": [],
+        "causals": 0,
+        "violations": 0,
+        "top_shapes": {},
+        "formal": "PASS",
+        "rule_tracked": {},
+        "unknown_slots": {}
+      },
+      "B": {
+        "events": 0,
+        "event_classes": [],
+        "causals": 0,
+        "violations": 23,
+        "top_shapes": {
+          "SpaceObjectOrbitShape": 23
+        },
+        "formal": "PASS",
+        "rule_tracked": {},
+        "unknown_slots": {}
+      }
+    },
+    {
+      "text_id": "ODQNv27i4_p01",
+      "A": {
+        "events": 3,
+        "event_classes": [
+          "FragmentationEvent",
+          "OrbitManeuverEvent"
+        ],
+        "causals": 2,
+        "violations": 4,
+        "top_shapes": {
+          "SpaceObjectOrbitShape": 4
+        },
+        "formal": "PASS",
+        "rule_tracked": {
+          "causesEvent": 2,
+          "followsEvent": 3,
+          "precedesEvent": 3
+        },
+        "unknown_slots": {
+          "hasAffectedObject": 1,
+          "hasGeneratedFragments": 1,
+          "hasPerformedObject": 2,
+          "hasImpactedOrbit": 2,
+          "hasMechanism": 2
+        }
+      },
+      "B": {
+        "events": 0,
+        "event_classes": [],
+        "causals": 0,
+        "violations": 0,
+        "top_shapes": {},
+        "formal": "PASS",
+        "rule_tracked": {},
+        "unknown_slots": {}
+      }
+    },
+    {
+      "text_id": "ODQNv29i1_p01",
+      "A": {
+        "events": 2,
+        "event_classes": [
+          "FragmentationEvent"
+        ],
+        "causals": 0,
+        "violations": 2,
+        "top_shapes": {
+          "SpaceObjectOrbitShape": 2
+        },
+        "formal": "PASS",
+        "rule_tracked": {},
+        "unknown_slots": {
+          "hasObjectType": 2,
+          "hasDestroyedObject": 2,
+          "hasGeneratedFragments": 2
+        }
+      },
+      "B": {
+        "events": 3,
+        "event_classes": [
+          "FragmentationEvent",
+          "OrbitManeuverEvent"
+        ],
+        "causals": 0,
+        "violations": 5,
+        "top_shapes": {
+          "SpaceObjectOrbitShape": 5
+        },
+        "formal": "PASS",
+        "rule_tracked": {
+          "causesEvent": 1,
+          "followsEvent": 2,
+          "precedesEvent": 3
+        },
+        "unknown_slots": {}
+      }
+    },
+    {
+      "text_id": "ODQNv27i4_p02",
+      "A": {
+        "events": 2,
+        "event_classes": [
+          "FragmentationEvent"
+        ],
+        "causals": 1,
+        "violations": 4,
+        "top_shapes": {
+          "SpaceObjectOrbitShape": 4
+        },
+        "formal": "PASS",
+        "rule_tracked": {
+          "causesEvent": 1,
+          "followsEvent": 1,
+          "precedesEvent": 1
+        },
+        "unknown_slots": {
+          "hasInvolvedObject": 2,
+          "hasGeneratedFragments": 2,
+          "hasCauseEvent": 1,
+          "hasEffectEvent": 1,
+          "hasMechanism": 1
+        }
+      },
+      "B": {
+        "events": 1,
+        "event_classes": [
+          "FragmentationEvent"
+        ],
+        "causals": 0,
+        "violations": 2,
+        "top_shapes": {
+          "SpaceObjectOrbitShape": 2
+        },
+        "formal": "PASS",
+        "rule_tracked": {},
+        "unknown_slots": {}
+      }
+    },
+    {
+      "text_id": "ODQNv28i1_p02",
+      "A": {
+        "events": 1,
+        "event_classes": [
+          "OrbitManeuverEvent"
+        ],
+        "causals": 1,
+        "violations": 3,
+        "top_shapes": {
+          "SpaceObjectOrbitShape": 2,
+          "CausalAssertionIntegrityShape": 1
+        },
+        "formal": "REFUSED ['P22', 'P24']",
+        "rule_tracked": {},
+        "unknown_slots": {
+          "hasInvolvedObject": 1,
+          "hasAffectedObject": 1,
+          "hasAffectedOrbit": 1,
+          "hasCauseEvent": 1,
+          "hasMechanism": 1
+        }
+      },
+      "B": {
+        "events": 2,
+        "event_classes": [
+          "CollisionRiskEvent",
+          "OrbitManeuverEvent"
+        ],
+        "causals": 1,
+        "violations": 5,
+        "top_shapes": {
+          "SpaceObjectOrbitShape": 4,
+          "EventDataEvidenceShape": 1
+        },
+        "formal": "PASS",
+        "rule_tracked": {
+          "causesEvent": 1
+        },
+        "unknown_slots": {}
+      }
+    },
+    {
+      "text_id": "ODQNv28i1_p04",
+      "A": {
+        "events": 5,
+        "event_classes": [
+          "CollisionRiskEvent",
+          "FragmentationEvent"
+        ],
+        "causals": 0,
+        "violations": 9,
+        "top_shapes": {
+          "SpaceObjectOrbitShape": 8,
+          "EventDataEvidenceShape": 1
+        },
+        "formal": "PASS",
+        "rule_tracked": {
+          "followsEvent": 10,
+          "precedesEvent": 10
+        },
+        "unknown_slots": {
+          "hasObjectType": 4,
+          "hasObject": 4,
+          "hasFragmentationType": 4,
+          "hasProducedObjects": 4
+        }
+      },
+      "B": {
+        "events": 5,
+        "event_classes": [
+          "CollisionRiskEvent",
+          "FragmentationEvent"
+        ],
+        "causals": 0,
+        "violations": 13,
+        "top_shapes": {
+          "SpaceObjectOrbitShape": 12,
+          "EventDataEvidenceShape": 1
+        },
+        "formal": "REFUSED ['P13', 'P14', 'P15', 'P8']",
+        "rule_tracked": {
+          "followsEvent": 9,
+          "precedesEvent": 9,
+          "leadsToState": 1
+        },
+        "unknown_slots": {}
+      }
+    },
+    {
+      "text_id": "ODQNv28i1_p01",
+      "A": {
+        "events": 1,
+        "event_classes": [
+          "OrbitManeuverEvent"
+        ],
+        "causals": 1,
+        "violations": 3,
+        "top_shapes": {
+          "SpaceObjectOrbitShape": 2,
+          "CausalAssertionIntegrityShape": 1
+        },
+        "formal": "REFUSED ['P22', 'P24']",
+        "rule_tracked": {},
+        "unknown_slots": {
+          "hasInvolvedObjects": 1,
+          "hasAffectedObjects": 1,
+          "hasInvolvedOrbits": 1,
+          "hasCauseEvent": 1,
+          "hasMechanism": 1
+        }
+      },
+      "B": {
+        "events": 0,
+        "event_classes": [],
+        "causals": 0,
+        "violations": 0,
+        "top_shapes": {},
+        "formal": "PASS",
+        "rule_tracked": {},
+        "unknown_slots": {}
+      }
+    },
+    {
+      "text_id": "ODQNv29i2_p01",
+      "A": {
+        "events": 4,
+        "event_classes": [
+          "FragmentationEvent",
+          "OrbitManeuverEvent"
+        ],
+        "causals": 2,
+        "violations": 5,
+        "top_shapes": {
+          "SpaceObjectOrbitShape": 5
+        },
+        "formal": "PASS",
+        "rule_tracked": {
+          "causesEvent": 2,
+          "followsEvent": 1,
+          "precedesEvent": 1
+        },
+        "unknown_slots": {
+          "hasInvolvedObject": 4,
+          "hasAffectedObject": 2,
+          "hasAffectedOrbit": 2,
+          "hasProducedFragment": 2,
+          "hasMechanism": 2
+        }
+      },
+      "B": {
+        "events": 4,
+        "event_classes": [
+          "FragmentationEvent",
+          "OrbitManeuverEvent"
+        ],
+        "causals": 0,
+        "violations": 8,
+        "top_shapes": {
+          "SpaceObjectOrbitShape": 8
+        },
+        "formal": "PASS",
+        "rule_tracked": {
+          "followsEvent": 6,
+          "precedesEvent": 6
+        },
+        "unknown_slots": {}
+      }
+    },
+    {
+      "text_id": "ODQNv27i4_p08",
+      "A": {
+        "events": 0,
+        "event_classes": [],
+        "causals": 0,
+        "violations": 0,
+        "top_shapes": {},
+        "formal": "PASS",
+        "rule_tracked": {},
+        "unknown_slots": {}
+      },
+      "B": {
+        "events": 0,
+        "event_classes": [],
+        "causals": 0,
+        "violations": 0,
+        "top_shapes": {},
+        "formal": "PASS",
+        "rule_tracked": {},
+        "unknown_slots": {}
+      }
+    },
+    {
+      "text_id": "ODQNv28i1_p11",
+      "A": {
+        "events": 0,
+        "event_classes": [],
+        "causals": 0,
+        "violations": 0,
+        "top_shapes": {},
+        "formal": "PASS",
+        "rule_tracked": {},
+        "unknown_slots": {}
+      },
+      "B": {
+        "events": 0,
+        "event_classes": [],
+        "causals": 0,
+        "violations": 0,
+        "top_shapes": {},
+        "formal": "PASS",
+        "rule_tracked": {},
+        "unknown_slots": {}
+      }
+    }
+  ],
+  "per_text": [
+    {
+      "text_id": "ODQNv27i4_p01",
+      "group": "A",
+      "json_valid": true,
+      "n_events": 3,
+      "n_entities": 4,
+      "n_causals": 2,
+      "event_classes": [
+        "FragmentationEvent",
+        "OrbitManeuverEvent"
+      ],
+      "map_stats": {
+        "entity_typed:Satellite": 4,
+        "event_typed:FragmentationEvent": 1,
+        "unknown_slot:hasAffectedObject": 1,
+        "unknown_slot:hasGeneratedFragments": 1,
+        "event_typed:OrbitManeuverEvent": 2,
+        "unknown_slot:hasPerformedObject": 2,
+        "unknown_slot:hasImpactedOrbit": 2,
+        "provenance:ObservationData": 3,
+        "causal_typed:DirectCausalAssertion": 2,
+        "unknown_slot:hasMechanism": 2
+      },
+      "triples": 50,
+      "formal_ran": true,
+      "formal_p_codes": [],
+      "n_validation_results": 4,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 4
+      },
+      "conforms": false,
+      "iterations": 3,
+      "rule_tracked": {
+        "causesEvent": 2,
+        "followsEvent": 3,
+        "precedesEvent": 3
+      },
+      "derived_states": {},
+      "latency_s": 21.786,
+      "completion_tokens": 999
+    },
+    {
+      "text_id": "ODQNv27i4_p01",
+      "group": "B",
+      "json_valid": false,
+      "n_events": 0,
+      "n_entities": 0,
+      "n_causals": 0,
+      "event_classes": [],
+      "map_stats": {},
+      "triples": 0,
+      "formal_ran": true,
+      "formal_p_codes": [],
+      "n_validation_results": 0,
+      "violations_by_shape": {},
+      "conforms": true,
+      "iterations": 3,
+      "rule_tracked": {},
+      "derived_states": {},
+      "latency_s": 33.558,
+      "completion_tokens": 1500
+    },
+    {
+      "text_id": "ODQNv27i4_p02",
+      "group": "A",
+      "json_valid": true,
+      "n_events": 2,
+      "n_entities": 4,
+      "n_causals": 1,
+      "event_classes": [
+        "FragmentationEvent"
+      ],
+      "map_stats": {
+        "entity_typed:Payload": 1,
+        "entity_typed:Satellite": 3,
+        "event_typed:FragmentationEvent": 2,
+        "unknown_slot:hasInvolvedObject": 2,
+        "unknown_slot:hasGeneratedFragments": 2,
+        "provenance:ObservationData": 2,
+        "causal_typed:DirectCausalAssertion": 1,
+        "unknown_slot:hasCauseEvent": 1,
+        "unknown_slot:hasEffectEvent": 1,
+        "unknown_slot:hasMechanism": 1
+      },
+      "triples": 34,
+      "formal_ran": true,
+      "formal_p_codes": [],
+      "n_validation_results": 4,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 4
+      },
+      "conforms": false,
+      "iterations": 3,
+      "rule_tracked": {
+        "causesEvent": 1,
+        "followsEvent": 1,
+        "precedesEvent": 1
+      },
+      "derived_states": {},
+      "latency_s": 14.832,
+      "completion_tokens": 682
+    },
+    {
+      "text_id": "ODQNv27i4_p02",
+      "group": "B",
+      "json_valid": true,
+      "n_events": 1,
+      "n_entities": 2,
+      "n_causals": 0,
+      "event_classes": [
+        "FragmentationEvent"
+      ],
+      "map_stats": {
+        "entity_typed:Satellite": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      },
+      "triples": 19,
+      "formal_ran": true,
+      "formal_p_codes": [],
+      "n_validation_results": 2,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 2
+      },
+      "conforms": false,
+      "iterations": 3,
+      "rule_tracked": {},
+      "derived_states": {},
+      "latency_s": 8.132,
+      "completion_tokens": 359
+    },
+    {
+      "text_id": "ODQNv27i4_p04",
+      "group": "A",
+      "json_valid": true,
+      "n_events": 1,
+      "n_entities": 1,
+      "n_causals": 0,
+      "event_classes": [
+        "DetectionEvent"
+      ],
+      "map_stats": {
+        "entity_typed:Satellite": 1,
+        "event_typed:DetectionEvent": 1,
+        "coercion_failure": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "provenance:ObservationData": 1
+      },
+      "triples": 10,
+      "formal_ran": true,
+      "formal_p_codes": [],
+      "n_validation_results": 1,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 1
+      },
+      "conforms": false,
+      "iterations": 3,
+      "rule_tracked": {},
+      "derived_states": {},
+      "latency_s": 4.166,
+      "completion_tokens": 180
+    },
+    {
+      "text_id": "ODQNv27i4_p04",
+      "group": "B",
+      "json_valid": true,
+      "n_events": 0,
+      "n_entities": 0,
+      "n_causals": 0,
+      "event_classes": [],
+      "map_stats": {},
+      "triples": 0,
+      "formal_ran": true,
+      "formal_p_codes": [],
+      "n_validation_results": 0,
+      "violations_by_shape": {},
+      "conforms": true,
+      "iterations": 3,
+      "rule_tracked": {},
+      "derived_states": {},
+      "latency_s": 2.065,
+      "completion_tokens": 77
+    },
+    {
+      "text_id": "ODQNv27i4_p05",
+      "group": "A",
+      "json_valid": true,
+      "n_events": 2,
+      "n_entities": 3,
+      "n_causals": 1,
+      "event_classes": [
+        "DetectionEvent",
+        "FragmentationEvent"
+      ],
+      "map_stats": {
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:Satellite": 1,
+        "entity_typed:Orbit": 1,
+        "unknown_slot:hasOrbitName": 1,
+        "event_typed:FragmentationEvent": 1,
+        "coercion_failure": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "unknown_slot:hasDisintegrationObject": 1,
+        "unknown_slot:hasProducedFragments": 1,
+        "event_typed:DetectionEvent": 1,
+        "unknown_slot:hasDetectionDevice": 1,
+        "unknown_slot:hasDetectedObject": 1,
+        "unknown_slot:hasDetectionTime": 1,
+        "provenance:ObservationData": 2,
+        "causal_typed:DirectCausalAssertion": 1,
+        "unknown_slot:hasCauseEvent": 1,
+        "unknown_slot:hasEffectEvent": 1,
+        "unknown_slot:hasMechanism": 1
+      },
+      "triples": 29,
+      "formal_ran": true,
+      "formal_p_codes": [],
+      "n_validation_results": 2,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 2
+      },
+      "conforms": false,
+      "iterations": 3,
+      "rule_tracked": {
+        "causesEvent": 1
+      },
+      "derived_states": {},
+      "latency_s": 12.32,
+      "completion_tokens": 554
+    },
+    {
+      "text_id": "ODQNv27i4_p05",
+      "group": "B",
+      "json_valid": true,
+      "n_events": 1,
+      "n_entities": 2,
+      "n_causals": 0,
+      "event_classes": [
+        "FragmentationEvent"
+      ],
+      "map_stats": {
+        "entity_typed:RocketBody": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      },
+      "triples": 22,
+      "formal_ran": true,
+      "formal_p_codes": [],
+      "n_validation_results": 2,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 2
+      },
+      "conforms": false,
+      "iterations": 3,
+      "rule_tracked": {},
+      "derived_states": {},
+      "latency_s": 8.699,
+      "completion_tokens": 372
+    },
+    {
+      "text_id": "ODQNv27i4_p06",
+      "group": "A",
+      "json_valid": true,
+      "n_events": 1,
+      "n_entities": 1,
+      "n_causals": 1,
+      "event_classes": [
+        "FragmentationEvent"
+      ],
+      "map_stats": {
+        "entity_typed:Satellite": 1,
+        "event_typed:FragmentationEvent": 1,
+        "coercion_failure": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "unknown_slot:hasInvolvedObject": 1,
+        "unknown_slot:hasProducedObject": 1,
+        "provenance:ObservationData": 1,
+        "causal_typed:DirectCausalAssertion": 1,
+        "unknown_slot:hasMechanism": 1
+      },
+      "triples": 18,
+      "formal_ran": true,
+      "formal_p_codes": [],
+      "n_validation_results": 2,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 1,
+        "EventDataEvidenceShape": 1
+      },
+      "conforms": false,
+      "iterations": 3,
+      "rule_tracked": {
+        "causesEvent": 1
+      },
+      "derived_states": {},
+      "latency_s": 6.389,
+      "completion_tokens": 286
+    },
+    {
+      "text_id": "ODQNv27i4_p06",
+      "group": "B",
+      "json_valid": true,
+      "n_events": 1,
+      "n_entities": 3,
+      "n_causals": 0,
+      "event_classes": [
+        "CollisionRiskEvent"
+      ],
+      "map_stats": {
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:Orbit": 1,
+        "entity_typed:Satellite": 1,
+        "event_typed:CollisionRiskEvent": 1,
+        "provenance:AssessmentData": 1
+      },
+      "triples": 32,
+      "formal_ran": false,
+      "formal_p_codes": [
+        "P13",
+        "P14",
+        "P15",
+        "P8"
+      ],
+      "n_validation_results": 4,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 3,
+        "EventDataEvidenceShape": 1
+      },
+      "conforms": false,
+      "iterations": 3,
+      "rule_tracked": {
+        "leadsToState": 1
+      },
+      "derived_states": {
+        "WarningSituationState": 1
+      },
+      "latency_s": 11.333,
+      "completion_tokens": 506
+    },
+    {
+      "text_id": "ODQNv27i4_p08",
+      "group": "A",
+      "json_valid": true,
+      "n_events": 0,
+      "n_entities": 0,
+      "n_causals": 0,
+      "event_classes": [],
+      "map_stats": {},
+      "triples": 0,
+      "formal_ran": true,
+      "formal_p_codes": [],
+      "n_validation_results": 0,
+      "violations_by_shape": {},
+      "conforms": true,
+      "iterations": 3,
+      "rule_tracked": {},
+      "derived_states": {},
+      "latency_s": 1.438,
+      "completion_tokens": 49
+    },
+    {
+      "text_id": "ODQNv27i4_p08",
+      "group": "B",
+      "json_valid": true,
+      "n_events": 0,
+      "n_entities": 0,
+      "n_causals": 0,
+      "event_classes": [],
+      "map_stats": {},
+      "triples": 0,
+      "formal_ran": true,
+      "formal_p_codes": [],
+      "n_validation_results": 0,
+      "violations_by_shape": {},
+      "conforms": true,
+      "iterations": 3,
+      "rule_tracked": {},
+      "derived_states": {},
+      "latency_s": 0.966,
+      "completion_tokens": 25
+    },
+    {
+      "text_id": "ODQNv27i4_p10",
+      "group": "A",
+      "json_valid": true,
+      "n_events": 0,
+      "n_entities": 4,
+      "n_causals": 0,
+      "event_classes": [],
+      "map_stats": {
+        "entity_typed:Orbit": 4
+      },
+      "triples": 8,
+      "formal_ran": true,
+      "formal_p_codes": [],
+      "n_validation_results": 4,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 4
+      },
+      "conforms": false,
+      "iterations": 3,
+      "rule_tracked": {},
+      "derived_states": {},
+      "latency_s": 4.006,
+      "completion_tokens": 189
+    },
+    {
+      "text_id": "ODQNv27i4_p10",
+      "group": "B",
+      "json_valid": true,
+      "n_events": 0,
+      "n_entities": 0,
+      "n_causals": 0,
+      "event_classes": [],
+      "map_stats": {},
+      "triples": 0,
+      "formal_ran": true,
+      "formal_p_codes": [],
+      "n_validation_results": 0,
+      "violations_by_shape": {},
+      "conforms": true,
+      "iterations": 3,
+      "rule_tracked": {},
+      "derived_states": {},
+      "latency_s": 1.913,
+      "completion_tokens": 83
+    },
+    {
+      "text_id": "ODQNv27i4_p11",
+      "group": "A",
+      "json_valid": true,
+      "n_events": 2,
+      "n_entities": 3,
+      "n_causals": 1,
+      "event_classes": [
+        "CollisionRiskEvent",
+        "FragmentationEvent"
+      ],
+      "map_stats": {
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:Satellite": 2,
+        "event_typed:FragmentationEvent": 1,
+        "coercion_failure": 2,
+        "coercion_failure:hasOccurrenceTime": 2,
+        "unknown_slot:hasObjectType": 1,
+        "unknown_slot:hasCausedObject": 1,
+        "unknown_slot:hasGeneratedObject": 1,
+        "event_typed:CollisionRiskEvent": 1,
+        "unknown_slot:hasClosestApproachDistance": 1,
+        "provenance:ObservationData": 1,
+        "provenance:AssessmentData": 1,
+        "causal_typed:DirectCausalAssertion": 1,
+        "unknown_slot:hasMechanism": 1
+      },
+      "triples": 33,
+      "formal_ran": true,
+      "formal_p_codes": [],
+      "n_validation_results": 6,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 5,
+        "EventDataEvidenceShape": 1
+      },
+      "conforms": false,
+      "iterations": 3,
+      "rule_tracked": {
+        "causesEvent": 1
+      },
+      "derived_states": {},
+      "latency_s": 12.552,
+      "completion_tokens": 594
+    },
+    {
+      "text_id": "ODQNv27i4_p11",
+      "group": "B",
+      "json_valid": true,
+      "n_events": 2,
+      "n_entities": 5,
+      "n_causals": 0,
+      "event_classes": [
+        "CollisionRiskEvent",
+        "FragmentationEvent"
+      ],
+      "map_stats": {
+        "entity_typed:Satellite": 3,
+        "entity_typed:Orbit": 2,
+        "event_typed:FragmentationEvent": 1,
+        "event_typed:CollisionRiskEvent": 1,
+        "provenance:ObservationData": 1,
+        "provenance:AssessmentData": 1
+      },
+      "triples": 54,
+      "formal_ran": true,
+      "formal_p_codes": [],
+      "n_validation_results": 6,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 5,
+        "EventDataEvidenceShape": 1
+      },
+      "conforms": false,
+      "iterations": 3,
+      "rule_tracked": {
+        "followsEvent": 1,
+        "precedesEvent": 1
+      },
+      "derived_states": {},
+      "latency_s": 19.345,
+      "completion_tokens": 889
+    },
+    {
+      "text_id": "ODQNv28i1_p01",
+      "group": "A",
+      "json_valid": true,
+      "n_events": 1,
+      "n_entities": 2,
+      "n_causals": 1,
+      "event_classes": [
+        "OrbitManeuverEvent"
+      ],
+      "map_stats": {
+        "entity_typed:Satellite": 1,
+        "entity_typed:SpaceDebris": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "coercion_failure": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "unknown_slot:hasInvolvedObjects": 1,
+        "unknown_slot:hasAffectedObjects": 1,
+        "unknown_slot:hasInvolvedOrbits": 1,
+        "provenance:ObservationData": 1,
+        "causal_typed:DirectCausalAssertion": 1,
+        "unknown_slot:hasCauseEvent": 1,
+        "unknown_slot:hasMechanism": 1
+      },
+      "triples": 19,
+      "formal_ran": false,
+      "formal_p_codes": [
+        "P22",
+        "P24"
+      ],
+      "n_validation_results": 3,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 2,
+        "CausalAssertionIntegrityShape": 1
+      },
+      "conforms": false,
+      "iterations": 3,
+      "rule_tracked": {},
+      "derived_states": {},
+      "latency_s": 6.918,
+      "completion_tokens": 310
+    },
+    {
+      "text_id": "ODQNv28i1_p01",
+      "group": "B",
+      "json_valid": true,
+      "n_events": 0,
+      "n_entities": 2,
+      "n_causals": 0,
+      "event_classes": [],
+      "map_stats": {
+        "entity_unknown_class": 2,
+        "unknown_class:Entity": 2
+      },
+      "triples": 0,
+      "formal_ran": true,
+      "formal_p_codes": [],
+      "n_validation_results": 0,
+      "violations_by_shape": {},
+      "conforms": true,
+      "iterations": 3,
+      "rule_tracked": {},
+      "derived_states": {},
+      "latency_s": 3.204,
+      "completion_tokens": 132
+    },
+    {
+      "text_id": "ODQNv28i1_p02",
+      "group": "A",
+      "json_valid": true,
+      "n_events": 1,
+      "n_entities": 2,
+      "n_causals": 1,
+      "event_classes": [
+        "OrbitManeuverEvent"
+      ],
+      "map_stats": {
+        "entity_typed:Satellite": 1,
+        "entity_typed:SpaceDebris": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "unknown_slot:hasInvolvedObject": 1,
+        "unknown_slot:hasAffectedObject": 1,
+        "unknown_slot:hasAffectedOrbit": 1,
+        "provenance:ObservationData": 1,
+        "causal_typed:DirectCausalAssertion": 1,
+        "unknown_slot:hasCauseEvent": 1,
+        "unknown_slot:hasMechanism": 1
+      },
+      "triples": 19,
+      "formal_ran": false,
+      "formal_p_codes": [
+        "P22",
+        "P24"
+      ],
+      "n_validation_results": 3,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 2,
+        "CausalAssertionIntegrityShape": 1
+      },
+      "conforms": false,
+      "iterations": 3,
+      "rule_tracked": {},
+      "derived_states": {},
+      "latency_s": 9.089,
+      "completion_tokens": 428
+    },
+    {
+      "text_id": "ODQNv28i1_p02",
+      "group": "B",
+      "json_valid": true,
+      "n_events": 2,
+      "n_entities": 3,
+      "n_causals": 1,
+      "event_classes": [
+        "CollisionRiskEvent",
+        "OrbitManeuverEvent"
+      ],
+      "map_stats": {
+        "entity_typed:Satellite": 1,
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "event_typed:CollisionRiskEvent": 1,
+        "provenance:ObservationData": 1,
+        "provenance:AssessmentData": 1,
+        "causal_typed:DirectCausalAssertion": 1
+      },
+      "triples": 54,
+      "formal_ran": true,
+      "formal_p_codes": [],
+      "n_validation_results": 5,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 4,
+        "EventDataEvidenceShape": 1
+      },
+      "conforms": false,
+      "iterations": 3,
+      "rule_tracked": {
+        "causesEvent": 1
+      },
+      "derived_states": {},
+      "latency_s": 19.134,
+      "completion_tokens": 862
+    },
+    {
+      "text_id": "ODQNv28i1_p04",
+      "group": "A",
+      "json_valid": true,
+      "n_events": 5,
+      "n_entities": 6,
+      "n_causals": 0,
+      "event_classes": [
+        "CollisionRiskEvent",
+        "FragmentationEvent"
+      ],
+      "map_stats": {
+        "entity_typed:Satellite": 6,
+        "event_typed:FragmentationEvent": 4,
+        "unknown_slot:hasObjectType": 4,
+        "unknown_slot:hasObject": 4,
+        "unknown_slot:hasFragmentationType": 4,
+        "unknown_slot:hasProducedObjects": 4,
+        "event_typed:CollisionRiskEvent": 1,
+        "provenance:ObservationData": 4,
+        "provenance:AssessmentData": 1
+      },
+      "triples": 54,
+      "formal_ran": true,
+      "formal_p_codes": [],
+      "n_validation_results": 9,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 8,
+        "EventDataEvidenceShape": 1
+      },
+      "conforms": false,
+      "iterations": 3,
+      "rule_tracked": {
+        "followsEvent": 10,
+        "precedesEvent": 10
+      },
+      "derived_states": {},
+      "latency_s": 20.721,
+      "completion_tokens": 949
+    },
+    {
+      "text_id": "ODQNv28i1_p04",
+      "group": "B",
+      "json_valid": true,
+      "n_events": 5,
+      "n_entities": 12,
+      "n_causals": 0,
+      "event_classes": [
+        "CollisionRiskEvent",
+        "FragmentationEvent"
+      ],
+      "map_stats": {
+        "entity_typed:SpaceDebris": 5,
+        "entity_typed:Orbit": 5,
+        "entity_typed:RocketBody": 1,
+        "entity_typed:Satellite": 1,
+        "event_typed:FragmentationEvent": 4,
+        "event_typed:CollisionRiskEvent": 1,
+        "provenance:ObservationData": 4,
+        "provenance:AssessmentData": 1
+      },
+      "triples": 109,
+      "formal_ran": false,
+      "formal_p_codes": [
+        "P13",
+        "P14",
+        "P15",
+        "P8"
+      ],
+      "n_validation_results": 13,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 12,
+        "EventDataEvidenceShape": 1
+      },
+      "conforms": false,
+      "iterations": 3,
+      "rule_tracked": {
+        "followsEvent": 9,
+        "precedesEvent": 9,
+        "leadsToState": 1
+      },
+      "derived_states": {
+        "WarningSituationState": 1
+      },
+      "latency_s": 32.494,
+      "completion_tokens": 1457
+    },
+    {
+      "text_id": "ODQNv28i1_p05",
+      "group": "A",
+      "json_valid": true,
+      "n_events": 0,
+      "n_entities": 0,
+      "n_causals": 0,
+      "event_classes": [],
+      "map_stats": {},
+      "triples": 0,
+      "formal_ran": true,
+      "formal_p_codes": [],
+      "n_validation_results": 0,
+      "violations_by_shape": {},
+      "conforms": true,
+      "iterations": 3,
+      "rule_tracked": {},
+      "derived_states": {},
+      "latency_s": 1.428,
+      "completion_tokens": 49
+    },
+    {
+      "text_id": "ODQNv28i1_p05",
+      "group": "B",
+      "json_valid": true,
+      "n_events": 0,
+      "n_entities": 2,
+      "n_causals": 0,
+      "event_classes": [],
+      "map_stats": {
+        "entity_typed:Orbit": 2
+      },
+      "triples": 8,
+      "formal_ran": true,
+      "formal_p_codes": [],
+      "n_validation_results": 2,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 2
+      },
+      "conforms": false,
+      "iterations": 3,
+      "rule_tracked": {},
+      "derived_states": {},
+      "latency_s": 3.336,
+      "completion_tokens": 139
+    },
+    {
+      "text_id": "ODQNv28i1_p06",
+      "group": "A",
+      "json_valid": true,
+      "n_events": 1,
+      "n_entities": 1,
+      "n_causals": 0,
+      "event_classes": [
+        "FragmentationEvent"
+      ],
+      "map_stats": {
+        "entity_typed:SpaceDebris": 1,
+        "event_typed:FragmentationEvent": 1,
+        "coercion_failure": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "unknown_slot:hasObjectType": 1,
+        "unknown_slot:hasObject": 1,
+        "unknown_slot:hasFragmentType": 1,
+        "unknown_slot:hasFragments": 1,
+        "provenance:ObservationData": 1
+      },
+      "triples": 10,
+      "formal_ran": true,
+      "formal_p_codes": [],
+      "n_validation_results": 1,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 1
+      },
+      "conforms": false,
+      "iterations": 3,
+      "rule_tracked": {},
+      "derived_states": {},
+      "latency_s": 4.697,
+      "completion_tokens": 200
+    },
+    {
+      "text_id": "ODQNv28i1_p06",
+      "group": "B",
+      "json_valid": true,
+      "n_events": 0,
+      "n_entities": 2,
+      "n_causals": 0,
+      "event_classes": [],
+      "map_stats": {
+        "entity_typed:Orbit": 1,
+        "entity_typed:SpaceDebris": 1
+      },
+      "triples": 7,
+      "formal_ran": true,
+      "formal_p_codes": [],
+      "n_validation_results": 2,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 2
+      },
+      "conforms": false,
+      "iterations": 3,
+      "rule_tracked": {},
+      "derived_states": {},
+      "latency_s": 4.285,
+      "completion_tokens": 173
+    },
+    {
+      "text_id": "ODQNv28i1_p07",
+      "group": "A",
+      "json_valid": true,
+      "n_events": 0,
+      "n_entities": 0,
+      "n_causals": 0,
+      "event_classes": [],
+      "map_stats": {},
+      "triples": 0,
+      "formal_ran": true,
+      "formal_p_codes": [],
+      "n_validation_results": 0,
+      "violations_by_shape": {},
+      "conforms": true,
+      "iterations": 3,
+      "rule_tracked": {},
+      "derived_states": {},
+      "latency_s": 2.436,
+      "completion_tokens": 105
+    },
+    {
+      "text_id": "ODQNv28i1_p07",
+      "group": "B",
+      "json_valid": true,
+      "n_events": 0,
+      "n_entities": 5,
+      "n_causals": 0,
+      "event_classes": [],
+      "map_stats": {
+        "entity_typed:Orbit": 2,
+        "entity_typed:Satellite": 3
+      },
+      "triples": 15,
+      "formal_ran": true,
+      "formal_p_codes": [],
+      "n_validation_results": 5,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 5
+      },
+      "conforms": false,
+      "iterations": 3,
+      "rule_tracked": {},
+      "derived_states": {},
+      "latency_s": 6.086,
+      "completion_tokens": 272
+    },
+    {
+      "text_id": "ODQNv28i1_p08",
+      "group": "A",
+      "json_valid": true,
+      "n_events": 0,
+      "n_entities": 0,
+      "n_causals": 0,
+      "event_classes": [],
+      "map_stats": {},
+      "triples": 0,
+      "formal_ran": true,
+      "formal_p_codes": [],
+      "n_validation_results": 0,
+      "violations_by_shape": {},
+      "conforms": true,
+      "iterations": 3,
+      "rule_tracked": {},
+      "derived_states": {},
+      "latency_s": 1.31,
+      "completion_tokens": 48
+    },
+    {
+      "text_id": "ODQNv28i1_p08",
+      "group": "B",
+      "json_valid": true,
+      "n_events": 0,
+      "n_entities": 3,
+      "n_causals": 0,
+      "event_classes": [],
+      "map_stats": {
+        "entity_typed:Orbit": 2,
+        "entity_typed:SpaceDebris": 1
+      },
+      "triples": 9,
+      "formal_ran": true,
+      "formal_p_codes": [],
+      "n_validation_results": 3,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 3
+      },
+      "conforms": false,
+      "iterations": 3,
+      "rule_tracked": {},
+      "derived_states": {},
+      "latency_s": 4.094,
+      "completion_tokens": 179
+    },
+    {
+      "text_id": "ODQNv28i1_p11",
+      "group": "A",
+      "json_valid": true,
+      "n_events": 0,
+      "n_entities": 0,
+      "n_causals": 0,
+      "event_classes": [],
+      "map_stats": {},
+      "triples": 0,
+      "formal_ran": true,
+      "formal_p_codes": [],
+      "n_validation_results": 0,
+      "violations_by_shape": {},
+      "conforms": true,
+      "iterations": 3,
+      "rule_tracked": {},
+      "derived_states": {},
+      "latency_s": 1.466,
+      "completion_tokens": 50
+    },
+    {
+      "text_id": "ODQNv28i1_p11",
+      "group": "B",
+      "json_valid": true,
+      "n_events": 0,
+      "n_entities": 0,
+      "n_causals": 0,
+      "event_classes": [],
+      "map_stats": {},
+      "triples": 0,
+      "formal_ran": true,
+      "formal_p_codes": [],
+      "n_validation_results": 0,
+      "violations_by_shape": {},
+      "conforms": true,
+      "iterations": 3,
+      "rule_tracked": {},
+      "derived_states": {},
+      "latency_s": 2.08,
+      "completion_tokens": 77
+    },
+    {
+      "text_id": "ODQNv28i4_p01",
+      "group": "A",
+      "json_valid": true,
+      "n_events": 3,
+      "n_entities": 3,
+      "n_causals": 0,
+      "event_classes": [
+        "FragmentationEvent"
+      ],
+      "map_stats": {
+        "entity_typed:Satellite": 2,
+        "entity_typed:RocketBody": 1,
+        "event_typed:FragmentationEvent": 3,
+        "unknown_slot:hasInvolvedObject": 3,
+        "unknown_slot:hasGeneratedFragment": 3,
+        "provenance:ObservationData": 3
+      },
+      "triples": 30,
+      "formal_ran": true,
+      "formal_p_codes": [],
+      "n_validation_results": 3,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 3
+      },
+      "conforms": false,
+      "iterations": 3,
+      "rule_tracked": {
+        "followsEvent": 3,
+        "precedesEvent": 3
+      },
+      "derived_states": {},
+      "latency_s": 20.356,
+      "completion_tokens": 935
+    },
+    {
+      "text_id": "ODQNv28i4_p01",
+      "group": "B",
+      "json_valid": true,
+      "n_events": 3,
+      "n_entities": 6,
+      "n_causals": 0,
+      "event_classes": [
+        "FragmentationEvent"
+      ],
+      "map_stats": {
+        "entity_typed:Satellite": 2,
+        "entity_typed:Orbit": 3,
+        "unknown_slot:hasOrbitParameters": 3,
+        "entity_typed:RocketBody": 1,
+        "unknown_slot:dryMass": 1,
+        "event_typed:FragmentationEvent": 3,
+        "provenance:ObservationData": 3
+      },
+      "triples": 66,
+      "formal_ran": true,
+      "formal_p_codes": [],
+      "n_validation_results": 6,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 6
+      },
+      "conforms": false,
+      "iterations": 3,
+      "rule_tracked": {
+        "followsEvent": 3,
+        "precedesEvent": 3
+      },
+      "derived_states": {},
+      "latency_s": 32.137,
+      "completion_tokens": 1408
+    },
+    {
+      "text_id": "ODQNv28i4_p02",
+      "group": "A",
+      "json_valid": true,
+      "n_events": 2,
+      "n_entities": 4,
+      "n_causals": 0,
+      "event_classes": [
+        "FragmentationEvent"
+      ],
+      "map_stats": {
+        "entity_typed:SpaceDebris": 2,
+        "entity_typed:Satellite": 2,
+        "event_typed:FragmentationEvent": 2,
+        "coercion_failure": 2,
+        "coercion_failure:hasOccurrenceTime": 2,
+        "unknown_slot:hasAffectedObject": 2,
+        "unknown_slot:hasGeneratedFragments": 2,
+        "provenance:ObservationData": 2
+      },
+      "triples": 24,
+      "formal_ran": true,
+      "formal_p_codes": [],
+      "n_validation_results": 4,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 4
+      },
+      "conforms": false,
+      "iterations": 3,
+      "rule_tracked": {},
+      "derived_states": {},
+      "latency_s": 10.412,
+      "completion_tokens": 465
+    },
+    {
+      "text_id": "ODQNv28i4_p02",
+      "group": "B",
+      "json_valid": true,
+      "n_events": 2,
+      "n_entities": 4,
+      "n_causals": 0,
+      "event_classes": [
+        "FragmentationEvent"
+      ],
+      "map_stats": {
+        "entity_typed:SpaceDebris": 2,
+        "entity_typed:Orbit": 2,
+        "event_typed:FragmentationEvent": 2,
+        "provenance:ObservationData": 2
+      },
+      "triples": 42,
+      "formal_ran": true,
+      "formal_p_codes": [],
+      "n_validation_results": 4,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 4
+      },
+      "conforms": false,
+      "iterations": 3,
+      "rule_tracked": {},
+      "derived_states": {},
+      "latency_s": 16.968,
+      "completion_tokens": 755
+    },
+    {
+      "text_id": "ODQNv28i4_p04",
+      "group": "A",
+      "json_valid": true,
+      "n_events": 0,
+      "n_entities": 0,
+      "n_causals": 0,
+      "event_classes": [],
+      "map_stats": {},
+      "triples": 0,
+      "formal_ran": true,
+      "formal_p_codes": [],
+      "n_validation_results": 0,
+      "violations_by_shape": {},
+      "conforms": true,
+      "iterations": 3,
+      "rule_tracked": {},
+      "derived_states": {},
+      "latency_s": 2.351,
+      "completion_tokens": 97
+    },
+    {
+      "text_id": "ODQNv28i4_p04",
+      "group": "B",
+      "json_valid": true,
+      "n_events": 0,
+      "n_entities": 0,
+      "n_causals": 0,
+      "event_classes": [],
+      "map_stats": {},
+      "triples": 0,
+      "formal_ran": true,
+      "formal_p_codes": [],
+      "n_validation_results": 0,
+      "violations_by_shape": {},
+      "conforms": true,
+      "iterations": 3,
+      "rule_tracked": {},
+      "derived_states": {},
+      "latency_s": 2.426,
+      "completion_tokens": 97
+    },
+    {
+      "text_id": "ODQNv28i4_p06",
+      "group": "A",
+      "json_valid": true,
+      "n_events": 1,
+      "n_entities": 1,
+      "n_causals": 0,
+      "event_classes": [
+        "FragmentationEvent"
+      ],
+      "map_stats": {
+        "entity_typed:SpaceDebris": 1,
+        "event_typed:FragmentationEvent": 1,
+        "unknown_slot:hasDisintegrationObject": 1,
+        "unknown_slot:hasGeneratedFragments": 1,
+        "provenance:ObservationData": 1
+      },
+      "triples": 10,
+      "formal_ran": true,
+      "formal_p_codes": [],
+      "n_validation_results": 1,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 1
+      },
+      "conforms": false,
+      "iterations": 3,
+      "rule_tracked": {},
+      "derived_states": {},
+      "latency_s": 4.558,
+      "completion_tokens": 197
+    },
+    {
+      "text_id": "ODQNv28i4_p06",
+      "group": "B",
+      "json_valid": true,
+      "n_events": 0,
+      "n_entities": 3,
+      "n_causals": 0,
+      "event_classes": [],
+      "map_stats": {
+        "entity_typed:SpaceDebris": 2,
+        "entity_typed:Orbit": 1
+      },
+      "triples": 9,
+      "formal_ran": true,
+      "formal_p_codes": [],
+      "n_validation_results": 3,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 3
+      },
+      "conforms": false,
+      "iterations": 3,
+      "rule_tracked": {},
+      "derived_states": {},
+      "latency_s": 4.064,
+      "completion_tokens": 170
+    },
+    {
+      "text_id": "ODQNv28i4_p07",
+      "group": "A",
+      "json_valid": true,
+      "n_events": 0,
+      "n_entities": 0,
+      "n_causals": 0,
+      "event_classes": [],
+      "map_stats": {},
+      "triples": 0,
+      "formal_ran": true,
+      "formal_p_codes": [],
+      "n_validation_results": 0,
+      "violations_by_shape": {},
+      "conforms": true,
+      "iterations": 3,
+      "rule_tracked": {},
+      "derived_states": {},
+      "latency_s": 2.044,
+      "completion_tokens": 82
+    },
+    {
+      "text_id": "ODQNv28i4_p07",
+      "group": "B",
+      "json_valid": true,
+      "n_events": 0,
+      "n_entities": 0,
+      "n_causals": 0,
+      "event_classes": [],
+      "map_stats": {},
+      "triples": 0,
+      "formal_ran": true,
+      "formal_p_codes": [],
+      "n_validation_results": 0,
+      "violations_by_shape": {},
+      "conforms": true,
+      "iterations": 3,
+      "rule_tracked": {},
+      "derived_states": {},
+      "latency_s": 2.482,
+      "completion_tokens": 100
+    },
+    {
+      "text_id": "ODQNv29i1_p01",
+      "group": "A",
+      "json_valid": true,
+      "n_events": 2,
+      "n_entities": 2,
+      "n_causals": 0,
+      "event_classes": [
+        "FragmentationEvent"
+      ],
+      "map_stats": {
+        "entity_typed:RocketBody": 1,
+        "entity_typed:Satellite": 1,
+        "event_typed:FragmentationEvent": 2,
+        "coercion_failure": 2,
+        "coercion_failure:hasOccurrenceTime": 2,
+        "unknown_slot:hasObjectType": 2,
+        "unknown_slot:hasDestroyedObject": 2,
+        "unknown_slot:hasGeneratedFragments": 2,
+        "provenance:ObservationData": 2
+      },
+      "triples": 22,
+      "formal_ran": true,
+      "formal_p_codes": [],
+      "n_validation_results": 2,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 2
+      },
+      "conforms": false,
+      "iterations": 3,
+      "rule_tracked": {},
+      "derived_states": {},
+      "latency_s": 12.11,
+      "completion_tokens": 548
+    },
+    {
+      "text_id": "ODQNv29i1_p01",
+      "group": "B",
+      "json_valid": true,
+      "n_events": 3,
+      "n_entities": 5,
+      "n_causals": 0,
+      "event_classes": [
+        "FragmentationEvent",
+        "OrbitManeuverEvent"
+      ],
+      "map_stats": {
+        "entity_typed:Satellite": 2,
+        "entity_typed:Orbit": 3,
+        "event_typed:FragmentationEvent": 2,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 3
+      },
+      "triples": 65,
+      "formal_ran": true,
+      "formal_p_codes": [],
+      "n_validation_results": 5,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 5
+      },
+      "conforms": false,
+      "iterations": 3,
+      "rule_tracked": {
+        "causesEvent": 1,
+        "followsEvent": 2,
+        "precedesEvent": 3
+      },
+      "derived_states": {},
+      "latency_s": 23.721,
+      "completion_tokens": 1061
+    },
+    {
+      "text_id": "ODQNv29i1_p08",
+      "group": "A",
+      "json_valid": true,
+      "n_events": 0,
+      "n_entities": 0,
+      "n_causals": 0,
+      "event_classes": [],
+      "map_stats": {},
+      "triples": 0,
+      "formal_ran": true,
+      "formal_p_codes": [],
+      "n_validation_results": 0,
+      "violations_by_shape": {},
+      "conforms": true,
+      "iterations": 3,
+      "rule_tracked": {},
+      "derived_states": {},
+      "latency_s": 0.531,
+      "completion_tokens": 21
+    },
+    {
+      "text_id": "ODQNv29i1_p08",
+      "group": "B",
+      "json_valid": true,
+      "n_events": 0,
+      "n_entities": 3,
+      "n_causals": 0,
+      "event_classes": [],
+      "map_stats": {
+        "entity_typed:Orbit": 1,
+        "entity_typed:SpaceDebris": 2
+      },
+      "triples": 6,
+      "formal_ran": true,
+      "formal_p_codes": [],
+      "n_validation_results": 3,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 3
+      },
+      "conforms": false,
+      "iterations": 3,
+      "rule_tracked": {},
+      "derived_states": {},
+      "latency_s": 5.575,
+      "completion_tokens": 258
+    },
+    {
+      "text_id": "ODQNv29i1_p09",
+      "group": "A",
+      "json_valid": true,
+      "n_events": 0,
+      "n_entities": 0,
+      "n_causals": 0,
+      "event_classes": [],
+      "map_stats": {},
+      "triples": 0,
+      "formal_ran": true,
+      "formal_p_codes": [],
+      "n_validation_results": 0,
+      "violations_by_shape": {},
+      "conforms": true,
+      "iterations": 3,
+      "rule_tracked": {},
+      "derived_states": {},
+      "latency_s": 1.804,
+      "completion_tokens": 50
+    },
+    {
+      "text_id": "ODQNv29i1_p09",
+      "group": "B",
+      "json_valid": true,
+      "n_events": 0,
+      "n_entities": 23,
+      "n_causals": 0,
+      "event_classes": [],
+      "map_stats": {
+        "entity_typed:Orbit": 23
+      },
+      "triples": 69,
+      "formal_ran": true,
+      "formal_p_codes": [],
+      "n_validation_results": 23,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 23
+      },
+      "conforms": false,
+      "iterations": 3,
+      "rule_tracked": {},
+      "derived_states": {},
+      "latency_s": 30.407,
+      "completion_tokens": 1374
+    },
+    {
+      "text_id": "ODQNv29i1_p10",
+      "group": "A",
+      "json_valid": false,
+      "n_events": 0,
+      "n_entities": 0,
+      "n_causals": 0,
+      "event_classes": [],
+      "map_stats": {},
+      "triples": 0,
+      "formal_ran": true,
+      "formal_p_codes": [],
+      "n_validation_results": 0,
+      "violations_by_shape": {},
+      "conforms": true,
+      "iterations": 3,
+      "rule_tracked": {},
+      "derived_states": {},
+      "latency_s": 0.022,
+      "completion_tokens": null
+    },
+    {
+      "text_id": "ODQNv29i1_p10",
+      "group": "B",
+      "json_valid": false,
+      "n_events": 0,
+      "n_entities": 0,
+      "n_causals": 0,
+      "event_classes": [],
+      "map_stats": {},
+      "triples": 0,
+      "formal_ran": true,
+      "formal_p_codes": [],
+      "n_validation_results": 0,
+      "violations_by_shape": {},
+      "conforms": true,
+      "iterations": 3,
+      "rule_tracked": {},
+      "derived_states": {},
+      "latency_s": 0.014,
+      "completion_tokens": null
+    },
+    {
+      "text_id": "ODQNv29i2_p01",
+      "group": "A",
+      "json_valid": true,
+      "n_events": 4,
+      "n_entities": 5,
+      "n_causals": 2,
+      "event_classes": [
+        "FragmentationEvent",
+        "OrbitManeuverEvent"
+      ],
+      "map_stats": {
+        "entity_typed:Satellite": 3,
+        "entity_typed:SpaceDebris": 2,
+        "event_typed:OrbitManeuverEvent": 2,
+        "unknown_slot:hasInvolvedObject": 4,
+        "unknown_slot:hasAffectedObject": 2,
+        "unknown_slot:hasAffectedOrbit": 2,
+        "event_typed:FragmentationEvent": 2,
+        "coercion_failure": 2,
+        "coercion_failure:hasOccurrenceTime": 2,
+        "unknown_slot:hasProducedFragment": 2,
+        "provenance:ObservationData": 4,
+        "causal_typed:DirectCausalAssertion": 2,
+        "unknown_slot:hasMechanism": 2
+      },
+      "triples": 58,
+      "formal_ran": true,
+      "formal_p_codes": [],
+      "n_validation_results": 5,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 5
+      },
+      "conforms": false,
+      "iterations": 3,
+      "rule_tracked": {
+        "causesEvent": 2,
+        "followsEvent": 1,
+        "precedesEvent": 1
+      },
+      "derived_states": {},
+      "latency_s": 24.018,
+      "completion_tokens": 1106
+    },
+    {
+      "text_id": "ODQNv29i2_p01",
+      "group": "B",
+      "json_valid": true,
+      "n_events": 4,
+      "n_entities": 6,
+      "n_causals": 0,
+      "event_classes": [
+        "FragmentationEvent",
+        "OrbitManeuverEvent"
+      ],
+      "map_stats": {
+        "entity_typed:Satellite": 1,
+        "entity_typed:SpaceDebris": 2,
+        "entity_typed:Orbit": 3,
+        "event_typed:OrbitManeuverEvent": 2,
+        "event_typed:FragmentationEvent": 2,
+        "provenance:ObservationData": 4
+      },
+      "triples": 78,
+      "formal_ran": true,
+      "formal_p_codes": [],
+      "n_validation_results": 8,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 8
+      },
+      "conforms": false,
+      "iterations": 3,
+      "rule_tracked": {
+        "followsEvent": 6,
+        "precedesEvent": 6
+      },
+      "derived_states": {},
+      "latency_s": 27.338,
+      "completion_tokens": 1244
+    },
+    {
+      "text_id": "ODQNv29i2_p05",
+      "group": "A",
+      "json_valid": true,
+      "n_events": 0,
+      "n_entities": 0,
+      "n_causals": 0,
+      "event_classes": [],
+      "map_stats": {},
+      "triples": 0,
+      "formal_ran": true,
+      "formal_p_codes": [],
+      "n_validation_results": 0,
+      "violations_by_shape": {},
+      "conforms": true,
+      "iterations": 3,
+      "rule_tracked": {},
+      "derived_states": {},
+      "latency_s": 1.903,
+      "completion_tokens": 78
+    },
+    {
+      "text_id": "ODQNv29i2_p05",
+      "group": "B",
+      "json_valid": true,
+      "n_events": 0,
+      "n_entities": 2,
+      "n_causals": 0,
+      "event_classes": [],
+      "map_stats": {
+        "entity_typed:Satellite": 1,
+        "entity_typed:Orbit": 1
+      },
+      "triples": 6,
+      "formal_ran": true,
+      "formal_p_codes": [],
+      "n_validation_results": 2,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 2
+      },
+      "conforms": false,
+      "iterations": 3,
+      "rule_tracked": {},
+      "derived_states": {},
+      "latency_s": 6.172,
+      "completion_tokens": 276
+    },
+    {
+      "text_id": "ODQNv29i2_p09",
+      "group": "A",
+      "json_valid": false,
+      "n_events": 0,
+      "n_entities": 0,
+      "n_causals": 0,
+      "event_classes": [],
+      "map_stats": {},
+      "triples": 0,
+      "formal_ran": true,
+      "formal_p_codes": [],
+      "n_validation_results": 0,
+      "violations_by_shape": {},
+      "conforms": true,
+      "iterations": 3,
+      "rule_tracked": {},
+      "derived_states": {},
+      "latency_s": 34.025,
+      "completion_tokens": 1500
+    },
+    {
+      "text_id": "ODQNv29i2_p09",
+      "group": "B",
+      "json_valid": false,
+      "n_events": 0,
+      "n_entities": 0,
+      "n_causals": 0,
+      "event_classes": [],
+      "map_stats": {},
+      "triples": 0,
+      "formal_ran": true,
+      "formal_p_codes": [],
+      "n_validation_results": 0,
+      "violations_by_shape": {},
+      "conforms": true,
+      "iterations": 3,
+      "rule_tracked": {},
+      "derived_states": {},
+      "latency_s": 0.012,
+      "completion_tokens": null
+    }
+  ]
+}

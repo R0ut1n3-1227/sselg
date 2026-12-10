@@ -1,0 +1,117 @@
+{
+  "text_id": "ssee_00713",
+  "issue": "ODQNv22i2",
+  "page": 2,
+  "split": "train",
+  "tags": [
+    "ApproachEvent",
+    "CollisionRiskEvent",
+    "DebrisRiskEvent",
+    "ResponseMeasure"
+  ],
+  "text": "• Enhance the practice of registering space objects • Provide updated contact information and share information on space objects and orbital events • Perform conjunction assessment during all orbital phases of controlled flight • Develop practical approaches for prelaunch conjunction assessment • Promote and facilitate international cooperation in support of the long-term sustainability of outer space activities • Share experience related to the long-term sustainability of outer space activities and develop new procedures, as appropriate, for information exchange • Design and operation of space objects regardless of their physical and operational characteristics • Take measures to address risks associated with the uncontrolled re-entry of space objects • Observe measures of precaution when using sources of laser beams passing through outer space Discussions will continue on the remaining seven proposed draft guidelines before the WG mandate expires at the end of the 2018 COPUOS session in June. ♦",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 97,
+        "latency_s": 1.77
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 80,
+        "latency_s": 1.45
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 74,
+        "latency_s": 1.3
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 71,
+        "latency_s": 1.23
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 52,
+        "latency_s": 0.94
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00713",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

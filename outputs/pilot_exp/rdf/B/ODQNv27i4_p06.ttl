@@ -1,0 +1,41 @@
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix tc: <https://w3id.org/tc-sssao#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv27i4_p06/e1> a tc:CollisionRiskEvent ;
+    tc:affectsObject <https://w3id.org/tc-sssao/inst/ODQNv27i4_p06/o1> ;
+    tc:detectedFromData <https://w3id.org/tc-sssao/inst/ODQNv27i4_p06/data_e1> ;
+    tc:hasCollisionProbability "0.1"^^xsd:float ;
+    tc:hasCombinedHardBodyRadius "0.0"^^xsd:float ;
+    tc:hasEncounterID "encounter_1"^^xsd:string ;
+    tc:hasEndTime "1993-08-06T00:00:00+00:00"^^xsd:dateTime ;
+    tc:hasEventID "ASAT_test_C1408"^^xsd:string ;
+    tc:hasOccurrenceTime "1992-12-01T00:00:00+00:00"^^xsd:dateTime ;
+    tc:hasPredictedMissDistance "0.0"^^xsd:float ;
+    tc:hasPrimaryObject <https://w3id.org/tc-sssao/inst/ODQNv27i4_p06/o1> ;
+    tc:hasSecondaryObject <https://w3id.org/tc-sssao/inst/ODQNv27i4_p06/o3> ;
+    tc:hasSpatialRelationship "approaching"^^xsd:string ;
+    tc:hasStartTime "1992-12-01T00:00:00+00:00"^^xsd:dateTime ;
+    tc:occursInOrbit <https://w3id.org/tc-sssao/inst/ODQNv27i4_p06/o2> ;
+    tc:supportedByData <https://w3id.org/tc-sssao/inst/ODQNv27i4_p06/data_e1> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv27i4_p06/o2> a tc:Orbit ;
+    tc:hasObjectID "inner_solar_system_orbit"^^xsd:string ;
+    tc:hasObjectName "Inner Solar System Orbit"^^xsd:string ;
+    tc:hasOperatorName "Natural"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv27i4_p06/o3> a tc:Satellite ;
+    tc:hasObjectID "discovery_sts-51"^^xsd:string ;
+    tc:hasObjectName "Discovery on Mission STS-51"^^xsd:string ;
+    tc:hasOperatorName "NASA"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv27i4_p06/data_e1> a tc:AssessmentData ;
+    rdfs:comment "In late 1992, the comet 109P/Swift-Tuttle returned to the inner Solar System on its 133-year orbit."^^xsd:string ;
+    tc:hasDataID "ODQNv27i4_p06/e1/provenance"^^xsd:string ;
+    tc:hasDataSource "ODQNv27i4_p06"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv27i4_p06/o1> a tc:SpaceDebris ;
+    tc:hasObjectID "comet_109p_swift-tuttle"^^xsd:string ;
+    tc:hasObjectName "Comet 109P/Swift-Tuttle"^^xsd:string ;
+    tc:hasOperatorName "Natural"^^xsd:string .
+

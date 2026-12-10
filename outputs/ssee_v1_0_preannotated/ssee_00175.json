@@ -1,0 +1,273 @@
+{
+  "text_id": "ssee_00175",
+  "issue": "ODQNv19i4",
+  "page": 1,
+  "split": "test",
+  "tags": [
+    "OrbitManeuverEvent",
+    "FragmentationEvent",
+    "TrackingEvent",
+    "ApproachEvent"
+  ],
+  "text": "The first maneuver this quarter was performed for a conjunction with a debris fragment from Iridium 33 (International Designator 1997051EY, U.S. Strategic Command [USSTRATCOM] Space Surveillance Network [SSN] catalog number 34356). The fragment was created during the February 2009 accidental collision between Cosmos 2251 and Iridium 33 (ODQN, vol. 13, issue 2, April 2009, pp. 1-2). The debris fragment was experiencing much higher drag than the ISS.",
+  "link_details": [
+    {
+      "mention": "1997051EY",
+      "old_id": "c0_o2",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "Cosmos 2251",
+      "old_id": "c1_cosmos2251",
+      "method": "name",
+      "norad": 22675,
+      "cospar": "1993-036A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=100.47min",
+      "global_id": "obj_norad_22675"
+    },
+    {
+      "mention": "Iridium 33",
+      "old_id": "c1_iridium33",
+      "method": "name",
+      "norad": 24946,
+      "cospar": "1997-051C",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=100.33min",
+      "global_id": "obj_norad_24946"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 331,
+        "latency_s": 5.72
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 375,
+        "latency_s": 6.87
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 1,
+      "tok": 181,
+      "latency_s": 3.51
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00175",
+    "b_v1": {
+      "triples": 62,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:Orbit": 2,
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:Payload": 2,
+        "event_typed:OrbitManeuverEvent": 1,
+        "event_typed:CollisionRiskEvent": 1,
+        "provenance:ObservationData": 2,
+        "provenance:AssessmentData": 1,
+        "causal_typed:DirectCausalAssertion": 1
+      }
+    },
+    "c_l1": {
+      "triples": 62,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:Orbit": 2,
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:Payload": 2,
+        "event_typed:OrbitManeuverEvent": 1,
+        "event_typed:CollisionRiskEvent": 1,
+        "provenance:ObservationData": 2,
+        "provenance:AssessmentData": 1,
+        "causal_typed:DirectCausalAssertion": 1
+      }
+    },
+    "c_full": {
+      "triples": 62,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:Orbit": 2,
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:Payload": 2,
+        "event_typed:OrbitManeuverEvent": 1,
+        "event_typed:CollisionRiskEvent": 1,
+        "provenance:ObservationData": 2,
+        "provenance:AssessmentData": 1,
+        "causal_typed:DirectCausalAssertion": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 非法数值移除: c1_e1.hasCollisionProbability=None",
+      "L1 非法数值移除: c1_e1.hasPredictedMissDistance=None",
+      "L1 非法数值移除: c1_e1.hasCombinedHardBodyRadius=None"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "c0_o1",
+            "hasManeuverType": "conjunction",
+            "affectsObject": "c0_o2",
+            "hasEndTime": "2023-01-01T00:00:00Z",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z",
+            "hasStartTime": "2023-01-01T00:00:00Z",
+            "occursInOrbit": "c0_o1"
+          },
+          "evidence_quote": "The first maneuver this quarter was performed for a conjunction with a debris fragment from Iridium 33 (International Designator 1997051EY, U.S."
+        },
+        {
+          "local_id": "c1_e1",
+          "class": "CollisionRiskEvent",
+          "slots": {
+            "hasEncounterID": "ODQN, vol. 13, issue 2, April 2009, pp. 1-2",
+            "hasPrimaryObject": "obj_norad_22675",
+            "hasSecondaryObject": "obj_norad_24946",
+            "hasSpatialRelationship": "collision",
+            "occursInOrbit": "c1_orbit1"
+          },
+          "evidence_quote": "The fragment was created during the February 2009 accidental collision between Cosmos 2251 and Iridium 33 (ODQN, vol. 13, issue 2, April 2009, pp. 1-2)"
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasLaunchCountry": "U.S.",
+            "hasObjectID": "1997051EY",
+            "hasOrbit": "c0_o1"
+          }
+        },
+        {
+          "local_id": "orbit_norad_22675",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 100.47
+          }
+        },
+        {
+          "local_id": "obj_norad_22675",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "1993-036A",
+            "hasOrbit": "orbit_norad_22675",
+            "hasObjectName": "COSMOS 2251"
+          },
+          "_linked": {
+            "norad": 22675,
+            "method": "name",
+            "satcat_name": "COSMOS 2251",
+            "object_type": "PAY",
+            "launch_date": "1993-06-16"
+          }
+        },
+        {
+          "local_id": "orbit_norad_24946",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 100.33
+          }
+        },
+        {
+          "local_id": "obj_norad_24946",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "1997-051C",
+            "hasOrbit": "orbit_norad_24946",
+            "hasObjectName": "IRIDIUM 33"
+          },
+          "_linked": {
+            "norad": 24946,
+            "method": "name",
+            "satcat_name": "IRIDIUM 33",
+            "object_type": "PAY",
+            "launch_date": "1997-09-14"
+          }
+        },
+        {
+          "local_id": "c1_orbit1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": [
+        {
+          "local_id": "c1",
+          "class": "DirectCausalAssertion",
+          "cause": "c1_e1",
+          "effect": "c0_e1",
+          "slots": {
+            "hasCausalMechanism": "The fragment was created during the February 2009 accidental collision between Cosmos 2251 and Iridium 33.",
+            "hasCausalConfidence": 0.9
+          },
+          "evidence_quote": "The fragment was created during the February 2009 accidental collision between Cosmos 2251 and Iridium 33 (ODQN, vol. 13, issue 2, April 2009, pp. 1-2)"
+        }
+      ]
+    }
+  }
+}

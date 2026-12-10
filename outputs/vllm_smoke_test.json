@@ -1,0 +1,60 @@
+{
+  "model": "qwen14b",
+  "gpu_before": {
+    "used_mib": 22594,
+    "free_mib": 1522
+  },
+  "runs": [
+    {
+      "run": 1,
+      "ttft_s": 0.037,
+      "total_s": 4.887,
+      "prompt_tokens": 188,
+      "completion_tokens": 250,
+      "throughput_tok_s": 51.16,
+      "decode_tok_s_after_ttft": 51.54,
+      "json_valid": true,
+      "n_events": 1,
+      "gpu": {
+        "used_mib": 22595,
+        "free_mib": 1521
+      }
+    },
+    {
+      "run": 2,
+      "ttft_s": 0.041,
+      "total_s": 4.837,
+      "prompt_tokens": 188,
+      "completion_tokens": 250,
+      "throughput_tok_s": 51.69,
+      "decode_tok_s_after_ttft": 52.13,
+      "json_valid": true,
+      "n_events": 1,
+      "gpu": {
+        "used_mib": 22594,
+        "free_mib": 1522
+      }
+    },
+    {
+      "run": 3,
+      "ttft_s": 0.039,
+      "total_s": 4.873,
+      "prompt_tokens": 188,
+      "completion_tokens": 250,
+      "throughput_tok_s": 51.3,
+      "decode_tok_s_after_ttft": 51.71,
+      "json_valid": true,
+      "n_events": 1,
+      "gpu": {
+        "used_mib": 22594,
+        "free_mib": 1522
+      }
+    }
+  ],
+  "sample_output_head": "{\n  \"events\": [\n    {\n      \"local_id\": \"e1\",\n      \"class\": \"航天安全事件\",\n      \"slots\": {\n        \"时间\": \"2023年8月\",\n        \"事件类型\": \"规避碎片\",\n        \"规避对象\": \"Cosmos 1408 反卫星试验产生的碎片\",\n        \"规避方式\": \"预定碎片规避机动（PDAM）\",\n        \"规避结果\": \"抬升轨道\",\n        \"规避操作执行者\": \"Progress 86 飞船\",\n        \"规避操作时长\": \"6分钟\"\n      },\n      \"evidence_quote\": \"2023年8月，国际空间站（ISS）为了规避一块来自 Cosmos 1408 反卫星试验产生的碎片，执行了预定碎片规避机动（PDAM）。该碎片预计在距空间站约 580 米处掠过，碰撞概率评估为 1.2e-4。NASA 与 Roscosmos 联合评估后决定抬升轨道。机动由 Progress 86 飞船发动机完成，持续约 6 分钟。\"\n    }\n  ]\n}",
+  "gpu_after": {
+    "used_mib": 22594,
+    "free_mib": 1522
+  },
+  "json_valid_rate": 1.0
+}

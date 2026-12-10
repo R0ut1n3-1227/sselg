@@ -1,0 +1,116 @@
+{
+  "text_id": "ssee_00145",
+  "issue": "ODQNv18i4",
+  "page": 2,
+  "split": "train",
+  "tags": [
+    "DetectionEvent"
+  ],
+  "text": "Both SOZ motors had been part of launches that delivered Russian global positioning navigation system (GLONASS) satellites to medium Earth orbit (MEO).",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 1,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 416,
+        "latency_s": 7.39
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00145",
+    "b_v1": {
+      "triples": 2,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_unknown_class": 2,
+        "unknown_class:Payload|RocketBody|RocketDebris|SpaceDebris": 2,
+        "entity_typed:Orbit": 1
+      }
+    },
+    "c_l1": {
+      "triples": 2,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_unknown_class": 2,
+        "unknown_class:Payload|RocketBody|RocketDebris|SpaceDebris": 2,
+        "entity_typed:Orbit": 1
+      }
+    },
+    "c_full": {
+      "triples": 2,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_unknown_class": 2,
+        "unknown_class:Payload|RocketBody|RocketDebris|SpaceDebris": 2,
+        "entity_typed:Orbit": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [
+        {
+          "local_id": "soz1",
+          "class": "Payload|RocketBody|RocketDebris|SpaceDebris",
+          "slots": {
+            "hasObjectID": "SOZ1",
+            "hasLaunchCountry": "Russia",
+            "hasOrbit": "meeo"
+          }
+        },
+        {
+          "local_id": "soz2",
+          "class": "Payload|RocketBody|RocketDebris|SpaceDebris",
+          "slots": {
+            "hasObjectID": "SOZ2",
+            "hasLaunchCountry": "Russia",
+            "hasOrbit": "meeo"
+          }
+        },
+        {
+          "local_id": "meeo",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "MEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "text_id": "ssee_00103",
+  "issue": "ODQNv19i4",
+  "page": 1,
+  "split": "test",
+  "tags": [
+    "OrbitManeuverEvent",
+    "FragmentationEvent"
+  ],
+  "text": "MCAT Achieves Second First Light 2 Update to \"Review of Space Environment Implications of CubeSat Traffic\" 3 Solwind ASAT Test Retrospective 4 Abstracts from the OD Program Office 6 Abstracts from the HVIT Group 9 Conference Reports 11 Space Missions & Satellite Box Score 14 Two More Collision Avoidance Maneuvers for the International Space Station The 24th and 25th collision avoidance maneuvers in the history of the International Space Station (ISS) were performed this quarter. These were the 3rd and 4th of this calendar year.",
+  "link_details": [
+    {
+      "mention": "International Space Station (ISS)",
+      "old_id": "c1_o1",
+      "method": "alias",
+      "norad": 25544,
+      "cospar": "1998-067A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=92.93min",
+      "global_id": "obj_norad_25544"
+    },
+    {
+      "mention": "(清理未引用占位轨道 ×1)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 70,
+        "latency_s": 1.39
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 486,
+        "latency_s": 8.6
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 0,
+      "tok": 76,
+      "latency_s": 1.48
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00103",
+    "b_v1": {
+      "triples": 35,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "event_typed:OrbitManeuverEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_l1": {
+      "triples": 35,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "event_typed:OrbitManeuverEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_full": {
+      "triples": 35,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "event_typed:OrbitManeuverEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c1_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "obj_norad_25544",
+            "hasManeuverType": "collision avoidance",
+            "affectsObject": "obj_norad_25544",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z",
+            "hasStartTime": "2023-01-01T00:00:00Z",
+            "hasEndTime": "2023-01-01T00:00:00Z",
+            "occursInOrbit": "obj_norad_25544"
+          },
+          "evidence_quote": "The 24th and 25th collision avoidance maneuvers in the history of the International Space Station (ISS) were performed this quarter."
+        },
+        {
+          "local_id": "c1_e2",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "obj_norad_25544",
+            "hasManeuverType": "collision avoidance",
+            "affectsObject": "obj_norad_25544",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z",
+            "hasStartTime": "2023-01-01T00:00:00Z",
+            "hasEndTime": "2023-01-01T00:00:00Z",
+            "occursInOrbit": "obj_norad_25544"
+          },
+          "evidence_quote": "These were the 3rd and 4th of this calendar year."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_25544",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 92.93
+          }
+        },
+        {
+          "local_id": "obj_norad_25544",
+          "class": "Payload",
+          "slots": {
+            "hasObjectName": "ISS (ZARYA)",
+            "hasOrbit": "orbit_norad_25544",
+            "hasObjectID": "1998-067A"
+          },
+          "_linked": {
+            "norad": 25544,
+            "method": "alias",
+            "satcat_name": "ISS (ZARYA)",
+            "object_type": "PAY",
+            "launch_date": "1998-11-20"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

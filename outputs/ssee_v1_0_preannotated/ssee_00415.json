@@ -1,0 +1,249 @@
+{
+  "text_id": "ssee_00415",
+  "issue": "ODQNv19i2",
+  "page": 2,
+  "split": "test",
+  "tags": [
+    "FragmentationEvent",
+    "DebrisRiskEvent",
+    "ResponseMeasure"
+  ],
+  "text": "The IADC was established in 1993 to promote the multi-lateral exchange of technical information on orbital debris and to foster debris mitigation strategies and techniques in the design and operation of space vehicles. satellite, USA 73 (DMSP 5D-2/F11, 1991082A, 21798) broke up due to unknown reasons (see ODQN, vol. 8, issue 4, October 2004), producing a comparable size debris cloud (84 debris currently catalogued). That spacecraft, illustrated in Fig. 2, had been decommissioned and was no longer functional at the time of breakup, so no telemetry was available to assess the cause. However, the batteries had been discharged at the time of decommissioning, so a battery explosion was ruled out. ♦",
+  "link_details": [
+    {
+      "mention": "USA 73",
+      "old_id": "c0_o1",
+      "method": "name",
+      "norad": 21798,
+      "cospar": "1991-082A",
+      "class": "Satellite→Payload",
+      "orbit": "SSO/LowEarthOrbit/T=101.59min",
+      "global_id": "obj_norad_21798"
+    },
+    {
+      "mention": "c1_o1",
+      "old_id": "c1_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 366,
+        "latency_s": 6.76
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 282,
+        "latency_s": 5.21
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 1,
+      "tok": 410,
+      "latency_s": 7.52
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00415",
+    "b_v1": {
+      "triples": 51,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 2,
+        "entity_typed:SpaceObject": 1,
+        "event_typed:FragmentationEvent": 2,
+        "coercion_failure": 3,
+        "coercion_failure:hasEndTime": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "coercion_failure:hasStartTime": 1,
+        "provenance:ObservationData": 2,
+        "causal_typed:DirectCausalAssertion": 1
+      }
+    },
+    "c_l1": {
+      "triples": 51,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 2,
+        "entity_typed:SpaceObject": 1,
+        "event_typed:FragmentationEvent": 2,
+        "coercion_failure": 3,
+        "coercion_failure:hasEndTime": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "coercion_failure:hasStartTime": 1,
+        "provenance:ObservationData": 2,
+        "causal_typed:DirectCausalAssertion": 1
+      }
+    },
+    "c_full": {
+      "triples": 51,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 2,
+        "entity_typed:SpaceObject": 1,
+        "event_typed:FragmentationEvent": 2,
+        "coercion_failure": 3,
+        "coercion_failure:hasEndTime": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "coercion_failure:hasStartTime": 1,
+        "provenance:ObservationData": 2,
+        "causal_typed:DirectCausalAssertion": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_21798",
+            "hasEndTime": "1993-01-01T00:00:00Z",
+            "hasEventID": "USA 73 fragmentation",
+            "hasOccurrenceTime": "1993-01-01T00:00:00Z",
+            "hasStartTime": "1993-01-01T00:00:00Z",
+            "involvesObject": "obj_norad_21798",
+            "occursInOrbit": "c0_o2"
+          },
+          "evidence_quote": "satellite, USA 73 (DMSP 5D-2/F11, 1991082A, 21798) broke up due to unknown reasons"
+        },
+        {
+          "local_id": "c1_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c1_o1",
+            "hasEndTime": "2004-10",
+            "hasEventID": "fragmentation_2004_10",
+            "hasOccurrenceTime": "2004-10",
+            "hasStartTime": "2004-10",
+            "involvesObject": "c1_o1",
+            "occursInOrbit": "c1_o_orbit"
+          },
+          "evidence_quote": "producing a comparable size debris cloud (84 debris currently catalogued)"
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_21798",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 101.59
+          }
+        },
+        {
+          "local_id": "obj_norad_21798",
+          "class": "Payload",
+          "slots": {
+            "hasLaunchCountry": "USA",
+            "hasMass": null,
+            "hasObjectID": "1991-082A",
+            "hasObjectName": "DMSP 5D-2 F11 (USA 73)",
+            "hasOperatorName": null,
+            "hasOrbit": "orbit_norad_21798",
+            "hasSize": null
+          },
+          "_linked": {
+            "norad": 21798,
+            "method": "name",
+            "satcat_name": "DMSP 5D-2 F11 (USA 73)",
+            "object_type": "PAY",
+            "launch_date": "1991-11-28"
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c1_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasMass": null,
+            "hasObjectID": null,
+            "hasObjectName": null,
+            "hasOperatorName": null,
+            "hasOrbit": "c1_o_orbit",
+            "hasSize": null
+          }
+        },
+        {
+          "local_id": "c1_o_orbit",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": null
+          }
+        }
+      ],
+      "causal_assertions": [
+        {
+          "local_id": "c1",
+          "class": "DirectCausalAssertion",
+          "cause": "c0_e1",
+          "effect": "c1_e1",
+          "slots": {
+            "hasCausalMechanism": "The fragmentation event in 1993 produced a debris cloud that persisted and grew over time, leading to another comparable size debris cloud in 2004.",
+            "hasCausalConfidence": 0.8
+          },
+          "evidence_quote": "satellite, USA 73 (DMSP 5D-2/F11, 1991082A, 21798) broke up due to unknown reasons (see ODQN, vol. 8, issue 4, October 2004), producing a comparable size debris cloud (84 debris currently catalogued)"
+        }
+      ]
+    }
+  }
+}

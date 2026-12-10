@@ -1,0 +1,211 @@
+{
+  "text_id": "ssee_00946",
+  "issue": "ODQNv20i3",
+  "page": 3,
+  "split": "test",
+  "tags": [
+    "DetectionEvent"
+  ],
+  "text": "The Martin Marietta Transtage, an upper stage of the Martin MariettaTitan III rocket family, was developed in the 1960s to lift heavy payloads or multiple small payloads to specific locations in low-Earth orbit (LEO) and Geosynchronous Earth Orbit (GEO). The Transtage was the world’s first “space tug”capable of multiple restarts of its engine, and could deliver multiple spacecraft to precise orbits in a single mission. NASA used theTranstage to launch the agency’s Applications Technology Satellite (ATS) 6, which pioneered GEO threeaxis stabilization, deployable and steerable large antennas, electric thrusters, direct broadcast TV, and educational TV programming in concert with the Indian Space Research Organization. Proposals to couple one or moreTranstage vehicles with the Gemini spacecraft for space rescue or early lunar reconnaissance were not developed.",
+  "link_details": [
+    {
+      "mention": "Martin Marietta Transtage",
+      "old_id": "c0_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "Transtage",
+      "old_id": "c2_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "ATS 6",
+      "old_id": "c2_o2",
+      "method": "name",
+      "norad": 7318,
+      "cospar": "1974-039A",
+      "class": "Satellite→Payload",
+      "orbit": "MEO/EarthOrbit/T=1412.09min",
+      "global_id": "obj_norad_7318"
+    },
+    {
+      "mention": "(清理未引用占位轨道 ×1)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 253,
+        "latency_s": 4.51
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 73,
+        "latency_s": 1.35
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 365,
+        "latency_s": 6.72
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 74,
+        "latency_s": 1.42
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00946",
+    "b_v1": {
+      "triples": 17,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 1,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00946/c2_o1",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 2,
+        "entity_typed:Orbit": 1,
+        "entity_typed:EarthOrbit": 1,
+        "entity_typed:Payload": 1
+      }
+    },
+    "c_l1": {
+      "triples": 18,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 2,
+        "entity_typed:Orbit": 1,
+        "entity_typed:EarthOrbit": 1,
+        "entity_typed:Payload": 1
+      }
+    },
+    "c_full": {
+      "triples": 18,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 2,
+        "entity_typed:Orbit": 1,
+        "entity_typed:EarthOrbit": 1,
+        "entity_typed:Payload": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 R16 补轨道链接: c2_o1→c0_o2"
+    ],
+    "final_extraction": {
+      "events": [],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectName": "Martin Marietta Transtage",
+            "hasOrbit": "c0_o2"
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO, GEO"
+          }
+        },
+        {
+          "local_id": "c2_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectName": "Transtage",
+            "hasOperatorName": "NASA",
+            "hasOrbit": "c0_o2"
+          }
+        },
+        {
+          "local_id": "orbit_norad_7318",
+          "class": "EarthOrbit",
+          "slots": {
+            "hasOrbitType": "MEO",
+            "hasOrbitalPeriod": 1412.09
+          }
+        },
+        {
+          "local_id": "obj_norad_7318",
+          "class": "Payload",
+          "slots": {
+            "hasObjectName": "ATS 6",
+            "hasOperatorName": "NASA",
+            "hasLaunchCountry": "USA",
+            "hasOrbit": "orbit_norad_7318",
+            "hasObjectID": "1974-039A"
+          },
+          "_linked": {
+            "norad": 7318,
+            "method": "name",
+            "satcat_name": "ATS 6",
+            "object_type": "PAY",
+            "launch_date": "1974-05-30"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

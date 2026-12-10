@@ -1,0 +1,65 @@
+{
+  "text_id": "ssee_00501",
+  "issue": "ODQNv25i4",
+  "page": 14,
+  "split": "test",
+  "tags": [
+    "TrackingEvent"
+  ],
+  "text": "28 544 97.5 2021-062A FENGYUN 3E PRC 825 827 98.7 0 1 3 2021-063A TIANLIAN 1-O5 PRC 35773 35803 2.7 0 1 0 2021-064A NINGXIA-1 6 PRC 861 871 45.0 0 1 0 2021-064B NINGXIA-1 7 PRC 861 871 45.0 2021-064C NINGXIA-1 8 PRC 861 871 45.0 2021-064D NINGXIA-1 9 PRC 861 871 45.0 2021-064E NINGXIA-1 10 PRC 861 871 45.0 2021-065A YAOGAN-30AD PRC 593 603 35.0 0 1 0 2021-065B TIANQI-15 PRC 588 599 35.0 2021-065C YAOGAN-30AE PRC 597 599 35.0 2021-065D YAOGAN-30AF PRC 594 601 35.0 2021-066A ISS (NAUKA) CIS DOCKEDTO ISS 0 1 0 2021-067A TIANHUI 1-04 PRC 494 496 97.5 0 0 0 2021-068A MONOLITH US 598 610 37.0 0 2 0 2021-069A STARONE D2 BRAZ 35776 35797 0.0 0 1 1 2021-069B EUTELSAT QUANTUM EUTE 35775 35798 0.1 2021-070A KL-BETAA GER 898 909 89.0 0 1 0 2021-070B KL-BETA B GER 898 909 89.0 2021-071A CHINASAT 2E PRC 35778 35796 0.1 0 1 0 2021-072A CYGNUS NG-16 US 417 423 51.7 0 1 0 2021-073A BRO-4 FR 521 562 97.6 0 0 0 2021-073B RADCUBE HUN 525 563 97.6 2021-073C SUNSTORM FIN 525 563 97.6 2021-073D LEDSAT IT 525 564 97.6 2021-073E PNEO4 FR 623 625 97.9 2021-074A TIANHUI 2-02A PRC 514 517 97.5 0 1 1 2021-074B TIANHUI 2-02B PRC 514 517 97.5 2021-075A ONEWEB-0285 UK 598 625 87.5 33 0 0 2021-076A RSW-01 PRC 1086 1112 86.4 0 0 0 2021-076B PAYLOAD B PRC 848 880 86.4 2021-076C RSW-02 PRC 1084 1115 86.4 2021-077A TJS-7 PRC 35778 35794 0.9 0 1 0 2021-078A DRAGON CRS-23 US 417 423 51.7 0 0 1 (as of 4 November 2021, cataloged by the U.S. SPACE SURVEILLANCE NETWORK)",
+  "link_details": [],
+  "extract_meta": {
+    "error": "'list' object has no attribute 'strip'",
+    "stage1": []
+  },
+  "repair": {
+    "text_id": "ssee_00501",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

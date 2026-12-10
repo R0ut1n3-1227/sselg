@@ -1,0 +1,43 @@
+{
+  "text_id": "ODQNv28i4_p06",
+  "group": "B",
+  "extraction": {
+    "events": [],
+    "entities": [
+      {
+        "local_id": "ds",
+        "class": "SpaceDebris",
+        "slots": {
+          "hasObjectName": "DebriSat",
+          "hasObjectID": "DS"
+        }
+      },
+      {
+        "local_id": "dlv",
+        "class": "SpaceDebris",
+        "slots": {
+          "hasObjectName": "DebrisLV",
+          "hasObjectID": "DLV"
+        }
+      },
+      {
+        "local_id": "chamber",
+        "class": "Orbit",
+        "slots": {
+          "hasObjectName": "Test Chamber",
+          "hasObjectID": "CH"
+        }
+      }
+    ],
+    "causal_assertions": []
+  },
+  "meta": {
+    "json_valid": true,
+    "finish_reason": "stop",
+    "error": null,
+    "latency_s": 4.064,
+    "prompt_tokens": 2067,
+    "completion_tokens": 170
+  },
+  "raw_output": "```json\n{\n  \"events\": [],\n  \"entities\": [\n    {\n      \"local_id\": \"ds\",\n      \"class\": \"SpaceDebris\",\n      \"slots\": {\n        \"hasObjectName\": \"DebriSat\",\n        \"hasObjectID\": \"DS\"\n      }\n    },\n    {\n      \"local_id\": \"dlv\",\n      \"class\": \"SpaceDebris\",\n      \"slots\": {\n        \"hasObjectName\": \"DebrisLV\",\n        \"hasObjectID\": \"DLV\"\n      }\n    },\n    {\n      \"local_id\": \"chamber\",\n      \"class\": \"Orbit\",\n      \"slots\": {\n        \"hasObjectName\": \"Test Chamber\",\n        \"hasObjectID\": \"CH\"\n      }\n    }\n  ],\n  \"causal_assertions\": []\n}\n```"
+}

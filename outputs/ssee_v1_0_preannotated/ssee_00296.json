@@ -1,0 +1,319 @@
+{
+  "text_id": "ssee_00296",
+  "issue": "ODQNv22i3",
+  "page": 12,
+  "split": "train",
+  "tags": [
+    "TrackingEvent"
+  ],
+  "text": "PSTAR 6C PRC 35782 35793 0.04 1 0 2018-042A INSIGHT USA HELIOCENTRIC 0 0 2018-042B MARCO-A USA HELIOCENTRIC 2018-042C MARCO-B USA HELIOCENTRIC 2018-043A GAOFEN-5 PRC 698 703 98.13 1 0 1998-067NP UBAKUSAT TURK 399 399 51.64 0 0 1998-067NQ 1KUNS-PF KEN 398 401 51.64 1998-067NR IRAZU CRI 398 399 51.64 2018-044A BANGABANDHUSAT-1 BGD 35776 35797 0.02 1 0 2018-045A QUEQIAO PRC EARTH-MOON L2 1 0 2018-045B LONGJIANG 1 PRC HELIOCENTRIC 2018-045C LONGJIANG 2 PRC HELIOCENTRIC 2018-046A CYGNUS OA-9 USA 403 407 51.64 1 0 2018-047A GRACE-FO 1 USA 481 509 88.99 0 1 2018-047B GRACE-FO 2 USA 481 509 88.99 2018-047C IRIDIUM 161 USA 746 749 86.45 2018-047D IRIDIUM 152 USA 776 779 86.4 2018-047E IRIDIUM 147 USA 776 779 86.4 2018-047F IRIDIUM 110 USA 776 780 86.4 2018-047G IRIDIUM 162 USA 746 750 86.45 2018-048A GAOFEN 6 PRC 633 648 98.05 1 2 2018-048B LUOJIA-1 01 PRC 632 649 98.05 2018-049A SES-12 SES EN ROUTETO GEO 1 0 2018-050A FENGYUN 2H PRC 35775 35800 2.28 2 0 2018-051A SOYUZ MS-09 CIS 403 407 51.64 1 0 2018-052A IGS R-6 JPN NO ELEMENTS AVAILABLE 1 1 2018-053A COSMOS 2527 (GLONASS) CIS 19122 19155 64.83 1 0 1998-067NT REMOVEDEBRIS UK 402 406 51.64 0 0 2018-054A XJS A PRC 478 486 35 1 1 2018-054B XJS B PRC 479 485 35 2018-055A DRAGON CRS-15 USA 403 407 51.64 0 2 SATELLITE BOX SCORE (as of 04 July 2018, cataloged by the U.S. SPACE SURVEILLANCE NETWORK) Country/ Organization Payloads* Rocket Bodies & Debris Total CHINA 312 3652 3964 CIS 1520 5069 6589 ESA 82 57 139 FRANCE 64 488 552 INDIA 89 117 206 JAPAN 173 111 284 USA 1663 4737 6400 OTHER 887 116 1003 TOTAL 4790 14347 19137 Technical Editor PhillipAnz-Meador, Ph.D.",
+  "link_details": [
+    {
+      "mention": "2018-047A",
+      "old_id": "c2_o1",
+      "method": "cospar",
+      "norad": 43476,
+      "cospar": "2018-047A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=93.48min",
+      "global_id": "obj_norad_43476"
+    },
+    {
+      "mention": "2018-047B",
+      "old_id": "c2_o2",
+      "method": "cospar",
+      "norad": 43477,
+      "cospar": "2018-047B",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=93.48min",
+      "global_id": "obj_norad_43477"
+    },
+    {
+      "mention": "2018-047C",
+      "old_id": "c2_o3",
+      "method": "cospar",
+      "norad": 43478,
+      "cospar": "2018-047C",
+      "class": "Payload",
+      "orbit": "LEO/LowEarthOrbit/T=99.77min",
+      "global_id": "obj_norad_43478"
+    },
+    {
+      "mention": "2018-047D",
+      "old_id": "c2_o4",
+      "method": "cospar",
+      "norad": 43479,
+      "cospar": "2018-047D",
+      "class": "Payload",
+      "orbit": "LEO/LowEarthOrbit/T=100.4min",
+      "global_id": "obj_norad_43479"
+    },
+    {
+      "mention": "2018-047E",
+      "old_id": "c2_o5",
+      "method": "cospar",
+      "norad": 43480,
+      "cospar": "2018-047E",
+      "class": "Payload",
+      "orbit": "LEO/LowEarthOrbit/T=100.4min",
+      "global_id": "obj_norad_43480"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 6,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 69,
+        "latency_s": 1.31
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 73,
+        "latency_s": 1.38
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 685,
+        "latency_s": 12.5
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 65,
+        "latency_s": 1.33
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 66,
+        "latency_s": 1.3
+      },
+      {
+        "chunk": 5,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 78,
+        "latency_s": 1.47
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00296",
+    "b_v1": {
+      "triples": 50,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 5,
+        "entity_typed:Payload": 5
+      }
+    },
+    "c_l1": {
+      "triples": 50,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 5,
+        "entity_typed:Payload": 5
+      }
+    },
+    "c_full": {
+      "triples": 50,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 5,
+        "entity_typed:Payload": 5
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [
+        {
+          "local_id": "orbit_norad_43476",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 93.48
+          }
+        },
+        {
+          "local_id": "obj_norad_43476",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2018-047A",
+            "hasObjectName": "GRACE-FO 1",
+            "hasLaunchCountry": "USA",
+            "hasMass": 481,
+            "hasSize": 509,
+            "hasOrbit": "orbit_norad_43476"
+          },
+          "_linked": {
+            "norad": 43476,
+            "method": "cospar",
+            "satcat_name": "GRACE-FO 1",
+            "object_type": "PAY",
+            "launch_date": "2018-05-22"
+          }
+        },
+        {
+          "local_id": "orbit_norad_43477",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 93.48
+          }
+        },
+        {
+          "local_id": "obj_norad_43477",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2018-047B",
+            "hasObjectName": "GRACE-FO 2",
+            "hasLaunchCountry": "USA",
+            "hasMass": 481,
+            "hasSize": 88.99,
+            "hasOrbit": "orbit_norad_43477"
+          },
+          "_linked": {
+            "norad": 43477,
+            "method": "cospar",
+            "satcat_name": "GRACE-FO 2",
+            "object_type": "PAY",
+            "launch_date": "2018-05-22"
+          }
+        },
+        {
+          "local_id": "orbit_norad_43478",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 99.77
+          }
+        },
+        {
+          "local_id": "obj_norad_43478",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2018-047C",
+            "hasObjectName": "IRIDIUM 161",
+            "hasLaunchCountry": "USA",
+            "hasMass": 746,
+            "hasSize": 749,
+            "hasOrbit": "orbit_norad_43478"
+          },
+          "_linked": {
+            "norad": 43478,
+            "method": "cospar",
+            "satcat_name": "IRIDIUM 161",
+            "object_type": "PAY",
+            "launch_date": "2018-05-22"
+          }
+        },
+        {
+          "local_id": "orbit_norad_43479",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 100.4
+          }
+        },
+        {
+          "local_id": "obj_norad_43479",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2018-047D",
+            "hasObjectName": "IRIDIUM 152",
+            "hasLaunchCountry": "USA",
+            "hasMass": 776,
+            "hasSize": 779,
+            "hasOrbit": "orbit_norad_43479"
+          },
+          "_linked": {
+            "norad": 43479,
+            "method": "cospar",
+            "satcat_name": "IRIDIUM 152",
+            "object_type": "PAY",
+            "launch_date": "2018-05-22"
+          }
+        },
+        {
+          "local_id": "orbit_norad_43480",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 100.4
+          }
+        },
+        {
+          "local_id": "obj_norad_43480",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2018-047E",
+            "hasObjectName": "IRIDIUM 147",
+            "hasLaunchCountry": "USA",
+            "hasMass": 776,
+            "hasSize": 779,
+            "hasOrbit": "orbit_norad_43480"
+          },
+          "_linked": {
+            "norad": 43480,
+            "method": "cospar",
+            "satcat_name": "IRIDIUM 147",
+            "object_type": "PAY",
+            "launch_date": "2018-05-22"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

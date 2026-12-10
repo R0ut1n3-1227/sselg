@@ -1,0 +1,114 @@
+{
+  "text_id": "ssee_00360",
+  "issue": "ODQNv21i1",
+  "page": 4,
+  "split": "train",
+  "tags": [
+    "TrackingEvent"
+  ],
+  "text": "These data are applied in ORDEM 3.0 using a maximum likelihood estimation as well as Bayesian and other statistical tools. The modeled debris populations are scaled in number to be compatible with the data in orbital regions where the data are collected. By extension, model debris populations are scaled in regions where no data Africano OD Observatory continued from page 3 continued on page 5 Debris Telescope, both in Cloudcroft, New Mexico. His contributions went beyond ODPO and have been recognized by others. John served the space situational awareness, orbital debris, and astronomical communities until he passed away 26 July 2006. His dedication to these large communities helped lead to the collaborations in place today, including educating new members on the basics of photometry and astronomical instrumentation. John led and co-authored over 100 referenced publications ranging from analyses of cool stars to timing occultations, as well as space surveillance [1]. His dedication to science was acknowledged when the Jet Propulsion Laboratory renamed Minor Planet 6391 as Africano. This year the Advanced Maui Optical and Space Surveillance (AMOS) site celebrated its 50th anniversary of operation. During the AMOS Technologies Conference,a banquet was held to celebrate the life of Mr. John Africano and his many years working at AMOS, both as an astronomer for Boeing and as a co-organizer of the annual AMOS Technologies Conference.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 70,
+        "latency_s": 1.33
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 59,
+        "latency_s": 1.06
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 92,
+        "latency_s": 1.7
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 88,
+        "latency_s": 1.65
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.49
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00360",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

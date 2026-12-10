@@ -1,0 +1,160 @@
+{
+  "text_id": "ssee_00772",
+  "issue": "ODQNv25i1",
+  "page": 2,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "To generate populations for ORDEM, it was determined that the observation plan should result in sufficient observations so that every possible orbit in the designated orbital regimes targeted would have an expectation value (EVAL) of 0.3 or greater.The EVAL is used to assign each object a weight, representing the number of times that target should be counted when building populations for ORDEM. This weighting statistically accounts for multiple detections of the same object, as well as detections of objects that are samples from a larger population that is, on average, undetected or under-sampled.With a complete GEO survey, every possible GEO object (bright enough to be detected) in orbits with inclination (INC) and right ascension of ascending node (RAAN) in the region of interest would have a 0.3 or higher probability of being detected sometime during the observation campaign (assuming randomized mean anomaly).This region of interest is defined (see ODQN vol. 24, issue 2, April 2020, p. 4) as an annular area in the Cartesian coordinates of (INC·cos(RAAN), INC·sin(RAAN)) centered at (7.5°, 0°) with a radius of 15°, as shown by the dashed outer circle in Figure 1.The gray and pink dots represent the modeled GEO intact objects and fragmentation debris, respectively, used to develop the ORDEM 3.1 model.",
+  "link_details": [
+    {
+      "mention": "c2_o1",
+      "old_id": "c2_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 64,
+        "latency_s": 1.17
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 77,
+        "latency_s": 1.5
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 369,
+        "latency_s": 6.65
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 131,
+        "latency_s": 2.48
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00772",
+    "b_v1": {
+      "triples": 14,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 14,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 14,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 重复ID重命名: c2_o1(Orbit) → c2_o1_x1"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c2_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "occursInOrbit": "c2_o1",
+            "involvesObject": "c2_o1",
+            "hasOccurrenceTime": null,
+            "hasEndTime": null,
+            "hasStartTime": null,
+            "affectsObject": "c2_o1"
+          },
+          "evidence_quote": "in orbits with inclination (INC) and right ascension of ascending node (RAAN) in the region of interest would have a 0.3 or higher probability of being detected sometime during the observation campaign (assuming randomized mean anomaly)"
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c2_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasOrbit": "c2_o1_x1"
+          }
+        },
+        {
+          "local_id": "c2_o1_x1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

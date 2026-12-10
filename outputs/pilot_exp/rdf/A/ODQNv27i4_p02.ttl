@@ -1,0 +1,48 @@
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix tc: <https://w3id.org/tc-sssao#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv27i4_p02/c1> a tc:DirectCausalAssertion ;
+    tc:hasCausalEvidence <https://w3id.org/tc-sssao/inst/ODQNv27i4_p02/data_c1> ;
+    tc:hasCause <https://w3id.org/tc-sssao/inst/ODQNv27i4_p02/e1> ;
+    tc:hasEffect <https://w3id.org/tc-sssao/inst/ODQNv27i4_p02/e2> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv27i4_p02/o1> a tc:Payload ;
+    tc:hasObjectName "Strela-3 bus"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv27i4_p02/o2> a tc:Satellite ;
+    tc:hasObjectName "Cosmos 1691"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv27i4_p02/o3> a tc:Satellite ;
+    tc:hasObjectName "Cosmos 1695"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv27i4_p02/o4> a tc:Satellite ;
+    tc:hasObjectName "Cosmos 2143"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv27i4_p02/data_c1> a tc:AssessmentData ;
+    rdfs:comment "Other battery-related breakup events in low Earth orbit occurred after less than one year on-orbit, so the attribution of the inactive Cosmos 2143 event to a battery-related fragmentation would be unique but provided the limited inventory of stored energy aboard these small spacecraft, the high-pressure battery assembly cannot be excluded as a possible root cause in this case."^^xsd:string ;
+    tc:hasDataID "ODQNv27i4_p02/c1/evidence"^^xsd:string ;
+    tc:hasDataSource "ODQNv27i4_p02"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv27i4_p02/e1> a tc:FragmentationEvent ;
+    tc:detectedFromData <https://w3id.org/tc-sssao/inst/ODQNv27i4_p02/data_e1> ;
+    tc:hasOccurrenceTime "1985-11-22T00:00:00+00:00"^^xsd:dateTime ;
+    tc:hasOrbit <https://w3id.org/tc-sssao/inst/ODQNv27i4_p02/low_Earth_orbit> ;
+    tc:supportedByData <https://w3id.org/tc-sssao/inst/ODQNv27i4_p02/data_e1> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv27i4_p02/e2> a tc:FragmentationEvent ;
+    tc:detectedFromData <https://w3id.org/tc-sssao/inst/ODQNv27i4_p02/data_e2> ;
+    tc:hasOccurrenceTime "2023-08-29T00:00:00+00:00"^^xsd:dateTime ;
+    tc:hasOrbit <https://w3id.org/tc-sssao/inst/ODQNv27i4_p02/low_Earth_orbit> ;
+    tc:supportedByData <https://w3id.org/tc-sssao/inst/ODQNv27i4_p02/data_e2> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv27i4_p02/data_e1> a tc:ObservationData ;
+    rdfs:comment "The eponymous Strela-3 bus is believed to be identical to that of the Cosmos 1691 (U.S. Satellite Catalog) or Cosmos 1695 (Russian cataloging nomenclature) spacecraft that fragmented on 22 November 1985 after only 43 days on-orbit."^^xsd:string ;
+    tc:hasDataID "ODQNv27i4_p02/e1/provenance"^^xsd:string ;
+    tc:hasDataSource "ODQNv27i4_p02"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv27i4_p02/data_e2> a tc:ObservationData ;
+    rdfs:comment "Cosmos 2143 debris ensemble at an epoch of 29 August 2023. The maximum change in inclination is 0.43° and maximum change in period is 2.5 minutes."^^xsd:string ;
+    tc:hasDataID "ODQNv27i4_p02/e2/provenance"^^xsd:string ;
+    tc:hasDataSource "ODQNv27i4_p02"^^xsd:string .
+

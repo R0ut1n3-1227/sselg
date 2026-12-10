@@ -1,0 +1,134 @@
+{
+  "text_id": "ssee_00850",
+  "issue": "ODQNv21i2",
+  "page": 5,
+  "split": "train",
+  "tags": [
+    "ResponseMeasure"
+  ],
+  "text": "Our student analyst starts her work by executing DAS 2.1’s “Science and Engineering Utilities” – Orbit Evolution Analysis – Orbit Lifetime/Dwell Time utility for this orbit. The PMD orbit starting at 2019.0 with an enhanced area-to-mass (A/m) ratio is varied until the A/m is tailored to produce an orbital lifetime of less than 25 years. In this case, an A/m of 0.146 m2/ kg yields a lifetime of 24.986 years. To provide a safety factor, an A/m of 0.167 m2/kg is chosen with a corresponding lifetime of 23.496 years. This A/m corresponds to an enhanced area of 2.0 m2, ignoring the average cross-sectional area of the CubeSat itself (0.08 m2). Figure 4 summarizes the analyst’s findings.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 277,
+        "latency_s": 4.97
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 82,
+        "latency_s": 1.62
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00850",
+    "b_v1": {
+      "triples": 16,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 1,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00850/c0_o1",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Orbit": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 15,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Orbit": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 15,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Orbit": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 类型错配引用移除: c0_e1.affectsObject c0_o1(Orbit 非 SpaceObject 族)"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "c0_o1",
+            "hasManeuverType": "Orbit Lifetime/Dwell Time utility",
+            "hasOccurrenceTime": "2019-01-01T00:00:00Z",
+            "hasStartTime": "2019-01-01T00:00:00Z",
+            "hasEndTime": "2019-01-01T00:00:00Z",
+            "occursInOrbit": "c0_o1"
+          },
+          "evidence_quote": "The PMD orbit starting at 2019.0 with an enhanced area-to-mass (A/m) ratio is varied until the A/m is tailored to produce an orbital lifetime of less than 25 years."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "text_id": "ssee_00556",
+  "issue": "ODQNv20i3",
+  "page": 4,
+  "split": "test",
+  "tags": [
+    "ResponseMeasure"
+  ],
+  "text": "Since the mid-1980s, Prof. Rex focused his research on the space debris problem. He established a very fruitful cooperative agreement between theTechnical University of Braunschweig and the NASA Johnson Space Center in Houston and in 1987, he became head of the Space Debris Advisory Group of the European Space Agency (ESA). At this time, he also contributed to bilateral meetings between NASA and ESA prior to the formation of the Inter-Agency Space Debris Coordination Committee (IADC), attending the first meeting in 1993 and remaining a constant member of the ESA delegation since then. In 1992, he became head of the Spaceflight and Reactor Technology Institute (today: Institute of Space Systems). Under his leadership, environment evolution models were developed and the fundaments for the ESA MASTER model were laid. His research also was fundamental in developing practicable mitigation measures. From 1996 2000 he was chairman of the STSC of UN COPUOS. Under his leadership, the “Technical Report on Space Debris” was developed and adopted in 1999. In recognition of his valuable contributions, the committee dubbed the document the “Rex Report” (following a proposal of the Greek delegation). Prof. Rex retired in 1999, but remained active and available for his Ph.D. students for several additional years. For his achievements, he was bestowed with the Federal Cross of Merit (twice, in two classes). He will be remembered as a passionate expert and advocate of the space debris community. ♦",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 80,
+        "latency_s": 1.46
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 75,
+        "latency_s": 1.35
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 80,
+        "latency_s": 1.46
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 75,
+        "latency_s": 1.35
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 72,
+        "latency_s": 1.32
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00556",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

@@ -1,0 +1,312 @@
+{
+  "text_id": "ssee_00771",
+  "issue": "ODQNv18i1",
+  "page": 6,
+  "split": "dev",
+  "tags": [
+    "FragmentationEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "Orbital Debris Quarterly News 6 impact test results and on-orbit STS returned surface impactor analysis, • model the Radar Ocean Reconnaissance SATellite (RORSAT) sodium potassium (NaK) coolant droplet population with radar measurements, • include specific major debris-producing events that have been thoroughly observed (i.e., the remnants of the Fengyun 1-C anti-satellite test on 11 January 2007 and the accidental collision of Iridium 33 and Cosmos 2251 on 10 February 2009) and add to the general population, • include long-term, debris-producing events that have been surmised from LEO high-altitude radar data (e.g., Snapshot, Transit, and 56-degree-debris shedding activity) and add to the general population, • fully develop the Bayesian statistical model for population derivation, • include debris population uncertainties, • provide “igloos” with elements of equalangle and velocity binning (e.g., the 10 x 10 x 1 igloo refers to a cell of 10 deg azimuth by 10 deg elevation by 1 km/s), and • build the ORDEM 3.0 GUI to accommodate the full-angle views of the large yearly input files.",
+  "link_details": [
+    {
+      "mention": "Fengyun 1-C",
+      "old_id": "c1_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "Iridium 33",
+      "old_id": "c1_o3",
+      "method": "name",
+      "norad": 24946,
+      "cospar": "1997-051C",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=100.33min",
+      "global_id": "obj_norad_24946"
+    },
+    {
+      "mention": "Cosmos 2251",
+      "old_id": "c1_o4",
+      "method": "name",
+      "norad": 22675,
+      "cospar": "1993-036A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=100.47min",
+      "global_id": "obj_norad_22675"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 110,
+        "latency_s": 2.06
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 708,
+        "latency_s": 12.99
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 254,
+        "latency_s": 4.78
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 77,
+        "latency_s": 1.52
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 69,
+        "latency_s": 1.33
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 1,
+      "tok": 411,
+      "latency_s": 7.51
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00771",
+    "b_v1": {
+      "triples": 75,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1,
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:Satellite": 1,
+        "entity_typed:Orbit": 2,
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:Payload": 2,
+        "event_typed:FragmentationEvent": 2,
+        "event_typed:CollisionRiskEvent": 1,
+        "provenance:ObservationData": 3,
+        "provenance:AssessmentData": 1,
+        "causal_typed:DirectCausalAssertion": 1
+      }
+    },
+    "c_l1": {
+      "triples": 65,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:Satellite": 1,
+        "entity_typed:Orbit": 2,
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:Payload": 2,
+        "event_typed:FragmentationEvent": 2,
+        "event_typed:CollisionRiskEvent": 1,
+        "provenance:ObservationData": 3,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "c_full": {
+      "triples": 65,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:Satellite": 1,
+        "entity_typed:Orbit": 2,
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:Payload": 2,
+        "event_typed:FragmentationEvent": 2,
+        "event_typed:CollisionRiskEvent": 1,
+        "provenance:ObservationData": 3,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 因果证据无机制词支撑删除: c1_cause_effect quote='the remnants of the Fengyun 1-C anti-satellite test on 11 Ja'",
+      "L1 悬空对象引用删除: c2_e1.affectsObject ['']",
+      "L1 悬空对象引用删除: c2_e1.involvesObject ['']",
+      "L1 悬空对象引用删除: c2_e1.occursInOrbit ['']",
+      "L1 非法数值移除: c1_e2.hasCollisionProbability=None",
+      "L1 非法数值移除: c1_e2.hasPredictedMissDistance=None",
+      "L1 非法数值移除: c1_e2.hasCombinedHardBodyRadius=None"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c1_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c1_o1",
+            "hasEndTime": "2007-01-11T00:00:00Z",
+            "hasEventID": "Fengyun 1-C ASAT test",
+            "hasOccurrenceTime": "2007-01-11T00:00:00Z",
+            "hasStartTime": "2007-01-11T00:00:00Z",
+            "involvesObject": "c1_o1",
+            "occursInOrbit": "c1_o2"
+          },
+          "evidence_quote": "the remnants of the Fengyun 1-C anti-satellite test on 11 January 2007"
+        },
+        {
+          "local_id": "c1_e2",
+          "class": "CollisionRiskEvent",
+          "slots": {
+            "affectsObject": [
+              "obj_norad_24946",
+              "obj_norad_22675"
+            ],
+            "hasEndTime": "2009-02-10T00:00:00Z",
+            "hasEventID": "Iridium 33 and Cosmos 2251 collision",
+            "hasOccurrenceTime": "2009-02-10T00:00:00Z",
+            "hasPrimaryObject": "obj_norad_24946",
+            "hasSecondaryObject": "obj_norad_22675",
+            "hasStartTime": "2009-02-10T00:00:00Z",
+            "involvesObject": [
+              "obj_norad_24946",
+              "obj_norad_22675"
+            ],
+            "occursInOrbit": "c1_o5"
+          },
+          "evidence_quote": "the accidental collision of Iridium 33 and Cosmos 2251 on 10 February 2009"
+        },
+        {
+          "local_id": "c2_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "hasEndTime": "",
+            "hasEventID": "fragmentation_event_1",
+            "hasOccurrenceTime": "",
+            "hasStartTime": ""
+          },
+          "evidence_quote": "add to the general population, • include long-term, debris-producing events that have been surmised from LEO high-altitude radar data (e.g., Snapshot, Transit, and 56-degree-debris shedding activity)"
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c1_o1",
+          "class": "Satellite",
+          "slots": {
+            "hasObjectID": "Fengyun 1-C",
+            "hasOrbit": "c1_o2"
+          }
+        },
+        {
+          "local_id": "c1_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "orbit_norad_24946",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 100.33
+          }
+        },
+        {
+          "local_id": "obj_norad_24946",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "1997-051C",
+            "hasOrbit": "orbit_norad_24946",
+            "hasObjectName": "IRIDIUM 33"
+          },
+          "_linked": {
+            "norad": 24946,
+            "method": "name",
+            "satcat_name": "IRIDIUM 33",
+            "object_type": "PAY",
+            "launch_date": "1997-09-14"
+          }
+        },
+        {
+          "local_id": "orbit_norad_22675",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 100.47
+          }
+        },
+        {
+          "local_id": "obj_norad_22675",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "1993-036A",
+            "hasOrbit": "orbit_norad_22675",
+            "hasObjectName": "COSMOS 2251"
+          },
+          "_linked": {
+            "norad": 22675,
+            "method": "name",
+            "satcat_name": "COSMOS 2251",
+            "object_type": "PAY",
+            "launch_date": "1993-06-16"
+          }
+        },
+        {
+          "local_id": "c1_o5",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

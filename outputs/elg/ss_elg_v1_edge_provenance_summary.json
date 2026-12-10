@@ -1,0 +1,19 @@
+{
+ "graph_edges": 175,
+ "matched_and_tagged": 175,
+ "mismatch": 0,
+ "computed_not_in_graphml": 0,
+ "mismatch_detail": [],
+ "note": "source_channel/derived_by_rule 为聚合集合（一条 schema 边可由多实例、多通道、多规则贡献）；R5–R8/B1–B2/B4–B5 在 v1 未触发故不出现。",
+ "by_type_channel_rule": {
+  "E_inh|ODQN_text|direct_extraction": 23,
+  "E_pos|ODQN_text|direct_extraction": 25,
+  "E_pos|ODQN_text|SGP4_approach|R4": 4,
+  "E_pos|SGP4_approach|TLE_maneuver|R3": 2,
+  "E_seq|ODQN_text|R1/R2": 105,
+  "E_seq|ODQN_text|SGP4_approach|R1/R2": 5,
+  "E_seq|ODQN_text|TLE_maneuver|R1/R2": 3,
+  "E_seq|SGP4_approach|TLE_maneuver|R1/R2": 2,
+  "E_state|Kelvins_CDM|B3": 6
+ }
+}

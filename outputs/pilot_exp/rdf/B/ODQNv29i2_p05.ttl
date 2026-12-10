@@ -1,0 +1,11 @@
+@prefix tc: <https://w3id.org/tc-sssao#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv29i2_p05/o1> a tc:Satellite ;
+    tc:hasObjectID "N/A"^^xsd:string ;
+    tc:hasObjectName "Dragon Crew-1 trunk"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv29i2_p05/o2> a tc:Orbit ;
+    tc:hasObjectID "N/A"^^xsd:string ;
+    tc:hasObjectName "Site 4"^^xsd:string .
+

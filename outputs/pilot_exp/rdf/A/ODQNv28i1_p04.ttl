@@ -1,0 +1,74 @@
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix tc: <https://w3id.org/tc-sssao#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv28i1_p04/e1> a tc:FragmentationEvent ;
+    tc:detectedFromData <https://w3id.org/tc-sssao/inst/ODQNv28i1_p04/data_e1> ;
+    tc:hasOccurrenceTime "2007-01-11T00:00:00+00:00"^^xsd:dateTime ;
+    tc:supportedByData <https://w3id.org/tc-sssao/inst/ODQNv28i1_p04/data_e1> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv28i1_p04/e2> a tc:FragmentationEvent ;
+    tc:detectedFromData <https://w3id.org/tc-sssao/inst/ODQNv28i1_p04/data_e2> ;
+    tc:hasOccurrenceTime "1991-01-21T00:00:00+00:00"^^xsd:dateTime ;
+    tc:supportedByData <https://w3id.org/tc-sssao/inst/ODQNv28i1_p04/data_e2> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv28i1_p04/e3> a tc:FragmentationEvent ;
+    tc:detectedFromData <https://w3id.org/tc-sssao/inst/ODQNv28i1_p04/data_e3> ;
+    tc:hasOccurrenceTime "2013-01-31T00:00:00+00:00"^^xsd:dateTime ;
+    tc:supportedByData <https://w3id.org/tc-sssao/inst/ODQNv28i1_p04/data_e3> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv28i1_p04/e4> a tc:CollisionRiskEvent ;
+    tc:detectedFromData <https://w3id.org/tc-sssao/inst/ODQNv28i1_p04/data_e4> ;
+    tc:hasOccurrenceTime "2009-02-10T00:00:00+00:00"^^xsd:dateTime ;
+    tc:hasPrimaryObject <https://w3id.org/tc-sssao/inst/ODQNv28i1_p04/Cosmos_2251> ;
+    tc:hasSecondaryObject <https://w3id.org/tc-sssao/inst/ODQNv28i1_p04/Iridium_33> ;
+    tc:supportedByData <https://w3id.org/tc-sssao/inst/ODQNv28i1_p04/data_e4> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv28i1_p04/e5> a tc:FragmentationEvent ;
+    tc:detectedFromData <https://w3id.org/tc-sssao/inst/ODQNv28i1_p04/data_e5> ;
+    tc:hasOccurrenceTime "2009-01-11T00:00:00+00:00"^^xsd:dateTime ;
+    tc:supportedByData <https://w3id.org/tc-sssao/inst/ODQNv28i1_p04/data_e5> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv28i1_p04/o1> a tc:Satellite ;
+    tc:hasObjectName "Fengyun-1C"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv28i1_p04/o2> a tc:Satellite ;
+    tc:hasObjectName "Cosmos 1823"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv28i1_p04/o3> a tc:Satellite ;
+    tc:hasObjectName "ORBCOMM FM-5"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv28i1_p04/o4> a tc:Satellite ;
+    tc:hasObjectName "Cosmos 2251"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv28i1_p04/o5> a tc:Satellite ;
+    tc:hasObjectName "Iridium 33"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv28i1_p04/o6> a tc:Satellite ;
+    tc:hasObjectName "Cosmos 1408"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv28i1_p04/data_e1> a tc:ObservationData ;
+    rdfs:comment "the Fengyun-1C anti-satellite (ASAT) test"^^xsd:string ;
+    tc:hasDataID "ODQNv28i1_p04/e1/provenance"^^xsd:string ;
+    tc:hasDataSource "ODQNv28i1_p04"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv28i1_p04/data_e2> a tc:ObservationData ;
+    rdfs:comment "the breakup of Cosmos 1823 (C1823)"^^xsd:string ;
+    tc:hasDataID "ODQNv28i1_p04/e2/provenance"^^xsd:string ;
+    tc:hasDataSource "ODQNv28i1_p04"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv28i1_p04/data_e3> a tc:ObservationData ;
+    rdfs:comment "the fragmentation of ORBCOMM FM-5"^^xsd:string ;
+    tc:hasDataID "ODQNv28i1_p04/e3/provenance"^^xsd:string ;
+    tc:hasDataSource "ODQNv28i1_p04"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv28i1_p04/data_e4> a tc:AssessmentData ;
+    rdfs:comment "the accidental collision between Cosmos 2251 (C2251) and Iridium 33"^^xsd:string ;
+    tc:hasDataID "ODQNv28i1_p04/e4/provenance"^^xsd:string ;
+    tc:hasDataSource "ODQNv28i1_p04"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv28i1_p04/data_e5> a tc:ObservationData ;
+    rdfs:comment "the Cosmos 1408 (C1408) ASAT test"^^xsd:string ;
+    tc:hasDataID "ODQNv28i1_p04/e5/provenance"^^xsd:string ;
+    tc:hasDataSource "ODQNv28i1_p04"^^xsd:string .
+

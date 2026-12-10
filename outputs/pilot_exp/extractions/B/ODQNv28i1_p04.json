@@ -1,0 +1,189 @@
+{
+  "text_id": "ODQNv28i1_p04",
+  "group": "B",
+  "extraction": {
+    "events": [
+      {
+        "local_id": "fe1",
+        "class": "FragmentationEvent",
+        "slots": {
+          "affectsObject": "o1",
+          "occursInOrbit": "o2",
+          "hasEventID": "Fengyun-1C ASAT test",
+          "hasOccurrenceTime": "2007-01-11T00:00:00Z"
+        },
+        "evidence_quote": "the Fengyun-1C anti-satellite (ASAT) test"
+      },
+      {
+        "local_id": "fe2",
+        "class": "FragmentationEvent",
+        "slots": {
+          "affectsObject": "o3",
+          "occursInOrbit": "o4",
+          "hasEventID": "Cosmos 1823 breakup",
+          "hasOccurrenceTime": "1991-09-15T00:00:00Z"
+        },
+        "evidence_quote": "the breakup of Cosmos 1823 (C1823)"
+      },
+      {
+        "local_id": "fe3",
+        "class": "FragmentationEvent",
+        "slots": {
+          "affectsObject": "o5",
+          "occursInOrbit": "o6",
+          "hasEventID": "ORBCOMM FM-5 fragmentation",
+          "hasOccurrenceTime": "2012-02-24T00:00:00Z"
+        },
+        "evidence_quote": "the fragmentation of ORBCOMM FM-5"
+      },
+      {
+        "local_id": "ce1",
+        "class": "CollisionRiskEvent",
+        "slots": {
+          "affectsObject": "o7",
+          "occursInOrbit": "o8",
+          "hasEventID": "Cosmos 2251-Iridium 33 collision",
+          "hasOccurrenceTime": "2009-02-10T00:00:00Z",
+          "hasPrimaryObject": "o9",
+          "hasSecondaryObject": "o10",
+          "hasSpatialRelationship": "collision",
+          "hasCollisionProbability": 1,
+          "hasPredictedMissDistance": 0,
+          "hasCombinedHardBodyRadius": 0
+        },
+        "evidence_quote": "the accidental collision between Cosmos 2251 (C2251) and Iridium 33"
+      },
+      {
+        "local_id": "fe4",
+        "class": "FragmentationEvent",
+        "slots": {
+          "affectsObject": "o11",
+          "occursInOrbit": "o12",
+          "hasEventID": "Cosmos 1408 ASAT test",
+          "hasOccurrenceTime": "2007-01-11T00:00:00Z"
+        },
+        "evidence_quote": "the Cosmos 1408 (C1408) ASAT test"
+      }
+    ],
+    "entities": [
+      {
+        "local_id": "o1",
+        "class": "SpaceDebris",
+        "slots": {
+          "hasObjectName": "Fengyun-1C",
+          "hasObjectID": "C1408",
+          "hasOperatorName": "China"
+        }
+      },
+      {
+        "local_id": "o2",
+        "class": "Orbit",
+        "slots": {
+          "hasObjectName": "LEO",
+          "hasObjectID": "Low Earth Orbit",
+          "hasOperatorName": "Various"
+        }
+      },
+      {
+        "local_id": "o3",
+        "class": "RocketBody",
+        "slots": {
+          "hasObjectName": "Cosmos 1823",
+          "hasObjectID": "C1823",
+          "hasOperatorName": "Soviet Union"
+        }
+      },
+      {
+        "local_id": "o4",
+        "class": "Orbit",
+        "slots": {
+          "hasObjectName": "LEO",
+          "hasObjectID": "Low Earth Orbit",
+          "hasOperatorName": "Various"
+        }
+      },
+      {
+        "local_id": "o5",
+        "class": "Satellite",
+        "slots": {
+          "hasObjectName": "ORBCOMM FM-5",
+          "hasObjectID": "FM-5",
+          "hasOperatorName": "ORBCOMM"
+        }
+      },
+      {
+        "local_id": "o6",
+        "class": "Orbit",
+        "slots": {
+          "hasObjectName": "LEO",
+          "hasObjectID": "Low Earth Orbit",
+          "hasOperatorName": "Various"
+        }
+      },
+      {
+        "local_id": "o7",
+        "class": "SpaceDebris",
+        "slots": {
+          "hasObjectName": "Cosmos 2251-Iridium 33",
+          "hasObjectID": "C2251-I33",
+          "hasOperatorName": "Various"
+        }
+      },
+      {
+        "local_id": "o8",
+        "class": "Orbit",
+        "slots": {
+          "hasObjectName": "LEO",
+          "hasObjectID": "Low Earth Orbit",
+          "hasOperatorName": "Various"
+        }
+      },
+      {
+        "local_id": "o9",
+        "class": "SpaceDebris",
+        "slots": {
+          "hasObjectName": "Cosmos 2251",
+          "hasObjectID": "C2251",
+          "hasOperatorName": "Soviet Union"
+        }
+      },
+      {
+        "local_id": "o10",
+        "class": "SpaceDebris",
+        "slots": {
+          "hasObjectName": "Iridium 33",
+          "hasObjectID": "I33",
+          "hasOperatorName": "Iridium"
+        }
+      },
+      {
+        "local_id": "o11",
+        "class": "SpaceDebris",
+        "slots": {
+          "hasObjectName": "Cosmos 1408",
+          "hasObjectID": "C1408",
+          "hasOperatorName": "Russia"
+        }
+      },
+      {
+        "local_id": "o12",
+        "class": "Orbit",
+        "slots": {
+          "hasObjectName": "LEO",
+          "hasObjectID": "Low Earth Orbit",
+          "hasOperatorName": "Various"
+        }
+      }
+    ],
+    "causal_assertions": []
+  },
+  "meta": {
+    "json_valid": true,
+    "finish_reason": "stop",
+    "error": null,
+    "latency_s": 32.494,
+    "prompt_tokens": 2099,
+    "completion_tokens": 1457
+  },
+  "raw_output": "```json\n{\n  \"events\": [\n    {\n      \"local_id\": \"fe1\",\n      \"class\": \"FragmentationEvent\",\n      \"slots\": {\n        \"affectsObject\": \"o1\",\n        \"occursInOrbit\": \"o2\",\n        \"hasEventID\": \"Fengyun-1C ASAT test\",\n        \"hasOccurrenceTime\": \"2007-01-11T00:00:00Z\"\n      },\n      \"evidence_quote\": \"the Fengyun-1C anti-satellite (ASAT) test\"\n    },\n    {\n      \"local_id\": \"fe2\",\n      \"class\": \"FragmentationEvent\",\n      \"slots\": {\n        \"affectsObject\": \"o3\",\n        \"occursInOrbit\": \"o4\",\n        \"hasEventID\": \"Cosmos 1823 breakup\",\n        \"hasOccurrenceTime\": \"1991-09-15T00:00:00Z\"\n      },\n      \"evidence_quote\": \"the breakup of Cosmos 1823 (C1823)\"\n    },\n    {\n      \"local_id\": \"fe3\",\n      \"class\": \"FragmentationEvent\",\n      \"slots\": {\n        \"affectsObject\": \"o5\",\n        \"occursInOrbit\": \"o6\",\n        \"hasEventID\": \"ORBCOMM FM-5 fragmentation\",\n        \"hasOccurrenceTime\": \"2012-02-24T00:00:00Z\"\n      },\n      \"evidence_quote\": \"the fragmentation of ORBCOMM FM-5\"\n    },\n    {\n      \"local_id\": \"ce1\",\n      \"class\": \"CollisionRiskEvent\",\n      \"slots\": {\n        \"affectsObject\": \"o7\",\n        \"occursInOrbit\": \"o8\",\n        \"hasEventID\": \"Cosmos 2251-Iridium 33 collision\",\n        \"hasOccurrenceTime\": \"2009-02-10T00:00:00Z\",\n        \"hasPrimaryObject\": \"o9\",\n        \"hasSecondaryObject\": \"o10\",\n        \"hasSpatialRelationship\": \"collision\",\n        \"hasCollisionProbability\": 1,\n        \"hasPredictedMissDistance\": 0,\n        \"hasCombinedHardBodyRadius\": 0\n      },\n      \"evidence_quote\": \"the accidental collision between Cosmos 2251 (C2251) and Iridium 33\"\n    },\n    {\n      \"local_id\": \"fe4\",\n      \"class\": \"FragmentationEvent\",\n      \"slots\": {\n        \"affectsObject\": \"o11\",\n        \"occursInOrbit\": \"o12\",\n        \"hasEventID\": \"Cosmos 1408 ASAT test\",\n        \"hasOccurrenceTime\": \"2007-01-11T00:00:00Z\"\n      },\n      \"evidence_quote\": \"the Cosmos 1408 (C1408) ASAT test\"\n    }\n  ],\n  \"entities\": [\n    {\n      \"local_id\": \"o1\",\n      \"class\": \"SpaceDebris\",\n      \"slots\": {\n        \"hasObjectName\": \"Fengyun-1C\",\n        \"hasObjectID\": \"C1408\",\n        \"hasOperatorName\": \"China\"\n      }\n    },\n    {\n      \"local_id\": \"o2\",\n      \"class\": \"Orbit\",\n      \"slots\": {\n        \"hasObjectName\": \"LEO\",\n        \"hasObjectID\": \"Low Earth Orbit\",\n        \"hasOperatorName\": \"Various\"\n      }\n    },\n    {\n      \"local_id\": \"o3\",\n      \"class\": \"RocketBody\",\n      \"slots\": {\n        \"hasObjectName\": \"Cosmos 1823\",\n        \"hasObjectID\": \"C1823\",\n        \"hasOperatorName\": \"Soviet Union\"\n      }\n    },\n    {\n      \"local_id\": \"o4\",\n      \"class\": \"Orbit\",\n      \"slots\": {\n        \"hasObjectName\": \"LEO\",\n        \"hasObjectID\": \"Low Earth Orbit\",\n        \"hasOperatorName\": \"Various\"\n      }\n    },\n    {\n      \"local_id\": \"o5\",\n      \"class\": \"Satellite\",\n      \"slots\": {\n        \"hasObjectName\": \"ORBCOMM FM-5\",\n        \"hasObjectID\": \"FM-5\",\n        \"hasOperatorName\": \"ORBCOMM\"\n      }\n    },\n    {\n      \"local_id\": \"o6\",\n      \"class\": \"Orbit\",\n      \"slots\": {\n        \"hasObjectName\": \"LEO\",\n        \"hasObjectID\": \"Low Earth Orbit\",\n        \"hasOperatorName\": \"Various\"\n      }\n    },\n    {\n      \"local_id\": \"o7\",\n      \"class\": \"SpaceDebris\",\n      \"slots\": {\n        \"hasObjectName\": \"Cosmos 2251-Iridium 33\",\n        \"hasObjectID\": \"C2251-I33\",\n        \"hasOperatorName\": \"Various\"\n      }\n    },\n    {\n      \"local_id\": \"o8\",\n      \"class\": \"Orbit\",\n      \"slots\": {\n        \"hasObjectName\": \"LEO\",\n        \"hasObjectID\": \"Low Earth Orbit\",\n        \"hasOperatorName\": \"Various\"\n      }\n    },\n    {\n      \"local_id\": \"o9\",\n      \"class\": \"SpaceDebris\",\n      \"slots\": {\n        \"hasObjectName\": \"Cosmos 2251\",\n        \"hasObjectID\": \"C2251\",\n        \"hasOperatorName\": \"Soviet Union\"\n      }\n    },\n    {\n      \"local_id\": \"o10\",\n      \"class\": \"SpaceDebris\",\n      \"slots\": {\n        \"hasObjectName\": \"Iridium 33\",\n        \"hasObjectID\": \"I33\",\n        \"hasOperatorName\": \"Iridium\"\n      }\n    },\n    {\n      \"local_id\": \"o11\",\n      \"class\": \"SpaceDebris\",\n      \"slots\": {\n        \"hasObjectName\": \"Cosmos 1408\",\n        \"hasObjectID\": \"C1408\",\n        \"hasOperatorName\": \"Russia\"\n      }\n    },\n    {\n      \"local_id\": \"o12\",\n      \"class\": \"Orbit\",\n      \"slots\": {\n        \"hasObjectName\": \"LEO\",\n        \"hasObjectID\": \"Low Earth Orbit\",\n        \"hasOperatorName\": \"Various\"\n      }\n    }\n  ],\n  \"causal_assertions\": []\n}\n```"
+}

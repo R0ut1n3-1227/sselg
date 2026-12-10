@@ -1,0 +1,162 @@
+{
+  "text_id": "ssee_01144",
+  "issue": "ODQNv26i4",
+  "page": 6,
+  "split": "dev",
+  "tags": [
+    "OrbitManeuverEvent",
+    "FragmentationEvent"
+  ],
+  "text": "Propulsion-related breakups, currently the most frequent class, include catastrophic malfunctions during orbital injection or maneuvers, subsequent explosions based on residual propellants, and failures of active attitude control systems. Breakups of R/Bs due to propulsion failures usually produce a larger numberoflonger-liveddebristhantheintentional destruction of payloads, often due to the higher altitudes of the malfunctioning R/Bs rather than the mechanics of the explosive event. Breakups of the Russian Blok-DM Sistema Obespecheniya Zapuska (SOZ) ullage motors are segregated from other members of the propulsion ensemble due to their high probability of fragmentation, which tends to overinflate the propulsion category to some degree; omitting the SOZ breakups roughly equates the non-SOZ propulsion and deliberate categories.",
+  "link_details": [
+    {
+      "mention": "Blok-DM Sistema Obespecheniya Zapuska (SOZ) ullage motors",
+      "old_id": "c2_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 92,
+        "latency_s": 1.68
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 78,
+        "latency_s": 1.38
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 453,
+        "latency_s": 7.96
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_01144",
+    "b_v1": {
+      "triples": 15,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 1,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_01144/c2_o1",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "event_typed:DebrisRiskEvent": 1,
+        "provenance:ObservationData": 1,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 17,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DebrisRiskEvent": 1,
+        "provenance:ObservationData": 1,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "c_full": {
+      "triples": 17,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DebrisRiskEvent": 1,
+        "provenance:ObservationData": 1,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 悬空对象引用删除: c2_o1.hasOrbit [None]",
+      "L1 R16 造占位轨道: c2_o1→orbit_c2_o1"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c2_e1",
+          "class": "DebrisRiskEvent",
+          "slots": {
+            "affectsObject": "c2_o1",
+            "hasEndTime": null,
+            "hasOccurrenceTime": null,
+            "hasStartTime": null,
+            "involvesObject": "c2_o1"
+          },
+          "evidence_quote": "Breakups of the Russian Blok-DM Sistema Obespecheniya Zapuska (SOZ) ullage motors are segregated from other members of the propulsion ensemble due to their high probability of fragmentation, which tends to overinflate the propulsion category to some degree;"
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c2_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "Blok-DM Sistema Obespecheniya Zapuska (SOZ) ullage motors",
+            "hasOrbit": "orbit_c2_o1"
+          }
+        },
+        {
+          "local_id": "orbit_c2_o1",
+          "class": "Orbit",
+          "slots": {}
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "text_id": "ssee_00059",
+  "issue": "ODQNv30i3",
+  "page": 4,
+  "split": "train",
+  "tags": [
+    "DebrisRiskEvent"
+  ],
+  "text": "Orbital Debris Quarterly News 4 Ascension Island is a tropical volcanic island, which introduces environmental challenges such as acidic volcanic dust, humidity, and salt spray. ES-MCAT sits at an elevation of 145 m and is impacted by regular salt spray. As a result, the ES-MCAT primary mirror requires regular cleaning as well as periodic recoating. The primary mirror was originally coated with a protected aluminum coating. In 2018 and 2022, it was recoated with a protected, enhanced silver coating to provide increased reflectivity over what was achievable with aluminum [4, 5]. In March 2026, the ODPO returned to a protected aluminum coating. While aluminum exhibits lower reflectivity in general, it is expected to provide more durability based on experience with the original mirror coating as well as corroborative evidence from other optical sensors. Regardless of mirror coating composition, regular cleaning and inspection will be critical to maintain the ODPO’s capabilities to characterize the small debris environment in GEO in support of orbital debris modeling efforts. References 1. Buckalew, B., et al. 2026. “Eugene Stansbery-Meter Class Autonomous Telescope Observations of the Geosynchronous Orbital Debris Environment: Observing Years 2020–2022” NASA TP-20260001272.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 6,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 83,
+        "latency_s": 1.72
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 77,
+        "latency_s": 1.35
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.37
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.42
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 80,
+        "latency_s": 1.44
+      },
+      {
+        "chunk": 5,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 59,
+        "latency_s": 1.14
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00059",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

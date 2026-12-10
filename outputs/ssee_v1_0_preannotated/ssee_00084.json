@@ -1,0 +1,190 @@
+{
+  "text_id": "ssee_00084",
+  "issue": "ODQNv25i3",
+  "page": 2,
+  "split": "train",
+  "tags": [
+    "DetectionEvent",
+    "TrackingEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "Modeling the orbital debris environment is a complex process that relies on data for physical characteristics of space objects and debris generating events. Not all debris objects can be tracked due to their small size and/or complex orbits and limitations of available sensors used for detecting debris. In particular, objects approximately 1 mm in size are too small to be detected by ground-based sensors, yet millimeter-sized orbital debris drives mission-ending risk to robotic spacecraft in low Earth orbit (LEO). Models for the orbital debris environment are therefore necessary to assess the evolving orbital debris environment, and engineering models like ORDEM and MASTER allow for evaluation of the effects of this changing environment on planned space missions. As these models are developed by independent processes and using different underlying datasets and assumptions, it is of interest to understand how the models compare. Differences between each model’s results can shed light on aspects of orbital debris modeling that may not be well-understood or regions of space where insufficient data currently exists. Conversely, similarities in their results can indicate a sufficient fundamental understanding of the environment. This project review provides a summary comparison of fluxes produced by ORDEM 3.1 and MASTER-8; a more detailed comparison can be found in [3]. Similar comparisons have been performed for previous versions of these two models (ODQN, vol. 19, issue 2, April 2015, pp. 4-6).These studies provide an objective assessment on regions where the orbital debris environment is well-modeled, as well as regions where additional information may be needed.",
+  "link_details": [
+    {
+      "mention": "c1_o1",
+      "old_id": "c1_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 7,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 45,
+        "latency_s": 0.86
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 392,
+        "latency_s": 7.49
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 78,
+        "latency_s": 1.58
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 75,
+        "latency_s": 1.32
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 80,
+        "latency_s": 1.48
+      },
+      {
+        "chunk": 5,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 50,
+        "latency_s": 0.88
+      },
+      {
+        "chunk": 6,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.56
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00084",
+    "b_v1": {
+      "triples": 20,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DebrisRiskEvent": 1,
+        "provenance:ObservationData": 1,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 20,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DebrisRiskEvent": 1,
+        "provenance:ObservationData": 1,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "c_full": {
+      "triples": 20,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DebrisRiskEvent": 1,
+        "provenance:ObservationData": 1,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c1_e1",
+          "class": "DebrisRiskEvent",
+          "slots": {
+            "affectsObject": "c1_o1",
+            "hasEndTime": null,
+            "hasEventID": "debris-risk-event",
+            "hasOccurrenceTime": null,
+            "hasStartTime": null,
+            "involvesObject": "c1_o1",
+            "occursInOrbit": "c1_leo"
+          },
+          "evidence_quote": "millimeter-sized orbital debris drives mission-ending risk to robotic spacecraft in low Earth orbit (LEO)"
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c1_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasOrbit": "c1_leo",
+            "hasSize": 1
+          }
+        },
+        {
+          "local_id": "c1_leo",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

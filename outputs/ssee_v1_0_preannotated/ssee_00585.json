@@ -1,0 +1,115 @@
+{
+  "text_id": "ssee_00585",
+  "issue": "ODQNv27i4",
+  "page": 9,
+  "split": "train",
+  "tags": [
+    "TrackingEvent",
+    "ResponseMeasure"
+  ],
+  "text": "The Space Debris session, co-chaired by representatives from the NASA Orbital Debris Program Office (ODPO) and the University of Warwick, saw a variety of papers presented, including: small satellite experiment for increasing drag; space-based observations of plasma waves during conjunctions; estimating orbital debris mass via solar radiation pressure; the characterization of NaK from Soviet Radar Ocean Reconnaissance Satellite reactors; low Earth orbit population evolution modeling; Intelligence Advanced Research Projects Activity’s Space Debris Identification and Tracking Program; statistical modeling for Kessler Syndrome; physical-economical model for space debris; statistical analysis of space debris surveys in high-altitude orbital regions; a space-based optical component for the European Space Agency’s Verification of In-Situ Debris Optical Monitoring from Space Mission Mission; the distribution of relative accelerations in the vicinity of the geosynchronous orbit satellites; uncertainty in orbital lifetime estimation after post-mission disposal; and refining active debris removal strategies. The ODPO gave an oral presentation on “Orbital Debris Shape Effect Investigations for Mitigating Risk,” a joint research effort between the ODPO and NASA’s Hypervelocity Impact Technology Team.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 68,
+        "latency_s": 1.33
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 68,
+        "latency_s": 1.2
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 51,
+        "latency_s": 0.9
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 70,
+        "latency_s": 1.23
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 75,
+        "latency_s": 1.36
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00585",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

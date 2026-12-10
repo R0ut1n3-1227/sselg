@@ -1,0 +1,75 @@
+{
+  "text_id": "ODQNv27i4_p05",
+  "group": "A",
+  "extraction": {
+    "events": [
+      {
+        "local_id": "e1",
+        "class": "FragmentationEvent",
+        "slots": {
+          "hasOccurrenceTime": "2021-11-15",
+          "hasDisintegrationObject": "C1408",
+          "hasProducedFragments": "1500+",
+          "hasOrbit": "Sun-synchronous orbit"
+        },
+        "evidence_quote": "On 15 November 2021, the C1408 ASAT test generated at least 1500 debris fragments trackable by the SSN as well as many smaller debris fragments."
+      },
+      {
+        "local_id": "e2",
+        "class": "DetectionEvent",
+        "slots": {
+          "hasDetectionDevice": "HUSIR radar",
+          "hasDetectedObject": "C1408 ASAT test debris",
+          "hasDetectionTime": "Within a day of the C1408 fragmentation event"
+        },
+        "evidence_quote": "Within a day of the C1408 fragmentation event, the ODPO initiated a 25-day study to monitor the evolution of the resulting debris cloud."
+      }
+    ],
+    "entities": [
+      {
+        "local_id": "o1",
+        "class": "SpaceDebris",
+        "slots": {
+          "hasObjectName": "C1408 ASAT test debris"
+        }
+      },
+      {
+        "local_id": "o2",
+        "class": "Satellite",
+        "slots": {
+          "hasObjectName": "C1408"
+        }
+      },
+      {
+        "local_id": "o3",
+        "class": "Orbit",
+        "slots": {
+          "hasOrbitName": "Sun-synchronous orbit"
+        }
+      }
+    ],
+    "causal_assertions": [
+      {
+        "local_id": "c1",
+        "class": "DirectCausalAssertion",
+        "cause": "e1",
+        "effect": "e2",
+        "slots": {
+          "hasCauseEvent": "e1",
+          "hasEffectEvent": "e2",
+          "hasMechanism": "The generation of debris fragments from the C1408 ASAT test led to their detection by the HUSIR radar."
+        },
+        "evidence_quote": "Within a day of the C1408 fragmentation event, the ODPO initiated a 25-day study to monitor the evolution of the resulting debris cloud."
+      }
+    ]
+  },
+  "meta": {
+    "json_valid": true,
+    "finish_reason": "stop",
+    "error": null,
+    "latency_s": 12.32,
+    "prompt_tokens": 1416,
+    "completion_tokens": 554
+  },
+  "raw_output": "```json\n{\n  \"events\": [\n    {\n      \"local_id\": \"e1\",\n      \"class\": \"FragmentationEvent\",\n      \"slots\": {\n        \"hasOccurrenceTime\": \"2021-11-15\",\n        \"hasDisintegrationObject\": \"C1408\",\n        \"hasProducedFragments\": \"1500+\",\n        \"hasOrbit\": \"Sun-synchronous orbit\"\n      },\n      \"evidence_quote\": \"On 15 November 2021, the C1408 ASAT test generated at least 1500 debris fragments trackable by the SSN as well as many smaller debris fragments.\"\n    },\n    {\n      \"local_id\": \"e2\",\n      \"class\": \"DetectionEvent\",\n      \"slots\": {\n        \"hasDetectionDevice\": \"HUSIR radar\",\n        \"hasDetectedObject\": \"C1408 ASAT test debris\",\n        \"hasDetectionTime\": \"Within a day of the C1408 fragmentation event\"\n      },\n      \"evidence_quote\": \"Within a day of the C1408 fragmentation event, the ODPO initiated a 25-day study to monitor the evolution of the resulting debris cloud.\"\n    }\n  ],\n  \"entities\": [\n    {\n      \"local_id\": \"o1\",\n      \"class\": \"SpaceDebris\",\n      \"slots\": {\n        \"hasObjectName\": \"C1408 ASAT test debris\"\n      }\n    },\n    {\n      \"local_id\": \"o2\",\n      \"class\": \"Satellite\",\n      \"slots\": {\n        \"hasObjectName\": \"C1408\"\n      }\n    },\n    {\n      \"local_id\": \"o3\",\n      \"class\": \"Orbit\",\n      \"slots\": {\n        \"hasOrbitName\": \"Sun-synchronous orbit\"\n      }\n    }\n  ],\n  \"causal_assertions\": [\n    {\n      \"local_id\": \"c1\",\n      \"class\": \"DirectCausalAssertion\",\n      \"cause\": \"e1\",\n      \"effect\": \"e2\",\n      \"slots\": {\n        \"hasCauseEvent\": \"e1\",\n        \"hasEffectEvent\": \"e2\",\n        \"hasMechanism\": \"The generation of debris fragments from the C1408 ASAT test led to their detection by the HUSIR radar.\"\n      },\n      \"evidence_quote\": \"Within a day of the C1408 fragmentation event, the ODPO initiated a 25-day study to monitor the evolution of the resulting debris cloud.\"\n    }\n  ]\n}\n```"
+}

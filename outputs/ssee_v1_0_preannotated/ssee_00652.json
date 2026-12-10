@@ -1,0 +1,164 @@
+{
+  "text_id": "ssee_00652",
+  "issue": "ODQNv22i3",
+  "page": 10,
+  "split": "train",
+  "tags": [
+    "ResponseMeasure"
+  ],
+  "text": "Several mitigation-related presentations were made, with “Measuring the impact of the current level of adherence to Space Debris Mitigation guidelines” reviewing low Earthand geosynchronous-orbit compliance and presenting a model for a proposed Space Debris Index. Remediation enabling analyses explored the longterm attitude dynamics subject to geomagnetic and other environmental influencers, relevant to resident space object attitude characterization and active debris removal. Remediation solutions, including laser orbit perturbation and engineering test articles, some currently on-orbit, were reviewed in detail. Among the latter were presentations on the RemoveDEBRIS mission, D-Sat, and planning for the removal and safe disposal of the large ENVISAT spacecraft. Both the venue and the workshop organization, with ample time being available for questions and discussion between all participants, ensured an active workshop. Mr. Christophe Bonnal, CNES workshop organizer and long-time contributor to the orbital debris community, is to be recognized for his leadership in this very productive meeting. ♦",
+  "link_details": [
+    {
+      "mention": "c2_object1",
+      "old_id": "c2_object1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 80,
+        "latency_s": 1.45
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 84,
+        "latency_s": 1.47
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 430,
+        "latency_s": 7.53
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 81,
+        "latency_s": 1.7
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 88,
+        "latency_s": 1.54
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00652",
+    "b_v1": {
+      "triples": 17,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 17,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 17,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c2_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "c2_orbit1",
+            "hasManeuverType": "laser orbit perturbation",
+            "affectsObject": "c2_object1",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z",
+            "hasStartTime": "2023-01-01T00:00:00Z",
+            "hasEndTime": "2023-01-01T00:00:00Z",
+            "occursInOrbit": "c2_orbit1"
+          },
+          "evidence_quote": "Remediation solutions, including laser orbit perturbation and engineering test articles, some currently on-orbit, were reviewed in detail."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c2_object1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasOrbit": "c2_orbit1"
+          }
+        },
+        {
+          "local_id": "c2_orbit1",
+          "class": "Orbit",
+          "slots": {}
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

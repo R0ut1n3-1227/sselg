@@ -1,0 +1,138 @@
+{
+  "text_id": "ssee_00952",
+  "issue": "ODQNv27i3",
+  "page": 9,
+  "split": "dev",
+  "tags": [
+    "FragmentationEvent",
+    "CollisionRiskEvent"
+  ],
+  "text": "Debris with perigees near the breakup altitude and much higher apogees can experience very long lifetimes and will continue to present a collision risk to active and derelict spacecraft and rocket bodies. For example, approximately 90% of FY-1C cloud ballistic coefficients (represented by the area-to-mass ratio, A/m) lie between 0.03 and 0.63 m2 /kg, with the distribution’s mode at 0.398 m2 /kg. If the debris is in a circular orbit at an altitude of 850 km on 01 June 2023, orbital lifetimes range from a decade to over a century, respective to the maximum and minimum A/m values quoted. However, if the debris is in a mildly elliptical orbit with perigee at 850 km altitude and apogee at 1700 km altitude, then lifetimes range from approximately 57 years to over a century, with a modal lifetime of approximately 91 years. In lieu of a snapshot in epoch time over all LEO altitude bands, as shown in Figures 1 and 2, we may also examine the time history of cloud evolution through important altitudes; these altitudes, with specific attributes, are presented in Table 2.",
+  "link_details": [
+    {
+      "mention": "(清理未引用占位轨道 ×2)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 363,
+        "latency_s": 6.52
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 233,
+        "latency_s": 4.56
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 226,
+        "latency_s": 4.23
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.5
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00952",
+    "b_v1": {
+      "triples": 11,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "event_typed:DebrisRiskEvent": 1,
+        "provenance:ObservationData": 1,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 11,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "event_typed:DebrisRiskEvent": 1,
+        "provenance:ObservationData": 1,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "c_full": {
+      "triples": 11,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "event_typed:DebrisRiskEvent": 1,
+        "provenance:ObservationData": 1,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 悬空对象引用删除: c0_e1.involvesObject [None]",
+      "L1 悬空对象引用删除: c0_e1.occursInOrbit [None]",
+      "L1 悬空对象引用删除: c0_e1.affectsObject [None]"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "DebrisRiskEvent",
+          "slots": {
+            "hasEndTime": null,
+            "hasOccurrenceTime": null,
+            "hasStartTime": null
+          },
+          "evidence_quote": "Debris with perigees near the breakup altitude and much higher apogees can experience very long lifetimes and will continue to present a collision risk to active and derelict spacecraft and rocket bodies."
+        }
+      ],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

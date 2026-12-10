@@ -1,0 +1,95 @@
+{
+  "text_id": "ODQNv28i4_p06",
+  "b_v1": {
+    "triples": 18,
+    "formal_ran": true,
+    "p_codes": [],
+    "formal_error": null,
+    "n_violations": 0,
+    "violations_by_shape": {},
+    "violation_details": [],
+    "rule_tracked": {},
+    "map_stats": {
+      "entity_typed:SpaceObject": 1,
+      "entity_typed:Orbit": 1,
+      "event_typed:FragmentationEvent": 1,
+      "provenance:ObservationData": 1
+    }
+  },
+  "c_l1": {
+    "triples": 18,
+    "formal_ran": true,
+    "p_codes": [],
+    "formal_error": null,
+    "n_violations": 0,
+    "violations_by_shape": {},
+    "violation_details": [],
+    "rule_tracked": {},
+    "map_stats": {
+      "entity_typed:SpaceObject": 1,
+      "entity_typed:Orbit": 1,
+      "event_typed:FragmentationEvent": 1,
+      "provenance:ObservationData": 1
+    }
+  },
+  "c_full": {
+    "triples": 18,
+    "formal_ran": true,
+    "p_codes": [],
+    "formal_error": null,
+    "n_violations": 0,
+    "violations_by_shape": {},
+    "violation_details": [],
+    "rule_tracked": {},
+    "map_stats": {
+      "entity_typed:SpaceObject": 1,
+      "entity_typed:Orbit": 1,
+      "event_typed:FragmentationEvent": 1,
+      "provenance:ObservationData": 1
+    }
+  },
+  "l2_curve": [
+    {
+      "k": 0,
+      "n_violations": 0,
+      "formal_ran": true,
+      "p_codes": []
+    }
+  ],
+  "repair_log": [],
+  "final_extraction": {
+    "events": [
+      {
+        "local_id": "c0_e1",
+        "class": "FragmentationEvent",
+        "slots": {
+          "involvesObject": "c0_o1",
+          "occursInOrbit": "c0_o2",
+          "hasOccurrenceTime": "2014-04-15T00:00:00Z"
+        },
+        "evidence_quote": "The DebriSat test was successfully conducted on 15 April 2014."
+      }
+    ],
+    "entities": [
+      {
+        "local_id": "c0_o1",
+        "class": "SpaceObject",
+        "slots": {
+          "hasObjectName": "DebriSat",
+          "hasLaunchCountry": "USA",
+          "hasMass": 56.0,
+          "hasSize": 294000,
+          "hasOrbit": "c0_o2"
+        }
+      },
+      {
+        "local_id": "c0_o2",
+        "class": "Orbit",
+        "slots": {
+          "hasOrbitType": "LEO"
+        }
+      }
+    ],
+    "causal_assertions": []
+  }
+}

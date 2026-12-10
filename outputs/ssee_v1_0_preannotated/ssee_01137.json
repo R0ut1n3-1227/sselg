@@ -1,0 +1,125 @@
+{
+  "text_id": "ssee_01137",
+  "issue": "ODQNv29i2",
+  "page": 6,
+  "split": "train",
+  "tags": [
+    "TrackingEvent",
+    "DebrisRiskEvent",
+    "ResponseMeasure"
+  ],
+  "text": "The 4-day conference comprised 26 sessions with 148 oral presentations and 92 posters, covering topics such as: radar measurements; optical measurements; economics and policy; reentry risk; reentry observations; space traffic coordination; lunar space debris issues; active debris removal; environmental modeling; hypervelocity impact risk; environment capacity and uncertainty; decommissioning and post-mission disposal; attitude dynamics; and space debris missions and products. Each day of the conference also featured a panel session. Day 1’s panel “How can we accelerate mitigation technologies maturation?” covered the increased usage of Earth orbits, the lagging compliance with debris mitigation guidelines, and means for improving the implementation of mitigation technologies. The panel on Day 2, “How re-entry strategies can balance safety and sustainability towards a zero-impact future,” discussed developments in design for demise, measurements of satellite materials in atmospheric aerosols, and future challenges in mitigating the effects of reentering objects on the environment. The panel on Day 3, “From Data to Decision: open points for scalable space traffic coordination architectures,” focused on the new governmental and commercial services and the maturity of space surveillance products and the potential for space traffic coordination. The final panel on Day 4, “Why is cislunar debris a concern?,” covered the challenges in detecting, tracking, cataloging, and mitigating debris in the cislunar regime. Representatives from the NASA Orbital Debris Program",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 6,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 73,
+        "latency_s": 1.48
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 78,
+        "latency_s": 1.43
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.5
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.45
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 49,
+        "latency_s": 0.88
+      },
+      {
+        "chunk": 5,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 41,
+        "latency_s": 0.77
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_01137",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

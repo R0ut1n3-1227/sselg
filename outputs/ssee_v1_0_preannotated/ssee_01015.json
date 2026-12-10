@@ -1,0 +1,118 @@
+{
+  "text_id": "ssee_01015",
+  "issue": "ODQNv18i3",
+  "page": 6,
+  "split": "train",
+  "tags": [
+    "TrackingEvent"
+  ],
+  "text": "The afternoon session of seven NASA presentations consisted of (1) the FY06-12 Radar Data collection report recently released by ODPO; (2) status and plans for the Meter Class Autonomous Telescope (MCAT); (3) status and plans for DebriSat; (4) status and plans for the Debris Resistive/Acoustic Grid Orbital Navy-NASA Sensor (DRAGONS) and collaboration with the U.S. Naval Academy; (5) a summary of OD issues at the United Nations’ Committee on the Peaceful Uses of Outer Space (COPUOS) Scientific and Technical Subcommittee meeting and the Interagency Space Debris Coordination Committee (IADC); (6) a meteor shower update; and (7) a report on bistatic optical observations of objects in geosynchronous orbit (GEO). A general discussion followed and closed the day. The afternoon session’s first and second presentations recently have been reported in this publication (see ODQNs Vol. 17 No. 4 [October 2013] “NASA Develops Report on Radar Observations of Small Debris Populations”, p. 4, and Vol. 18 No. 2 [April 2014] “NASA MCAT’s New Destination is Ascension Island”, p. 4, respectively), while DebriSat test results are discussed in this issue. The DRAGONS sensor is being developed by a NASA ODPO-led consortium 1) to measure the size, velocity, and impact orientation of small particles and, by extension, differentiate between micrometeoroids and orbital debris via velocity selection and 2) to estimate the orbital parameters of OD impactors. The ODPO is currently developing the DRAGONS sensor into flight-capable equipment.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.48
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 62,
+        "latency_s": 1.16
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 84,
+        "latency_s": 1.53
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 68,
+        "latency_s": 1.22
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 294,
+        "latency_s": 5.28
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_01015",
+    "b_v1": {
+      "triples": 3,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ObservationSystem": 1
+      }
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 删除无数据观测系统: c4_sensor1（页面无事件）"
+    ],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

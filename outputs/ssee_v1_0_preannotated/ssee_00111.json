@@ -1,0 +1,362 @@
+{
+  "text_id": "ssee_00111",
+  "issue": "ODQNv30i3",
+  "page": 1,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent",
+    "DebrisRiskEvent",
+    "ResponseMeasure"
+  ],
+  "text": "A Decade of Telescope Observations with ES-MCAT 2 The NASA Battery Passivation Workshop 5 Meeting Reports 6 Upcoming Meetings 7 Monthly Mass of Objects in Orbit 8 Monthly Effective Number of Objects in Orbit 9 International Space Missions 10 Satellite Box Score 10 Volume 30, Issue 3 September 2026 N A S A O R B ITAL DEBRIS PROGR A M O F F I C E M E A S U R E MENTS MODELING M I T I G A T I O N Breakup of ZQ-2E Upperstage The U.S. Space Forces Space (S4S) identified a breakup associated with China’s ZhuQue-2E (ZQ-2E) upper stage at 08:47 GMT on 9 June 2026. The breakup of this upper stage (International Designator 2026-128C, U.S. Satellite Catalog Number 69537) appeared to occurshortlyafterthedeploymentofitspayload spacecraft. The apogee and perigee altitudes of 2026-128C at the time of the breakup were approximately 416 km and 327 km, respectively, with an inclination of 54.53 degrees. Many fragments were identified initially. As of 16 July 2026, 7 fragments have been added to the U.S. Satellite Catalog and 4 of them have reentered. This was not the first launch anomaly associated with ZQ-2E. A similar rocket also exploded a few minutes after liftoff in August 2025. ♦",
+  "link_details": [
+    {
+      "mention": "ZQ-2E",
+      "old_id": "c1_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "2026-128C",
+      "old_id": "c2_o1",
+      "method": "cospar",
+      "norad": 69537,
+      "cospar": "2026-128C",
+      "class": "Satellite→RocketBody",
+      "orbit": "LEO/LowEarthOrbit/T=90.75min",
+      "global_id": "obj_norad_69537"
+    },
+    {
+      "mention": "69537",
+      "old_id": "c3_o1",
+      "method": "norad",
+      "norad": 69537,
+      "merged_into": "obj_norad_69537"
+    },
+    {
+      "mention": "fragment_from_ZQ-2E",
+      "old_id": "c4_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 62,
+        "latency_s": 1.2
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 319,
+        "latency_s": 5.77
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 359,
+        "latency_s": 6.33
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 330,
+        "latency_s": 6.12
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 475,
+        "latency_s": 8.58
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 3,
+      "tok": 523,
+      "latency_s": 9.85
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00111",
+    "b_v1": {
+      "triples": 118,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 1,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00111/c1_o1",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {
+        "precedesEvent": 5,
+        "followsEvent": 5,
+        "causesEvent": 3
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:RocketBody": 1,
+        "entity_typed:Orbit": 3,
+        "unknown_slot:hasPerigeeAltitude": 1,
+        "unknown_slot:hasApogeeAltitude": 1,
+        "unknown_slot:hasInclination": 1,
+        "entity_typed:SpaceDebris": 1,
+        "event_typed:FragmentationEvent": 3,
+        "coercion_failure": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "event_typed:DetectionEvent": 1,
+        "event_typed:DebrisRiskEvent": 1,
+        "provenance:ObservationData": 5,
+        "provenance:AssessmentData": 1,
+        "causal_typed:DirectCausalAssertion": 3
+      }
+    },
+    "c_l1": {
+      "triples": 89,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 5,
+        "followsEvent": 5
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:RocketBody": 1,
+        "entity_typed:Orbit": 3,
+        "unknown_slot:hasPerigeeAltitude": 1,
+        "unknown_slot:hasApogeeAltitude": 1,
+        "unknown_slot:hasInclination": 1,
+        "entity_typed:SpaceDebris": 1,
+        "event_typed:FragmentationEvent": 3,
+        "coercion_failure": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "event_typed:DetectionEvent": 1,
+        "event_typed:DebrisRiskEvent": 1,
+        "provenance:ObservationData": 5,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "c_full": {
+      "triples": 89,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 5,
+        "followsEvent": 5
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:RocketBody": 1,
+        "entity_typed:Orbit": 3,
+        "unknown_slot:hasPerigeeAltitude": 1,
+        "unknown_slot:hasApogeeAltitude": 1,
+        "unknown_slot:hasInclination": 1,
+        "entity_typed:SpaceDebris": 1,
+        "event_typed:FragmentationEvent": 3,
+        "coercion_failure": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "event_typed:DetectionEvent": 1,
+        "event_typed:DebrisRiskEvent": 1,
+        "provenance:ObservationData": 5,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 因果证据无机制词支撑删除: c1 quote='The breakup of this upper stage (International Designator 20'",
+      "L1 因果证据无机制词支撑删除: c2 quote='As of 16 July 2026, 7 fragments have been added to the U.S. '",
+      "L1 因果证据无机制词支撑删除: c3 quote='4 of them have reentered.'",
+      "L1 悬空对象引用删除: c1_o1.hasOrbit [None]",
+      "L1 R16 补轨道链接: c1_o1→orbit_norad_69537"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c1_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c1_o1",
+            "hasEndTime": null,
+            "hasOccurrenceTime": "2026-09",
+            "hasStartTime": null,
+            "involvesObject": "c1_o1"
+          },
+          "evidence_quote": "Breakup of ZQ-2E Upperstage"
+        },
+        {
+          "local_id": "c2_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_69537",
+            "hasEndTime": "2026-06-09T08:47:00Z",
+            "hasEventID": "2026-128C",
+            "hasOccurrenceTime": "2026-06-09T08:47:00Z",
+            "hasStartTime": "2026-06-09T08:47:00Z",
+            "involvesObject": "obj_norad_69537",
+            "occursInOrbit": "c2_o2"
+          },
+          "evidence_quote": "Space Forces Space (S4S) identified a breakup associated with China’s ZhuQue-2E (ZQ-2E) upper stage at 08:47 GMT on 9 June 2026."
+        },
+        {
+          "local_id": "c3_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_69537",
+            "hasEndTime": "2026-12-01T00:00:00Z",
+            "hasEventID": "69537",
+            "hasOccurrenceTime": "2026-12-01T00:00:00Z",
+            "hasStartTime": "2026-12-01T00:00:00Z",
+            "occursInOrbit": "c3_o2"
+          },
+          "evidence_quote": "Satellite Catalog Number 69537) appeared to occur shortly after the deployment of its payload spacecraft."
+        },
+        {
+          "local_id": "c4_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "affectsObject": "c4_o1",
+            "hasEndTime": "2026-07-16T00:00:00Z",
+            "hasEventID": "fragment_addition_to_catalog",
+            "hasOccurrenceTime": "2026-07-16T00:00:00Z",
+            "hasStartTime": "2026-07-16T00:00:00Z",
+            "involvesObject": "c4_o1",
+            "occursInOrbit": "c4_o2"
+          },
+          "evidence_quote": "As of 16 July 2026, 7 fragments have been added to the U.S. Satellite Catalog"
+        },
+        {
+          "local_id": "c4_e2",
+          "class": "DebrisRiskEvent",
+          "slots": {
+            "affectsObject": "c4_o1",
+            "hasEndTime": "2026-07-16T00:00:00Z",
+            "hasEventID": "fragment_reentry",
+            "hasOccurrenceTime": "2026-07-16T00:00:00Z",
+            "hasStartTime": "2026-07-16T00:00:00Z",
+            "involvesObject": "c4_o1",
+            "occursInOrbit": "c4_o2"
+          },
+          "evidence_quote": "4 of them have reentered."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c1_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "ZQ-2E",
+            "hasOrbit": "orbit_norad_69537"
+          }
+        },
+        {
+          "local_id": "orbit_norad_69537",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 90.75
+          }
+        },
+        {
+          "local_id": "obj_norad_69537",
+          "class": "RocketBody",
+          "slots": {
+            "hasLaunchCountry": "China",
+            "hasObjectID": "2026-128C",
+            "hasObjectName": "ZHUQUE-2E R/B",
+            "hasOrbit": "orbit_norad_69537"
+          },
+          "_linked": {
+            "norad": 69537,
+            "method": "cospar",
+            "satcat_name": "ZHUQUE-2E R/B",
+            "object_type": "R/B",
+            "launch_date": "2026-06-09"
+          }
+        },
+        {
+          "local_id": "c2_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c3_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasPerigeeAltitude": 327,
+            "hasApogeeAltitude": 416,
+            "hasInclination": 54.53
+          }
+        },
+        {
+          "local_id": "c4_o1",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasObjectID": "fragment_from_ZQ-2E",
+            "hasOrbit": "c4_o2"
+          }
+        },
+        {
+          "local_id": "c4_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

@@ -1,0 +1,238 @@
+{
+  "text_id": "ssee_00330",
+  "issue": "ODQNv23i3",
+  "page": 12,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent",
+    "ResponseMeasure"
+  ],
+  "text": "While no single cause fits all the historical Delta second stage fragmentation data, the highestlikelihood attribution is the mixing of hypergolic propellants through a breach in the common bulkhead separating the fuel and oxidizer tanks. With this attribution, now-standard mitigation practices were introduced with the launch of Delta 155 in August 1981. These practices consist of disabling the range safety ordnance and burning and/or venting remaining propellants and pressurants to depletion. Prior to this mitigation-driven operational procedure, Delta flights 34-154 inclusive experienced 10 known breakups. Afterwards, Delta flights 155-381 inclusive experienced only two known breakups. However, noting the number of debris cataloged in the preand post-mitigation operational regimes, pre-mitigation flights produced 1786 debris while post-mitigation flights produced only 34. Further, examining debris remaining on-orbit as of 4 July 2018, the information cut-off date of the 15th edition of the NASA \"History of On-orbit Satellite Fragmentations,\" 1073 pre-mitigation flight debris remain, versus only 2 for post-mitigation Delta fragmentation events. The significantly different nature of the post-mitigation events argues strongly that, indeed, the operational procedures for stage passivation introduced with Delta 155 resulted in a complete success in addressing the highest likelihood fragmentation scenario.",
+  "link_details": [
+    {
+      "mention": "Delta 155",
+      "old_id": "c0_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "DeltaFlight34-154",
+      "old_id": "c1_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 466,
+        "latency_s": 8.22
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 532,
+        "latency_s": 9.82
+      },
+      {
+        "chunk": 2,
+        "json_valid": false,
+        "finish": "stop",
+        "err": null,
+        "retried": true,
+        "tok": 559,
+        "latency_s": 9.8
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 73,
+        "latency_s": 1.36
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 71,
+        "latency_s": 1.3
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 1,
+      "tok": 389,
+      "latency_s": 6.97
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00330",
+    "b_v1": {
+      "triples": 50,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1,
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:Satellite": 2,
+        "entity_typed:Orbit": 2,
+        "event_typed:FragmentationEvent": 2,
+        "provenance:ObservationData": 2,
+        "causal_typed:InhibitingCausalAssertion": 1
+      }
+    },
+    "c_l1": {
+      "triples": 50,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1,
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:Satellite": 2,
+        "entity_typed:Orbit": 2,
+        "event_typed:FragmentationEvent": 2,
+        "provenance:ObservationData": 2,
+        "causal_typed:InhibitingCausalAssertion": 1
+      }
+    },
+    "c_full": {
+      "triples": 50,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1,
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:Satellite": 2,
+        "entity_typed:Orbit": 2,
+        "event_typed:FragmentationEvent": 2,
+        "provenance:ObservationData": 2,
+        "causal_typed:InhibitingCausalAssertion": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c0_o1",
+            "hasOccurrenceTime": "1981-08-01T00:00:00Z",
+            "involvesObject": "c0_o1",
+            "occursInOrbit": "c0_o2"
+          },
+          "evidence_quote": "With this attribution, now-standard mitigation practices were introduced with the launch of Delta 155 in August 1981."
+        },
+        {
+          "local_id": "c1_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c1_o1",
+            "hasEndTime": "2023-01-01T00:00:00Z",
+            "hasEventID": "DeltaFlightFragmentation",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z",
+            "hasStartTime": "2023-01-01T00:00:00Z",
+            "involvesObject": "c1_o1",
+            "occursInOrbit": "c1_o2"
+          },
+          "evidence_quote": "Prior to this mitigation-driven operational procedure, Delta flights 34-154 inclusive experienced 10 known breakups."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "Satellite",
+          "slots": {
+            "hasObjectID": "Delta 155",
+            "hasOrbit": "c0_o2"
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c1_o1",
+          "class": "Satellite",
+          "slots": {
+            "hasLaunchCountry": "USA",
+            "hasMass": 1000,
+            "hasObjectID": "DeltaFlight34-154",
+            "hasObjectName": "Delta Flight",
+            "hasOperatorName": "ULA",
+            "hasOrbit": "c1_o2",
+            "hasSize": 10
+          }
+        },
+        {
+          "local_id": "c1_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": [
+        {
+          "local_id": "c1",
+          "class": "InhibitingCausalAssertion",
+          "cause": "c0_e1",
+          "effect": "c1_e1",
+          "slots": {
+            "hasCausalMechanism": "The introduction of standard mitigation practices, such as disabling the range safety ordnance and burning and/or venting remaining propellants and pressurants to depletion, reduced the likelihood of fragmentation.",
+            "hasCausalConfidence": 0.9
+          },
+          "evidence_quote": "With this attribution, now-standard mitigation practices were introduced with the launch of Delta 155 in August 1981. Afterwards, Delta flights 155-381 inclusive experienced only two known breakups."
+        }
+      ]
+    }
+  }
+}

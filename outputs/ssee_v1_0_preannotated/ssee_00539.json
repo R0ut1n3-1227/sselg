@@ -1,0 +1,177 @@
+{
+  "text_id": "ssee_00539",
+  "issue": "ODQNv24i1",
+  "page": 8,
+  "split": "train",
+  "tags": [
+    "DetectionEvent",
+    "TrackingEvent"
+  ],
+  "text": "The meeting comprised 12 presentations, seven by NASA and five by DOD. In the first DOD presentation, Mr. Rob Harwick, AFSPC/ A5S,presented updates on the status and plans for the Space Surveillance Telescope (SST). Developed by the Defense Advanced Research Projects Agency and transferred to AFSPC in 2016, the SST program demonstrated the fusion of advanced technologies for ground-based detection and follow-up tracking of small objects in deep space. The 3.5-meter telescope is optimized for synoptic space surveillance using short-duration/high-frequency search paradigms. Among the advanced technologies are a curved CCD focal plane camera and large telescope control technologies, yielding the most dynamically agile telescope of its size. Last light at the White Sands Missile Range was in March 2017 and the SST has been shipped and partially reinstalled inWestern Australia.Australian first light is anticipated in early 2020 with an initial operational capability in 2022.",
+  "link_details": [
+    {
+      "mention": "c1_object1",
+      "old_id": "c1_object1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 75,
+        "latency_s": 1.39
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 365,
+        "latency_s": 6.48
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 217,
+        "latency_s": 3.98
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 84,
+        "latency_s": 1.52
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00539",
+    "b_v1": {
+      "triples": 18,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Orbit": 1,
+        "entity_typed:SpaceObject": 1,
+        "coercion_failure": 2,
+        "coercion_failure:hasSize": 1,
+        "entity_typed:ObservationSystem": 1,
+        "event_typed:DetectionEvent": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 18,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Orbit": 1,
+        "entity_typed:SpaceObject": 1,
+        "coercion_failure": 2,
+        "coercion_failure:hasSize": 1,
+        "entity_typed:ObservationSystem": 1,
+        "event_typed:DetectionEvent": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 18,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Orbit": 1,
+        "entity_typed:SpaceObject": 1,
+        "coercion_failure": 2,
+        "coercion_failure:hasSize": 1,
+        "entity_typed:ObservationSystem": 1,
+        "event_typed:DetectionEvent": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 观测系统数据挂载: c2_os1.generatesData→data_c1_e1（原值 ['d1']）"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c1_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "occursInOrbit": "c1_orbit1",
+            "involvesObject": "c1_object1",
+            "hasOccurrenceTime": "2016"
+          },
+          "evidence_quote": "Developed by the Defense Advanced Research Projects Agency and transferred to AFSPC in 2016, the SST program demonstrated the fusion of advanced technologies for ground-based detection and follow-up tracking of small objects in deep space."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c1_orbit1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "deep space"
+          }
+        },
+        {
+          "local_id": "c1_object1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasSize": "small",
+            "hasOrbit": "c1_orbit1"
+          }
+        },
+        {
+          "local_id": "c2_os1",
+          "class": "ObservationSystem",
+          "slots": {
+            "generatesData": "data_c1_e1",
+            "hasLocation": "synoptic space surveillance"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

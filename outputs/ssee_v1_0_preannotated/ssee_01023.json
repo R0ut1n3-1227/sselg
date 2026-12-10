@@ -1,0 +1,76 @@
+{
+  "text_id": "ssee_01023",
+  "issue": "ODQNv26i4",
+  "page": 5,
+  "split": "test",
+  "tags": [],
+  "text": "1997-051C IRIDIUM 33 657 330 1981-053A COSMOS 1275 479 418 2006-026A COSMOS 2421 509 0 1997-051C IRIDIUM 33 657 330 1986-019C SPOT 1 R/B 498 30 1970-025C NIMBUS 4 R/B 442 297 1981-053A COSMOS 1275 479 418 2011-037B SL-23 DEBRIS 334 282 1965-082DM OV2-1/LCS 2 R/B 473 32 1975-052B NIMBUS 6 R/B 308 231 2000-055A NOAA 16 458 457 1995-015A",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 1,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 80,
+        "latency_s": 1.58
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_01023",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

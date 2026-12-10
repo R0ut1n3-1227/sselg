@@ -1,0 +1,116 @@
+{
+  "text_id": "ssee_00096",
+  "issue": "ODQNv22i1",
+  "page": 9,
+  "split": "train",
+  "tags": [
+    "OrbitManeuverEvent",
+    "ApproachEvent",
+    "ResponseMeasure"
+  ],
+  "text": "www.orbitaldebris.jsc.nasa.gov 9 25-27 June 2018: 5th InternationalWorkshop on Space Debris Modeling and Remediation, Paris, France UPCOMING MEETINGS CNES Headquarter will host the 5th Workshop on Space Debris Modeling and Remediation. Topics are anticipated to include, but are not necessarily limited to, modeling, including specificities coming from small satellites and constellations; high level actions and road-maps associated with debris remediation; remediation system studies, including those relative to small debris; design of specific concepts, including new ideas relative to just-in-time collision avoidance and proposals devoted to large constellations and small satellites; concepts derived from current space tugs initiatives; GNC aspects, rendezvous sensors and algorithms, de-spin, control during de-boost; and policy, economics, insurance, intellectual property, national security, and international cooperation aspects of debris remediation. The abstract submission deadline is15March2018. Additionalinformationabout the conference, limited to 130 participants, is available from the ODQN editorial team.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 85,
+        "latency_s": 1.56
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 34,
+        "latency_s": 0.63
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 70,
+        "latency_s": 1.27
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 73,
+        "latency_s": 1.36
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 69,
+        "latency_s": 1.23
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00096",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

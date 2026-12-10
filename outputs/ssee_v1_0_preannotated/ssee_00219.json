@@ -1,0 +1,107 @@
+{
+  "text_id": "ssee_00219",
+  "issue": "ODQNv29i3",
+  "page": 2,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent",
+    "ResponseMeasure"
+  ],
+  "text": "Office (ODPO) to model the projected future environment based on assumptions of launch traffic rates, postmission disposal (PMD) measures and success rates, remediation measures, solar activity, and probabilistic assessments of explosions and collisions. Explosion probabilities of objects in the future are assessed based on an analysis of historical on-orbit breakup events. A circa 2002 explosion rate model implemented in LEGEND and its predecessor models assigned a probability of explosion based on a type, or family, of either spacecraft (S/C) or rocket bodies (R/B) and applied a constant probability of explosion over a finite time beginning at the object’s deployment. The finite time intervals were subdivided in some cases to reflect variations in the historical explosion behavior of specific families of objects. The probabilities were calculated by evaluating the fraction of objects from a particular family that exploded out of the total number of objects in that family for a given interval or intervals of time. Recently, this methodology was updated to model explosion rates as continuous, time-dependent functions for three broad categories of objects: S/C, R/B, and a specific family of Russian separated Proton 4th",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 92,
+        "latency_s": 1.62
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 81,
+        "latency_s": 1.42
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 52,
+        "latency_s": 0.97
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 81,
+        "latency_s": 1.44
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00219",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

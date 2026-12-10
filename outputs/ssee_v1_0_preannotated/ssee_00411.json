@@ -1,0 +1,159 @@
+{
+  "text_id": "ssee_00411",
+  "issue": "ODQNv25i4",
+  "page": 3,
+  "split": "train",
+  "tags": [
+    "DebrisRiskEvent"
+  ],
+  "text": "The resultant entrance hole into the shield and the front surface of the arresting rear wall is shown in Figure 4.The shield remained intact for Figure 4.The results of HITF21187 are shown for the entrance hole into the shield (left) and for the crater field from the debris cloud in the rear wall (right).The shield remained intact from the impact. Figure 3. Images from HITF21187, which is the impact of a 2.941 mm long by 1.029 mm diameter CFRP projectile at 7.05 km/s (left).In-situ debris cloud images have been collected from just prior to the initial impact of the projectile and to interaction with the rear wall of the Whipple shield.The interframe interval shown is at 400 nanoseconds (right). Figure 5. Images from HITF21189, which is the impact of a 0.671 mm long by 2.402 mm diameter CFRP projectile at 6.99 km/s (left).In-situ debris cloud images have been collected from just prior to the initial impact of the projectile and to interaction with the rear wall of theWhipple shield.The interframe interval shown is at 400 nanoseconds (right).",
+  "link_details": [
+    {
+      "mention": "HITF21187",
+      "old_id": "c1_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 62,
+        "latency_s": 1.13
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 425,
+        "latency_s": 7.72
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 87,
+        "latency_s": 1.68
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00411",
+    "b_v1": {
+      "triples": 11,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 1,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00411/c1_o1",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 13,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 13,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 悬空对象引用删除: c1_e1.occursInOrbit [None]",
+      "L1 悬空对象引用删除: c1_o1.hasOrbit [None]",
+      "L1 R16 造占位轨道: c1_o1→orbit_c1_o1"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c1_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c1_o1",
+            "hasEndTime": null,
+            "hasOccurrenceTime": null,
+            "hasStartTime": null,
+            "involvesObject": "c1_o1"
+          },
+          "evidence_quote": "Figure 3. Images from HITF21187, which is the impact of a 2.941 mm long by 1.029 mm diameter CFRP projectile at 7.05 km/s (left). In-situ debris cloud images have been collected from just prior to the initial impact of the projectile and to interaction with the rear wall of the Whipple shield."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c1_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "HITF21187",
+            "hasOrbit": "orbit_c1_o1"
+          }
+        },
+        {
+          "local_id": "orbit_c1_o1",
+          "class": "Orbit",
+          "slots": {}
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

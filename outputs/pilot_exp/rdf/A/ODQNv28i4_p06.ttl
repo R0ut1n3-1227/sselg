@@ -1,0 +1,17 @@
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix tc: <https://w3id.org/tc-sssao#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv28i4_p06/e1> a tc:FragmentationEvent ;
+    tc:detectedFromData <https://w3id.org/tc-sssao/inst/ODQNv28i4_p06/data_e1> ;
+    tc:hasOccurrenceTime "2014-04-15T00:00:00+00:00"^^xsd:dateTime ;
+    tc:supportedByData <https://w3id.org/tc-sssao/inst/ODQNv28i4_p06/data_e1> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv28i4_p06/o1> a tc:SpaceDebris ;
+    tc:hasObjectName "DebriSat"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv28i4_p06/data_e1> a tc:ObservationData ;
+    rdfs:comment "The test chamber was again emptied and cleaned, the foam and debris were boxed, and the materials from the DebrisLV and DebriSat tests were shipped to UF for characterization."^^xsd:string ;
+    tc:hasDataID "ODQNv28i4_p06/e1/provenance"^^xsd:string ;
+    tc:hasDataSource "ODQNv28i4_p06"^^xsd:string .
+

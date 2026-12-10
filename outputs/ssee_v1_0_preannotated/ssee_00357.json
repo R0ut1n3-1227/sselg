@@ -1,0 +1,327 @@
+{
+  "text_id": "ssee_00357",
+  "issue": "ODQNv30i3",
+  "page": 2,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent",
+    "TrackingEvent"
+  ],
+  "text": "used ground-based optical sensors to characterize debris in geosynchronous orbit (GEO) smaller than the tracking threshold of the Space Surveillance Network (SSN) since the early 1990s. For early optical surveys, the ODPO used the Ground-Based Electro-Optical Deep Space Surveillance (GEODSS) sensors, the Charge-Coupled Device (CCD) Debris Telescope (CDT), the Liquid Mirror Telescope (LMT), and the Michigan Orbital Debris Survey Telescope (MODEST). Additional sensors – for example the United Kingdom Infrared Telescope (UKIRT), Magellan telescopes, and telescopes at the Cerro Tololo Inter-American Observatory (CTIO) – were used for specialized observations. Following the success of these early surveys and building on lessons learned during nearly a decade of observations using MODEST, the ODPO initiated a plan to develop a dedicated optical sensor that could be tasked directly by the ODPO for GEO surveys and other observation campaigns such as rapid breakup response. These plans culminated in a joint effort between NASA and the Air Force Research Laboratory (AFRL) to build the John Africano Observatory (JAO) on the U.S. Space Force (USSF) Base (Space Launch Delta 45, Detachment 2) near the Ascension Auxiliary Airfield (AAF) on Ascension Island, a British overseas territory in the South Atlantic. JAO consists of the Consolidated Instrumentation Facility (CIF) communication and control room, the weather tower, the James R. Benbrook Telescope (JRBT) facility, and the Eugene Stansbery Meter-Class Autonomous Telescope (ES-MCAT).",
+  "link_details": [
+    {
+      "mention": "c0_o1",
+      "old_id": "c0_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 7,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 326,
+        "latency_s": 5.83
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 404,
+        "latency_s": 7.45
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 338,
+        "latency_s": 5.85
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 413,
+        "latency_s": 7.45
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 85,
+        "latency_s": 1.6
+      },
+      {
+        "chunk": 5,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 72,
+        "latency_s": 1.31
+      },
+      {
+        "chunk": 6,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 250,
+        "latency_s": 4.58
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 0,
+      "tok": 128,
+      "latency_s": 2.52
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00357",
+    "b_v1": {
+      "triples": 63,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:Orbit": 2,
+        "entity_typed:ObservationSystem": 11,
+        "event_typed:DetectionEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_l1": {
+      "triples": 62,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:Orbit": 2,
+        "entity_typed:ObservationSystem": 11,
+        "event_typed:DetectionEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_full": {
+      "triples": 62,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:Orbit": 2,
+        "entity_typed:ObservationSystem": 11,
+        "event_typed:DetectionEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 类型错配引用移除: c3_e1.involvesObject c3_o1(ObservationSystem 非 SpaceObject 族)",
+      "L1 观测系统数据挂载: c1_obs1.generatesData→data_c0_e1（原值 ['data1']）",
+      "L1 观测系统数据挂载: c1_obs2.generatesData→data_c0_e1（原值 ['data2']）",
+      "L1 观测系统数据挂载: c1_obs3.generatesData→data_c0_e1（原值 ['data3']）",
+      "L1 观测系统数据挂载: c1_obs4.generatesData→data_c0_e1（原值 ['data4']）",
+      "L1 观测系统数据挂载: c2_os1.generatesData→data_c0_e1（原值 ['c2_os1']）",
+      "L1 观测系统数据挂载: c2_os2.generatesData→data_c0_e1（原值 ['c2_os2']）",
+      "L1 观测系统数据挂载: c2_os3.generatesData→data_c0_e1（原值 ['c2_os3']）",
+      "L1 观测系统数据挂载: c2_os4.generatesData→data_c0_e1（原值 ['c2_os4']）",
+      "L1 观测系统数据挂载: c3_o1.generatesData→data_c0_e1（原值 ['d1']）",
+      "L1 观测系统数据挂载: c6_obs1.generatesData→data_c0_e1（原值 ['c6_obs1']）",
+      "L1 观测系统数据挂载: c6_obs2.generatesData→data_c0_e1（原值 ['c6_obs2']）"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "affectsObject": "c0_o1",
+            "hasEndTime": null,
+            "hasEventID": "DE1",
+            "hasOccurrenceTime": "1990-01-01T00:00:00Z",
+            "hasStartTime": "1990-01-01T00:00:00Z",
+            "involvesObject": "c0_o1",
+            "occursInOrbit": "c0_o2"
+          },
+          "evidence_quote": "used ground-based optical sensors to characterize debris in geosynchronous orbit (GEO) smaller than the tracking threshold of the Space Surveillance Network (SSN) since the early 1990s."
+        },
+        {
+          "local_id": "c3_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "occursInOrbit": "c3_o1",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z"
+          },
+          "evidence_quote": "the ODPO initiated a plan to develop a dedicated optical sensor that could be tasked directly by the ODPO for GEO surveys and other observation campaigns such as rapid breakup response."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasLaunchCountry": null,
+            "hasMass": null,
+            "hasObjectID": null,
+            "hasObjectName": null,
+            "hasOperatorName": null,
+            "hasOrbit": "c0_o2",
+            "hasSize": null
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "GEO"
+          }
+        },
+        {
+          "local_id": "c1_obs1",
+          "class": "ObservationSystem",
+          "slots": {
+            "generatesData": "data_c0_e1",
+            "hasLocation": "未指定"
+          }
+        },
+        {
+          "local_id": "c1_obs2",
+          "class": "ObservationSystem",
+          "slots": {
+            "generatesData": "data_c0_e1",
+            "hasLocation": "未指定"
+          }
+        },
+        {
+          "local_id": "c1_obs3",
+          "class": "ObservationSystem",
+          "slots": {
+            "generatesData": "data_c0_e1",
+            "hasLocation": "未指定"
+          }
+        },
+        {
+          "local_id": "c1_obs4",
+          "class": "ObservationSystem",
+          "slots": {
+            "generatesData": "data_c0_e1",
+            "hasLocation": "未指定"
+          }
+        },
+        {
+          "local_id": "c2_os1",
+          "class": "ObservationSystem",
+          "slots": {
+            "generatesData": "data_c0_e1",
+            "hasLocation": "Survey Telescope (MODEST)"
+          }
+        },
+        {
+          "local_id": "c2_os2",
+          "class": "ObservationSystem",
+          "slots": {
+            "generatesData": "data_c0_e1",
+            "hasLocation": "United Kingdom Infrared Telescope (UKIRT)"
+          }
+        },
+        {
+          "local_id": "c2_os3",
+          "class": "ObservationSystem",
+          "slots": {
+            "generatesData": "data_c0_e1",
+            "hasLocation": "Magellan telescopes"
+          }
+        },
+        {
+          "local_id": "c2_os4",
+          "class": "ObservationSystem",
+          "slots": {
+            "generatesData": "data_c0_e1",
+            "hasLocation": "telescopes at the Cerro Tololo Inter-American Observatory (CTIO)"
+          }
+        },
+        {
+          "local_id": "c3_o1",
+          "class": "ObservationSystem",
+          "slots": {
+            "hasLocation": "GEO",
+            "generatesData": "data_c0_e1",
+            "hasOrbit": "c3_o2"
+          }
+        },
+        {
+          "local_id": "c3_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "GEO"
+          }
+        },
+        {
+          "local_id": "c6_obs1",
+          "class": "ObservationSystem",
+          "slots": {
+            "generatesData": "data_c0_e1",
+            "hasLocation": "Benbrook Telescope"
+          }
+        },
+        {
+          "local_id": "c6_obs2",
+          "class": "ObservationSystem",
+          "slots": {
+            "generatesData": "data_c0_e1",
+            "hasLocation": "Eugene Stansbery Meter-Class Autonomous Telescope (ES-MCAT)"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

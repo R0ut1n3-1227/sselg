@@ -1,0 +1,97 @@
+{
+  "text_id": "ssee_00110",
+  "issue": "ODQNv19i4",
+  "page": 10,
+  "split": "test",
+  "tags": [
+    "DebrisRiskEvent",
+    "ResponseMeasure"
+  ],
+  "text": "Multi-shock Shield Performance at 14 MJ for Catalogued Debris J. E. MILLER, E. L. CHRISTIANSEN, B. A. DAVIS, D. M. LEAR, AND J. –C. LIOU As the orbital debris population continues to grow significant tangible threats to robotic and crewed spacecraft have risen greatly over the last decade. These threats are currently mitigated operationally; however, an understanding of engineered solutions is useful to consider with respect to the risks and costs of operational mitigation. To this end a multi-shock shield has been designed and tested to demonstrate what it takes to stop an object that fits the energy profile of catalogued debris. A 14.25 MJ hypervelocity impact test has been performed on an enhanced, multishock shield at orbital speeds at the Arnold Engineering Development Complex (AEDC).",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 70,
+        "latency_s": 1.25
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 78,
+        "latency_s": 1.6
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 100,
+        "latency_s": 1.81
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00110",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

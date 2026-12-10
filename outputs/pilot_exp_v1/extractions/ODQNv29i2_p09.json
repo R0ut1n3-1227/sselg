@@ -1,0 +1,56 @@
+{
+  "text_id": "ODQNv29i2_p09",
+  "extraction": {
+    "events": [],
+    "entities": [],
+    "causal_assertions": []
+  },
+  "meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "tok": 77,
+        "latency_s": 2.18
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "tok": 125,
+        "latency_s": 2.96
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "tok": 127,
+        "latency_s": 3.03
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "tok": 65,
+        "latency_s": 1.69
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "tok": 60,
+        "latency_s": 1.25
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  }
+}

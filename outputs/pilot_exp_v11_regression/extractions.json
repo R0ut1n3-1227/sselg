@@ -1,0 +1,421 @@
+{
+  "ODQNv28i4_p01": {
+    "extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c0_o1",
+            "hasEndTime": "2024-06-26T16:32:00Z",
+            "hasEventID": "2013-030A",
+            "hasOccurrenceTime": "2024-06-26T16:32:00Z",
+            "hasStartTime": "2024-06-26T16:32:00Z",
+            "involvesObject": "c0_o1",
+            "occursInOrbit": "c0_o2"
+          },
+          "evidence_quote": "The first breakup was associated with the Russian Resurs P1 spacecraft (International Designator 2013-030A, U.S. Satellite Catalog Number 39186). The breakup occurred at 16:32 GMT on 26 June 2024."
+        },
+        {
+          "local_id": "c1_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c1_o1",
+            "hasEndTime": "2024-07-19T20:41:00Z",
+            "hasEventID": "1987-053A",
+            "hasOccurrenceTime": "2024-07-19T20:41:00Z",
+            "hasStartTime": "2024-07-19T20:41:00Z",
+            "involvesObject": "c1_o1",
+            "occursInOrbit": "c1_o2"
+          },
+          "evidence_quote": "The second breakup was associated with the Defense Meteorological Satellite Program (DMSP) 5D-2 F8 spacecraft (International Designator 1987-053A, U.S. Satellite Catalog Number 18123) at 20:41 GMT on 19 July 2024."
+        },
+        {
+          "local_id": "c3_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c3_o1",
+            "hasEndTime": "2024-08-06T17:15:00Z",
+            "hasEventID": "2024-140U",
+            "hasOccurrenceTime": "2024-08-06T17:15:00Z",
+            "hasStartTime": "2024-08-06T17:15:00Z",
+            "involvesObject": "c3_o1",
+            "occursInOrbit": "c3_o2"
+          },
+          "evidence_quote": "The SDS detected the breakup of this CZ-6A upper stage (International Designator 2024-140U, U.S. Satellite Catalog Number 60397), which had a dry mass of approximately 5800 kg, at 17:15 GMT on 6 August 2024."
+        },
+        {
+          "local_id": "c5_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c5_o1",
+            "hasEndTime": "2024-09-15T00:00:00Z",
+            "hasEventID": "2024-140U",
+            "hasOccurrenceTime": "2024-09-15T00:00:00Z",
+            "hasStartTime": "2024-09-15T00:00:00Z",
+            "involvesObject": "c5_o1",
+            "occursInOrbit": "c5_o2"
+          },
+          "evidence_quote": "The Gabbard diagram of the 2024-140U CZ-6A fragments, based on their cataloged elements dated 15 September 2024."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "Satellite",
+          "slots": {
+            "hasLaunchCountry": "Russia",
+            "hasMass": 6000,
+            "hasObjectID": "2013-030A",
+            "hasObjectName": "Resurs P1",
+            "hasOperatorName": "Russian Space Agency",
+            "hasOrbit": "c0_o2",
+            "hasSize": null
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasPerigee": 353,
+            "hasApogee": 388,
+            "hasInclination": 97
+          }
+        },
+        {
+          "local_id": "c1_o1",
+          "class": "Satellite",
+          "slots": {
+            "hasLaunchCountry": "United States",
+            "hasMass": 700,
+            "hasObjectID": "18123",
+            "hasObjectName": "DMSP 5D-2 F8",
+            "hasOperatorName": "Defense Meteorological Satellite Program",
+            "hasOrbit": "c1_o2",
+            "hasSize": null,
+            "hasLaunchDate": "1987"
+          }
+        },
+        {
+          "local_id": "c1_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasPerigee": 818,
+            "hasApogee": 837,
+            "hasInclination": 98.7
+          }
+        },
+        {
+          "local_id": "c2_o2",
+          "class": "Satellite",
+          "slots": {
+            "hasObjectID": "DMSP 5D-2 F11",
+            "hasOperatorName": "unknown",
+            "hasOrbit": "o2_orbit"
+          }
+        },
+        {
+          "local_id": "c2_o3",
+          "class": "Satellite",
+          "slots": {
+            "hasObjectID": "DMSP 5D-2 F13",
+            "hasOperatorName": "unknown",
+            "hasOrbit": "o3_orbit"
+          }
+        },
+        {
+          "local_id": "c2_o4",
+          "class": "Satellite",
+          "slots": {
+            "hasObjectID": "NOAA-16 (5D-3)",
+            "hasOperatorName": "unknown",
+            "hasOrbit": "o4_orbit"
+          }
+        },
+        {
+          "local_id": "c2_o5",
+          "class": "Satellite",
+          "slots": {
+            "hasObjectID": "NOAA-17 (5D-3)",
+            "hasOperatorName": "unknown",
+            "hasOrbit": "o5_orbit"
+          }
+        },
+        {
+          "local_id": "c3_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasLaunchCountry": "China",
+            "hasMass": 5800,
+            "hasObjectID": "2024-140U",
+            "hasObjectName": "CZ-6A upper stage",
+            "hasOperatorName": "",
+            "hasOrbit": "c3_o2",
+            "hasSize": ""
+          }
+        },
+        {
+          "local_id": "c3_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c5_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "2024-140U",
+            "hasOrbit": "c5_o2"
+          }
+        },
+        {
+          "local_id": "c5_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": [
+        {
+          "local_id": "c1",
+          "class": "DirectCausalAssertion",
+          "cause": "c0_e1",
+          "effect": "c1_e1",
+          "slots": {
+            "hasCausalMechanism": "The breakup of the Russian Resurs P1 spacecraft contributed to the risk environment that may have influenced the subsequent fragmentation event of the DMSP 5D-2 F8 spacecraft.",
+            "hasCausalConfidence": 0.7
+          },
+          "evidence_quote": "The first breakup was associated with the Russian Resurs P1 spacecraft (International Designator 2013-030A, U.S. Satellite Catalog Number 39186). The breakup occurred at 16:32 GMT on 26 June 2024."
+        },
+        {
+          "local_id": "c2",
+          "class": "DirectCausalAssertion",
+          "cause": "c1_e1",
+          "effect": "c3_e1",
+          "slots": {
+            "hasCausalMechanism": "The breakup of the DMSP 5D-2 F8 spacecraft contributed to the risk environment that may have influenced the subsequent fragmentation event of the CZ-6A upper stage.",
+            "hasCausalConfidence": 0.7
+          },
+          "evidence_quote": "The second breakup was associated with the Defense Meteorological Satellite Program (DMSP) 5D-2 F8 spacecraft (International Designator 1987-053A, U.S. Satellite Catalog Number 18123) at 20:41 GMT on 19 July 2024."
+        },
+        {
+          "local_id": "c3",
+          "class": "PromotingCausalAssertion",
+          "cause": "c0_e1",
+          "effect": "c3_e1",
+          "slots": {
+            "hasCausalMechanism": "The fragmentation of the Russian Resurs P1 spacecraft increased the overall risk environment, contributing to the likelihood of the CZ-6A upper stage fragmentation.",
+            "hasCausalConfidence": 0.6
+          },
+          "evidence_quote": "The first breakup was associated with the Russian Resurs P1 spacecraft (International Designator 2013-030A, U.S. Satellite Catalog Number 39186). The breakup occurred at 16:32 GMT on 26 June 2024."
+        },
+        {
+          "local_id": "c4",
+          "class": "PromotingCausalAssertion",
+          "cause": "c1_e1",
+          "effect": "c3_e1",
+          "slots": {
+            "hasCausalMechanism": "The fragmentation of the DMSP 5D-2 F8 spacecraft increased the overall risk environment, contributing to the likelihood of the CZ-6A upper stage fragmentation.",
+            "hasCausalConfidence": 0.6
+          },
+          "evidence_quote": "The second breakup was associated with the Defense Meteorological Satellite Program (DMSP) 5D-2 F8 spacecraft (International Designator 1987-053A, U.S. Satellite Catalog Number 18123) at 20:41 GMT on 19 July 2024."
+        }
+      ]
+    },
+    "meta": {
+      "n_chunks": 6,
+      "stage1": [
+        {
+          "chunk": 0,
+          "json_valid": true,
+          "finish": "stop",
+          "err": null,
+          "tok": 431,
+          "latency_s": 10.01
+        },
+        {
+          "chunk": 1,
+          "json_valid": true,
+          "finish": "stop",
+          "err": null,
+          "tok": 456,
+          "latency_s": 10.0
+        },
+        {
+          "chunk": 2,
+          "json_valid": true,
+          "finish": "stop",
+          "err": null,
+          "tok": 546,
+          "latency_s": 12.0
+        },
+        {
+          "chunk": 3,
+          "json_valid": true,
+          "finish": "stop",
+          "err": null,
+          "tok": 404,
+          "latency_s": 8.81
+        },
+        {
+          "chunk": 4,
+          "json_valid": true,
+          "finish": "stop",
+          "err": null,
+          "tok": 56,
+          "latency_s": 1.28
+        },
+        {
+          "chunk": 5,
+          "json_valid": true,
+          "finish": "stop",
+          "err": null,
+          "tok": 324,
+          "latency_s": 7.1
+        }
+      ],
+      "stage2": {
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "n_causals": 4,
+        "tok": 739,
+        "latency_s": 16.43
+      }
+    }
+  },
+  "ODQNv27i4_p11": {
+    "extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c0_o1",
+            "hasEndTime": "2010-12-31T23:59:59Z",
+            "hasEventID": "Fengyun-1C antisatellite test",
+            "hasOccurrenceTime": "2007-01-11T00:00:00Z",
+            "hasStartTime": "2007-01-11T00:00:00Z",
+            "involvesObject": "c0_o1",
+            "occursInOrbit": "c0_o2"
+          },
+          "evidence_quote": "the fragments generated from the Fengyun-1C antisatellite test conducted by China in 2007"
+        },
+        {
+          "local_id": "c0_e2",
+          "class": "CollisionRiskEvent",
+          "slots": {
+            "affectsObject": [
+              "c0_o3",
+              "c0_o4"
+            ],
+            "hasCollisionProbability": 1.0,
+            "hasCombinedHardBodyRadius": 0.0,
+            "hasEncounterID": "Cosmos 2251 and Iridium 33 collision",
+            "hasPredictedMissDistance": 0.0,
+            "hasPrimaryObject": "c0_o3",
+            "hasSecondaryObject": "c0_o4",
+            "hasSpatialRelationship": "collision",
+            "hasOccurrenceTime": "2009-02-10T00:00:00Z",
+            "involvesObject": [
+              "c0_o3",
+              "c0_o4"
+            ],
+            "occursInOrbit": "c0_o2"
+          },
+          "evidence_quote": "the accidental collision between Cosmos 2251 and the operational Iridium 33"
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "Satellite",
+          "slots": {
+            "hasObjectID": "Fengyun-1C",
+            "hasOrbit": "c0_o2"
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c0_o3",
+          "class": "Satellite",
+          "slots": {
+            "hasObjectID": "Cosmos 2251",
+            "hasOrbit": "c0_o2"
+          }
+        },
+        {
+          "local_id": "c0_o4",
+          "class": "Satellite",
+          "slots": {
+            "hasObjectID": "Iridium 33",
+            "hasOrbit": "c0_o2"
+          }
+        }
+      ],
+      "causal_assertions": [
+        {
+          "local_id": "c1",
+          "class": "DirectCausalAssertion",
+          "cause": "c0_e1",
+          "effect": "c0_e2",
+          "slots": {
+            "hasCausalMechanism": "The increase in space debris from the fragmentation event of Fengyun-1C in 2007 contributed to the risk environment that led to the collision between Cosmos 2251 and Iridium 33 in 2009.",
+            "hasCausalConfidence": 0.8
+          },
+          "evidence_quote": "The increase from 2000 to 2010 was dominated by fragments generated from the Fengyun-1C antisatellite test conducted by China in 2007 and the accidental collision between Cosmos 2251 and the operational Iridium 33 spacecraft in 2009."
+        },
+        {
+          "local_id": "c2",
+          "class": "PromotingCausalAssertion",
+          "cause": "c0_e1",
+          "effect": "c0_e2",
+          "slots": {
+            "hasCausalMechanism": "The presence of additional space debris from the fragmentation event of Fengyun-1C increased the likelihood of collisions, including the one between Cosmos 2251 and Iridium 33.",
+            "hasCausalConfidence": 0.7
+          },
+          "evidence_quote": "The increase from 2000 to 2010 was dominated by fragments generated from the Fengyun-1C antisatellite test conducted by China in 2007 and the accidental collision between Cosmos 2251 and the operational Iridium 33 spacecraft in 2009."
+        }
+      ]
+    },
+    "meta": {
+      "n_chunks": 2,
+      "stage1": [
+        {
+          "chunk": 0,
+          "json_valid": true,
+          "finish": "stop",
+          "err": null,
+          "tok": 731,
+          "latency_s": 15.87
+        },
+        {
+          "chunk": 1,
+          "json_valid": true,
+          "finish": "stop",
+          "err": null,
+          "tok": 77,
+          "latency_s": 1.78
+        }
+      ],
+      "stage2": {
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "n_causals": 2,
+        "tok": 402,
+        "latency_s": 8.99
+      }
+    }
+  }
+}

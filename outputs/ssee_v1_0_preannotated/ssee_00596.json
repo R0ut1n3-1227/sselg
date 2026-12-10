@@ -1,0 +1,104 @@
+{
+  "text_id": "ssee_00596",
+  "issue": "ODQNv29i3",
+  "page": 8,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "TrackingEvent",
+    "ResponseMeasure"
+  ],
+  "text": "Fence on Kwajalein Atoll, the Space Surveillance Telescope in Western Australia, and an overall status of the Space Surveillance Network. The following presentations discussed recent onorbit breakups and the radar cross-section calculation process conducted by the 18th Space Defense Squadron (18SDS) at Vandenberg Space Force Base. The succeeding DOD presentation focused on efforts in space domain awareness and methods to track and catalog spacecraft in cislunar space. The final presentation explained the DOD process for verifying spacecraft missions’ compliance with battery passivation and accidental explosion probability requirements per the U.S. Government Orbital Debris Mitigation Standard Practices (ODMSP). ♦ RECENT OR UPCOMING MEETINGS",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 372,
+        "latency_s": 6.7
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 88,
+        "latency_s": 1.57
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 86,
+        "latency_s": 1.58
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00596",
+    "b_v1": {
+      "triples": 9,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ObservationSystem": 3
+      }
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 删除无数据观测系统: c0_os1（页面无事件）",
+      "L1 删除无数据观测系统: c0_os2（页面无事件）",
+      "L1 删除无数据观测系统: c0_os3（页面无事件）"
+    ],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

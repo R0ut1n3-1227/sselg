@@ -1,0 +1,114 @@
+{
+  "text_id": "ssee_00308",
+  "issue": "ODQNv18i4",
+  "page": 7,
+  "split": "train",
+  "tags": [
+    "TrackingEvent"
+  ],
+  "text": "National Space Policy goals by monitoring and characterizing debris. Since 2001, the OMG has used the Michigan Orbital Debris Survey Telescope (MODEST) at Cerro Tololo Inter-American Observatory (CTIO) in Chile for general orbital debris surveys. The 0.6-m Schmidt MODEST provides calibrated astronomical data of GEO targets, both catalogued and uncatalogued debris, with excellent image quality. The data are utilized by the ODPO modeling group and are included in the Orbital Debris Engineering Model (ORDEM) v. 3.0. MODEST and the CTIO/SMARTS (Small and Moderate Aperture Research Telescope System) 0.9 m are both employed to acquire filter photometry data as well as synchronously observe targets in selected optical filters. Obtaining data synchronously yields data for material composition studies as well as longer orbital arc data on the same target without time delay or bias from a rotating, tumbling, or spinning target.",
+  "link_details": [
+    {
+      "mention": "(清理未引用占位轨道 ×1)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 83,
+        "latency_s": 1.46
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 281,
+        "latency_s": 4.86
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 107,
+        "latency_s": 1.99
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.42
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00308",
+    "b_v1": {
+      "triples": 3,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ObservationSystem": 1
+      }
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 删除无数据观测系统: c1_os1（页面无事件）"
+    ],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

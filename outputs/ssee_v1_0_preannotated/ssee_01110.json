@@ -1,0 +1,166 @@
+{
+  "text_id": "ssee_01110",
+  "issue": "ODQNv18i4",
+  "page": 8,
+  "split": "train",
+  "tags": [
+    "OrbitManeuverEvent",
+    "DetectionEvent"
+  ],
+  "text": "AMOS continued from page 8 A. NICHOLAS, T. FINNE, I. GALYSH, A. MAI, J. YEN, W. SAWKA, J. RANSDELL, S. WILLIAMS, H. COWARDIN, A. BARJATYA, AND F. GASDIA The SpinSat flight is a small satellite mission proposed by the Naval Research Laboratory and Digital Solid State Propulsion (DSSP) LLC to demonstrate and characterize the on-orbit performance of electrically controlled solid propellant technology in space. Launch is expected in summer of 2014. This is an enabling technology for the small satellite community that will allow small satellites to perform maneuvers. The mission consists of a spherical spacecraft fitted with Electrically Controlled Solid Propellant thrusters and retro-reflectors for satellite laser ranging (SLR). The spacecraft will be deployed from the International Space Station. This paper presents a mission overview, ground truth characterization and unique SSA observation opportunities of the mission. ♦",
+  "link_details": [
+    {
+      "mention": "spherical spacecraft",
+      "old_id": "c2_spacecraft1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 56,
+        "latency_s": 1.04
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 82,
+        "latency_s": 1.58
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 395,
+        "latency_s": 7.73
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 72,
+        "latency_s": 1.37
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 46,
+        "latency_s": 0.92
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_01110",
+    "b_v1": {
+      "triples": 17,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Satellite": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 17,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Satellite": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 17,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Satellite": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c2_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "c2_orbit1",
+            "hasManeuverType": "maneuver_type",
+            "affectsObject": "c2_spacecraft1",
+            "involvesObject": "c2_spacecraft1",
+            "occursInOrbit": "c2_orbit1"
+          },
+          "evidence_quote": "This is an enabling technology for the small satellite community that will allow small satellites to perform maneuvers."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c2_spacecraft1",
+          "class": "Satellite",
+          "slots": {
+            "hasObjectName": "spherical spacecraft",
+            "hasOrbit": "c2_orbit1"
+          }
+        },
+        {
+          "local_id": "c2_orbit1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

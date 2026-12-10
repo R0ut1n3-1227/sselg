@@ -1,0 +1,203 @@
+{
+  "text_id": "ODQNv29i1_p09",
+  "group": "B",
+  "extraction": {
+    "events": [],
+    "entities": [
+      {
+        "local_id": "o1",
+        "class": "Orbit",
+        "slots": {
+          "hasObjectName": "ISS",
+          "hasObjectID": "1998-067"
+        }
+      },
+      {
+        "local_id": "o2",
+        "class": "Orbit",
+        "slots": {
+          "hasObjectName": "HG-02",
+          "hasObjectID": "2024-135A"
+        }
+      },
+      {
+        "local_id": "o3",
+        "class": "Orbit",
+        "slots": {
+          "hasObjectName": "STARLINK-31745",
+          "hasObjectID": "2024-136A"
+        }
+      },
+      {
+        "local_id": "o4",
+        "class": "Orbit",
+        "slots": {
+          "hasObjectName": "STRIX-4",
+          "hasObjectID": "2024-137A"
+        }
+      },
+      {
+        "local_id": "o5",
+        "class": "Orbit",
+        "slots": {
+          "hasObjectName": "STARLINK-32285",
+          "hasObjectID": "2024-138A"
+        }
+      },
+      {
+        "local_id": "o6",
+        "class": "Orbit",
+        "slots": {
+          "hasObjectName": "CYGNUS NG-21",
+          "hasObjectID": "2024-139A"
+        }
+      },
+      {
+        "local_id": "o7",
+        "class": "Orbit",
+        "slots": {
+          "hasObjectName": "QIANFAN-1",
+          "hasObjectID": "2024-140A"
+        }
+      },
+      {
+        "local_id": "o8",
+        "class": "Orbit",
+        "slots": {
+          "hasObjectName": "STARLINK-11228",
+          "hasObjectID": "2024-141A"
+        }
+      },
+      {
+        "local_id": "o9",
+        "class": "Orbit",
+        "slots": {
+          "hasObjectName": "CAPELLA-13 (ACADIA)",
+          "hasObjectID": "2024-142A"
+        }
+      },
+      {
+        "local_id": "o10",
+        "class": "Orbit",
+        "slots": {
+          "hasObjectName": "ASBM-1",
+          "hasObjectID": "2024-143A"
+        }
+      },
+      {
+        "local_id": "o11",
+        "class": "Orbit",
+        "slots": {
+          "hasObjectName": "ASBM-2",
+          "hasObjectID": "2024-143B"
+        }
+      },
+      {
+        "local_id": "o12",
+        "class": "Orbit",
+        "slots": {
+          "hasObjectName": "STARLINK-32250",
+          "hasObjectID": "2024-144A"
+        }
+      },
+      {
+        "local_id": "o13",
+        "class": "Orbit",
+        "slots": {
+          "hasObjectName": "PROGRESS MS-28",
+          "hasObjectID": "2024-145A"
+        }
+      },
+      {
+        "local_id": "o14",
+        "class": "Orbit",
+        "slots": {
+          "hasObjectName": "LEGION 3",
+          "hasObjectID": "2024-146A"
+        }
+      },
+      {
+        "local_id": "o15",
+        "class": "Orbit",
+        "slots": {
+          "hasObjectName": "LEGION 4",
+          "hasObjectID": "2024-146B"
+        }
+      },
+      {
+        "local_id": "o16",
+        "class": "Orbit",
+        "slots": {
+          "hasObjectName": "EOS-8",
+          "hasObjectID": "2024-147A"
+        }
+      },
+      {
+        "local_id": "o17",
+        "class": "Orbit",
+        "slots": {
+          "hasObjectName": "YAOGAN-43 O1A",
+          "hasObjectID": "2024-148A"
+        }
+      },
+      {
+        "local_id": "o18",
+        "class": "Orbit",
+        "slots": {
+          "hasObjectName": "WARATAH SEED-1",
+          "hasObjectID": "2024-149B"
+        }
+      },
+      {
+        "local_id": "o19",
+        "class": "Orbit",
+        "slots": {
+          "hasObjectName": "STARLINK-31844",
+          "hasObjectID": "2024-150A"
+        }
+      },
+      {
+        "local_id": "o20",
+        "class": "Orbit",
+        "slots": {
+          "hasObjectName": "CHINASAT 4A",
+          "hasObjectID": "2024-151A"
+        }
+      },
+      {
+        "local_id": "o21",
+        "class": "Orbit",
+        "slots": {
+          "hasObjectName": "STARLINK-11247",
+          "hasObjectID": "2024-152A"
+        }
+      },
+      {
+        "local_id": "o22",
+        "class": "Orbit",
+        "slots": {
+          "hasObjectName": "OBJECT A",
+          "hasObjectID": "2024-153A"
+        }
+      },
+      {
+        "local_id": "o23",
+        "class": "Orbit",
+        "slots": {
+          "hasObjectName": "STARLINK-11242",
+          "hasObjectID": "2024-154A"
+        }
+      }
+    ],
+    "causal_assertions": []
+  },
+  "meta": {
+    "json_valid": true,
+    "finish_reason": "stop",
+    "error": null,
+    "latency_s": 30.407,
+    "prompt_tokens": 2579,
+    "completion_tokens": 1374
+  },
+  "raw_output": "```json\n{\n  \"events\": [],\n  \"entities\": [\n    {\n      \"local_id\": \"o1\",\n      \"class\": \"Orbit\",\n      \"slots\": {\n        \"hasObjectName\": \"ISS\",\n        \"hasObjectID\": \"1998-067\"\n      }\n    },\n    {\n      \"local_id\": \"o2\",\n      \"class\": \"Orbit\",\n      \"slots\": {\n        \"hasObjectName\": \"HG-02\",\n        \"hasObjectID\": \"2024-135A\"\n      }\n    },\n    {\n      \"local_id\": \"o3\",\n      \"class\": \"Orbit\",\n      \"slots\": {\n        \"hasObjectName\": \"STARLINK-31745\",\n        \"hasObjectID\": \"2024-136A\"\n      }\n    },\n    {\n      \"local_id\": \"o4\",\n      \"class\": \"Orbit\",\n      \"slots\": {\n        \"hasObjectName\": \"STRIX-4\",\n        \"hasObjectID\": \"2024-137A\"\n      }\n    },\n    {\n      \"local_id\": \"o5\",\n      \"class\": \"Orbit\",\n      \"slots\": {\n        \"hasObjectName\": \"STARLINK-32285\",\n        \"hasObjectID\": \"2024-138A\"\n      }\n    },\n    {\n      \"local_id\": \"o6\",\n      \"class\": \"Orbit\",\n      \"slots\": {\n        \"hasObjectName\": \"CYGNUS NG-21\",\n        \"hasObjectID\": \"2024-139A\"\n      }\n    },\n    {\n      \"local_id\": \"o7\",\n      \"class\": \"Orbit\",\n      \"slots\": {\n        \"hasObjectName\": \"QIANFAN-1\",\n        \"hasObjectID\": \"2024-140A\"\n      }\n    },\n    {\n      \"local_id\": \"o8\",\n      \"class\": \"Orbit\",\n      \"slots\": {\n        \"hasObjectName\": \"STARLINK-11228\",\n        \"hasObjectID\": \"2024-141A\"\n      }\n    },\n    {\n      \"local_id\": \"o9\",\n      \"class\": \"Orbit\",\n      \"slots\": {\n        \"hasObjectName\": \"CAPELLA-13 (ACADIA)\",\n        \"hasObjectID\": \"2024-142A\"\n      }\n    },\n    {\n      \"local_id\": \"o10\",\n      \"class\": \"Orbit\",\n      \"slots\": {\n        \"hasObjectName\": \"ASBM-1\",\n        \"hasObjectID\": \"2024-143A\"\n      }\n    },\n    {\n      \"local_id\": \"o11\",\n      \"class\": \"Orbit\",\n      \"slots\": {\n        \"hasObjectName\": \"ASBM-2\",\n        \"hasObjectID\": \"2024-143B\"\n      }\n    },\n    {\n      \"local_id\": \"o12\",\n      \"class\": \"Orbit\",\n      \"slots\": {\n        \"hasObjectName\": \"STARLINK-32250\",\n        \"hasObjectID\": \"2024-144A\"\n      }\n    },\n    {\n      \"local_id\": \"o13\",\n      \"class\": \"Orbit\",\n      \"slots\": {\n        \"hasObjectName\": \"PROGRESS MS-28\",\n        \"hasObjectID\": \"2024-145A\"\n      }\n    },\n    {\n      \"local_id\": \"o14\",\n      \"class\": \"Orbit\",\n      \"slots\": {\n        \"hasObjectName\": \"LEGION 3\",\n        \"hasObjectID\": \"2024-146A\"\n      }\n    },\n    {\n      \"local_id\": \"o15\",\n      \"class\": \"Orbit\",\n      \"slots\": {\n        \"hasObjectName\": \"LEGION 4\",\n        \"hasObjectID\": \"2024-146B\"\n      }\n    },\n    {\n      \"local_id\": \"o16\",\n      \"class\": \"Orbit\",\n      \"slots\": {\n        \"hasObjectName\": \"EOS-8\",\n        \"hasObjectID\": \"2024-147A\"\n      }\n    },\n    {\n      \"local_id\": \"o17\",\n      \"class\": \"Orbit\",\n      \"slots\": {\n        \"hasObjectName\": \"YAOGAN-43 O1A\",\n        \"hasObjectID\": \"2024-148A\"\n      }\n    },\n    {\n      \"local_id\": \"o18\",\n      \"class\": \"Orbit\",\n      \"slots\": {\n        \"hasObjectName\": \"WARATAH SEED-1\",\n        \"hasObjectID\": \"2024-149B\"\n      }\n    },\n    {\n      \"local_id\": \"o19\",\n      \"class\": \"Orbit\",\n      \"slots\": {\n        \"hasObjectName\": \"STARLINK-31844\",\n        \"hasObjectID\": \"2024-150A\"\n      }\n    },\n    {\n      \"local_id\": \"o20\",\n      \"class\": \"Orbit\",\n      \"slots\": {\n        \"hasObjectName\": \"CHINASAT 4A\",\n        \"hasObjectID\": \"2024-151A\"\n      }\n    },\n    {\n      \"local_id\": \"o21\",\n      \"class\": \"Orbit\",\n      \"slots\": {\n        \"hasObjectName\": \"STARLINK-11247\",\n        \"hasObjectID\": \"2024-152A\"\n      }\n    },\n    {\n      \"local_id\": \"o22\",\n      \"class\": \"Orbit\",\n      \"slots\": {\n        \"hasObjectName\": \"OBJECT A\",\n        \"hasObjectID\": \"2024-153A\"\n      }\n    },\n    {\n      \"local_id\": \"o23\",\n      \"class\": \"Orbit\",\n      \"slots\": {\n        \"hasObjectName\": \"STARLINK-11242\",\n        \"hasObjectID\": \"2024-154A\"\n      }\n    }\n  ],\n  \"causal_assertions\": []\n}\n```"
+}

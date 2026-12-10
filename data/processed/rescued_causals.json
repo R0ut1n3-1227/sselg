@@ -1,0 +1,20 @@
+[
+  {
+    "ssee_id": "ssee_00111",
+    "local_id": "c1",
+    "class": "IndirectCausalAssertion",
+    "cause": "c2_e1",
+    "effect": "c4_e1",
+    "evidence_quote": "Space Forces Space (S4S) identified a breakup associated with China’s ZhuQue-2E (ZQ-2E) upper stage at 08:47 GMT on 9 June 2026.",
+    "endpoints_ok": true
+  },
+  {
+    "ssee_id": "ssee_00583",
+    "local_id": "c1",
+    "class": "DirectCausalAssertion",
+    "cause": "c1_e2",
+    "effect": "c1_e1",
+    "evidence_quote": "The 18th Space Control Squadron (18 SPCS) of the U.S. Space Force has identified the breakup of China’s YunHai 1-02 meteorological spacecraft (International Designator 2019-063A, Catalog number 44547) on 18 March 2021 (ODQN, vol. 25, issue 2, p.1) to be an accidental collision with a tracked object.",
+    "endpoints_ok": true
+  }
+]

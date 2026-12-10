@@ -1,0 +1,284 @@
+{
+  "text_id": "ssee_00327",
+  "issue": "ODQNv26i1",
+  "page": 3,
+  "split": "test",
+  "tags": [
+    "FragmentationEvent",
+    "ResponseMeasure"
+  ],
+  "text": "Shortly after the Russian ASAT test, the ODPO led an effort to assess risks to the ISS and to support development of mitigation measures to protect the ISS crew from potential critical damage to the ISS modules. As the Cosmos 1408 fragment cloud dispersed, risks to the ISS decreased and reached a quasi-stable state, which was about two times the pre-ASAT level.The ODPO also evaluated risks from the Cosmos 1408 fragments to NASA robotic missions in LEO. Results indicated that the millimeter-sized fragment impact risk increased on the order of 5% for the first month after the breakup and remained at a similar level afterward. As expected, because of the sub-500 km altitude of the Cosmos 1408 spacecraft prior to its destruction, missions operating at low altitudes, such as 400 km, are affected more than missions farther away from the initial fragment cloud, such as those operating at 700 km altitude and above. The orbits of the predicted fragments can also be propagated forward in time to examine the long-term effects from the fragments to the environment. Figure 5 shows the predicted percentage of Cosmos 1408 fragments remaining in orbit as a function of time.The three curves, from top to bottom, are fragments with three different size thresholds, ≥ 10 cm, ≥ 1 cm, and ≥ 1 mm, respectively. The majority (> 90%) of the Cosmos 1408 fragments are expected to decay and reenter within 5 years.",
+  "link_details": [
+    {
+      "mention": "ISS",
+      "old_id": "c0_o1",
+      "method": "alias",
+      "norad": 25544,
+      "cospar": "1998-067A",
+      "class": "SpaceObject→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=92.93min",
+      "global_id": "obj_norad_25544"
+    },
+    {
+      "mention": "(清理未引用占位轨道 ×1)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 6,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 251,
+        "latency_s": 4.55
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 140,
+        "latency_s": 2.53
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 453,
+        "latency_s": 8.14
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 137,
+        "latency_s": 2.5
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 65,
+        "latency_s": 1.2
+      },
+      {
+        "chunk": 5,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 75,
+        "latency_s": 1.41
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 1,
+      "tok": 150,
+      "latency_s": 2.9
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00327",
+    "b_v1": {
+      "triples": 41,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 2,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 1,
+        "ResponseMeasureEventShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00327/fragment_debris",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        },
+        {
+          "shape": "ResponseMeasureEventShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00327/c0_e1",
+          "message": "响应措施未响应任何空间事件（respondsToEvent）",
+          "path": "respondsToEvent",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "event_typed:ResponseMeasure": 1,
+        "event_typed:DebrisRiskEvent": 1,
+        "provenance:ObservationData": 2,
+        "provenance:AssessmentData": 1,
+        "causal_typed:InhibitingCausalAssertion": 1
+      }
+    },
+    "c_l1": {
+      "triples": 40,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 1,
+      "violations_by_shape": {
+        "ResponseMeasureEventShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "ResponseMeasureEventShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00327/c0_e1",
+          "message": "响应措施未响应任何空间事件（respondsToEvent）",
+          "path": "respondsToEvent",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "event_typed:ResponseMeasure": 1,
+        "event_typed:DebrisRiskEvent": 1,
+        "provenance:ObservationData": 2,
+        "provenance:AssessmentData": 1,
+        "causal_typed:InhibitingCausalAssertion": 1
+      }
+    },
+    "c_full": {
+      "triples": 41,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "event_typed:ResponseMeasure": 1,
+        "event_typed:DebrisRiskEvent": 1,
+        "provenance:ObservationData": 2,
+        "provenance:AssessmentData": 1,
+        "causal_typed:InhibitingCausalAssertion": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 1,
+        "formal_ran": true,
+        "p_codes": []
+      },
+      {
+        "k": 1,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": [],
+        "n_instructions": 1
+      }
+    ],
+    "repair_log": [
+      "L1 悬空对象引用删除: c2_e1.affectsObject ['']",
+      "L1 悬空对象引用删除: c2_e1.changesOrbit ['']",
+      "L1 悬空对象引用删除: c2_e1.hasPrimaryObject ['']",
+      "L1 悬空对象引用删除: c2_e1.hasSecondaryObject ['']",
+      "L1 悬空对象引用删除: c2_e1.involvesObject ['fragment_debris']",
+      "L1 非法数值移除: c2_e1.hasCollisionProbability=None",
+      "L1 非法数值移除: c2_e1.hasPredictedMissDistance=None",
+      "L1 非法数值移除: c2_e1.hasCombinedHardBodyRadius=None",
+      "L2 轮次: targets=['c0_e1'] finish=stop 2.6s patched=OK"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "ResponseMeasure",
+          "slots": {
+            "hasMeasureType": "mitigation measures",
+            "respondsToEvent": [
+              "c2_e1"
+            ]
+          },
+          "evidence_quote": "the ODPO led an effort to assess risks to the ISS and to support development of mitigation measures to protect the ISS crew from potential critical damage to the ISS modules."
+        },
+        {
+          "local_id": "c2_e1",
+          "class": "DebrisRiskEvent",
+          "slots": {
+            "hasEndTime": "2007-01-01T00:00:05Z",
+            "hasEventID": "fragment_impact_risk_increase",
+            "hasManeuverType": "",
+            "hasOccurrenceTime": "2007-01-01T00:00:00Z",
+            "hasStartTime": "2007-01-01T00:00:00Z",
+            "hasSpatialRelationship": ""
+          },
+          "evidence_quote": "Results indicated that the millimeter-sized fragment impact risk increased on the order of 5% for the first month after the breakup and remained at a similar level afterward."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_25544",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 92.93
+          }
+        },
+        {
+          "local_id": "obj_norad_25544",
+          "class": "Payload",
+          "slots": {
+            "hasObjectName": "ISS (ZARYA)",
+            "hasOrbit": "orbit_norad_25544",
+            "hasObjectID": "1998-067A"
+          },
+          "_linked": {
+            "norad": 25544,
+            "method": "alias",
+            "satcat_name": "ISS (ZARYA)",
+            "object_type": "PAY",
+            "launch_date": "1998-11-20"
+          }
+        }
+      ],
+      "causal_assertions": [
+        {
+          "local_id": "c1",
+          "class": "InhibitingCausalAssertion",
+          "cause": "c0_e1",
+          "effect": "c2_e1",
+          "slots": {
+            "hasCausalMechanism": "The mitigation measures developed by the ODPO helped reduce the risk of fragment impacts on the ISS.",
+            "hasCausalConfidence": 0.9
+          },
+          "evidence_quote": "the ODPO led an effort to assess risks to the ISS and to support development of mitigation measures to protect the ISS crew from potential critical damage to the ISS modules."
+        }
+      ]
+    }
+  }
+}

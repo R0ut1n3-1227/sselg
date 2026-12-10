@@ -1,0 +1,105 @@
+{
+  "text_id": "ssee_00643",
+  "issue": "ODQNv21i4",
+  "page": 8,
+  "split": "train",
+  "tags": [
+    "DetectionEvent"
+  ],
+  "text": "Dr. Sue Lederer presented the status of the ODPO Optical Measurements Group, including the current status of the Eugene Stansbery Meter-Class Autonomous Telescope (ES-MCAT) located at the John Africano NASA-AFRL Orbital Debris Observatory (JANAODO) on Ascension Island; observations conducted by the UK Infrared Telescope (UKIRT) and telescopes MODEST and Magellan; and ODPO Optical Measurement Center milestones. The ES-MCAT is a collaboration between NASA and the Air Force Research Laboratory (AFRL) and its new designation as the ES-MCAT recognizes retired ODPO Program Manager Mr. Stansbery’s ongoing inspiration for and guidance of the MCAT through its development and deployment. The ES-MCAT has made significant strides towards Initial Operational Capability since the previous meeting and this was reported on in detail. Mr. Joe Hamilton provided a summary of the Space Debris Sensor (SDS), which is an embodiment of the Debris Resistive/Acoustic Grid Orbital NASA-Navy Sensor (DRAGONS) sensor concept developed by ODPO.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 86,
+        "latency_s": 1.66
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 77,
+        "latency_s": 1.43
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 82,
+        "latency_s": 1.47
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 75,
+        "latency_s": 1.57
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00643",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

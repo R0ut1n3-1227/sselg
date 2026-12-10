@@ -1,0 +1,187 @@
+{
+  "text_id": "ODQNv27i4_p11",
+  "b_v1": {
+    "triples": 59,
+    "formal_ran": false,
+    "p_codes": [
+      "P13",
+      "P14",
+      "P15",
+      "P8"
+    ],
+    "formal_error": "Formal RDF input refused: P14: CollisionRiskEvent https://w3id.org/tc-sssao/inst/ODQNv27i4_p11/e2 hasCombinedHardBodyRadius = 0.0 <= 0; P13-P15: 1 failures, 0 passed; P8-P15: https://w3id.org/tc-sssao/inst/ODQNv27i4_p11/e2 invalid https://w3id.org/tc-sssao#hasCombinedHardBodyRadius: 0.0",
+    "n_violations": 0,
+    "violations_by_shape": {},
+    "violation_details": [],
+    "rule_tracked": {
+      "precedesEvent": 1,
+      "causesEvent": 1,
+      "leadsToState": 1,
+      "followsEvent": 1
+    },
+    "map_stats": {
+      "entity_typed:SpaceDebris": 1,
+      "entity_typed:Satellite": 2,
+      "entity_typed:Orbit": 3,
+      "event_typed:FragmentationEvent": 1,
+      "event_typed:CollisionRiskEvent": 1,
+      "provenance:ObservationData": 2,
+      "provenance:AssessmentData": 1,
+      "causal_typed:DirectCausalAssertion": 1
+    }
+  },
+  "c_l1": {
+    "triples": 58,
+    "formal_ran": true,
+    "p_codes": [],
+    "formal_error": null,
+    "n_violations": 0,
+    "violations_by_shape": {},
+    "violation_details": [],
+    "rule_tracked": {
+      "precedesEvent": 1,
+      "causesEvent": 1,
+      "followsEvent": 1
+    },
+    "map_stats": {
+      "entity_typed:SpaceDebris": 1,
+      "entity_typed:Satellite": 2,
+      "entity_typed:Orbit": 3,
+      "event_typed:FragmentationEvent": 1,
+      "event_typed:CollisionRiskEvent": 1,
+      "provenance:ObservationData": 2,
+      "provenance:AssessmentData": 1,
+      "causal_typed:DirectCausalAssertion": 1
+    }
+  },
+  "c_full": {
+    "triples": 58,
+    "formal_ran": true,
+    "p_codes": [],
+    "formal_error": null,
+    "n_violations": 0,
+    "violations_by_shape": {},
+    "violation_details": [],
+    "rule_tracked": {
+      "precedesEvent": 1,
+      "causesEvent": 1,
+      "followsEvent": 1
+    },
+    "map_stats": {
+      "entity_typed:SpaceDebris": 1,
+      "entity_typed:Satellite": 2,
+      "entity_typed:Orbit": 3,
+      "event_typed:FragmentationEvent": 1,
+      "event_typed:CollisionRiskEvent": 1,
+      "provenance:ObservationData": 2,
+      "provenance:AssessmentData": 1,
+      "causal_typed:DirectCausalAssertion": 1
+    }
+  },
+  "l2_curve": [
+    {
+      "k": 0,
+      "n_violations": 0,
+      "formal_ran": true,
+      "p_codes": []
+    }
+  ],
+  "repair_log": [
+    "L1 非法数值移除: e2.hasCombinedHardBodyRadius=0.0"
+  ],
+  "final_extraction": {
+    "events": [
+      {
+        "local_id": "e1",
+        "class": "FragmentationEvent",
+        "slots": {
+          "occursInOrbit": "o1",
+          "involvesObject": "o1",
+          "hasOccurrenceTime": "2007-01-11T00:00:00Z"
+        },
+        "evidence_quote": "The increase from 2000 to 2010 was dominated by fragments generated from the Fengyun-1C antisatellite test conducted by China in 2007."
+      },
+      {
+        "local_id": "e2",
+        "class": "CollisionRiskEvent",
+        "slots": {
+          "occursInOrbit": "o2",
+          "involvesObject": [
+            "o2",
+            "o3"
+          ],
+          "hasOccurrenceTime": "2009-02-10T00:00:00Z",
+          "hasPrimaryObject": "o2",
+          "hasSecondaryObject": "o3",
+          "hasSpatialRelationship": "collision",
+          "hasCollisionProbability": 1.0,
+          "hasPredictedMissDistance": 0.0
+        },
+        "evidence_quote": "The accidental collision between Cosmos 2251 and the operational Iridium 33 spacecraft in 2009."
+      }
+    ],
+    "entities": [
+      {
+        "local_id": "o1",
+        "class": "SpaceDebris",
+        "slots": {
+          "hasObjectID": "FY-1C debris",
+          "hasLaunchCountry": "China",
+          "hasOrbit": "o1_orbit"
+        }
+      },
+      {
+        "local_id": "o2",
+        "class": "Satellite",
+        "slots": {
+          "hasObjectID": "Cosmos 2251",
+          "hasLaunchCountry": "Russia",
+          "hasOrbit": "o2_orbit"
+        }
+      },
+      {
+        "local_id": "o3",
+        "class": "Satellite",
+        "slots": {
+          "hasObjectID": "Iridium 33",
+          "hasLaunchCountry": "USA",
+          "hasOrbit": "o3_orbit"
+        }
+      },
+      {
+        "local_id": "o1_orbit",
+        "class": "Orbit",
+        "slots": {
+          "hasOrbitType": "LEO"
+        }
+      },
+      {
+        "local_id": "o2_orbit",
+        "class": "Orbit",
+        "slots": {
+          "hasOrbitType": "LEO"
+        }
+      },
+      {
+        "local_id": "o3_orbit",
+        "class": "Orbit",
+        "slots": {
+          "hasOrbitType": "LEO"
+        }
+      }
+    ],
+    "causal_assertions": [
+      {
+        "local_id": "c1",
+        "class": "DirectCausalAssertion",
+        "cause": "e1",
+        "effect": "e2",
+        "slots": {
+          "hasCausalMechanism": "The fragments generated from the Fengyun-1C antisatellite test increased the risk of collisions, leading to the accidental collision between Cosmos 2251 and Iridium 33.",
+          "hasCausalConfidence": 0.9
+        },
+        "evidence_quote": "The increase from 2000 to 2010 was dominated by fragments generated from the Fengyun-1C antisatellite test conducted by China in 2007."
+      }
+    ]
+  }
+}

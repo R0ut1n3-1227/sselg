@@ -1,0 +1,223 @@
+{
+  "text_id": "ssee_00671",
+  "issue": "ODQNv27i1",
+  "page": 1,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent",
+    "TrackingEvent"
+  ],
+  "text": "By the end of January 2023, the 18 SDS had identified and cataloged 533 CZ-6A fragments based on data collected by the Space Surveillance Network (SSN). The Gabbard diagram indicates that most of the fragments are concentrated between 600 km and 1000 km altitudes, with a spread from approximately 300 km to 1600 km altitudes. Data from past ground-based observations and laboratory impact experiments has shown that breakup fragments follow a power-law size distribution – indicating there is more small debris than large. Fragments large enough to be detected and cataloged by the SSN only represent the tip of the iceberg. Hundreds of thousands of fragments as small as one millimeter in size were likely generated from this breakup. Because of the high altitude of the event, the 2022-151B CZ-6A fragments will have nontrivial, long-term, negative effects Orbital Debris National Aeronautics and Space Administration A publication of the NASA Orbital Debris Program Office (ODPO) Quarterly News Two More On-orbit Fragmentations in 2022 Inside...",
+  "link_details": [
+    {
+      "mention": "CZ-6A fragments",
+      "old_id": "c0_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 323,
+        "latency_s": 5.81
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 61,
+        "latency_s": 1.1
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 505,
+        "latency_s": 9.04
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 1,
+      "tok": 301,
+      "latency_s": 5.98
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00671",
+    "b_v1": {
+      "triples": 43,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 1,
+      "violations_by_shape": {
+        "EventDataEvidenceShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "EventDataEvidenceShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00671/c1",
+          "message": "空间事件缺少数据证据（detectedFromData 或 supportedByData）",
+          "path": null,
+          "value": "https://w3id.org/tc-sssao/inst/ssee_00671/c1",
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1,
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:Orbit": 2,
+        "event_typed:DetectionEvent": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 2,
+        "causal_typed:FragmentationEvent": 1
+      }
+    },
+    "c_l1": {
+      "triples": 43,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 1,
+      "violations_by_shape": {
+        "EventDataEvidenceShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "EventDataEvidenceShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00671/c1",
+          "message": "空间事件缺少数据证据（detectedFromData 或 supportedByData）",
+          "path": null,
+          "value": "https://w3id.org/tc-sssao/inst/ssee_00671/c1",
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1,
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:Orbit": 2,
+        "event_typed:DetectionEvent": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 2,
+        "causal_typed:FragmentationEvent": 1
+      }
+    },
+    "c_full": {
+      "triples": 33,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:Orbit": 2,
+        "event_typed:DetectionEvent": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 2
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 1,
+        "formal_ran": true,
+        "p_codes": []
+      },
+      {
+        "k": 1,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": [],
+        "n_instructions": 1
+      }
+    ],
+    "repair_log": [
+      "L2 轮次: targets=['c1'] finish=stop 2.6s patched=OK",
+      "L2 删除不成立因果: c1"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "affectsObject": "c0_o1",
+            "hasEndTime": "2023-01-31T23:59:59Z",
+            "hasEventID": "fragment_detection_2023",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z",
+            "hasStartTime": "2023-01-01T00:00:00Z",
+            "involvesObject": "c0_o1",
+            "occursInOrbit": "c0_o2"
+          },
+          "evidence_quote": "By the end of January 2023, the 18 SDS had identified and cataloged 533 CZ-6A fragments based on data collected by the Space Surveillance Network (SSN)."
+        },
+        {
+          "local_id": "c2_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c0_o1",
+            "hasOccurrenceTime": "2022-01-01T00:00:00Z",
+            "hasStartTime": "2022-01-01T00:00:00Z",
+            "hasEndTime": "2022-01-01T00:00:00Z",
+            "occursInOrbit": "c2_o2"
+          },
+          "evidence_quote": "Because of the high altitude of the event, the 2022-151B CZ-6A fragments will have nontrivial, long-term, negative effects."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasObjectID": "CZ-6A fragments",
+            "hasOrbit": "c0_o2"
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c2_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

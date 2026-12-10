@@ -1,0 +1,36 @@
+{
+  "text_id": "ODQNv28i1_p06",
+  "group": "B",
+  "extraction": {
+    "events": [],
+    "entities": [
+      {
+        "local_id": "omc",
+        "class": "Orbit",
+        "slots": {
+          "hasObjectName": "Orbital Debris Characterization Facility (OMC)",
+          "hasOperatorName": "NASA"
+        }
+      },
+      {
+        "local_id": "debri_sat",
+        "class": "SpaceDebris",
+        "slots": {
+          "hasObjectName": "DebriSat",
+          "hasObjectID": "56 kg class spacecraft",
+          "hasOperatorName": "ODPO, Space Force Space Systems Command, The Aerospace Corporation, University of Florida (UF), Air Force Arnold Engineering Development Complex (AEDC)"
+        }
+      }
+    ],
+    "causal_assertions": []
+  },
+  "meta": {
+    "json_valid": true,
+    "finish_reason": "stop",
+    "error": null,
+    "latency_s": 4.285,
+    "prompt_tokens": 2113,
+    "completion_tokens": 173
+  },
+  "raw_output": "```json\n{\n  \"events\": [],\n  \"entities\": [\n    {\n      \"local_id\": \"omc\",\n      \"class\": \"Orbit\",\n      \"slots\": {\n        \"hasObjectName\": \"Orbital Debris Characterization Facility (OMC)\",\n        \"hasOperatorName\": \"NASA\"\n      }\n    },\n    {\n      \"local_id\": \"debri_sat\",\n      \"class\": \"SpaceDebris\",\n      \"slots\": {\n        \"hasObjectName\": \"DebriSat\",\n        \"hasObjectID\": \"56 kg class spacecraft\",\n        \"hasOperatorName\": \"ODPO, Space Force Space Systems Command, The Aerospace Corporation, University of Florida (UF), Air Force Arnold Engineering Development Complex (AEDC)\"\n      }\n    }\n  ],\n  \"causal_assertions\": []\n}\n```"
+}

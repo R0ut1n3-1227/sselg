@@ -1,0 +1,535 @@
+{
+  "text_id": "ssee_00069",
+  "issue": "ODQNv26i1",
+  "page": 6,
+  "split": "dev",
+  "tags": [
+    "OrbitManeuverEvent",
+    "FragmentationEvent",
+    "DetectionEvent",
+    "ApproachEvent",
+    "DebrisRiskEvent",
+    "ResponseMeasure"
+  ],
+  "text": "high-risk conjunction with a breakup fragment generated from the Fengyun-1C (FY-1C) anti-satellite test conducted by China in 2007. That fragment has an International Designator of 1999-025DKS and a Catalog Number of 35114. Beneficially, this reboost also set up downstream orbit phasing requirements originally planned for a mid-November boost.The 07:58 GMT 3 December maneuver was conducted to avoid an object with International Designator 1994029AFN and Catalog Number 39915, which was generated in the explosion of a Pegasus launch system’s fourth stage, the Hydrazine Auxiliary Propulsion System (HAPS), in 1996. Because of the conjunction’s timing, the ISS Program was able to maintain launch and reentry requirements for the Soyuz mission 66 and mission 65 respectively, while also using the opportunity to decrease the delta velocity magnitude of a planned late-December deboost maneuver. In both instances, the visiting Progress mission 79 vehicle’s thrusters were used to execute the ISS Program’s pre-determined debris avoidance maneuver (PDAM). PDAMs offer a standard catalog of in-plane thruster firings from which an appropriate maneuver may be selected. In these cases, the November maneuver used a +0.7 m/s PDAM while the December deboost used the -0.3 m/s PDAM option.",
+  "link_details": [
+    {
+      "mention": "FY-1C",
+      "old_id": "c0_o1",
+      "method": "alias",
+      "norad": 25730,
+      "cospar": "1999-025A",
+      "class": "SpaceObject→Payload",
+      "orbit": "SSO/LowEarthOrbit/T=100.88min",
+      "global_id": "obj_norad_25730"
+    },
+    {
+      "mention": "1999-025DKS",
+      "old_id": "c0_o2",
+      "method": "cospar",
+      "norad": 35114,
+      "cospar": "1999-025DKS",
+      "class": "SpaceObject→SpaceDebris",
+      "orbit": "SSO/LowEarthOrbit/T=93.84min",
+      "global_id": "obj_norad_35114"
+    },
+    {
+      "mention": "未提供",
+      "old_id": "c1_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "1994029",
+      "old_id": "c1_o2",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "39915",
+      "old_id": "c2_o1",
+      "method": "norad",
+      "norad": 39915,
+      "cospar": "1994-029AFN",
+      "class": "SpaceDebris",
+      "orbit": "LEO/LowEarthOrbit/T=90.09min",
+      "global_id": "obj_norad_39915"
+    },
+    {
+      "mention": "ISS",
+      "old_id": "c4_o1",
+      "method": "alias",
+      "norad": 25544,
+      "cospar": "1998-067A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=92.93min",
+      "global_id": "obj_norad_25544"
+    },
+    {
+      "mention": "(清理未引用占位轨道 ×2)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 375,
+        "latency_s": 6.87
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 635,
+        "latency_s": 11.09
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 533,
+        "latency_s": 9.56
+      },
+      {
+        "chunk": 3,
+        "json_valid": false,
+        "finish": "stop",
+        "err": null,
+        "retried": true,
+        "tok": 439,
+        "latency_s": 7.87
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 486,
+        "latency_s": 9.1
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 3,
+      "tok": 450,
+      "latency_s": 8.67
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00069",
+    "b_v1": {
+      "triples": 157,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 4,
+      "violations_by_shape": {
+        "EventDataEvidenceShape": 2,
+        "SpaceObjectOrbitShape": 1,
+        "MultiCauseMinShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "EventDataEvidenceShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00069/c1_o1",
+          "message": "空间事件缺少数据证据（detectedFromData 或 supportedByData）",
+          "path": null,
+          "value": "https://w3id.org/tc-sssao/inst/ssee_00069/c1_o1",
+          "severity": "Violation"
+        },
+        {
+          "shape": "EventDataEvidenceShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00069/c1_o2",
+          "message": "空间事件缺少数据证据（detectedFromData 或 supportedByData）",
+          "path": null,
+          "value": "https://w3id.org/tc-sssao/inst/ssee_00069/c1_o2",
+          "severity": "Violation"
+        },
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00069/c1_o2",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        },
+        {
+          "shape": "MultiCauseMinShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00069/c3",
+          "message": "MultiCauseAssertion 至少需要两个 hasCause",
+          "path": "hasCause",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {
+        "precedesEvent": 15,
+        "followsEvent": 15,
+        "causesEvent": 3
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 4,
+        "entity_typed:Payload": 2,
+        "entity_typed:SpaceDebris": 2,
+        "unknown_slot:hasCatalogNumber": 1,
+        "entity_typed:Satellite": 1,
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 2,
+        "event_typed:CollisionRiskEvent": 2,
+        "event_typed:OrbitManeuverEvent": 3,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 6,
+        "provenance:AssessmentData": 2,
+        "causal_typed:DirectCausalAssertion": 1,
+        "causal_typed:InhibitingCausalAssertion": 1,
+        "causal_typed:MultiCauseAssertion": 1
+      }
+    },
+    "c_l1": {
+      "triples": 158,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 9,
+        "followsEvent": 9,
+        "causesEvent": 3
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 4,
+        "entity_typed:Payload": 2,
+        "entity_typed:SpaceDebris": 2,
+        "unknown_slot:hasCatalogNumber": 1,
+        "entity_typed:Satellite": 1,
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 2,
+        "event_typed:CollisionRiskEvent": 2,
+        "event_typed:OrbitManeuverEvent": 3,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 6,
+        "provenance:AssessmentData": 2,
+        "causal_typed:DirectCausalAssertion": 2,
+        "causal_typed:InhibitingCausalAssertion": 1
+      }
+    },
+    "c_full": {
+      "triples": 158,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 9,
+        "followsEvent": 9,
+        "causesEvent": 3
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 4,
+        "entity_typed:Payload": 2,
+        "entity_typed:SpaceDebris": 2,
+        "unknown_slot:hasCatalogNumber": 1,
+        "entity_typed:Satellite": 1,
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 2,
+        "event_typed:CollisionRiskEvent": 2,
+        "event_typed:OrbitManeuverEvent": 3,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 6,
+        "provenance:AssessmentData": 2,
+        "causal_typed:DirectCausalAssertion": 2,
+        "causal_typed:InhibitingCausalAssertion": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 重复ID重命名: c1_o1(Orbit) → c1_o1_x1",
+      "L1 MultiCause单因降级Direct: c3",
+      "L1 实体剥离事件槽位: c1_o1.hasOccurrenceTime=2022-12-03T07:58:00Z",
+      "L1 实体剥离事件槽位: c1_o2.hasOccurrenceTime=2022-12-03T07:58:00Z",
+      "L1 补齐 affectsObject: c4_e1",
+      "L1 补齐 affectsObject: c4_e2",
+      "L1 非法数值移除: c0_e1.hasCollisionProbability=None",
+      "L1 非法数值移除: c0_e1.hasPredictedMissDistance=None",
+      "L1 非法数值移除: c0_e1.hasCombinedHardBodyRadius=None",
+      "L1 非法数值移除: c1_e2.hasCollisionProbability=None",
+      "L1 非法数值移除: c1_e2.hasPredictedMissDistance=None",
+      "L1 非法数值移除: c1_e2.hasCombinedHardBodyRadius=None",
+      "L1 R16 补轨道链接: c1_o2→orbit_norad_25730"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "CollisionRiskEvent",
+          "slots": {
+            "hasEncounterID": "FY-1C_fragment_conjunction_2007",
+            "hasPrimaryObject": "obj_norad_25730",
+            "hasSecondaryObject": "obj_norad_35114",
+            "hasSpatialRelationship": "high-risk conjunction"
+          },
+          "evidence_quote": "high-risk conjunction with a breakup fragment generated from the Fengyun-1C (FY-1C) anti-satellite test conducted by China in 2007."
+        },
+        {
+          "local_id": "c1_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "c1_o1",
+            "hasManeuverType": "reboost",
+            "affectsObject": "c1_o1",
+            "hasOccurrenceTime": "2022-12-03T07:58:00Z",
+            "hasStartTime": "2022-12-03T07:58:00Z",
+            "hasEndTime": "2022-12-03T07:58:00Z",
+            "occursInOrbit": "c1_o1"
+          },
+          "evidence_quote": "The 07:58 GMT 3 December maneuver was conducted to avoid an object with International Designator 1994029"
+        },
+        {
+          "local_id": "c1_e2",
+          "class": "CollisionRiskEvent",
+          "slots": {
+            "hasOccurrenceTime": "2022-12-03T07:58:00Z",
+            "hasPrimaryObject": "c1_o1",
+            "hasSecondaryObject": "c1_o2",
+            "hasSpatialRelationship": "avoid",
+            "affectsObject": "c1_o1",
+            "hasStartTime": "2022-12-03T07:58:00Z",
+            "hasEndTime": "2022-12-03T07:58:00Z",
+            "occursInOrbit": "c1_o1"
+          },
+          "evidence_quote": "The 07:58 GMT 3 December maneuver was conducted to avoid an object with International Designator 1994029"
+        },
+        {
+          "local_id": "c2_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_39915",
+            "hasEndTime": "1996-01-01T00:00:00Z",
+            "hasEventID": "FragmentationEvent_1996_Pegasus_HAPS",
+            "hasOccurrenceTime": "1996-01-01T00:00:00Z",
+            "hasStartTime": "1996-01-01T00:00:00Z",
+            "involvesObject": "obj_norad_39915",
+            "occursInOrbit": "c2_o_orbit"
+          },
+          "evidence_quote": "AFN and Catalog Number 39915, which was generated in the explosion of a Pegasus launch system’s fourth stage, the Hydrazine Auxiliary Propulsion System (HAPS), in 1996."
+        },
+        {
+          "local_id": "c4_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "obj_norad_25544",
+            "hasManeuverType": "debris avoidance maneuver",
+            "hasOccurrenceTime": "2021-11-01T00:00:00Z",
+            "involvesObject": "obj_norad_25544",
+            "occursInOrbit": "obj_norad_25544",
+            "affectsObject": "obj_norad_25544"
+          },
+          "evidence_quote": "In both instances, the visiting Progress mission 79 vehicle’s thrusters were used to execute the ISS Program’s pre-determined debris avoidance maneuver (PDAM). PDAMs offer a standard catalog of in-plane thruster firings from which an appropriate maneuver may be selected. In these cases, the November maneuver used a +0.7 m/s PDAM"
+        },
+        {
+          "local_id": "c4_e2",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "obj_norad_25544",
+            "hasManeuverType": "debris avoidance maneuver",
+            "hasOccurrenceTime": "2021-12-01T00:00:00Z",
+            "involvesObject": "obj_norad_25544",
+            "occursInOrbit": "obj_norad_25544",
+            "affectsObject": "obj_norad_25544"
+          },
+          "evidence_quote": "In both instances, the visiting Progress mission 79 vehicle’s thrusters were used to execute the ISS Program’s pre-determined debris avoidance maneuver (PDAM). PDAMs offer a standard catalog of in-plane thruster firings from which an appropriate maneuver may be selected. In these cases, the December deboost used the -0.3 m/s PDAM option."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_25730",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 100.88
+          }
+        },
+        {
+          "local_id": "obj_norad_25730",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "1999-025A",
+            "hasObjectName": "FENGYUN 1C",
+            "hasLaunchCountry": "China",
+            "hasOrbit": "orbit_norad_25730"
+          },
+          "_linked": {
+            "norad": 25730,
+            "method": "alias",
+            "satcat_name": "FENGYUN 1C",
+            "object_type": "PAY",
+            "launch_date": "1999-05-10"
+          }
+        },
+        {
+          "local_id": "orbit_norad_35114",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 93.84
+          }
+        },
+        {
+          "local_id": "obj_norad_35114",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasObjectID": "1999-025DKS",
+            "hasObjectName": "FENGYUN 1C DEB",
+            "hasCatalogNumber": 35114,
+            "hasLaunchCountry": "China",
+            "hasOrbit": "orbit_norad_35114"
+          },
+          "_linked": {
+            "norad": 35114,
+            "method": "cospar",
+            "satcat_name": "FENGYUN 1C DEB",
+            "object_type": "DEB",
+            "launch_date": "1999-05-10"
+          }
+        },
+        {
+          "local_id": "c1_o1",
+          "class": "Satellite",
+          "slots": {
+            "hasObjectID": "未提供",
+            "hasOrbit": "c1_o1_x1"
+          }
+        },
+        {
+          "local_id": "c1_o2",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "1994029",
+            "hasOrbit": "orbit_norad_25730"
+          }
+        },
+        {
+          "local_id": "c1_o1_x1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "orbit_norad_39915",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 90.09
+          }
+        },
+        {
+          "local_id": "obj_norad_39915",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasObjectID": "1994-029AFN",
+            "hasObjectName": "PEGASUS DEB",
+            "hasOrbit": "orbit_norad_39915"
+          },
+          "_linked": {
+            "norad": 39915,
+            "method": "norad",
+            "satcat_name": "PEGASUS DEB",
+            "object_type": "DEB",
+            "launch_date": "1994-05-19"
+          }
+        },
+        {
+          "local_id": "c2_o_orbit",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "orbit_norad_25544",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 92.93
+          }
+        },
+        {
+          "local_id": "obj_norad_25544",
+          "class": "Payload",
+          "slots": {
+            "hasObjectName": "ISS (ZARYA)",
+            "hasOrbit": "orbit_norad_25544",
+            "hasObjectID": "1998-067A"
+          },
+          "_linked": {
+            "norad": 25544,
+            "method": "alias",
+            "satcat_name": "ISS (ZARYA)",
+            "object_type": "PAY",
+            "launch_date": "1998-11-20"
+          }
+        }
+      ],
+      "causal_assertions": [
+        {
+          "local_id": "c1",
+          "class": "DirectCausalAssertion",
+          "cause": "c2_e1",
+          "effect": "c1_e2",
+          "slots": {
+            "hasCausalMechanism": "The explosion of the Hydrazine Auxiliary Propulsion System (HAPS) generated a fragment that posed a high-risk conjunction.",
+            "hasCausalConfidence": 0.9
+          },
+          "evidence_quote": "AFN and Catalog Number 39915, which was generated in the explosion of a Pegasus launch system’s fourth stage, the Hydrazine Auxiliary Propulsion System (HAPS), in 1996."
+        },
+        {
+          "local_id": "c2",
+          "class": "InhibitingCausalAssertion",
+          "cause": "c1_e1",
+          "effect": "c1_e2",
+          "slots": {
+            "hasCausalMechanism": "The orbit maneuver conducted on 3 December avoided the object with International Designator 1994029AFN.",
+            "hasCausalConfidence": 0.9
+          },
+          "evidence_quote": "The 07:58 GMT 3 December maneuver was conducted to avoid an object with International Designator 1994029."
+        },
+        {
+          "local_id": "c3",
+          "class": "DirectCausalAssertion",
+          "cause": "c4_e1",
+          "effect": "c1_e2",
+          "slots": {
+            "hasCausalMechanism": "The November maneuver and the December deboost maneuver both contributed to avoiding the object with International Designator 1994029AFN.",
+            "hasCausalConfidence": 0.9
+          },
+          "evidence_quote": "In both instances, the visiting Progress mission 79 vehicle’s thrusters were used to execute the ISS Program’s pre-determined debris avoidance maneuver (PDAM)."
+        }
+      ]
+    }
+  }
+}

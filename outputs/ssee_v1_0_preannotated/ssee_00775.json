@@ -1,0 +1,98 @@
+{
+  "text_id": "ssee_00775",
+  "issue": "ODQNv18i4",
+  "page": 10,
+  "split": "train",
+  "tags": [
+    "OrbitManeuverEvent",
+    "TrackingEvent",
+    "ApproachEvent"
+  ],
+  "text": "Participants included international attendees and presenters from commercial, academic, and government aerospace. The Technical Program hosted over 400 oral presentations on current work covering a wide range of space-related activities. Highlighted topics included orbital physics (e.g., optimization methods, dynamics, perturbations, stability, attitude, control, rendezvous, orbital determination, and tracking), orbital safety (e.g., orbital debris, collision avoidance, and space situational awareness), infrastructure (e.g., commercial space ports and launcher design), satellite design (e.g., LEO communications, large space structures, tethers, constellations, and nanosatellites), mission design (e.g., interplanetary and earth orbital mission design and mission cost), crewed mission planning (e.g., asteroid capture, Mars, Moon, space settlement), and space policy.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.43
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 80,
+        "latency_s": 1.54
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 80,
+        "latency_s": 1.48
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00775",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

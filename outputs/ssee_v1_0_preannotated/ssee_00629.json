@@ -1,0 +1,187 @@
+{
+  "text_id": "ssee_00629",
+  "issue": "ODQNv18i1",
+  "page": 3,
+  "split": "dev",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent",
+    "ResponseMeasure"
+  ],
+  "text": "Disposal of Globalstar Satellites in 2013 continued on page 4 Fengyun-1C Debris continued from page 2 0 500 1000 1500 2000 2500 3000 3500 0 1 2 3 4 5 6 7 Number of Cataloged Debris In Orbit Years Since Breakup 90% of cataloged Fengyun‐1C debris remain in orbit Fengyun‐1C debris are distributed throughout low‐Earth orbit More than 3000 cataloged debris from Fengyun-1C continue to pose threats to space operations. The Globalstar satellite network is one of the three original low Earth orbit (LEO) commercial communications systems that began deployments in the 1990s. Although no formal U.S. government and international recommendations for the disposal of LEO satellites existed when the original 52 Globalstar satellites were launched during 1998-2000,1 the spacecraft operators have sought to abide by current disposal guidelines to the greatest extent possible. These efforts continued in 2013.",
+  "link_details": [
+    {
+      "mention": "Fengyun-1C",
+      "old_id": "c0_o1",
+      "method": "alias",
+      "norad": 25730,
+      "cospar": "1999-025A",
+      "class": "SpaceDebris",
+      "orbit": "SSO/LowEarthOrbit/T=100.88min",
+      "global_id": "obj_norad_25730"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": true,
+        "tok": 519,
+        "latency_s": 9.34
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 70,
+        "latency_s": 1.25
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 82,
+        "latency_s": 1.53
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 86,
+        "latency_s": 1.52
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00629",
+    "b_v1": {
+      "triples": 23,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 23,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 23,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_25730",
+            "hasEndTime": null,
+            "hasEventID": "Fengyun-1C Fragmentation Event",
+            "hasOccurrenceTime": "2007-01-11T00:00:00Z",
+            "hasStartTime": "2007-01-11T00:00:00Z",
+            "involvesObject": "obj_norad_25730",
+            "occursInOrbit": "c0_o2"
+          },
+          "evidence_quote": "Fengyun‐1C debris are distributed throughout low‐Earth orbit More than 3000 cataloged debris from Fengyun-1C continue to pose threats to space operations."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_25730",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 100.88
+          }
+        },
+        {
+          "local_id": "obj_norad_25730",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasLaunchCountry": "China",
+            "hasMass": null,
+            "hasObjectID": "1999-025A",
+            "hasObjectName": "FENGYUN 1C",
+            "hasOperatorName": null,
+            "hasOrbit": "orbit_norad_25730",
+            "hasSize": null
+          },
+          "_linked": {
+            "norad": 25730,
+            "method": "alias",
+            "satcat_name": "FENGYUN 1C",
+            "object_type": "PAY",
+            "launch_date": "1999-05-10"
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

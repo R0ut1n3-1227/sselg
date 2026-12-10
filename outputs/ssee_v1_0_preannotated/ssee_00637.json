@@ -1,0 +1,132 @@
+{
+  "text_id": "ssee_00637",
+  "issue": "ODQNv21i4",
+  "page": 9,
+  "split": "train",
+  "tags": [
+    "TrackingEvent"
+  ],
+  "text": "www.orbitaldebris.jsc.nasa.gov 9 NASA-DODWorking Group continued from page 8 continued on page 10 The 18th Advanced Maui Optical and Space Surveillance Technologies Conference (AMOS), 19-22 September 2017, Maui, Hawaii The 18th Advanced Maui Optical and Space Surveillance Technologies Conference was held 19-22 September. This year’s conference was reported to have the largest turnout of attendees with 739 registrations, 15 countries, and 26 exhibits. The opening keynote speaker was Douglas L. Loverro, former Deputy Assistant Secretary of Defense for U.S. Space Policy, U.S. Department of Defense. Mr. Loverro outlined his opinions on how the U.S. can better lead the world’s space policy by encouraging all nations to recognize a shared responsibility to prevent mishaps, misperceptions, and mistrust. These were referred to as his “Principle Principles” during the talk and were also outlined in an open memorandum to the incoming Executive Secretary of the National Space Council published inThe Space Review [1]. Following Mr. Loverro’s talk, a Space Situational Awareness (SSA) Policy Forum was held discussing the evolution of the commercial SSA industry. The forum was made up of Stewart Bain (CEO, Northstar), Doug Hendrix (CEO, ExoAnalytic Solutions), Tom Kubancik (vice president of Applied Defense Solutions), Edward Lu (Vice President Strategic Projects, LeoLabs), Helen Reed (Chief Technology Officer, Chandah Space Technologies), and Paul Welsh (Vice President, Analytical Graphics Inc.). The discussions focused on the various companies and organizations that are now providing services that compete with or augment SSA data products, previously only produced by the U.S. government, as a part of their business model.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 7,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 80,
+        "latency_s": 1.47
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 34,
+        "latency_s": 0.73
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 88,
+        "latency_s": 1.63
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 72,
+        "latency_s": 1.35
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 69,
+        "latency_s": 1.25
+      },
+      {
+        "chunk": 5,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 73,
+        "latency_s": 1.42
+      },
+      {
+        "chunk": 6,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 51,
+        "latency_s": 1.03
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00637",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

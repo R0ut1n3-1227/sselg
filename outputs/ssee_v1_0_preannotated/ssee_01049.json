@@ -1,0 +1,106 @@
+{
+  "text_id": "ssee_01049",
+  "issue": "ODQNv23i4",
+  "page": 9,
+  "split": "dev",
+  "tags": [
+    "DebrisRiskEvent",
+    "ResponseMeasure"
+  ],
+  "text": "Includes links to the NASA Procedural Requirements for Limiting Orbital Debris, the Process for Limiting Orbital Debris (NASASTD-8719.14), the Handbook for Limiting Orbital Debris (NASA-HDBK-8719.14), the Debris Assessment Software & User’s Guide, and the U.S.Government Orbital Debris Mitigation Standard Practices. Debris Remediation Explore events that increased the debris population and study debris removal through Orbital Debris Quarterly News (ODQN) article links. Debris Reentry Includes links to DebrisAssessment Software (DAS) and Object Reentry Survival AnalysisTool (ORSAT) pages. Photo Gallery Images are organized on tabs for easy navigation. Quarterly News Visit current and previous issues of the ODQN, which can be downloaded directly. Subscribe here to receive email notifications. Reference Documents Download key orbital debris documents. FrequentlyAsked Questions Find answers to common questions. New ODPOWebsite",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 69,
+        "latency_s": 1.34
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 75,
+        "latency_s": 1.49
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 38,
+        "latency_s": 0.74
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 61,
+        "latency_s": 1.17
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_01049",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

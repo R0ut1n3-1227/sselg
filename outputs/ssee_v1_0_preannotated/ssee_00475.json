@@ -1,0 +1,157 @@
+{
+  "text_id": "ssee_00475",
+  "issue": "ODQNv27i4",
+  "page": 3,
+  "split": "train",
+  "tags": [
+    "DetectionEvent",
+    "ApproachEvent"
+  ],
+  "text": "data. The data collected by HUSIR is used to statistically sample objects in LEO and LEO-crossing orbits, using these results to improve models that estimate the risk to operational missions. For OD radar data collection, HUSIR operates in a beam park mode, where the antenna is pointed at a fixed azimuth and elevation angle relative to the horizon and objects are detected as they randomly pass through the radar beam. HUSIR operates in three main pointing geometries employed by the ODPO; 75° elevation, due East (75E); 20° elevation, due South (20S); and 10° elevation, due South (10S). The bulk of the data is collected at the 75E pointing, which provides information on orbits with an inclination of roughly 40° to 140°, assuming a circular orbit. Debris sizes are estimated from the measured radar cross sections (RCS) in conjunction with NASA’s size estimation model (SEM) [2]. The RCS of an object is calculated from the power of the reflected signal relative to the transmitted signal and the range of the object. The completeness size of objects that can be detected by HUSIR is a function of altitude and is determined by the radar sensitivity, latitude, and pointing geometry. While average sensitivity varies from year-to-year, Stansbery Passes",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 194,
+        "latency_s": 3.56
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 247,
+        "latency_s": 4.74
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 115,
+        "latency_s": 2.07
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 99,
+        "latency_s": 1.81
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 68,
+        "latency_s": 1.27
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00475",
+    "b_v1": {
+      "triples": 7,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 1,
+      "violations_by_shape": {
+        "ObservationSystemDataShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "ObservationSystemDataShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00475/c1_rd1",
+          "message": "观测系统未生成任何观测数据（generatesData）",
+          "path": null,
+          "value": "https://w3id.org/tc-sssao/inst/ssee_00475/c1_rd1",
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ObservationSystem": 2,
+        "entity_unknown_class": 1,
+        "unknown_class:Data": 1,
+        "entity_typed:RadarSensor": 1
+      }
+    },
+    "c_l1": {
+      "triples": 1,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_unknown_class": 1,
+        "unknown_class:Data": 1,
+        "entity_typed:Orbit": 1
+      }
+    },
+    "c_full": {
+      "triples": 1,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_unknown_class": 1,
+        "unknown_class:Data": 1,
+        "entity_typed:Orbit": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 R16 造占位轨道: c0_d1→orbit_c0_d1",
+      "L1 删除无数据观测系统: c0_os1（页面无事件）",
+      "L1 删除无数据观测系统: c1_os1（页面无事件）",
+      "L1 删除无数据观测系统: c1_rd1（页面无事件）"
+    ],
+    "final_extraction": {
+      "events": [],
+      "entities": [
+        {
+          "local_id": "c0_d1",
+          "class": "Data",
+          "slots": {
+            "hasOrbit": "orbit_c0_d1"
+          }
+        },
+        {
+          "local_id": "orbit_c0_d1",
+          "class": "Orbit",
+          "slots": {}
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

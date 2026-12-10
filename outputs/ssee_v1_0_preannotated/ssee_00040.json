@@ -1,0 +1,143 @@
+{
+  "text_id": "ssee_00040",
+  "issue": "ODQNv29i1",
+  "page": 7,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent",
+    "ResponseMeasure"
+  ],
+  "text": "format 17-20 September 2024. This year’s event hosted a total of 1101 attendees, with 231 joining virtually, including representatives from over 20 countries. The conference kicked off with a special presentation from the AMOS Conference Technical Chair, Paul Kervin, highlighting the evolution of conference topics since 1999, noting the orbital debris session is the longest running technical session since the inaugural conference. The opening keynote speaker was Lieutenant General Phillip A. Garrant, Commander Space Systems Command (SSC), United States Space Force (USSF). Lt. Gen. Garrant provided an historical overview of the changes in the space environment since the beginning of the space race, pivoting to space domain awareness (SDA) and the effects from breakups in orbit and anti-satellite tests, and addressed the need for more SDA in geosynchronous orbit (GEO). The opening technical session for this year’s conference was Space Debris, co-chaired by representatives from the NASA Orbital Debris Program Office (ODPO) and SSC. The NASA ODPO gave the first presentation on “Analysis of Darkened Fragments Resulting from Laboratory Hypervelocity Experiments,” a joint research effort within the ODPO and NASA’s Hypervelocity Impact Technology Team. Other topics presented in the Space Debris session included assessing resilience of low Earth orbit(LEO)constellationsfromfragmentationevents;investigating end-of-life disposal strategies for cislunar missions; the evolution of sub-catalog space debris in high-altitude orbital regimes; and an overview of orbital debris space situational awareness (SSA) activities within NASA’s Heliophysics Division. Additional orbital debris papers were presented as in-person and virtual posters, including targets for active debris removal; a comparison of NASA’s Standard Satellite Breakup Model and Space Fence data; exploring soliton enhancement for ground-based detection of space debris; Poland’s space law for mitigation and remediation of space debris; a feasibility study of spaceborne pulsed laser system for debris removal; DebriSat error analysis; and deep learning applications for classifying space debris lightcurves. The first day of the conference also featured a joint",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 8,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 34,
+        "latency_s": 0.65
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.47
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 65,
+        "latency_s": 1.26
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 57,
+        "latency_s": 1.02
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 71,
+        "latency_s": 1.31
+      },
+      {
+        "chunk": 5,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 75,
+        "latency_s": 1.37
+      },
+      {
+        "chunk": 6,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 72,
+        "latency_s": 1.5
+      },
+      {
+        "chunk": 7,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 119,
+        "latency_s": 2.16
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00040",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

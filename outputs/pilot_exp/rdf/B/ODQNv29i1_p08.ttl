@@ -1,0 +1,12 @@
+@prefix tc: <https://w3id.org/tc-sssao#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv29i1_p08/o1> a tc:Orbit ;
+    tc:hasObjectName "Earth Orbit"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv29i1_p08/o2> a tc:SpaceDebris ;
+    tc:hasObjectName "Fragmentation debris"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv29i1_p08/o3> a tc:SpaceDebris ;
+    tc:hasObjectName "Mission-related debris"^^xsd:string .
+

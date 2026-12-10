@@ -1,0 +1,112 @@
+{
+  "text_id": "ssee_00554",
+  "issue": "ODQNv23i3",
+  "page": 9,
+  "split": "train",
+  "tags": [],
+  "text": "The EVA FEM, along with the MMOD environment files (which predict an impacting particle flux based on inputs for orbital parameters, spacecraft attitude, and analysis date), are input into the Bumper-3 code to determine a probability of failure for a nominal EVA from the sporadic environment. To address events outside of the background environment, environment factors from the Orbital Debris Program Office at JSC and the Meteoroid Program Office at Marshall CTH, a shock physics code developed by Sandia National Laboratories. Comparisons between the experimental craters and the simulation results indicate that there is good agreement between crater dimensions of the hypervelocity impact experiments and the CTH model. The CTH model developed in this paper provides (1) a damage prediction tool that allows for the necessary extrapolation of micrometeoroid impact velocities beyond what is experimentally achievable and into the velocity regime that is relevant for micrometeoroids and (2) a material design tool that is capable of varying material parameters computationally, ultimately allowing for the engineering and optimization of BSC’s performance under impact loading. ♦",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 129,
+        "latency_s": 2.43
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 73,
+        "latency_s": 1.3
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 74,
+        "latency_s": 1.27
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 74,
+        "latency_s": 1.34
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 76,
+        "latency_s": 1.42
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00554",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

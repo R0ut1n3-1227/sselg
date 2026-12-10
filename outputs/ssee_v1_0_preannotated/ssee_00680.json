@@ -1,0 +1,296 @@
+{
+  "text_id": "ssee_00680",
+  "issue": "ODQNv27i2",
+  "page": 1,
+  "split": "train",
+  "tags": [
+    "OrbitManeuverEvent",
+    "DetectionEvent",
+    "ApproachEvent",
+    "ResponseMeasure"
+  ],
+  "text": "Current Trends in New Payloads and Debris in Orbit 4 Overview of ORDEM Web Application Features 6 Workshop Report 10 Upcoming Meetings 11 Space Missions and Satellite Box Score 11-12 Volume 27, Issue 2 June 2023 N A S A O R B ITAL DEBRIS PROGR A M O F F I C E M E A S U R E MENTS MODELING M I T I G A T I O N continued on page 2 The International Space Station (ISS) performed a Predetermined Debris Avoidance Maneuver (PDAM) on 06 March 2023 at 12:42 GMT to avoid a projected high-risk conjunction with the NUSAT-17 MARY spacecraft. This vehicle (International Designator 2020-079J, U.S. Satellite Catalog Number 46835) is an Argentinean Earth observation spacecraft launched on 06 November 2020. The PDAM was executed using the 83P Progress vehicle’s thrusters for a 0.7 m/s posigrade maneuver. The ISS apogee and perigee altitudes were raised by 1.14 km and 1.37 km, respectively.",
+  "link_details": [
+    {
+      "mention": "ISS",
+      "old_id": "c0_o1",
+      "method": "alias",
+      "norad": 25544,
+      "cospar": "1998-067A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=92.93min",
+      "global_id": "obj_norad_25544"
+    },
+    {
+      "mention": "2020-079J",
+      "old_id": "c1_o2",
+      "method": "cospar",
+      "norad": 46835,
+      "cospar": "2020-079J",
+      "class": "Satellite→Payload",
+      "orbit": "SSO/LowEarthOrbit/T=88.08min",
+      "global_id": "obj_norad_46835"
+    },
+    {
+      "mention": "(清理未引用占位轨道 ×1)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 504,
+        "latency_s": 9.03
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 385,
+        "latency_s": 7.43
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 256,
+        "latency_s": 4.68
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 0,
+      "tok": 356,
+      "latency_s": 6.8
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00680",
+    "b_v1": {
+      "triples": 65,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 1,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00680/c2_o1",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:Payload": 2,
+        "entity_typed:Orbit": 2,
+        "event_typed:OrbitManeuverEvent": 3,
+        "coercion_failure": 3,
+        "coercion_failure:hasEndTime": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "coercion_failure:hasStartTime": 1,
+        "provenance:ObservationData": 3
+      }
+    },
+    "c_l1": {
+      "triples": 64,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:Payload": 2,
+        "entity_typed:Orbit": 2,
+        "event_typed:OrbitManeuverEvent": 3,
+        "coercion_failure": 3,
+        "coercion_failure:hasEndTime": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "coercion_failure:hasStartTime": 1,
+        "provenance:ObservationData": 3
+      }
+    },
+    "c_full": {
+      "triples": 64,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:Payload": 2,
+        "entity_typed:Orbit": 2,
+        "event_typed:OrbitManeuverEvent": 3,
+        "coercion_failure": 3,
+        "coercion_failure:hasEndTime": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "coercion_failure:hasStartTime": 1,
+        "provenance:ObservationData": 3
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 类型错配引用移除: c2_e1.affectsObject c2_o1(Orbit 非 SpaceObject 族)"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "obj_norad_25544",
+            "hasManeuverType": "Predetermined Debris Avoidance Maneuver",
+            "affectsObject": "obj_norad_25544",
+            "hasEndTime": "2023-06-XXTXX:XX:XXZ",
+            "hasOccurrenceTime": "2023-06-XXTXX:XX:XXZ",
+            "hasStartTime": "2023-06-XXTXX:XX:XXZ",
+            "involvesObject": "obj_norad_25544",
+            "occursInOrbit": "obj_norad_25544"
+          },
+          "evidence_quote": "The International Space Station (ISS) performed a Predetermined Debris Avoidance Maneuver"
+        },
+        {
+          "local_id": "c1_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "c1_o1",
+            "hasManeuverType": "posigrade",
+            "hasOccurrenceTime": "2023-03-06T12:42:00Z",
+            "hasStartTime": "2023-03-06T12:42:00Z",
+            "hasEndTime": "2023-03-06T12:42:00Z",
+            "involvesObject": "obj_norad_46835",
+            "occursInOrbit": "c1_o1",
+            "affectsObject": "obj_norad_46835"
+          },
+          "evidence_quote": "Avoidance Maneuver (PDAM) on 06 March 2023 at 12:42 GMT to avoid a projected high-risk conjunction with the NUSAT-17 MARY spacecraft."
+        },
+        {
+          "local_id": "c2_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "c2_o1",
+            "hasManeuverType": "orbit adjustment",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z",
+            "hasStartTime": "2023-01-01T00:00:00Z",
+            "hasEndTime": "2023-01-01T00:00:00Z",
+            "occursInOrbit": "c2_o1"
+          },
+          "evidence_quote": "The ISS apogee and perigee altitudes were raised by 1.14 km and 1.37 km, respectively."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_25544",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 92.93
+          }
+        },
+        {
+          "local_id": "obj_norad_25544",
+          "class": "Payload",
+          "slots": {
+            "hasLaunchCountry": "USA",
+            "hasMass": null,
+            "hasObjectID": "1998-067A",
+            "hasObjectName": "ISS (ZARYA)",
+            "hasOperatorName": "NASA",
+            "hasOrbit": "orbit_norad_25544",
+            "hasSize": null
+          },
+          "_linked": {
+            "norad": 25544,
+            "method": "alias",
+            "satcat_name": "ISS (ZARYA)",
+            "object_type": "PAY",
+            "launch_date": "1998-11-20"
+          }
+        },
+        {
+          "local_id": "c1_o1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "orbit_norad_46835",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 88.08
+          }
+        },
+        {
+          "local_id": "obj_norad_46835",
+          "class": "Payload",
+          "slots": {
+            "hasLaunchCountry": "Argentina",
+            "hasMass": null,
+            "hasObjectID": "2020-079J",
+            "hasObjectName": "NUSAT-17 (MARY)",
+            "hasOperatorName": null,
+            "hasOrbit": "orbit_norad_46835",
+            "hasSize": null
+          },
+          "_linked": {
+            "norad": 46835,
+            "method": "cospar",
+            "satcat_name": "NUSAT-17 (MARY)",
+            "object_type": "PAY",
+            "launch_date": "2020-11-06"
+          }
+        },
+        {
+          "local_id": "c2_o1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

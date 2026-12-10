@@ -1,0 +1,133 @@
+{
+  "text_id": "ssee_00321",
+  "issue": "ODQNv26i2",
+  "page": 1,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent"
+  ],
+  "text": "This SOZ unit (International Designator 2007-065F, Catalog Number 32398), is associated with the launch of the Cosmos 2434, 2435, and 2436 spacecraft that are part of the Russian global navigation satellite system (GLONASS) constellation. The SOZ motor was in a highly elliptical 19068 × 400 km-altitude orbit at an inclination of 64.8° at the time of the breakup.",
+  "link_details": [
+    {
+      "mention": "2007-065F",
+      "old_id": "soz",
+      "method": "cospar",
+      "norad": 32398,
+      "cospar": "2007-065F",
+      "class": "SpaceObject→RocketBody",
+      "orbit": "HEO/EarthOrbit/T=338.86min",
+      "global_id": "obj_norad_32398"
+    },
+    {
+      "mention": "(清理未引用占位轨道 ×1)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 1,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 409,
+        "latency_s": 7.45
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00321",
+    "b_v1": {
+      "triples": 8,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:EarthOrbit": 1,
+        "entity_typed:RocketBody": 1,
+        "unknown_slot:hasCatalogNumber": 1
+      }
+    },
+    "c_l1": {
+      "triples": 8,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:EarthOrbit": 1,
+        "entity_typed:RocketBody": 1,
+        "unknown_slot:hasCatalogNumber": 1
+      }
+    },
+    "c_full": {
+      "triples": 8,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:EarthOrbit": 1,
+        "entity_typed:RocketBody": 1,
+        "unknown_slot:hasCatalogNumber": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [
+        {
+          "local_id": "orbit_norad_32398",
+          "class": "EarthOrbit",
+          "slots": {
+            "hasOrbitType": "HEO",
+            "hasOrbitalPeriod": 338.86
+          }
+        },
+        {
+          "local_id": "obj_norad_32398",
+          "class": "RocketBody",
+          "slots": {
+            "hasObjectID": "2007-065F",
+            "hasObjectName": "SL-12 R/B(AUX MOTOR)",
+            "hasCatalogNumber": "32398",
+            "hasLaunchCountry": "Russia",
+            "hasOrbit": "orbit_norad_32398"
+          },
+          "_linked": {
+            "norad": 32398,
+            "method": "cospar",
+            "satcat_name": "SL-12 R/B(AUX MOTOR)",
+            "object_type": "R/B",
+            "launch_date": "2007-12-25"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

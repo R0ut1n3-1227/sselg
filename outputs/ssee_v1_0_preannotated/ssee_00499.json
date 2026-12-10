@@ -1,0 +1,114 @@
+{
+  "text_id": "ssee_00499",
+  "issue": "ODQNv26i2",
+  "page": 4,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "CollisionRiskEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "In general, the collision risk is sensitive to the initial distributions in the discrete breakup debris cloud, so SBRAM is set-up to run multiple, random cloud cases to compute average collision rates.This consists of using SSBM to create a cloud of fragments and then assigning it deltavelocity magnitudes (based on the SSBM distributions) and random directions.These velocities are then added to the parent object’s velocity to produce the final, post-event, velocity vector. Each fragment is also assigned an area-to-mass ratio based on the SSBM.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 69,
+        "latency_s": 1.27
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 285,
+        "latency_s": 5.14
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00499",
+    "b_v1": {
+      "triples": 8,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 8,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 8,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 悬空对象引用删除: c1_e1.affectsObject ['']",
+      "L1 悬空对象引用删除: c1_e1.involvesObject ['']",
+      "L1 悬空对象引用删除: c1_e1.occursInOrbit ['']"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c1_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "hasEndTime": "",
+            "hasEventID": "fragmentation_event",
+            "hasOccurrenceTime": "",
+            "hasStartTime": ""
+          },
+          "evidence_quote": "ing it deltavelocity magnitudes (based on the SSBM distributions) and random directions.These velocities are then added to the parent object’s velocity to produce the final, post-event, velocity vector. Each fragment is also assigned an area-to-mass ratio based on the SSBM."
+        }
+      ],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

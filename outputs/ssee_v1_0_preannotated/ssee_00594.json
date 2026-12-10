@@ -1,0 +1,312 @@
+{
+  "text_id": "ssee_00594",
+  "issue": "ODQNv29i1",
+  "page": 10,
+  "split": "test",
+  "tags": [],
+  "text": "Debris 2024-155A STARLINK-11239 US 359 360 53.2 20 0 0 2024-156A YAOGAN-43 02A PRC 487 505 35.0 5 1 0 2024-157A SENTINEL-2C ESA 788 790 98.6 0 0 0 2024-158A STARLINK-11278 US 130 137 53.2 20 0 0 2024-159A GEESAT 3-01 PRC 578 598 50.0 9 0 0 2024-160A USA 400 US 299 307 70.0 20 0 0 2024-161A POLARIS DAWN US 187 452 51.7 0 0 1 2024-162A SOYUZ MS-26 CIS 407 418 51.6 0 1 0 2024-163A SPACEMOBILE-003 US 503 521 53.0 4 0 0 2024-164A STARLINK-11286 US 359 360 53.2 20 0 0 2024-165B CHAMRAN-1 IRAN 540 559 64.1 0 1 1 2024-166A OBJECT A CIS 302 321 96.8 0 0 0 2024-166B OBJECT B CIS 302 321 96.8 2024-167A GALILEO 32 (137) ESA 22865 22962 55.4 0 1 0 2024-167B GALILEO 31 (10D) ESA 23020 23215 55.4 2024-168A OBJECT A PRC 21932 22384 54.9 0 1 1 2024-168B OBJECT B PRC 21527 22191 55.0 2024-169A OBJECT A PRC 530 544 97.6 5 0 0 2024-170A OBJECT A PRC 853 861 44.9 3 1 0 2024-171A STARLINK-11209 US 359 360 53.2 19 0 0 2024-172A KINEIS-3C FR 639 640 98.0 4 2 0 2024-173A OBJECT A PRC 473 488 97.4 7 1 2 2024-174A OBJECT A PRC 502 525 97.5 4 1 1 2024-175A STARLINK-11300 US 359 360 53.2 19 0 0 2024-176A IGS R-8 JPN NO ELEMS.",
+  "link_details": [
+    {
+      "mention": "2024-155A",
+      "old_id": "c0_o1",
+      "method": "cospar",
+      "norad": 60924,
+      "cospar": "2024-155A",
+      "class": "SpaceObject→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=91.73min",
+      "global_id": "obj_norad_60924"
+    },
+    {
+      "mention": "2024-156A",
+      "old_id": "c0_o3",
+      "method": "cospar",
+      "norad": 60945,
+      "cospar": "2024-156A",
+      "class": "SpaceObject→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=91.59min",
+      "global_id": "obj_norad_60945"
+    },
+    {
+      "mention": "2024-157A",
+      "old_id": "c0_o5",
+      "method": "cospar",
+      "norad": 60989,
+      "cospar": "2024-157A",
+      "class": "SpaceObject→Payload",
+      "orbit": "SSO/LowEarthOrbit/T=100.64min",
+      "global_id": "obj_norad_60989"
+    },
+    {
+      "mention": "2024-158A",
+      "old_id": "c0_o7",
+      "method": "cospar",
+      "norad": 60990,
+      "cospar": "2024-158A",
+      "class": "SpaceObject→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=87.15min",
+      "global_id": "obj_norad_60990"
+    },
+    {
+      "mention": "2024-159A",
+      "old_id": "c0_o9",
+      "method": "cospar",
+      "norad": 61011,
+      "cospar": "2024-159A",
+      "class": "SpaceObject→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=96.99min",
+      "global_id": "obj_norad_61011"
+    },
+    {
+      "mention": "(清理未引用占位轨道 ×5)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 779,
+        "latency_s": 13.98
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 104,
+        "latency_s": 1.92
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 65,
+        "latency_s": 1.27
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 109,
+        "latency_s": 2.01
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 78,
+        "latency_s": 1.61
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00594",
+    "b_v1": {
+      "triples": 50,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 5,
+        "entity_typed:Payload": 5
+      }
+    },
+    "c_l1": {
+      "triples": 50,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 5,
+        "entity_typed:Payload": 5
+      }
+    },
+    "c_full": {
+      "triples": 50,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 5,
+        "entity_typed:Payload": 5
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [
+        {
+          "local_id": "orbit_norad_60924",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 91.73
+          }
+        },
+        {
+          "local_id": "obj_norad_60924",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2024-155A",
+            "hasObjectName": "STARLINK-11239 [DTC]",
+            "hasLaunchCountry": "US",
+            "hasMass": 359,
+            "hasSize": 360,
+            "hasOrbit": "orbit_norad_60924"
+          },
+          "_linked": {
+            "norad": 60924,
+            "method": "cospar",
+            "satcat_name": "STARLINK-11239 [DTC]",
+            "object_type": "PAY",
+            "launch_date": "2024-08-31"
+          }
+        },
+        {
+          "local_id": "orbit_norad_60945",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 91.59
+          }
+        },
+        {
+          "local_id": "obj_norad_60945",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2024-156A",
+            "hasObjectName": "YAOGAN-43 02A",
+            "hasLaunchCountry": "PRC",
+            "hasMass": 487,
+            "hasSize": 505,
+            "hasOrbit": "orbit_norad_60945"
+          },
+          "_linked": {
+            "norad": 60945,
+            "method": "cospar",
+            "satcat_name": "YAOGAN-43 02A",
+            "object_type": "PAY",
+            "launch_date": "2024-09-03"
+          }
+        },
+        {
+          "local_id": "orbit_norad_60989",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 100.64
+          }
+        },
+        {
+          "local_id": "obj_norad_60989",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2024-157A",
+            "hasObjectName": "SENTINEL-2C",
+            "hasLaunchCountry": "ESA",
+            "hasMass": 788,
+            "hasSize": 790,
+            "hasOrbit": "orbit_norad_60989"
+          },
+          "_linked": {
+            "norad": 60989,
+            "method": "cospar",
+            "satcat_name": "SENTINEL-2C",
+            "object_type": "PAY",
+            "launch_date": "2024-09-05"
+          }
+        },
+        {
+          "local_id": "orbit_norad_60990",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 87.15
+          }
+        },
+        {
+          "local_id": "obj_norad_60990",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2024-158A",
+            "hasObjectName": "STARLINK-11278 [DTC]",
+            "hasLaunchCountry": "US",
+            "hasMass": 130,
+            "hasSize": 137,
+            "hasOrbit": "orbit_norad_60990"
+          },
+          "_linked": {
+            "norad": 60990,
+            "method": "cospar",
+            "satcat_name": "STARLINK-11278 [DTC]",
+            "object_type": "PAY",
+            "launch_date": "2024-09-05"
+          }
+        },
+        {
+          "local_id": "orbit_norad_61011",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 96.99
+          }
+        },
+        {
+          "local_id": "obj_norad_61011",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2024-159A",
+            "hasObjectName": "GEESAT-3 01",
+            "hasLaunchCountry": "PRC",
+            "hasMass": 578,
+            "hasSize": 598,
+            "hasOrbit": "orbit_norad_61011"
+          },
+          "_linked": {
+            "norad": 61011,
+            "method": "cospar",
+            "satcat_name": "GEESAT-3 01",
+            "object_type": "PAY",
+            "launch_date": "2024-09-05"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

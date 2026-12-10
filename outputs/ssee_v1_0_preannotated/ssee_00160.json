@@ -1,0 +1,337 @@
+{
+  "text_id": "ssee_00160",
+  "issue": "ODQNv29i1",
+  "page": 1,
+  "split": "test",
+  "tags": [
+    "OrbitManeuverEvent",
+    "FragmentationEvent",
+    "DetectionEvent",
+    "ResponseMeasure"
+  ],
+  "text": "The first breakup was an Atlas V Centaur (International Designator 2018-022B, U.S. Satellite Catalog Number 43227) on 6 September 2024. The 2.2-metric-ton upper stage was associated with the deployment of National Oceanic and Atmospheric Administration (NOAA) Geostationary Operational Environmental Satellite (GOES) 17 on 1 March 2018. After releasing the GOES-17 spacecraft, the Centaur successfully maneuvered to a medium Earth orbit (MEO) disposal orbit. At the time of the breakup, the apogee and perigee altitudes of this Centaur were approximately 34,949 km and 7622 km, respectively, with an inclination of 9.3 degrees. Although more than 10 fragments were initially identified, none had been cataloged by the S4S as of 13 January 2025. The breakups of two other Centaurs with similar MEO disposal orbits were reported by the S4S in August 2018 (2014-055B, 109 cataloged fragments, see ODQN vol. 22, issue 4, November 2018, p. 2 and ODQN vol. 23, issues 1&2, May 2019, p. 2) and April 2019 (2018-079B, 214 cataloged fragments, see ODQN vol. 23, issue 3, August 2019, pp. 1-2). It is likely that the cause of the breakups was related to passivation.",
+  "link_details": [
+    {
+      "mention": "2018-022B",
+      "old_id": "c0_o1",
+      "method": "cospar",
+      "norad": 43227,
+      "cospar": "2018-022B",
+      "class": "Satellite→RocketBody",
+      "orbit": "MEO/EarthOrbit/T=763.59min",
+      "global_id": "obj_norad_43227"
+    },
+    {
+      "mention": "Centaur upper stage",
+      "old_id": "c1_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "unknown",
+      "old_id": "c3_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "(清理未引用占位轨道 ×1)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 311,
+        "latency_s": 5.54
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 437,
+        "latency_s": 7.89
+      },
+      {
+        "chunk": 2,
+        "json_valid": false,
+        "finish": "stop",
+        "err": null,
+        "retried": true,
+        "tok": 487,
+        "latency_s": 8.71
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 309,
+        "latency_s": 5.45
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 225,
+        "latency_s": 4.03
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 2,
+      "tok": 264,
+      "latency_s": 4.89
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00160",
+    "b_v1": {
+      "triples": 92,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 1,
+      "violations_by_shape": {
+        "EventDataEvidenceShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "EventDataEvidenceShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00160/c1_o1",
+          "message": "空间事件缺少数据证据（detectedFromData 或 supportedByData）",
+          "path": null,
+          "value": "https://w3id.org/tc-sssao/inst/ssee_00160/c1_o1",
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {
+        "precedesEvent": 5,
+        "followsEvent": 5,
+        "causesEvent": 2
+      },
+      "map_stats": {
+        "entity_typed:EarthOrbit": 1,
+        "entity_typed:RocketBody": 1,
+        "entity_typed:Orbit": 2,
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:SpaceDebris": 1,
+        "event_typed:FragmentationEvent": 2,
+        "event_typed:OrbitManeuverEvent": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 4,
+        "causal_typed:DirectCausalAssertion": 1,
+        "causal_typed:InhibitingCausalAssertion": 1
+      }
+    },
+    "c_l1": {
+      "triples": 81,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 3,
+        "followsEvent": 3,
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:EarthOrbit": 1,
+        "entity_typed:RocketBody": 1,
+        "entity_typed:Orbit": 2,
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:SpaceDebris": 1,
+        "event_typed:FragmentationEvent": 2,
+        "event_typed:OrbitManeuverEvent": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 4,
+        "causal_typed:InhibitingCausalAssertion": 1
+      }
+    },
+    "c_full": {
+      "triples": 81,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 3,
+        "followsEvent": 3,
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:EarthOrbit": 1,
+        "entity_typed:RocketBody": 1,
+        "entity_typed:Orbit": 2,
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:SpaceDebris": 1,
+        "event_typed:FragmentationEvent": 2,
+        "event_typed:OrbitManeuverEvent": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 4,
+        "causal_typed:InhibitingCausalAssertion": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 因果证据无机制词支撑删除: c1 quote='After releasing the GOES-17 spacecraft, the Centaur successf'",
+      "L1 悬空对象引用删除: c4_e1.affectsObject ['']",
+      "L1 悬空对象引用删除: c4_e1.involvesObject ['']",
+      "L1 实体剥离事件槽位: c1_o1.hasOccurrenceTime=2018-03-01T00:00:00Z"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_43227",
+            "hasEndTime": "2024-09-06T00:00:00Z",
+            "hasOccurrenceTime": "2024-09-06T00:00:00Z",
+            "involvesObject": "obj_norad_43227",
+            "occursInOrbit": "c0_o_orbit"
+          },
+          "evidence_quote": "The first breakup was an Atlas V Centaur (International Designator 2018-022B, U.S. Satellite Catalog Number 43227) on 6 September 2024."
+        },
+        {
+          "local_id": "c1_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "c1_o1",
+            "hasManeuverType": "maneuver to a medium Earth orbit (MEO) disposal orbit",
+            "affectsObject": "c1_o1",
+            "occursInOrbit": "c1_o1",
+            "hasOccurrenceTime": "2018-03-01T00:00:00Z",
+            "hasStartTime": "2018-03-01T00:00:00Z",
+            "hasEndTime": "2018-03-01T00:00:00Z",
+            "hasEventID": "c1_e1"
+          },
+          "evidence_quote": "After releasing the GOES-17 spacecraft, the Centaur successfully maneuvered to a medium Earth orbit (MEO) disposal orbit."
+        },
+        {
+          "local_id": "c3_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "affectsObject": "c3_o1",
+            "hasEndTime": "2025-01-13T00:00:00Z",
+            "hasEventID": "fragment_cataloging_failure_2025",
+            "hasOccurrenceTime": "2025-01-13T00:00:00Z",
+            "hasStartTime": "2025-01-13T00:00:00Z",
+            "involvesObject": "c3_o1",
+            "occursInOrbit": "c3_o2"
+          },
+          "evidence_quote": "Although more than 10 fragments were initially identified, none had been cataloged by the S4S as of 13 January 2025."
+        },
+        {
+          "local_id": "c4_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "hasEndTime": "",
+            "hasEventID": "未指定",
+            "hasOccurrenceTime": "",
+            "hasStartTime": ""
+          },
+          "evidence_quote": "It is likely that the cause of the breakups was related to passivation."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_43227",
+          "class": "EarthOrbit",
+          "slots": {
+            "hasOrbitType": "MEO",
+            "hasOrbitalPeriod": 763.59
+          }
+        },
+        {
+          "local_id": "obj_norad_43227",
+          "class": "RocketBody",
+          "slots": {
+            "hasObjectID": "2018-022B",
+            "hasObjectName": "ATLAS 5 CENTAUR R/B",
+            "hasOperatorName": "U.S.",
+            "hasOrbit": "orbit_norad_43227"
+          },
+          "_linked": {
+            "norad": 43227,
+            "method": "cospar",
+            "satcat_name": "ATLAS 5 CENTAUR R/B",
+            "object_type": "R/B",
+            "launch_date": "2018-03-01"
+          }
+        },
+        {
+          "local_id": "c0_o_orbit",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c1_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "Centaur upper stage",
+            "hasLaunchCountry": "USA",
+            "hasOperatorName": "NOAA",
+            "hasOrbit": "c1_o1",
+            "hasMass": 2.2,
+            "hasSize": null,
+            "hasObjectName": "Centaur upper stage for GOES-17"
+          }
+        },
+        {
+          "local_id": "c3_o1",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasObjectID": "unknown",
+            "hasOrbit": "c3_o2"
+          }
+        },
+        {
+          "local_id": "c3_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "MEO"
+          }
+        }
+      ],
+      "causal_assertions": [
+        {
+          "local_id": "c2",
+          "class": "InhibitingCausalAssertion",
+          "cause": "c4_e1",
+          "effect": "c0_e1",
+          "slots": {
+            "hasCausalMechanism": "Passivation, if properly executed, could mitigate the risk of fragmentation.",
+            "hasCausalConfidence": 0.8
+          },
+          "evidence_quote": "It is likely that the cause of the breakups was related to passivation."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "text_id": "ssee_00146",
+  "issue": "ODQNv24i2",
+  "page": 5,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "One of the many responsibilities of the NASA Orbital Debris Program Office (ODPO) is to maintain tools to assess the number and size of spacecraft or upper stage fragments likely to survive atmospheric reentry, whether natural or targeted, and to calculate a casualty risk associated with the reentry of the structure. As part of efforts to improve the accuracy of these tools, a series of test campaigns have been carried out at the Inductively Coupled Plasma (ICP) Torch Facility at the University of Texas at Austin to investigate the demisability of fiberreinforced plastic (FRP) materials. This has been a recent focus in the orbital debris community as previous assumptions about the demise of FRPs have proven inadequate [1-3]. Lips, et al., for example, found that while several reentry risk assessment tools predicted the complete and rapid demise of a carbon-overwrapped aluminum pressure vessel, arc-jet testing found that, in fact, the carbon overwrap remained on the part and acted as a thermal shield, protecting the part from demise [1]. The first campaign carried out in April 2018 determined mass loss rates and material demise conditions of glass fiber-reinforced plastic (GFRP),carbon fiber-reinforced plastic (CFRP),and Kevlar.These results were presented at the 10th InternationalAssociation for theAdvancement of Space Safety (IAASS) conference in May 2019 [3].",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 105,
+        "latency_s": 1.84
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 77,
+        "latency_s": 1.39
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 110,
+        "latency_s": 2.08
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.42
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00146",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

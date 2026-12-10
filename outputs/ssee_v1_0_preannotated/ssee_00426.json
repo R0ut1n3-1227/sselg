@@ -1,0 +1,217 @@
+{
+  "text_id": "ssee_00426",
+  "issue": "ODQNv18i1",
+  "page": 4,
+  "split": "test",
+  "tags": [
+    "OrbitManeuverEvent"
+  ],
+  "text": "During 2013, four Globalstar spacecraft departed their operational orbits for much higher disposal orbits (see figure). This process can take many months and in some cases even years, as the satellites undergo a variety of tests at various altitudes. Therefore, the orbits indicated in the figure might be raised even further during 2014. A fifth spacecraft, Globalstar M45, also left the operational network in mid-2013, but by the end of the year it had only reached an apparently temporary altitude of 150 km above its operational orbit. By the end of 2013, 25 of the 37 retired Globalstar spacecraft had been maneuvered into orbits more than 200 km above the network altitude. A dozen of these were in orbits of 1900 km or more above the planet. ♦",
+  "link_details": [
+    {
+      "mention": "Globalstar spacecraft",
+      "old_id": "c0_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "Globalstar M45",
+      "old_id": "c1_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "(清理未引用占位轨道 ×1)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 258,
+        "latency_s": 4.78
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 371,
+        "latency_s": 6.75
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 1,
+      "tok": 330,
+      "latency_s": 6.02
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00426",
+    "b_v1": {
+      "triples": 49,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 2,
+      "violations_by_shape": {
+        "EventDataEvidenceShape": 1,
+        "MultiCauseMinShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "EventDataEvidenceShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00426/c1_o1",
+          "message": "空间事件缺少数据证据（detectedFromData 或 supportedByData）",
+          "path": null,
+          "value": "https://w3id.org/tc-sssao/inst/ssee_00426/c1_o1",
+          "severity": "Violation"
+        },
+        {
+          "shape": "MultiCauseMinShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00426/c1",
+          "message": "MultiCauseAssertion 至少需要两个 hasCause",
+          "path": "hasCause",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:Satellite": 2,
+        "entity_typed:Orbit": 1,
+        "event_typed:OrbitManeuverEvent": 2,
+        "coercion_failure": 3,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "coercion_failure:hasStartTime": 1,
+        "coercion_failure:hasEndTime": 1,
+        "provenance:ObservationData": 2,
+        "causal_typed:MultiCauseAssertion": 1
+      }
+    },
+    "c_l1": {
+      "triples": 38,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Satellite": 2,
+        "entity_typed:Orbit": 1,
+        "event_typed:OrbitManeuverEvent": 2,
+        "coercion_failure": 3,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "coercion_failure:hasStartTime": 1,
+        "coercion_failure:hasEndTime": 1,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_full": {
+      "triples": 38,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Satellite": 2,
+        "entity_typed:Orbit": 1,
+        "event_typed:OrbitManeuverEvent": 2,
+        "coercion_failure": 3,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "coercion_failure:hasStartTime": 1,
+        "coercion_failure:hasEndTime": 1,
+        "provenance:ObservationData": 2
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 因果证据无机制词支撑删除: c1 quote='During 2013, four Globalstar spacecraft departed their opera'",
+      "L1 实体剥离事件槽位: c1_o1.hasOccurrenceTime=2013-12-31T00:00:00Z"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "c0_o2",
+            "hasManeuverType": "orbit raising",
+            "affectsObject": "c0_o1",
+            "hasOccurrenceTime": "2013",
+            "hasStartTime": "2013",
+            "hasEndTime": "2013",
+            "occursInOrbit": "c0_o2"
+          },
+          "evidence_quote": "During 2013, four Globalstar spacecraft departed their operational orbits for much higher disposal orbits."
+        },
+        {
+          "local_id": "c1_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "c1_o1",
+            "hasManeuverType": "maneuver into orbits more than 200 km above the network altitude",
+            "affectsObject": "c1_o1",
+            "hasOccurrenceTime": "2013-12-31T00:00:00Z",
+            "hasStartTime": "2013-07-01T00:00:00Z",
+            "hasEndTime": "2013-12-31T00:00:00Z",
+            "occursInOrbit": "c1_o1"
+          },
+          "evidence_quote": "By the end of 2013, 25 of the 37 retired Globalstar spacecraft had been maneuvered into orbits more than 200 km above the network altitude."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "Satellite",
+          "slots": {
+            "hasObjectID": "Globalstar spacecraft",
+            "hasOrbit": "c0_o2",
+            "hasOperatorName": "Globalstar"
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c1_o1",
+          "class": "Satellite",
+          "slots": {
+            "hasObjectID": "Globalstar M45",
+            "hasOrbit": "c1_o1",
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

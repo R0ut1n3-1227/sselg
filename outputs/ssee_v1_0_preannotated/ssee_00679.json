@@ -1,0 +1,137 @@
+{
+  "text_id": "ssee_00679",
+  "issue": "ODQNv19i2",
+  "page": 1,
+  "split": "test",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent",
+    "TrackingEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "By 12 March 2015 a total of 67 debris had been officially cataloged by the US Space Surveillance Network (SSN), but many more are being tracked that may eventually be added to the catalog, possibly pushing the total number well above 100. Figure 1 illustrates the relatively wide dispersion of the debris, extending more than 300 km above and below the pre-breakup orbit. The debris cloud is mostly symmetric in altitude, with a similar number of debris thrown into orbits with longer periods than the parent body as those with shorter periods. Similarly, about half the debris were put into orbits with inclinations higher than the parent spacecraft, and half into orbits with lower inclinations. Unfortunately, this altitude regime is particularly cluttered with debris from a large number of historical breakups. The event occurred at a high enough altitude that much of the debris from this breakup will remain in orbit for many decades. Because the spacecraft was still active when the event occurred, telemetry data from the spacecraft was available to assess the cause of the breakup.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 62,
+        "latency_s": 1.19
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 76,
+        "latency_s": 1.38
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 413,
+        "latency_s": 7.44
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 82,
+        "latency_s": 1.5
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00679",
+    "b_v1": {
+      "triples": 10,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 10,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 10,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c2_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "occursInOrbit": "c2_orbit1"
+          },
+          "evidence_quote": "Similarly, about half the debris were put into orbits with inclinations higher than the parent spacecraft, and half into orbits with lower inclinations. Unfortunately, this altitude regime is particularly cluttered with debris from a large number of historical breakups. The event occurred at a high enough altitude that much of the debris from this breakup will remain in orbit for many decades."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c2_orbit1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

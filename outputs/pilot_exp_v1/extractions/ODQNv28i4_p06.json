@@ -1,0 +1,62 @@
+{
+  "text_id": "ODQNv28i4_p06",
+  "extraction": {
+    "events": [
+      {
+        "local_id": "c0_e1",
+        "class": "FragmentationEvent",
+        "slots": {
+          "involvesObject": "c0_o1",
+          "occursInOrbit": "c0_o2",
+          "hasOccurrenceTime": "2014-04-15T00:00:00Z"
+        },
+        "evidence_quote": "The DebriSat test was successfully conducted on 15 April 2014."
+      }
+    ],
+    "entities": [
+      {
+        "local_id": "c0_o1",
+        "class": "SpaceObject",
+        "slots": {
+          "hasObjectName": "DebriSat",
+          "hasLaunchCountry": "USA",
+          "hasMass": 56.0,
+          "hasSize": 294000,
+          "hasOrbit": "c0_o2"
+        }
+      },
+      {
+        "local_id": "c0_o2",
+        "class": "Orbit",
+        "slots": {
+          "hasOrbitType": "LEO"
+        }
+      }
+    ],
+    "causal_assertions": []
+  },
+  "meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "tok": 425,
+        "latency_s": 9.3
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "tok": 63,
+        "latency_s": 1.42
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  }
+}

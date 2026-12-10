@@ -1,0 +1,105 @@
+{
+  "text_id": "ssee_00046",
+  "issue": "ODQNv30i1",
+  "page": 5,
+  "split": "train",
+  "tags": [
+    "DetectionEvent"
+  ],
+  "text": "A qualitative difference exists in the roll-off regions between the two sensors and is the result of the bistatic nature of Goldstone. A quick roll-off is evident in the HUSIR data near the smallest sizes this sensor can each detect due to probability of detection dropping off rapidly. Goldstone exhibits a less-steep roll-off related to peak sensitivity occurring at the beam intersection altitude and gradually decreasing at altitudes above and below. To understand how the OD environment is changing, it is necessary to compare measurements over time. As an example, Figure 3 shows the surface area flux measured by HUSIR 75E and Goldstone pointing A from CY21 to CY25 from 700 km to Radar Measurements continued from page 4 continued on page 6 Figure 2. Cumulative flux versus SEM size comparison for HUSIR and Goldstone in CY2024-25, limited to the main beam overlap of Goldstone’s pointing Y. The shaded regions represent the 2σ uncertainty bounds.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 69,
+        "latency_s": 1.31
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 78,
+        "latency_s": 1.43
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 75,
+        "latency_s": 1.47
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 50,
+        "latency_s": 0.87
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00046",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

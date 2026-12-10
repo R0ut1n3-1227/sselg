@@ -1,0 +1,49 @@
+{
+  "text_id": "ODQNv27i4_p02",
+  "group": "B",
+  "extraction": {
+    "events": [
+      {
+        "local_id": "e1",
+        "class": "FragmentationEvent",
+        "slots": {
+          "affectsObject": "o1",
+          "occursInOrbit": "o2",
+          "hasEventID": "Cosmos 2143",
+          "hasOccurrenceTime": "1985-11-22T00:00:00Z",
+          "hasStartTime": "1985-11-22T00:00:00Z",
+          "hasEndTime": "1985-11-22T00:00:00Z"
+        },
+        "evidence_quote": "The eponymous Strela-3 bus is believed to be identical to that of the Cosmos 1691 (U.S. Satellite Catalog) or Cosmos 1695 (Russian cataloging nomenclature) spacecraft that fragmented on 22 November 1985 after only 43 days on-orbit."
+      }
+    ],
+    "entities": [
+      {
+        "local_id": "o1",
+        "class": "Satellite",
+        "slots": {
+          "hasObjectName": "Strela-3 bus",
+          "hasObjectID": "Cosmos 2143"
+        }
+      },
+      {
+        "local_id": "o2",
+        "class": "Orbit",
+        "slots": {
+          "hasObjectName": "Low Earth Orbit",
+          "hasObjectID": "LEO"
+        }
+      }
+    ],
+    "causal_assertions": []
+  },
+  "meta": {
+    "json_valid": true,
+    "finish_reason": "stop",
+    "error": null,
+    "latency_s": 8.132,
+    "prompt_tokens": 1951,
+    "completion_tokens": 359
+  },
+  "raw_output": "```json\n{\n  \"events\": [\n    {\n      \"local_id\": \"e1\",\n      \"class\": \"FragmentationEvent\",\n      \"slots\": {\n        \"affectsObject\": \"o1\",\n        \"occursInOrbit\": \"o2\",\n        \"hasEventID\": \"Cosmos 2143\",\n        \"hasOccurrenceTime\": \"1985-11-22T00:00:00Z\",\n        \"hasStartTime\": \"1985-11-22T00:00:00Z\",\n        \"hasEndTime\": \"1985-11-22T00:00:00Z\"\n      },\n      \"evidence_quote\": \"The eponymous Strela-3 bus is believed to be identical to that of the Cosmos 1691 (U.S. Satellite Catalog) or Cosmos 1695 (Russian cataloging nomenclature) spacecraft that fragmented on 22 November 1985 after only 43 days on-orbit.\"\n    }\n  ],\n  \"entities\": [\n    {\n      \"local_id\": \"o1\",\n      \"class\": \"Satellite\",\n      \"slots\": {\n        \"hasObjectName\": \"Strela-3 bus\",\n        \"hasObjectID\": \"Cosmos 2143\"\n      }\n    },\n    {\n      \"local_id\": \"o2\",\n      \"class\": \"Orbit\",\n      \"slots\": {\n        \"hasObjectName\": \"Low Earth Orbit\",\n        \"hasObjectID\": \"LEO\"\n      }\n    }\n  ],\n  \"causal_assertions\": []\n}\n```"
+}

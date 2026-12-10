@@ -1,0 +1,85 @@
+{
+  "text_id": "ssee_00642",
+  "issue": "ODQNv22i3",
+  "page": 5,
+  "split": "train",
+  "tags": [],
+  "text": "0 20,000 40,000 60,000 80,000 100,000 120,000 2015 2065 2115 2165 2215 Effective # of Objects (>10 cm, LEO) Year 20‐year Constellation Replenishment BG_exp_PMD 90%, LC_exp_PMD 90%, 8300 spacecraft BG_exp_PMD 90%, LC_exp_PMD 95%, 8300 spacecraft BG_exp_PMD 90%, LC_exp_PMD 99%, 8300 spacecraft BG_exp_PMD 90%, no large constellations +100% +290% +22% Figure 5. Results from LC scenarios where the LCs maintain full operations with spacecraft replenishment for 20 years.The total number of spacecraft in 3 LCs is 8300.The total numbers of catastrophic collisions in 200 years for the 4 curves are (top to bottom) 260,90,34,and 27, respectively.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 73,
+        "latency_s": 1.45
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 89,
+        "latency_s": 1.65
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00642",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "graph_class": "MultiDiGraph",
+  "graph_edges_lossless": 159,
+  "objects_total": 814,
+  "objects_norad": 439,
+  "events_before_coref": 562,
+  "events_after_coref": 553,
+  "coref_groups_multi": 7,
+  "causal_total": 63,
+  "causal_dropped_noendpoint": 6,
+  "measures": 8,
+  "elg_nodes": 62,
+  "elg_edges": 159,
+  "edge_weight_by_type": {
+    "E_pos": 26,
+    "E_inh": 29,
+    "E_seq": 136,
+    "E_state": 5179
+  },
+  "top10_patterns": [
+    {
+      "pattern": "FragmentationEvent⟨SpaceObject⟩",
+      "n_instances": 66
+    },
+    {
+      "pattern": "DetectionEvent⟨SpaceObject⟩",
+      "n_instances": 64
+    },
+    {
+      "pattern": "FragmentationEvent⟨Payload⟩",
+      "n_instances": 48
+    },
+    {
+      "pattern": "OrbitManeuverEvent⟨SpaceObject⟩",
+      "n_instances": 34
+    },
+    {
+      "pattern": "FragmentationEvent⟨RocketBody⟩",
+      "n_instances": 31
+    },
+    {
+      "pattern": "OrbitManeuverEvent⟨Payload⟩[Avoidance]",
+      "n_instances": 29
+    },
+    {
+      "pattern": "FragmentationEvent⟨Satellite⟩",
+      "n_instances": 25
+    },
+    {
+      "pattern": "OrbitManeuverEvent⟨Payload⟩",
+      "n_instances": 22
+    },
+    {
+      "pattern": "DetectionEvent⟨SpaceDebris⟩",
+      "n_instances": 22
+    },
+    {
+      "pattern": "FragmentationEvent⟨SpaceDebris⟩",
+      "n_instances": 18
+    }
+  ]
+}

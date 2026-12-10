@@ -1,0 +1,117 @@
+{
+  "text_id": "ssee_00172",
+  "issue": "ODQNv19i1",
+  "page": 1,
+  "split": "train",
+  "tags": [
+    "OrbitManeuverEvent",
+    "FragmentationEvent",
+    "DetectionEvent",
+    "ResponseMeasure"
+  ],
+  "text": "The PDAM capability allows ground teams to implement a generic, 0.5 m/s debris avoidance maneuver as late as TCA – 3 hours, depending upon Iridium Anomalous Debris Events 2 DRAGONS to Fly on the ISS 2 UKIRT Extends OD Observations into the Infrared Regime 3 Korean Aerospace Research Institute Joins IADC 4 Fiftieth Anniversary of First Intentional Fragmentation Event 5 Solar Cycle Sensitivity Study of Breakup Events in LEO 6 Conference and Workshop Reports 8 Space Missions and Satellite Box Score 10 International Space Station Performs Fourth and Fifth Debris Avoidance Maneuvers of 2014 continued on page 2 This figure depicts the occurrences of debris avoidance maneuvers since the launch of the first module, Zarya, in 1998. The reader is cautioned that the number of maneuvers per year does not lend itself to a single, simple interpretation; rather, the number depends upon Poisson statistical, environmental, and operational factors. 0 1 2 3 4 5 6 1998 1999 2000 2001 2002 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": false,
+        "finish": "stop",
+        "err": null,
+        "retried": true,
+        "tok": 465,
+        "latency_s": 8.41
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 72,
+        "latency_s": 1.52
+      },
+      {
+        "chunk": 2,
+        "json_valid": false,
+        "finish": "stop",
+        "err": null,
+        "retried": true,
+        "tok": 668,
+        "latency_s": 11.97
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 83,
+        "latency_s": 1.54
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 53,
+        "latency_s": 1.03
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00172",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

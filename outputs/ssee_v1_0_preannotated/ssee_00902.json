@@ -1,0 +1,167 @@
+{
+  "text_id": "ssee_00902",
+  "issue": "ODQNv29i1",
+  "page": 5,
+  "split": "test",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent",
+    "TrackingEvent"
+  ],
+  "text": "from HUSIR and Goldstone detections in CY 2023 are shown in Figure 1. The Goldstone detections are differentiated by pointing for each pointing geometry, A through D, and gray points indicate detections from outside a pointing’s main beam overlap. Debris families are evident in this view and similar for both datasets. Notable on-orbit fragmentation events are also highlighted in Figure 1 with black circles. The circles are centered on the altitude and inclination of the parent body at the time of the event. A black rectangle outlines detections associated with the Starlink satelliteconstellation spanning approximately43°–53°inclination. Starlink spacecraft also operate in orbits at 70° and between 97° and 98° inclination. While they do not contribute significantly enough to the detection rates at those altitudes and inclinations to be noticeable as separate populations in these figures, the evolution of their contributions will be monitored in the future. Fragments from the November 2021 Cosmos 1408 breakup near 500 km altitude and 82° inclination, which were prominent in the HUSIR CY 2022 data (ODQN vol. 27, issue 4, pp. 3-6), have mostly decayed and are no longer a significant population. Additional groupings, not labeled, correspond to the sodium-potassium (NaK) family near 65°, and a grouping near 900-1100 km altitude, 82° inclination, which has been identified in previous years and may correspond to a low-velocity shedding event [4].",
+  "link_details": [
+    {
+      "mention": "Starlink satellite constellation",
+      "old_id": "c1_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 64,
+        "latency_s": 1.22
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 367,
+        "latency_s": 6.6
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 76,
+        "latency_s": 1.32
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 109,
+        "latency_s": 1.97
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 74,
+        "latency_s": 1.41
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00902",
+    "b_v1": {
+      "triples": 14,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 14,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 14,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c1_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c1_o1",
+            "occursInOrbit": "c1_o2",
+            "hasOccurrenceTime": null,
+            "hasStartTime": null,
+            "hasEndTime": null
+          },
+          "evidence_quote": "Notable on-orbit fragmentation events are also highlighted in Figure 1 with black circles."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c1_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectName": "Starlink satellite constellation",
+            "hasOrbit": "c1_o2"
+          }
+        },
+        {
+          "local_id": "c1_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

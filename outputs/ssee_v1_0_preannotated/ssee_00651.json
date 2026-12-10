@@ -1,0 +1,107 @@
+{
+  "text_id": "ssee_00651",
+  "issue": "ODQNv23i4",
+  "page": 5,
+  "split": "dev",
+  "tags": [
+    "DetectionEvent",
+    "TrackingEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "In Fig. 6, the radar observations from Fig. 2 – and for CY2014 – are first filtered in altitude and inclination, resulting in a NaK population cluster that is observable in a plot of polarization as a function of RCS. The RCS indicated are for the PP component, which is left-hand circularly polarized since HUSIR transmits right-hand circular polarization. An ad hoc decision boundary, the dashed line in the figure, is constructed by inspection to separate the NaK population from the rest of the objects detected in this altitude and inclination region. Alternately, clustering techniques may be employed that yield similar results as described in [10]. The NaK count rates, after extracting the NaK droplets from the rest of the orbital debris population are shown in Fig. 7 as a function of RCS, along with the Poisson 2σ uncertainties – the uncertainties are indicated by the shaded areas of the same color as the respective count rate for a given calendar year. As noted for the entire orbital debris population, the count rates for the NaK population are stable for the years considered here, and in general are statistically equivalent to each other.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 73,
+        "latency_s": 1.29
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 77,
+        "latency_s": 1.33
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 57,
+        "latency_s": 1.05
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 82,
+        "latency_s": 1.49
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00651",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

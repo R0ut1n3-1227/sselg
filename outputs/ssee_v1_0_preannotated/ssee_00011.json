@@ -1,0 +1,219 @@
+{
+  "text_id": "ssee_00011",
+  "issue": "ODQNv20i3",
+  "page": 6,
+  "split": "test",
+  "tags": [
+    "DetectionEvent"
+  ],
+  "text": "The launch occurred on 5 July 1966 at 2111 GMT. On orbit, the stage (International Designator 1966-059A, SSN # 2289) coasted and demonstrated restart capability as well as successfully completing other engineering tests. During the fourth and fifth revolutions, a deliberate differential pressure test of the stage’s common bulkhead was conducted. The test closed the hydrogen vents while continuing to vent the liquid oxygen tank.",
+  "link_details": [
+    {
+      "mention": "1966-059A",
+      "old_id": "c0_o1",
+      "method": "cospar",
+      "norad": 2289,
+      "cospar": "1966-059A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=88.49min",
+      "global_id": "obj_norad_2289"
+    },
+    {
+      "mention": "c1_o1",
+      "old_id": "c1_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 480,
+        "latency_s": 8.6
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 485,
+        "latency_s": 8.62
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 0,
+      "tok": 125,
+      "latency_s": 2.31
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00011",
+    "b_v1": {
+      "triples": 41,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 2,
+        "entity_typed:SpaceObject": 1,
+        "event_typed:OrbitManeuverEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_l1": {
+      "triples": 41,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 2,
+        "entity_typed:SpaceObject": 1,
+        "event_typed:OrbitManeuverEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_full": {
+      "triples": 41,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 2,
+        "entity_typed:SpaceObject": 1,
+        "event_typed:OrbitManeuverEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 重复ID重命名: c1_o1(Orbit) → c1_o1_x1",
+      "L1 悬空对象引用删除: c0_e1.changesOrbit ['']"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "hasManeuverType": "coasting and demonstrating restart capability",
+            "affectsObject": "obj_norad_2289",
+            "hasOccurrenceTime": "1966-07-05T21:11:00Z",
+            "hasStartTime": "1966-07-05T21:11:00Z",
+            "hasEndTime": "1966-07-05T21:11:00Z",
+            "occursInOrbit": "c0_o2"
+          },
+          "evidence_quote": "On orbit, the stage (International Designator 1966-059A, SSN # 2289) coasted and demonstrated restart capability as well as successfully completing other engineering tests."
+        },
+        {
+          "local_id": "c1_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "c1_o1",
+            "hasManeuverType": "deliberate differential pressure test",
+            "affectsObject": "c1_o1",
+            "hasEndTime": "2023-01-01T00:00:00Z",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z",
+            "hasStartTime": "2023-01-01T00:00:00Z",
+            "involvesObject": "c1_o1",
+            "occursInOrbit": "c1_o1"
+          },
+          "evidence_quote": "During the fourth and fifth revolutions, a deliberate differential pressure test of the stage’s common bulkhead was conducted."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_2289",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 88.49
+          }
+        },
+        {
+          "local_id": "obj_norad_2289",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "1966-059A",
+            "hasOperatorName": "",
+            "hasOrbit": "orbit_norad_2289",
+            "hasLaunchCountry": "",
+            "hasObjectName": "APOLLO 3 (AS-203)"
+          },
+          "_linked": {
+            "norad": 2289,
+            "method": "cospar",
+            "satcat_name": "APOLLO 3 (AS-203)",
+            "object_type": "PAY",
+            "launch_date": "1966-07-05"
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c1_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasOrbit": "c1_o1_x1"
+          }
+        },
+        {
+          "local_id": "c1_o1_x1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "text_id": "ssee_00669",
+  "issue": "ODQNv21i2",
+  "page": 5,
+  "split": "train",
+  "tags": [
+    "OrbitManeuverEvent",
+    "DetectionEvent",
+    "ResponseMeasure"
+  ],
+  "text": "In the first period, the analyst defines the operational orbit and duration (3 years), checks “Station Kept,” and checks “PMD Maneuver.” Selecting the latter option allows the analyst to enter a final orbit and provides, in this example, a robust way to end the computational effort on the operational mission—here, a final orbit of 90-km circular altitude is entered to remove the spacecraft from orbit effectively. The “Requirements Assessments” module then computes the probability of collision, Pc, continued on page 6 CubeSat PMD by Drag Enhancement continued from page 4 Figure 3. Orbital lifetime for CubeSat form factors,modeled using the NASA Orbital Debris Program Office (ODPO) standard propagator. Unless noted otherwise,the orbit’s initial epoch is 17 April 2017,a period of relatively low solar activity,and inclination is 51.6°.The extreme form factors,the 0.5U and 27U chassis,were further modeled to illustrate lifetime variation based on either initial epoch (the high solar activity epoch 1 January 2014) or inclination,in this case a 98° inclination. 10 100 500 550 600 650 700 750 800 nominal orbital lifetime [yr] initial circular orbit altitude [km] 0.5U 0.5U (inc = 98o) 0.5 U (1/1/2014 launch) 1U 3U 6U 12U 27U 27U (inc = 98o) 27U (1/1/2014 launch) 25 year lifetime DAS 2.1 propagation limit for 2017 epoch DAS 2.1 assessment limit for 2017 epoch Figure 4. Post-mission lifetime as a function of A/m ratio. Modulation is due to solar cycle effects over the estimated PMD lifetime.",
+  "link_details": [
+    {
+      "mention": "c0_o1",
+      "old_id": "c0_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "(清理未引用占位轨道 ×1)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 493,
+        "latency_s": 8.69
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 75,
+        "latency_s": 1.36
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 63,
+        "latency_s": 1.13
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 69,
+        "latency_s": 1.29
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 78,
+        "latency_s": 1.41
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00669",
+    "b_v1": {
+      "triples": 18,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 18,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 18,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "c0_o1",
+            "hasManeuverType": "PMD Maneuver",
+            "affectsObject": "c0_o1",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z",
+            "hasStartTime": "2023-01-01T00:00:00Z",
+            "hasEndTime": "2026-01-01T00:00:00Z",
+            "occursInOrbit": "c0_o1"
+          },
+          "evidence_quote": "Selecting the latter option allows the analyst to enter a final orbit and provides, in this example, a robust way to end the computational effort on the operational mission—here, a final orbit of 90-km circular altitude."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasOrbit": "c0_o1",
+            "hasSize": 90,
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

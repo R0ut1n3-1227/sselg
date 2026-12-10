@@ -1,0 +1,378 @@
+{
+  "text_id": "ssee_01094",
+  "issue": "ODQNv26i1",
+  "page": 2,
+  "split": "dev",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent"
+  ],
+  "text": "The three major jumps in fragmentation debris were results of the ASAT test on Fengyun-1C conducted by China in 2007, the accidental collision between Cosmos 2251 and the operational continued on page 3 Figure 4.Historical increase of the cataloged objects based on data available on 1 March 2022.The three upward jumps in fragmentation debris correspond to (1) the ASAT test conducted by China in 2007,(2) the accidental collision between Iridium 33 and Cosmos 2251 in 2009,and (3) the ASAT test conducted by the Russian Federation in November 2021. More Cosmos 1408 fragments are expected to the added to the catalog in the coming weeks and months. Figure 3. Inclinations vs orbital period of the cataloged Cosmos 1408 fragments, based on 17 January 2022 data. Approximately 60% of the fragments have inclinations higher than the inclination of the spacecraft prior to the ASAT test. Cosmos 1408 Break-up continued from page 1 80 81 82 83 84 85 85 90 95 100 105 110 Inclination (deg) Orbital Period (min) 0 2000 4000 6000 8000 10000 12000 14000 16000 18000 20000 22000 24000 26000 1955 1960 1965 1970 1975 1980 1985 1990 1995 2000 2005 2010 2015 2020 2025 Number of Objects Year Total Objects Fragmentation Debris Spacecraft Mission-related Debris Rocket Bodies 1 2 3",
+  "link_details": [
+    {
+      "mention": "Fengyun-1C",
+      "old_id": "c0_o1",
+      "method": "alias",
+      "norad": 25730,
+      "cospar": "1999-025A",
+      "class": "SpaceObject→Payload",
+      "orbit": "SSO/LowEarthOrbit/T=100.88min",
+      "global_id": "obj_norad_25730"
+    },
+    {
+      "mention": "c1_o1",
+      "old_id": "c1_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "Cosmos 1408",
+      "old_id": "c2_o1",
+      "method": "name",
+      "norad": 13552,
+      "cospar": "1982-092A",
+      "class": "SpaceObject→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=87.4min",
+      "global_id": "obj_norad_13552"
+    },
+    {
+      "mention": "Cosmos 2251",
+      "old_id": "c2_o2",
+      "method": "name",
+      "norad": 22675,
+      "cospar": "1993-036A",
+      "class": "SpaceObject→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=100.47min",
+      "global_id": "obj_norad_22675"
+    },
+    {
+      "mention": "ASAT test fragments",
+      "old_id": "c2_o4",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 311,
+        "latency_s": 5.41
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 281,
+        "latency_s": 5.38
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 538,
+        "latency_s": 9.55
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 88,
+        "latency_s": 1.55
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 83,
+        "latency_s": 1.53
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 1,
+      "tok": 301,
+      "latency_s": 5.78
+    }
+  },
+  "repair": {
+    "text_id": "ssee_01094",
+    "b_v1": {
+      "triples": 100,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 3,
+        "entity_typed:Payload": 3,
+        "entity_typed:Orbit": 4,
+        "entity_typed:SpaceObject": 2,
+        "event_typed:FragmentationEvent": 2,
+        "event_typed:CollisionRiskEvent": 1,
+        "event_typed:DetectionEvent": 1,
+        "coercion_failure": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "provenance:ObservationData": 4,
+        "provenance:AssessmentData": 1,
+        "causal_typed:DirectCausalAssertion": 1
+      }
+    },
+    "c_l1": {
+      "triples": 90,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 3,
+        "entity_typed:Payload": 3,
+        "entity_typed:Orbit": 4,
+        "entity_typed:SpaceObject": 2,
+        "event_typed:FragmentationEvent": 2,
+        "event_typed:CollisionRiskEvent": 1,
+        "event_typed:DetectionEvent": 1,
+        "coercion_failure": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "provenance:ObservationData": 4,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "c_full": {
+      "triples": 90,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 3,
+        "entity_typed:Payload": 3,
+        "entity_typed:Orbit": 4,
+        "entity_typed:SpaceObject": 2,
+        "event_typed:FragmentationEvent": 2,
+        "event_typed:CollisionRiskEvent": 1,
+        "event_typed:DetectionEvent": 1,
+        "coercion_failure": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "provenance:ObservationData": 4,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 因果证据无机制词支撑删除: c1 quote='The three major jumps in fragmentation debris were results o'",
+      "L1 非法数值移除: c2_e1.hasCollisionProbability=None",
+      "L1 非法数值移除: c2_e1.hasPredictedMissDistance=None",
+      "L1 非法数值移除: c2_e1.hasCombinedHardBodyRadius=None"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_25730",
+            "hasEndTime": "2007-01-01T00:00:00Z",
+            "hasEventID": "ASAT_test_Fengyun_1C",
+            "hasOccurrenceTime": "2007-01-01T00:00:00Z",
+            "hasStartTime": "2007-01-01T00:00:00Z",
+            "involvesObject": "obj_norad_25730",
+            "occursInOrbit": "c0_o2"
+          },
+          "evidence_quote": "The three major jumps in fragmentation debris were results of the ASAT test on Fengyun-1C conducted by China in 2007"
+        },
+        {
+          "local_id": "c1_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c1_o1",
+            "hasEndTime": "2007-01-01T00:00:00Z",
+            "hasEventID": "ASAT_2007_China",
+            "hasOccurrenceTime": "2007-01-01T00:00:00Z",
+            "hasStartTime": "2007-01-01T00:00:00Z",
+            "involvesObject": "c1_o1",
+            "occursInOrbit": "c1_o2"
+          },
+          "evidence_quote": "the ASAT test conducted by China in 2007"
+        },
+        {
+          "local_id": "c2_e1",
+          "class": "CollisionRiskEvent",
+          "slots": {
+            "hasEncounterID": "Cosmos 1408 and Cosmos 2251 collision",
+            "hasPrimaryObject": "obj_norad_13552",
+            "hasSecondaryObject": "obj_norad_22675",
+            "hasSpatialRelationship": "collision",
+            "occursInOrbit": "c2_o3"
+          },
+          "evidence_quote": "Cosmos 1408 and Cosmos 2251 in 2009"
+        },
+        {
+          "local_id": "c2_e2",
+          "class": "DetectionEvent",
+          "slots": {
+            "affectsObject": "c2_o4",
+            "hasEndTime": null,
+            "hasEventID": "ASAT test fragments",
+            "hasOccurrenceTime": "2021-11",
+            "hasStartTime": null,
+            "involvesObject": "c2_o4",
+            "occursInOrbit": "c2_o5"
+          },
+          "evidence_quote": "More Cosmos 1408 fragments are expected to the added to the catalog in the coming weeks and months"
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_25730",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 100.88
+          }
+        },
+        {
+          "local_id": "obj_norad_25730",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "1999-025A",
+            "hasOrbit": "orbit_norad_25730",
+            "hasObjectName": "FENGYUN 1C"
+          },
+          "_linked": {
+            "norad": 25730,
+            "method": "alias",
+            "satcat_name": "FENGYUN 1C",
+            "object_type": "PAY",
+            "launch_date": "1999-05-10"
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c1_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasOrbit": "c1_o2"
+          }
+        },
+        {
+          "local_id": "c1_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "orbit_norad_13552",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 87.4
+          }
+        },
+        {
+          "local_id": "obj_norad_13552",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "1982-092A",
+            "hasOrbit": "orbit_norad_13552",
+            "hasObjectName": "COSMOS 1408"
+          },
+          "_linked": {
+            "norad": 13552,
+            "method": "name",
+            "satcat_name": "COSMOS 1408",
+            "object_type": "PAY",
+            "launch_date": "1982-09-16"
+          }
+        },
+        {
+          "local_id": "orbit_norad_22675",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 100.47
+          }
+        },
+        {
+          "local_id": "obj_norad_22675",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "1993-036A",
+            "hasOrbit": "orbit_norad_22675",
+            "hasObjectName": "COSMOS 2251"
+          },
+          "_linked": {
+            "norad": 22675,
+            "method": "name",
+            "satcat_name": "COSMOS 2251",
+            "object_type": "PAY",
+            "launch_date": "1993-06-16"
+          }
+        },
+        {
+          "local_id": "c2_o3",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c2_o4",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "ASAT test fragments",
+            "hasOrbit": "c2_o5"
+          }
+        },
+        {
+          "local_id": "c2_o5",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

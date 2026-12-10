@@ -1,0 +1,318 @@
+{
+  "text_id": "ssee_00188",
+  "issue": "ODQNv19i4",
+  "page": 4,
+  "split": "test",
+  "tags": [
+    "FragmentationEvent",
+    "TrackingEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "When President Reagan made the decision to go ahead with the ASAT test, NASA decided to use the event to learn as much as possible about the debris generated. A NASA team composed of Kessler, Dr. Andrew Potter, and John Stanley worked with the DOD to put together a measurement campaign to monitor the results of the ASAT collision. Because the satellite was in a sun-synchronous orbit, it was not ideally placed for optical observations. The only part of U.S. territory where the lighting conditions might work was in Alaska. Potter took JSC’s Lenzar orbital debris telescope aloft in a Learjet flying from Anchorage toward Nome. Meanwhile, Stanley set up a smaller telescope at Circle Hot Springs on the banks of the Yukon River, and a reentry radar on the North Slope, near Barter Island [2].",
+  "link_details": [
+    {
+      "mention": "ASAT_test_1985",
+      "old_id": "c0_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "c1_o1",
+      "old_id": "c1_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "未指定名称的卫星",
+      "old_id": "c2_satellite",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 318,
+        "latency_s": 5.52
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 415,
+        "latency_s": 7.39
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 405,
+        "latency_s": 7.18
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.41
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 1,
+      "tok": 318,
+      "latency_s": 5.7
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00188",
+    "b_v1": {
+      "triples": 56,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 1,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00188/c2_telescope",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1,
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 3,
+        "entity_typed:Orbit": 3,
+        "entity_typed:ObservationSystem": 1,
+        "entity_typed:ObservationData": 1,
+        "event_typed:DebrisRiskEvent": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 2,
+        "provenance:AssessmentData": 1,
+        "causal_typed:DirectCausalAssertion": 1
+      }
+    },
+    "c_l1": {
+      "triples": 57,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 1,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00188/c2_telescope",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1,
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 3,
+        "entity_typed:Orbit": 3,
+        "entity_typed:ObservationSystem": 1,
+        "entity_typed:ObservationData": 1,
+        "event_typed:DebrisRiskEvent": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 2,
+        "provenance:AssessmentData": 1,
+        "causal_typed:DirectCausalAssertion": 1
+      }
+    },
+    "c_full": {
+      "triples": 54,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1,
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 3,
+        "entity_typed:Orbit": 3,
+        "entity_typed:ObservationData": 1,
+        "event_typed:DebrisRiskEvent": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 2,
+        "provenance:AssessmentData": 1,
+        "causal_typed:DirectCausalAssertion": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 1,
+        "formal_ran": true,
+        "p_codes": []
+      },
+      {
+        "k": 1,
+        "n_violations": 1,
+        "formal_ran": true,
+        "p_codes": [],
+        "n_instructions": 1
+      },
+      {
+        "k": 2,
+        "n_violations": 1,
+        "formal_ran": true,
+        "p_codes": [],
+        "n_instructions": 1
+      },
+      {
+        "k": 3,
+        "n_violations": 1,
+        "formal_ran": true,
+        "p_codes": [],
+        "n_instructions": 1
+      },
+      {
+        "k": "prune",
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 R16 补轨道链接: c2_data→c0_o_orbit",
+      "L1 观测系统数据挂载: c2_telescope.generatesData→data_c0_e1（原值 ['c2_data']）",
+      "L2 轮次: targets=['c2_telescope'] finish=stop 3.4s patched=OK",
+      "L2 轮次: targets=['c2_telescope'] finish=stop 3.2s patched=OK",
+      "L2 轮次: targets=['c2_telescope'] finish=stop 3.2s patched=OK",
+      "确定性裁剪: 删实体 ['c2_telescope']（级联清引用）",
+      "确定性裁剪: 删因果 [] 删事件 []; 事件 2→2, 因果 1→1"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "DebrisRiskEvent",
+          "slots": {
+            "affectsObject": "c0_o1",
+            "hasEndTime": "1985-09-13T00:00:00Z",
+            "hasEventID": "ASAT_test_1985",
+            "hasOccurrenceTime": "1985-09-13T00:00:00Z",
+            "hasStartTime": "1985-09-13T00:00:00Z",
+            "involvesObject": "c0_o1",
+            "occursInOrbit": "c0_o_orbit"
+          },
+          "evidence_quote": "When President Reagan made the decision to go ahead with the ASAT test, NASA decided to use the event to learn as much as possible about the debris generated."
+        },
+        {
+          "local_id": "c1_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "involvesObject": "c1_o1",
+            "occursInOrbit": "c1_o2",
+            "hasOccurrenceTime": "2007-01-11T00:00:00Z"
+          },
+          "evidence_quote": "Andrew Potter, and John Stanley worked with the DOD to put together a measurement campaign to monitor the results of the ASAT collision."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "ASAT_test_1985",
+            "hasOrbit": "c0_o_orbit"
+          }
+        },
+        {
+          "local_id": "c0_o_orbit",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c1_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasOrbit": "c1_o2"
+          }
+        },
+        {
+          "local_id": "c1_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c2_satellite",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectName": "未指定名称的卫星",
+            "hasOrbit": "c2_orbit"
+          }
+        },
+        {
+          "local_id": "c2_orbit",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "sun-synchronous"
+          }
+        },
+        {
+          "local_id": "c2_data",
+          "class": "ObservationData",
+          "slots": {
+            "hasOrbit": "c0_o_orbit"
+          }
+        }
+      ],
+      "causal_assertions": [
+        {
+          "local_id": "c1",
+          "class": "DirectCausalAssertion",
+          "cause": "c0_e1",
+          "effect": "c1_e1",
+          "slots": {
+            "hasCausalMechanism": "NASA decided to use the event to learn as much as possible about the debris generated.",
+            "hasCausalConfidence": 0.9
+          },
+          "evidence_quote": "When President Reagan made the decision to go ahead with the ASAT test, NASA decided to use the event to learn as much as possible about the debris generated."
+        }
+      ]
+    }
+  }
+}

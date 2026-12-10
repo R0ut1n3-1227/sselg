@@ -1,0 +1,176 @@
+{
+  "text_id": "ssee_00396",
+  "issue": "ODQNv21i1",
+  "page": 1,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "TrackingEvent"
+  ],
+  "text": "The Indian Radar Imaging Satellite (RISAT)-1 Earth observation satellite experienced a fragmentation event on 30 September 2016 between 2:00 and 6:00 GMT due to an unknown cause. The spacecraft (International Designator 2012-017A, U.S. Strategic Command [USSTRATCOM] Space Surveillance Network [SSN] catalog number 38248), operated by the Indian Space Research Organization (ISRO), carries a C-band microwave synthetic aperture radar. The spacecraft had been on-orbit 4.4 years and was in a 97.6° inclination, 543 by 539 km orbit at the time of the event.",
+  "link_details": [
+    {
+      "mention": "2012-017A",
+      "old_id": "c0_o1",
+      "method": "cospar",
+      "norad": 38248,
+      "cospar": "2012-017A",
+      "class": "Satellite→Payload",
+      "orbit": "SSO/LowEarthOrbit/T=89.47min",
+      "global_id": "obj_norad_38248"
+    },
+    {
+      "mention": "38248",
+      "old_id": "c1_o1",
+      "method": "norad",
+      "norad": 38248,
+      "merged_into": "obj_norad_38248"
+    },
+    {
+      "mention": "(清理未引用占位轨道 ×1)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 355,
+        "latency_s": 6.36
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 366,
+        "latency_s": 6.66
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00396",
+    "b_v1": {
+      "triples": 24,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 24,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 24,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_38248",
+            "hasEndTime": "2016-09-30T06:00:00Z",
+            "hasEventID": "fragmentation_event_risat_1",
+            "hasOccurrenceTime": "2016-09-30T02:00:00Z",
+            "hasStartTime": "2016-09-30T02:00:00Z",
+            "occursInOrbit": "c0_o_orbit"
+          },
+          "evidence_quote": "The Indian Radar Imaging Satellite (RISAT)-1 Earth observation satellite experienced a fragmentation event on 30 September 2016 between 2:00 and 6:00 GMT due to an unknown cause."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_38248",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 89.47
+          }
+        },
+        {
+          "local_id": "obj_norad_38248",
+          "class": "Payload",
+          "slots": {
+            "hasLaunchCountry": "India",
+            "hasObjectID": "2012-017A",
+            "hasObjectName": "RISAT-1",
+            "hasOperatorName": "Indian Space Research Organisation",
+            "hasOrbit": "orbit_norad_38248"
+          },
+          "_linked": {
+            "norad": 38248,
+            "method": "cospar",
+            "satcat_name": "RISAT-1",
+            "object_type": "PAY",
+            "launch_date": "2012-04-26"
+          }
+        },
+        {
+          "local_id": "c0_o_orbit",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

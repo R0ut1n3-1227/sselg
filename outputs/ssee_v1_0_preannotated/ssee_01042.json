@@ -1,0 +1,141 @@
+{
+  "text_id": "ssee_01042",
+  "issue": "ODQNv19i4",
+  "page": 2,
+  "split": "test",
+  "tags": [
+    "DetectionEvent"
+  ],
+  "text": "MCAT Achieves Second First Light (a.k.a. Science First Light) On 25 August 2015, “scientific first light” was achieved with the 1.3 m Meter Class Autonomous Telescope (MCAT) on Ascension Island when the first digital images were captured with a science-grade optical CCD camera. A fast-readout Finger Lakes Instrumentation (FLI) camera was employed to image the first astronomical object, NGC 6302, a southern hemisphere planetary nebula known as the Bug Nebula (see figure). This follows the successful deployment and MCAT’s “engineering first light” on 2 June 2015, when the first photons of light were captured by human eye through an eyepiece, and has ushered in a new era of optical research by the NASA Orbital Debris Program Office’s (OPDO) Optical Measurements Group.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 385,
+        "latency_s": 6.93
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 81,
+        "latency_s": 1.49
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.47
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_01042",
+    "b_v1": {
+      "triples": 13,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 1,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_01042/c0_o1",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ObservationSystem": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 12,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ObservationSystem": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 12,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ObservationSystem": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 类型错配引用移除: c0_e1.involvesObject c0_o1(ObservationSystem 非 SpaceObject 族)",
+      "L1 观测系统数据挂载: c0_o1.generatesData→data_c0_e1（原值 ['c0_e1']）"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "occursInOrbit": "c0_o1",
+            "hasOccurrenceTime": "2015-08-25T00:00:00Z"
+          },
+          "evidence_quote": "On 25 August 2015, “scientific first light” was achieved with the 1.3 m Meter Class Autonomous Telescope (MCAT) on Ascension Island when the first digital images were captured with a science-grade optical CCD camera."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "ObservationSystem",
+          "slots": {
+            "generatesData": "data_c0_e1",
+            "hasLocation": "Ascension Island"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

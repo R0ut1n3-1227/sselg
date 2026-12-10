@@ -1,0 +1,398 @@
+{
+  "text_id": "ssee_00392",
+  "issue": "ODQNv24i4",
+  "page": 1,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent",
+    "TrackingEvent"
+  ],
+  "text": "2018-2019 2 Updated Solar Cycle Predictions for OD Modeling 4 Conference and Meeting Reports 7 Abstracts from NASA Orbital Debris Program Office 8 Upcoming Meetings 10 ODPO Celebrates ISS20 2 Space Missions and Satellite Box Score 12 The Space Force’s 18th Space Control Squadron (18 SPCS) announced the detection of the breakup of mission-related debris associated with a Japanese H-2A launch vehicle upper stage on 12 July 2020. The detection was made via data collected by the U.S. Space Command (USSPACECOM) Space Surveillance Network (SSN). The parent object of the breakup (International Designator 2018-084C, SSN# 43673) was an H-2A upper stage halfcylindrical fairing cover associated with the GOSAT-2 mission, which was launched on 29 October 2018. The orbit of 2018-084C at the time of breakup was 643 x 595 km, with an inclination of 97.89 degrees. Based on 18 SPCS’ data and analysis, the GOSAT-2 mission released three mission-related debris during deployment of the payloads. They included the fairing adapter (2018-084E, SSN# 43675) and two identical cylindrical fairing halves (SSN# 43673 and 2018-084D, SSN# 43674). Another small fragment (2018-084A, SSN# 43671) was also detected, but it rapidly decayed and reentered inAugust 2019. Figure 1.Gabbard diagram of the 2018-084C breakup fragments.Approximate epoch is the end of September 2020.The apogee (black diamond) and perigee (black triangle) altitudes of the parent object,2018-084C,are also shown. continued on page 2",
+  "link_details": [
+    {
+      "mention": "H-2A launch vehicle upper stage",
+      "old_id": "c1_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "2018-084C",
+      "old_id": "c3_o1",
+      "method": "cospar",
+      "norad": 43673,
+      "cospar": "2018-084C",
+      "class": "SpaceObject→SpaceDebris",
+      "orbit": "SSO/LowEarthOrbit/T=92.19min",
+      "global_id": "obj_norad_43673"
+    },
+    {
+      "mention": "GOSAT-2",
+      "old_id": "c4_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "2018-084A",
+      "old_id": "c5_o1",
+      "method": "cospar",
+      "norad": 43671,
+      "cospar": "2018-084A",
+      "class": "SpaceDebris",
+      "orbit": "SSO/LowEarthOrbit/T=90.67min",
+      "global_id": "obj_norad_43671"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 6,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 62,
+        "latency_s": 1.11
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 347,
+        "latency_s": 6.34
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 331,
+        "latency_s": 5.67
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 408,
+        "latency_s": 7.47
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 297,
+        "latency_s": 5.3
+      },
+      {
+        "chunk": 5,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 328,
+        "latency_s": 5.9
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 3,
+      "tok": 751,
+      "latency_s": 14.07
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00392",
+    "b_v1": {
+      "triples": 131,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 1,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00392/c2_o1",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {
+        "precedesEvent": 9,
+        "followsEvent": 9,
+        "overlapsWithEvent": 2,
+        "causesEvent": 3
+      },
+      "map_stats": {
+        "entity_typed:SpaceDebris": 3,
+        "entity_typed:Orbit": 5,
+        "entity_typed:ObservationSystem": 1,
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:Satellite": 1,
+        "event_typed:FragmentationEvent": 3,
+        "event_typed:DetectionEvent": 2,
+        "provenance:ObservationData": 5,
+        "causal_typed:DirectCausalAssertion": 3
+      }
+    },
+    "c_l1": {
+      "triples": 100,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 9,
+        "followsEvent": 9,
+        "overlapsWithEvent": 2
+      },
+      "map_stats": {
+        "entity_typed:SpaceDebris": 3,
+        "entity_typed:Orbit": 5,
+        "entity_typed:ObservationSystem": 1,
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:Satellite": 1,
+        "event_typed:FragmentationEvent": 3,
+        "event_typed:DetectionEvent": 2,
+        "provenance:ObservationData": 5
+      }
+    },
+    "c_full": {
+      "triples": 100,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 9,
+        "followsEvent": 9,
+        "overlapsWithEvent": 2
+      },
+      "map_stats": {
+        "entity_typed:SpaceDebris": 3,
+        "entity_typed:Orbit": 5,
+        "entity_typed:ObservationSystem": 1,
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:Satellite": 1,
+        "event_typed:FragmentationEvent": 3,
+        "event_typed:DetectionEvent": 2,
+        "provenance:ObservationData": 5
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 因果证据无机制词支撑删除: c1 quote='The parent object of the breakup (International Designator 2'",
+      "L1 因果证据无机制词支撑删除: c2 quote='the GOSAT-2 mission released three mission-related debris du'",
+      "L1 因果证据无机制词支撑删除: c3 quote='Another small fragment (2018-084A, SSN# 43671) was also dete'",
+      "L1 类型错配引用移除: c2_e1.involvesObject c2_o1(ObservationSystem 非 SpaceObject 族)",
+      "L1 观测系统数据挂载: c2_o1.generatesData→data_c1_e1（原值 ['c2_e1']）"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c1_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c1_o1",
+            "hasEndTime": "2020-07-12T00:00:00Z",
+            "hasEventID": "fragmentation_event_2020_july_12",
+            "hasOccurrenceTime": "2020-07-12T00:00:00Z",
+            "hasStartTime": "2020-07-12T00:00:00Z",
+            "involvesObject": "c1_o1",
+            "occursInOrbit": "c1_o2"
+          },
+          "evidence_quote": "The Space Force’s 18th Space Control Squadron (18 SPCS) announced the detection of the breakup of mission-related debris associated with a Japanese H-2A launch vehicle upper stage on 12 July 2020."
+        },
+        {
+          "local_id": "c2_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "occursInOrbit": "c2_o2",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z"
+          },
+          "evidence_quote": "The detection was made via data collected by the U.S. Space Command (USSPACECOM) Space Surveillance Network (SSN)."
+        },
+        {
+          "local_id": "c3_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_43673",
+            "hasEndTime": "2018-10-29T00:00:00Z",
+            "hasEventID": "2018-084C",
+            "hasOccurrenceTime": "2018-10-29T00:00:00Z",
+            "hasStartTime": "2018-10-29T00:00:00Z",
+            "involvesObject": "obj_norad_43673",
+            "occursInOrbit": "c3_o2"
+          },
+          "evidence_quote": "The parent object of the breakup (International Designator 2018-084C, SSN# 43673) was an H-2A upper stage halfcylindrical fairing cover associated with the GOSAT-2 mission, which was launched on 29 October 2018."
+        },
+        {
+          "local_id": "c4_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c4_o1",
+            "hasEndTime": "2018-01-01T00:00:00Z",
+            "hasEventID": "GOSAT-2 mission debris release",
+            "hasOccurrenceTime": "2018-01-01T00:00:00Z",
+            "hasStartTime": "2018-01-01T00:00:00Z",
+            "involvesObject": "c4_o1",
+            "occursInOrbit": "c4_o2"
+          },
+          "evidence_quote": "the GOSAT-2 mission released three mission-related debris during deployment of the payloads."
+        },
+        {
+          "local_id": "c5_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "affectsObject": "obj_norad_43671",
+            "hasEndTime": "2019-08-01T00:00:00Z",
+            "hasEventID": "2018-084A",
+            "hasOccurrenceTime": "2018-01-01T00:00:00Z",
+            "hasStartTime": "2018-01-01T00:00:00Z",
+            "involvesObject": "obj_norad_43671",
+            "occursInOrbit": "c5_o2"
+          },
+          "evidence_quote": "Another small fragment (2018-084A, SSN# 43671) was also detected, but it rapidly decayed and reentered in August 2019."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c1_o1",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasLaunchCountry": "Japan",
+            "hasObjectID": "H-2A launch vehicle upper stage",
+            "hasOrbit": "c1_o2"
+          }
+        },
+        {
+          "local_id": "c1_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c2_o1",
+          "class": "ObservationSystem",
+          "slots": {
+            "generatesData": "data_c1_e1",
+            "hasLocation": "U.S."
+          }
+        },
+        {
+          "local_id": "c2_o2",
+          "class": "Orbit",
+          "slots": {}
+        },
+        {
+          "local_id": "orbit_norad_43673",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 92.19
+          }
+        },
+        {
+          "local_id": "obj_norad_43673",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasLaunchCountry": "Japan",
+            "hasMass": null,
+            "hasObjectID": "2018-084C",
+            "hasObjectName": "H-2A DEB",
+            "hasOperatorName": "JAXA",
+            "hasOrbit": "orbit_norad_43673",
+            "hasSize": null
+          },
+          "_linked": {
+            "norad": 43673,
+            "method": "cospar",
+            "satcat_name": "H-2A DEB",
+            "object_type": "DEB",
+            "launch_date": "2018-10-29"
+          }
+        },
+        {
+          "local_id": "c3_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c4_o1",
+          "class": "Satellite",
+          "slots": {
+            "hasObjectID": "GOSAT-2",
+            "hasOrbit": "c4_o2"
+          }
+        },
+        {
+          "local_id": "c4_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "orbit_norad_43671",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 90.67
+          }
+        },
+        {
+          "local_id": "obj_norad_43671",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasObjectID": "2018-084A",
+            "hasOrbit": "orbit_norad_43671",
+            "hasObjectName": "H-2A DEB"
+          },
+          "_linked": {
+            "norad": 43671,
+            "method": "cospar",
+            "satcat_name": "H-2A DEB",
+            "object_type": "PAY",
+            "launch_date": "2018-10-29"
+          }
+        },
+        {
+          "local_id": "c5_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

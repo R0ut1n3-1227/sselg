@@ -1,0 +1,87 @@
+{
+  "text_id": "ssee_01046",
+  "issue": "ODQNv21i2",
+  "page": 13,
+  "split": "train",
+  "tags": [
+    "ResponseMeasure"
+  ],
+  "text": "www.orbitaldebris.jsc.nasa.gov 13 25-29 September 2017: 68th International Astronautical Congress (IAC), Adelaide, Australia The IAC will return toAustralia in 2017, with a theme of “Unlocking imagination, fostering innovation and strengthening security.” The IAA will again organize the Symposium On Space Debris during the congress. Nine sessions are planned to cover all aspects of orbital debris activities,including measurements, modeling, hypervelocity impact, mitigation, remediation, and policy/ legal/economic challenges for environment management. An additional joint session with the Symposium on Small Satellite Missions is under consideration. The abstract submission deadline passed on 28 February 2017.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 78,
+        "latency_s": 1.45
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 80,
+        "latency_s": 1.52
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_01046",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

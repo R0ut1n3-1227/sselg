@@ -1,0 +1,631 @@
+{
+  "text_id": "ssee_01103",
+  "issue": "ODQNv18i4",
+  "page": 1,
+  "split": "train",
+  "tags": [
+    "OrbitManeuverEvent",
+    "FragmentationEvent",
+    "TrackingEvent",
+    "ApproachEvent",
+    "ResponseMeasure"
+  ],
+  "text": "The other two breakups were both auxiliary motor (sistema obespecheniya zapuska [SOZ]) units from separate Proton Block DM fourth stages (see Figures 1 and 2). These motors have a long history of fragmentations. These were the 42nd and 43rd breakups of this class of object over its history and the 3rd and 4th to breakup just this year alone. The SOZ provide three-axis control and ullage to the Block DM during coast, and are routinely ejected after the Block DM stage ignites for the final time. On 9 July, an SL-12 Aux motor (International Designator 2010-007G, SSN# 36406) fragmented Former ODPO Chief Scientist Nicholas Johnson Receives Order of Gagarin 2 Recent Impact Damage Observed on ISS 3 Comet Siding Spring's Shift from Impact Hazard to Scientific Opportunity 4 Abstracts from the NASA ODPO 6 Conference and Workshop Reports 10 Space Missions and Satellite Box Score 12 International Space Station Performs Third Debris Avoidance Maneuver of 2014 continued on page 2 In mid-July, the International Space Station (ISS) performed a maneuver to avoid the close approach of a debris fragment from a Breeze-M upper stage that exploded in 2012 (ODQN, Vol. 17, Issue 1, pp. 1-2). This was the 19th ISS collision avoidance maneuver since 1999, and the third performed in 2014 (ODQN, Vol. 18, Issue 2, p. 1). The offending fragment (International Designator 2012-044BJ, U.S. Strategic Command [USSTRATCOM] Space Surveillance Network [SSN] catalog number 38925), was about 15-20 cm in size based on its radar cross section, but had a decay rate estimated to be about 250 times greater than the ISS’s decay rate, making predictions very difficult. The time of closest approach was 23 July 2014 at 13:16 GMT. The probability of collision without the maneuver was estimated to be about 1 in 500.",
+  "link_details": [
+    {
+      "mention": "SOZ_unit",
+      "old_id": "c0_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "2010-007G",
+      "old_id": "c2_o1",
+      "method": "cospar",
+      "norad": 36406,
+      "cospar": "2010-007G",
+      "class": "SpaceObject→RocketBody",
+      "orbit": "HEO/EarthOrbit/T=340.35min",
+      "global_id": "obj_norad_36406"
+    },
+    {
+      "mention": "ISS",
+      "old_id": "c4_o2",
+      "method": "alias",
+      "norad": 25544,
+      "cospar": "1998-067A",
+      "class": "SpaceObject→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=92.93min",
+      "global_id": "obj_norad_25544"
+    },
+    {
+      "mention": "Breeze-M upper stage debris",
+      "old_id": "c4_o3",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "ISS",
+      "old_id": "c5_o1",
+      "method": "alias",
+      "norad": 25544,
+      "merged_into": "obj_norad_25544"
+    },
+    {
+      "mention": "2012-044BJ",
+      "old_id": "c5_o2",
+      "method": "cospar",
+      "norad": 38925,
+      "cospar": "2012-044BJ",
+      "class": "SpaceDebris",
+      "orbit": "LEO/LowEarthOrbit/T=89.23min",
+      "global_id": "obj_norad_38925"
+    },
+    {
+      "mention": "38925",
+      "old_id": "c6_o1",
+      "method": "norad",
+      "norad": 38925,
+      "merged_into": "obj_norad_38925"
+    },
+    {
+      "mention": "未命名物体",
+      "old_id": "c7_o2",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "(清理未引用占位轨道 ×2)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 8,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 284,
+        "latency_s": 5.0
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 179,
+        "latency_s": 3.15
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 505,
+        "latency_s": 9.35
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 214,
+        "latency_s": 3.87
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 617,
+        "latency_s": 11.29
+      },
+      {
+        "chunk": 5,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 328,
+        "latency_s": 5.86
+      },
+      {
+        "chunk": 6,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 237,
+        "latency_s": 4.57
+      },
+      {
+        "chunk": 7,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 322,
+        "latency_s": 5.75
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 3,
+      "tok": 415,
+      "latency_s": 8.22
+    }
+  },
+  "repair": {
+    "text_id": "ssee_01103",
+    "b_v1": {
+      "triples": 169,
+      "formal_ran": false,
+      "p_codes": [
+        "P16",
+        "P18"
+      ],
+      "formal_error": "Formal RDF input refused: P16-P18: https://w3id.org/tc-sssao/inst/ssee_01103/c7_e1: invalid cardinality for https://w3id.org/tc-sssao#hasPrimaryObject: 0; P16-P18: https://w3id.org/tc-sssao/inst/ssee_01103/c7_e1: invalid cardinality for https://w3id.org/tc-sssao#hasSecondaryObject: 0",
+      "n_violations": 3,
+      "violations_by_shape": {
+        "CollisionRiskEventSpatialPairShape": 2,
+        "EventDataEvidenceShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "EventDataEvidenceShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_01103/e2",
+          "message": "空间事件缺少数据证据（detectedFromData 或 supportedByData）",
+          "path": null,
+          "value": "https://w3id.org/tc-sssao/inst/ssee_01103/e2",
+          "severity": "Violation"
+        },
+        {
+          "shape": "CollisionRiskEventSpatialPairShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_01103/c7_e1",
+          "message": "碰撞风险事件的主要目标（hasPrimaryObject）必须恰好一个且为 IRI",
+          "path": "hasPrimaryObject",
+          "value": null,
+          "severity": "Violation"
+        },
+        {
+          "shape": "CollisionRiskEventSpatialPairShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_01103/c7_e1",
+          "message": "碰撞风险事件的次要目标（hasSecondaryObject）必须恰好一个且为 IRI",
+          "path": "hasSecondaryObject",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {
+        "precedesEvent": 14,
+        "followsEvent": 14,
+        "causesEvent": 3
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 2,
+        "entity_typed:Orbit": 3,
+        "entity_typed:EarthOrbit": 1,
+        "entity_typed:RocketBody": 1,
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:Payload": 1,
+        "entity_typed:SpaceDebris": 2,
+        "event_typed:FragmentationEvent": 2,
+        "event_typed:ResponseMeasure": 1,
+        "event_typed:OrbitManeuverEvent": 2,
+        "event_typed:CollisionRiskEvent": 2,
+        "provenance:ObservationData": 7,
+        "provenance:AssessmentData": 2,
+        "causal_typed:IndirectCausalAssertion": 1,
+        "causal_typed:DirectCausalAssertion": 1,
+        "causal_typed:InhibitingCausalAssertion": 1
+      }
+    },
+    "c_l1": {
+      "triples": 168,
+      "formal_ran": false,
+      "p_codes": [
+        "P16",
+        "P18"
+      ],
+      "formal_error": "Formal RDF input refused: P16-P18: https://w3id.org/tc-sssao/inst/ssee_01103/c7_e1: invalid cardinality for https://w3id.org/tc-sssao#hasPrimaryObject: 0; P16-P18: https://w3id.org/tc-sssao/inst/ssee_01103/c7_e1: invalid cardinality for https://w3id.org/tc-sssao#hasSecondaryObject: 0",
+      "n_violations": 2,
+      "violations_by_shape": {
+        "CollisionRiskEventSpatialPairShape": 2
+      },
+      "violation_details": [
+        {
+          "shape": "CollisionRiskEventSpatialPairShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_01103/c7_e1",
+          "message": "碰撞风险事件的主要目标（hasPrimaryObject）必须恰好一个且为 IRI",
+          "path": "hasPrimaryObject",
+          "value": null,
+          "severity": "Violation"
+        },
+        {
+          "shape": "CollisionRiskEventSpatialPairShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_01103/c7_e1",
+          "message": "碰撞风险事件的次要目标（hasSecondaryObject）必须恰好一个且为 IRI",
+          "path": "hasSecondaryObject",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {
+        "precedesEvent": 14,
+        "followsEvent": 14,
+        "causesEvent": 3
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 2,
+        "entity_typed:Orbit": 3,
+        "entity_typed:EarthOrbit": 1,
+        "entity_typed:RocketBody": 1,
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:Payload": 1,
+        "entity_typed:SpaceDebris": 2,
+        "event_typed:FragmentationEvent": 2,
+        "event_typed:ResponseMeasure": 1,
+        "event_typed:OrbitManeuverEvent": 2,
+        "event_typed:CollisionRiskEvent": 2,
+        "provenance:ObservationData": 7,
+        "provenance:AssessmentData": 2,
+        "causal_typed:IndirectCausalAssertion": 1,
+        "causal_typed:DirectCausalAssertion": 1,
+        "causal_typed:InhibitingCausalAssertion": 1
+      }
+    },
+    "c_full": {
+      "triples": 169,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 14,
+        "followsEvent": 14,
+        "causesEvent": 3
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 2,
+        "entity_typed:Orbit": 3,
+        "entity_typed:EarthOrbit": 1,
+        "entity_typed:RocketBody": 1,
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:Payload": 1,
+        "entity_typed:SpaceDebris": 2,
+        "event_typed:FragmentationEvent": 2,
+        "event_typed:ResponseMeasure": 1,
+        "event_typed:OrbitManeuverEvent": 2,
+        "event_typed:CollisionRiskEvent": 2,
+        "provenance:ObservationData": 7,
+        "provenance:AssessmentData": 2,
+        "causal_typed:IndirectCausalAssertion": 1,
+        "causal_typed:DirectCausalAssertion": 1,
+        "causal_typed:InhibitingCausalAssertion": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 2,
+        "formal_ran": false,
+        "p_codes": [
+          "P16",
+          "P18"
+        ]
+      },
+      {
+        "k": 1,
+        "n_violations": 2,
+        "formal_ran": false,
+        "p_codes": [
+          "P16",
+          "P18"
+        ],
+        "n_instructions": 2
+      },
+      {
+        "k": 2,
+        "n_violations": 1,
+        "formal_ran": false,
+        "p_codes": [
+          "P16",
+          "P18"
+        ],
+        "n_instructions": 2
+      },
+      {
+        "k": 3,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": [],
+        "n_instructions": 2
+      }
+    ],
+    "repair_log": [
+      "L1 因果证据锚定放宽(端点证据含机制词): c1",
+      "L1 因果证据锚定放宽(端点证据含机制词): c3",
+      "L1 非法数值移除: c4_e2.hasCollisionProbability=None",
+      "L1 非法数值移除: c4_e2.hasPredictedMissDistance=None",
+      "L1 非法数值移除: c4_e2.hasCombinedHardBodyRadius=None",
+      "L1 非法数值移除: c7_e1.hasPredictedMissDistance=None",
+      "L1 非法数值移除: c7_e1.hasCombinedHardBodyRadius=None",
+      "L1 数值无原文出处删除: c7_e1.hasCollisionProbability=0.002",
+      "L2 轮次: targets=['c7_e1'] finish=stop 2.8s patched=OK",
+      "L1 因果证据锚定放宽(端点证据含机制词): c1",
+      "L1 因果证据锚定放宽(端点证据含机制词): c3",
+      "L2 轮次: targets=['c7_e1'] finish=stop 3.5s patched=OK",
+      "L1 因果证据锚定放宽(端点证据含机制词): c1",
+      "L1 因果证据锚定放宽(端点证据含机制词): c3",
+      "L2 轮次: targets=['c7_e1'] finish=stop 3.3s patched=OK",
+      "L1 因果证据锚定放宽(端点证据含机制词): c1",
+      "L1 因果证据锚定放宽(端点证据含机制词): c3"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c0_o1",
+            "hasEndTime": "2023-01-01T00:00:00Z",
+            "hasEventID": "fragmentation_event_1",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z",
+            "hasStartTime": "2023-01-01T00:00:00Z",
+            "involvesObject": "c0_o1",
+            "occursInOrbit": "c0_orbit1"
+          },
+          "evidence_quote": "These motors have a long history of fragmentations."
+        },
+        {
+          "local_id": "c2_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_36406",
+            "hasEndTime": "2010-07-09T00:00:00Z",
+            "hasEventID": "2010-007G",
+            "hasOccurrenceTime": "2010-07-09T00:00:00Z",
+            "hasStartTime": "2010-07-09T00:00:00Z",
+            "involvesObject": "obj_norad_36406"
+          },
+          "evidence_quote": "On 9 July, an SL-12 Aux motor (International Designator 2010-007G, SSN# 36406) fragmented"
+        },
+        {
+          "local_id": "c3_e1",
+          "class": "ResponseMeasure",
+          "slots": {
+            "hasMeasureType": "避碰措施",
+            "respondsToEvent": "c4_e2"
+          },
+          "evidence_quote": "International Space Station Performs Third Debris Avoid"
+        },
+        {
+          "local_id": "c4_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "c4_o1",
+            "hasManeuverType": "avoidance",
+            "affectsObject": "obj_norad_25544",
+            "hasEndTime": "2014-07-15T00:00:00Z",
+            "hasOccurrenceTime": "2014-07-15T00:00:00Z",
+            "hasStartTime": "2014-07-15T00:00:00Z",
+            "occursInOrbit": "c4_o1"
+          },
+          "evidence_quote": "In mid-July, the International Space Station (ISS) performed a maneuver to avoid the close approach of a debris fragment from a Breeze-M upper stage that exploded in 2012"
+        },
+        {
+          "local_id": "c4_e2",
+          "class": "CollisionRiskEvent",
+          "slots": {
+            "hasEncounterID": "encounter1",
+            "hasPrimaryObject": "obj_norad_25544",
+            "hasSecondaryObject": "c4_o3",
+            "hasSpatialRelationship": "close approach",
+            "affectsObject": "obj_norad_25544",
+            "hasEndTime": "2014-07-15T00:00:00Z",
+            "hasOccurrenceTime": "2014-07-15T00:00:00Z",
+            "hasStartTime": "2014-07-15T00:00:00Z",
+            "occursInOrbit": "c4_o1"
+          },
+          "evidence_quote": "In mid-July, the International Space Station (ISS) performed a maneuver to avoid the close approach of a debris fragment from a Breeze-M upper stage that exploded in 2012"
+        },
+        {
+          "local_id": "c5_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "obj_norad_25544",
+            "hasManeuverType": "collision avoidance",
+            "affectsObject": "obj_norad_25544",
+            "hasOccurrenceTime": "2014-01-01T00:00:00Z",
+            "hasStartTime": "2014-01-01T00:00:00Z",
+            "hasEndTime": "2014-01-01T00:00:00Z",
+            "occursInOrbit": "obj_norad_25544"
+          },
+          "evidence_quote": "This was the 19th ISS collision avoidance maneuver since 1999, and the third performed in 2014"
+        },
+        {
+          "local_id": "c7_e1",
+          "class": "CollisionRiskEvent",
+          "slots": {
+            "hasEncounterID": "ISS_closest_approach_2014",
+            "hasOccurrenceTime": "2014-07-23T13:16:00Z",
+            "involvesObject": [
+              "obj_norad_25544"
+            ],
+            "occursInOrbit": "c7_o_orbit",
+            "hasPrimaryObject": "obj_norad_25544",
+            "hasSecondaryObject": "obj_norad_38925"
+          },
+          "evidence_quote": "The probability of collision without the maneuver was estimated to be about 1 in 500."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "SOZ_unit",
+            "hasOrbit": "c0_orbit1"
+          }
+        },
+        {
+          "local_id": "c0_orbit1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "orbit_norad_36406",
+          "class": "EarthOrbit",
+          "slots": {
+            "hasOrbitType": "HEO",
+            "hasOrbitalPeriod": 340.35
+          }
+        },
+        {
+          "local_id": "obj_norad_36406",
+          "class": "RocketBody",
+          "slots": {
+            "hasObjectID": "2010-007G",
+            "hasOperatorName": "未提供",
+            "hasOrbit": "orbit_norad_36406",
+            "hasObjectName": "SL-12 R/B(AUX MOTOR)"
+          },
+          "_linked": {
+            "norad": 36406,
+            "method": "cospar",
+            "satcat_name": "SL-12 R/B(AUX MOTOR)",
+            "object_type": "R/B",
+            "launch_date": "2010-03-01"
+          }
+        },
+        {
+          "local_id": "c4_o1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "orbit_norad_25544",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 92.93
+          }
+        },
+        {
+          "local_id": "obj_norad_25544",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "1998-067A",
+            "hasOrbit": "orbit_norad_25544",
+            "hasObjectName": "ISS (ZARYA)"
+          },
+          "_linked": {
+            "norad": 25544,
+            "method": "alias",
+            "satcat_name": "ISS (ZARYA)",
+            "object_type": "PAY",
+            "launch_date": "1998-11-20"
+          }
+        },
+        {
+          "local_id": "c4_o3",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasObjectID": "Breeze-M upper stage debris",
+            "hasOrbit": "c4_o1"
+          }
+        },
+        {
+          "local_id": "orbit_norad_38925",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 89.23
+          }
+        },
+        {
+          "local_id": "obj_norad_38925",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasObjectName": "BREEZE-M DEB",
+            "hasObjectID": "2012-044BJ",
+            "hasLaunchCountry": "U.S.",
+            "hasOrbit": "orbit_norad_38925"
+          },
+          "_linked": {
+            "norad": 38925,
+            "method": "cospar",
+            "satcat_name": "BREEZE-M DEB",
+            "object_type": "DEB",
+            "launch_date": "2012-08-06"
+          }
+        },
+        {
+          "local_id": "c7_o2",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectName": "未命名物体",
+            "hasOrbit": "c7_o_orbit"
+          }
+        },
+        {
+          "local_id": "c7_o_orbit",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": [
+        {
+          "local_id": "c1",
+          "class": "IndirectCausalAssertion",
+          "cause": "c2_e1",
+          "effect": "c4_e1",
+          "slots": {
+            "hasCausalMechanism": "The fragmentation of the SL-12 Aux motor created debris that posed a collision risk to the ISS.",
+            "hasCausalConfidence": 0.9
+          },
+          "evidence_quote": "On 9 July, an SL-12 Aux motor (International Designator 2010-007G, SSN# 36406) fragmented"
+        },
+        {
+          "local_id": "c2",
+          "class": "DirectCausalAssertion",
+          "cause": "c4_e2",
+          "effect": "c4_e1",
+          "slots": {
+            "hasCausalMechanism": "The collision risk event triggered the ISS to perform an orbit maneuver to avoid the close approach of a debris fragment.",
+            "hasCausalConfidence": 0.9
+          },
+          "evidence_quote": "In mid-July, the International Space Station (ISS) performed a maneuver to avoid the close approach of a debris fragment from a Breeze-M upper stage that exploded in 2012"
+        },
+        {
+          "local_id": "c3",
+          "class": "InhibitingCausalAssertion",
+          "cause": "c4_e1",
+          "effect": "c7_e1",
+          "slots": {
+            "hasCausalMechanism": "The ISS orbit maneuver reduced the collision risk between the ISS and the debris fragment.",
+            "hasCausalConfidence": 0.9
+          },
+          "evidence_quote": "The probability of collision without the maneuver was estimated to be about 1 in 500."
+        }
+      ]
+    }
+  }
+}

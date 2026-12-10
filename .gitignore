@@ -1,0 +1,80 @@
+# ===================== 环境与本地模型 =====================
+.venv/
+venv/
+models/
+LLaMA-Factory/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.gguf
+**/*_merged/
+
+# ===================== 大数据与重型中间产物 =====================
+data/raw/
+data/sft*/
+data/processed/sft_*
+data/llamafactory/
+outputs/sft/
+outputs/eval*/
+outputs/fewshot_index/
+outputs/cleanup_ws/
+# 未发表手稿不入库（避免公开泄露；如需同步请改走私有仓库或单独分支）
+outputs/*.docx
+
+# outputs/b*/ 全忽略，仅白名单放行 b9_5 关键可复核 JSON（均 <20 KB）
+outputs/b*/
+!outputs/b9_5/
+outputs/b9_5/*
+!outputs/b9_5/paper_tables_verified.json
+!outputs/b9_5/t95_table_a.json
+!outputs/b9_5/t95_table_b.json
+!outputs/b9_5/t95_compare.json
+!outputs/b9_5/t95_temporal_quality.json
+
+# 冻结金标与修正版金标：金标本体（JSONL）不入库，仅放行说明/仲裁类小 JSON
+outputs/frozen_v1/*
+!outputs/frozen_v1/iaa_standard.json
+!outputs/frozen_v1/b7_table10.json
+!outputs/frozen_v1/b7_seed_eval.json
+outputs/gold_v1_1/*
+!outputs/gold_v1_1/changelog_v1_to_v1_1.json
+!outputs/gold_v1_1/uncertain_candidates_v1_1.json
+
+# ===================== 缓存 / 日志 / 密钥 =====================
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.ipynb_checkpoints/
+*.log
+*.pid
+*.tmp
+*.bak
+.env
+.env.*
+*secret*
+*token*
+*credential*
+
+# ===================== 系统与编辑器 =====================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ===================== 独立子项目 / 本地资料（另行管理） =====================
+# TC-SSSAO 为独立研究代码库，不在本仓库版本控制内（README 有说明）
+TC-SSSAO/
+reference/
+notes/
+
+# 内部标注、评测标签副本及本机检查记录
+outputs/gold_v1_0*/
+outputs/ssee_v1_0_annotation_pack/
+outputs/self_check/
+data/processed/encoder_*_test.jsonl
+data/processed/encoder_*_dev.jsonl

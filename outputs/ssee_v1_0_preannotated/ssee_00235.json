@@ -1,0 +1,315 @@
+{
+  "text_id": "ssee_00235",
+  "issue": "ODQNv23i1",
+  "page": 2,
+  "split": "test",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent",
+    "TrackingEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "As reported in the last issue (ODQN, Vol. 22, Issue 4, p. 2), a Single-Engine Centaur variant fragmented on 31 August 2018 after approximately 3.96 years on-orbit.This CentaurV upper stage (International Designator 2014-055B, U.S. Strategic Command [USSTRATCOM] Space Surveillance Network [SSN] catalog number 40209) is associated with the launch of the USA 257 spacecraft from the U.S. Air Force Eastern Test Range. Two-line Element sets are now publicly available for the rocket body and 71 associated debris (piece tags C-CA).A Gabbard plot of this debris cloud is presented in the figure. While technically this is the second breakup of a Centaur upper stage, the first event, Atlas Centaur 2 (1963-047A, SSN 694) in 1963, is not relevant due to its specifics (see reference) and the evolved nature of the modern Centaur vehicles. Three other Atlas V Centaurs have experienced aerodynamic breakups; only the aerodynamic breakup of the USA 230 rocket body on 17August 2011 resulted in a single piece of short-lived, cataloged debris.",
+  "link_details": [
+    {
+      "mention": "2014-055B",
+      "old_id": "c0_o1",
+      "method": "cospar",
+      "norad": 40209,
+      "cospar": "2014-055B",
+      "class": "Satellite→RocketBody",
+      "orbit": "MEO/EarthOrbit/T=776.25min",
+      "global_id": "obj_norad_40209"
+    },
+    {
+      "mention": "未指定",
+      "old_id": "c1_rb",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "未指定",
+      "old_id": "c1_df",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "USA 230",
+      "old_id": "c3_o1",
+      "method": "name",
+      "norad": 37481,
+      "cospar": "2011-019A",
+      "class": "SpaceObject→Payload",
+      "orbit": "GEO/EarthOrbit/T=1436.1min",
+      "global_id": "obj_norad_37481"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 371,
+        "latency_s": 6.84
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 290,
+        "latency_s": 5.16
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 140,
+        "latency_s": 2.56
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 316,
+        "latency_s": 5.46
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 0,
+      "tok": 77,
+      "latency_s": 1.65
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00235",
+    "b_v1": {
+      "triples": 54,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 2,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 2
+      },
+      "violation_details": [
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00235/c1_rb",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        },
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00235/c1_df",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:EarthOrbit": 2,
+        "entity_typed:RocketBody": 1,
+        "entity_typed:Orbit": 2,
+        "entity_typed:SpaceObject": 2,
+        "entity_typed:Payload": 1,
+        "event_typed:FragmentationEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_l1": {
+      "triples": 56,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:EarthOrbit": 2,
+        "entity_typed:RocketBody": 1,
+        "entity_typed:Orbit": 2,
+        "entity_typed:SpaceObject": 2,
+        "entity_typed:Payload": 1,
+        "event_typed:FragmentationEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_full": {
+      "triples": 56,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:EarthOrbit": 2,
+        "entity_typed:RocketBody": 1,
+        "entity_typed:Orbit": 2,
+        "entity_typed:SpaceObject": 2,
+        "entity_typed:Payload": 1,
+        "event_typed:FragmentationEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 R16 补轨道链接: c1_rb→orbit_norad_40209",
+      "L1 R16 补轨道链接: c1_df→orbit_norad_40209"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_40209",
+            "hasEndTime": "2018-08-31T00:00:00Z",
+            "hasEventID": "FragmentationEvent_2018_08_31",
+            "hasOccurrenceTime": "2018-08-31T00:00:00Z",
+            "hasStartTime": "2018-08-31T00:00:00Z",
+            "involvesObject": "obj_norad_40209",
+            "occursInOrbit": "c0_o2"
+          },
+          "evidence_quote": "a Single-Engine Centaur variant fragmented on 31 August 2018 after approximately 3.96 years on-orbit."
+        },
+        {
+          "local_id": "c3_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_37481",
+            "hasEndTime": "2011-08-17T00:00:00Z",
+            "hasEventID": "USA 230 rocket body breakup",
+            "hasOccurrenceTime": "2011-08-17T00:00:00Z",
+            "hasStartTime": "2011-08-17T00:00:00Z",
+            "involvesObject": "obj_norad_37481",
+            "occursInOrbit": "c3_o2"
+          },
+          "evidence_quote": "only the aerodynamic breakup of the USA 230 rocket body on 17 August 2011 resulted in a single piece of short-lived, cataloged debris."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_40209",
+          "class": "EarthOrbit",
+          "slots": {
+            "hasOrbitType": "MEO",
+            "hasOrbitalPeriod": 776.25
+          }
+        },
+        {
+          "local_id": "obj_norad_40209",
+          "class": "RocketBody",
+          "slots": {
+            "hasLaunchCountry": "USA",
+            "hasObjectID": "2014-055B",
+            "hasObjectName": "ATLAS 5 CENTAUR R/B",
+            "hasOperatorName": "U.S. Air Force Eastern Test Range",
+            "hasOrbit": "orbit_norad_40209",
+            "hasSize": null,
+            "hasMass": null
+          },
+          "_linked": {
+            "norad": 40209,
+            "method": "cospar",
+            "satcat_name": "ATLAS 5 CENTAUR R/B",
+            "object_type": "R/B",
+            "launch_date": "2014-09-17"
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c1_rb",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectName": "火箭残骸",
+            "hasObjectID": "未指定",
+            "hasOrbit": "orbit_norad_40209"
+          }
+        },
+        {
+          "local_id": "c1_df",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectName": "相关碎片",
+            "hasObjectID": "未指定",
+            "hasOrbit": "orbit_norad_40209"
+          }
+        },
+        {
+          "local_id": "orbit_norad_37481",
+          "class": "EarthOrbit",
+          "slots": {
+            "hasOrbitType": "GEO",
+            "hasOrbitalPeriod": 1436.1
+          }
+        },
+        {
+          "local_id": "obj_norad_37481",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2011-019A",
+            "hasOrbit": "orbit_norad_37481",
+            "hasObjectName": "SBIRS GEO-1 (USA 230)"
+          },
+          "_linked": {
+            "norad": 37481,
+            "method": "name",
+            "satcat_name": "SBIRS GEO-1 (USA 230)",
+            "object_type": "PAY",
+            "launch_date": "2011-05-07"
+          }
+        },
+        {
+          "local_id": "c3_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

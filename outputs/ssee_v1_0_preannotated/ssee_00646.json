@@ -1,0 +1,105 @@
+{
+  "text_id": "ssee_00646",
+  "issue": "ODQNv27i4",
+  "page": 9,
+  "split": "train",
+  "tags": [
+    "DetectionEvent"
+  ],
+  "text": "Technologies (AMOS) Conference was held in hybrid format 19-22 September 2023. This year’s record-breaking event hosted 1330 attendees with 251 virtual participants, including representatives from 25 countries. The opening keynote speaker was General B. Chance Saltzman, Chief of Space Operations, United States Space Force. Gen. Saltzman discussed the increased launch traffic; provided an overview on the mission statement for securing nations in, to, and from space; and spoke to the need for timely coordination and continuing coalitions – essential to support space domain awareness (SDA). Following the primary keynote address, Colonel Jeremy A. Raley, Director for Space Vehicles Directorate, Air Force Research Laboratory and Colonel Joseph R. Roth, Director of Innovation and Prototyping Acquisition Delta and Commander, Space Systems Commands Detachment 2, U.S. Space Force gave a joint talk on how artificial intelligence and machine learning can support SDA.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.43
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.42
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 70,
+        "latency_s": 1.5
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 80,
+        "latency_s": 1.4
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00646",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

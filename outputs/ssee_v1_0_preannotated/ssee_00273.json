@@ -1,0 +1,154 @@
+{
+  "text_id": "ssee_00273",
+  "issue": "ODQNv26i1",
+  "page": 7,
+  "split": "dev",
+  "tags": [
+    "FragmentationEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "In addition to the parent body, eight debris (piece tags L-T) have been cataloged. A Gabbard plot for the fragments is presented in Fig. 2. At the time of reporting, 12 to 15 pieces have been observed by the SSN sensor network. This piece count will be updated in the ODQN and revisions to the NASA History of On-orbit Satellite Fragmentations as debris cloud cataloging develops. ♦",
+  "link_details": [
+    {
+      "mention": "parent_body",
+      "old_id": "o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 1,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 392,
+        "latency_s": 7.28
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 0,
+      "tok": 175,
+      "latency_s": 3.24
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00273",
+    "b_v1": {
+      "triples": 29,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "event_typed:TrackingEvent": 1,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_l1": {
+      "triples": 29,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "event_typed:TrackingEvent": 1,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_full": {
+      "triples": 29,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "event_typed:TrackingEvent": 1,
+        "provenance:ObservationData": 2
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "affectsObject": "o1",
+            "hasEndTime": null,
+            "hasEventID": "fragmentation_detection",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z",
+            "hasStartTime": null,
+            "involvesObject": "o1",
+            "occursInOrbit": "o2"
+          },
+          "evidence_quote": "A Gabbard plot for the fragments is presented in Fig. 2."
+        },
+        {
+          "local_id": "e2",
+          "class": "TrackingEvent",
+          "slots": {
+            "affectsObject": "o1",
+            "hasEndTime": null,
+            "hasEventID": "fragmentation_tracking",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z",
+            "hasStartTime": null,
+            "involvesObject": "o1",
+            "occursInOrbit": "o2"
+          },
+          "evidence_quote": "At the time of reporting, 12 to 15 pieces have been observed by the SSN sensor network."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "parent_body",
+            "hasOrbit": "o2"
+          }
+        },
+        {
+          "local_id": "o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

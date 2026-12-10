@@ -1,0 +1,189 @@
+{
+  "text_id": "ssee_00441",
+  "issue": "ODQNv24i1",
+  "page": 7,
+  "split": "train",
+  "tags": [
+    "OrbitManeuverEvent",
+    "FragmentationEvent",
+    "DetectionEvent",
+    "ApproachEvent",
+    "DebrisRiskEvent",
+    "ResponseMeasure"
+  ],
+  "text": "Small satellites, especially CubeSats, have revolutionized access to space for the global community in recent years. However, whether or not they need to follow the same ODMSP continues to be questioned. For clarification, the 2019 update explicitly states that they should follow the ODMSP. In addition, a “less than 100 object-years” per mission limit is established for LEO spacecraft smaller than 10 cm × 10 cm × 10 cm when fully deployed.This ensures adequate risk mitigation for missions launching many (tens, hundreds, or more) very small “spacecraft.” Due to the nature of rendezvous and proximity operations (RPO), satellite servicing, and ADR, there are unique considerations to prevent debris generation associated with such operations. RPO may not lead to any physical contact with the target,but satellite servicing starts with RPO and follows by docking with and then operating on the target. Limiting the probability of accidental collision with the target during the planning and execution of RPO is a key mitigation aspect. Satellite servicing may include refueling and mechanical manipulation of hardware components, including pressurized systems, which were not designed for servicing and with unknown conditions after years in space. In general, operations on such targets are difficult to perform, even in a laboratory environment. Therefore, limiting the probability of accidental explosion resulting from these unique operations is another key aspect to preventing debris generation. In addition, objects generated as a result of operations, such as removed bolts and replaced solar arrays,should be properly disposed of and follow the standard practices established for mission-related debris. The“Safety ofADR Operations”section in the 2019 ODMSP focuses on the mitigation aspect of theADR operations rather than usingADR for environment remediation, which is outside the scope of the ODMSP. For the safety ofADR operations, the standard practices for satellite servicing are all applicable, with two additional mitigation practices. First, from the environment management perspective, the first principle of ADR is \"do no harm.\" Fragmentation of the target is not a removal and should be avoided. Second, operations should be designed for the target to follow applicable postmission disposal practices for upper stages and spacecraft, including the reentry human casualty risk limit.WhenADR is performed to deorbit a target with a very long orbital lifetime,the operation shifts the on-orbit collision risks to human casualty risks on Earth. It is responsible to set a reentry human casualty risk limit for such an operation, using the same rationale that the reentry human casualty risk limit is applicable to structures following the 25year rule.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 10,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 85,
+        "latency_s": 1.6
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 97,
+        "latency_s": 1.81
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 51,
+        "latency_s": 0.96
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 80,
+        "latency_s": 1.41
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 42,
+        "latency_s": 0.81
+      },
+      {
+        "chunk": 5,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 71,
+        "latency_s": 1.33
+      },
+      {
+        "chunk": 6,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 96,
+        "latency_s": 1.81
+      },
+      {
+        "chunk": 7,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 69,
+        "latency_s": 1.32
+      },
+      {
+        "chunk": 8,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 297,
+        "latency_s": 5.36
+      },
+      {
+        "chunk": 9,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 83,
+        "latency_s": 1.53
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00441",
+    "b_v1": {
+      "triples": 8,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 8,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 8,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 悬空对象引用删除: c8_e1.changesOrbit ['']",
+      "L1 悬空对象引用删除: c8_e1.affectsObject ['']",
+      "L1 悬空对象引用删除: c8_e1.involvesObject ['']"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c8_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "hasManeuverType": "deorbit",
+            "hasEndTime": "",
+            "hasOccurrenceTime": "",
+            "hasStartTime": ""
+          },
+          "evidence_quote": "When ADR is performed to deorbit a target with a very long orbital lifetime, the operation shifts the on-orbit collision risks to human casualty risks on Earth."
+        }
+      ],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

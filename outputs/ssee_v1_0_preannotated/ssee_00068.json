@@ -1,0 +1,209 @@
+{
+  "text_id": "ssee_00068",
+  "issue": "ODQNv18i3",
+  "page": 3,
+  "split": "test",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent"
+  ],
+  "text": "A key impact test series, Satellite Orbital debris Characterization Impact Test (SOCIT), was conducted by the Department of Defense and NASA at AEDC in 1992 to support the development of satellite breakup models. The main target for SOCIT was a fully functional U.S. Navy Transit satellite. The DoD and NASA breakup models based on the SOCIT data have supported many applications and matched on-orbit events reasonably well over the years. As new materials and construction On 19 April, KickSat (International Designator 2014-022F, SSN# 39685) was deployed during the SpaceX Dragon CRS 3 cargo resupply mission to the International Space Station (ISS). The 3U (30×10×10 cm) CubeSat was to deploy 104 Sprites into low Earth orbit (visualized in Figure 1). Each Sprite consisted of a 3.5-cm-square circuit board, as shown in Figure 2. The Sprite was developed by a graduate student in Aerospace Engineering at Cornell University and a KickStarter website campaign was used to fund the project.",
+  "link_details": [
+    {
+      "mention": "Transit satellite",
+      "old_id": "c0_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "2014-022F",
+      "old_id": "c2_o1",
+      "method": "cospar",
+      "norad": 39685,
+      "cospar": "2014-022F",
+      "class": "SpaceObject→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=87.83min",
+      "global_id": "obj_norad_39685"
+    },
+    {
+      "mention": "(清理未引用占位轨道 ×1)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 365,
+        "latency_s": 6.67
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 95,
+        "latency_s": 1.73
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 247,
+        "latency_s": 4.2
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.48
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00068",
+    "b_v1": {
+      "triples": 30,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Satellite": 1,
+        "entity_typed:Orbit": 1,
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 30,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Satellite": 1,
+        "entity_typed:Orbit": 1,
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 30,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Satellite": 1,
+        "entity_typed:Orbit": 1,
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c0_o1",
+            "hasEndTime": "1992-12-31T23:59:59Z",
+            "hasEventID": "SOCIT",
+            "hasOccurrenceTime": "1992-01-01T00:00:00Z",
+            "hasStartTime": "1992-01-01T00:00:00Z",
+            "involvesObject": "c0_o1",
+            "occursInOrbit": "c0_o2"
+          },
+          "evidence_quote": "A key impact test series, Satellite Orbital debris Characterization Impact Test (SOCIT), was conducted by the Department of Defense and NASA at AEDC in 1992 to support the development of satellite breakup models."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "Satellite",
+          "slots": {
+            "hasLaunchCountry": "USA",
+            "hasMass": null,
+            "hasObjectID": "Transit satellite",
+            "hasObjectName": "U.S. Navy Transit satellite",
+            "hasOperatorName": "U.S. Navy",
+            "hasOrbit": "c0_o2",
+            "hasSize": null
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "orbit_norad_39685",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 87.83
+          }
+        },
+        {
+          "local_id": "obj_norad_39685",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2014-022F",
+            "hasObjectName": "KICKSAT",
+            "hasOperatorName": "SpaceX",
+            "hasOrbit": "orbit_norad_39685"
+          },
+          "_linked": {
+            "norad": 39685,
+            "method": "cospar",
+            "satcat_name": "KICKSAT",
+            "object_type": "PAY",
+            "launch_date": "2014-04-18"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "text_id": "ssee_00041",
+  "issue": "ODQNv22i3",
+  "page": 1,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent",
+    "ResponseMeasure"
+  ],
+  "text": "The stage has an overall length of approximately 5 m, a diameter of 2.9 m, and a dry mass of approximately 1700 kg [1]. There may be 200-300 kg of residual propellants following payload separation; the fuel and oxidizer tanks share a common bulkhead, a design feature in common with the Delta II,Ariane 1-4, and other upper stages.The stage is also equipped with a monopropellant attitude control engine subsystem (ACES)andsmallsolidrockets.Nominalpost-separation passivation operations include ACES orientation of the vehicle to prevent plume impingement on the payload; leaving the operational orbit by firing the solid rockets; venting the main engines; and venting the ACES and He pressurant.This stage likely engaged in post-separation activities as its perigee was approximately 200 km lower than the payload. At the present time, however, an explosion attributable to on-board stored energy is the likely cause.",
+  "link_details": [
+    {
+      "mention": "未提供",
+      "old_id": "c0_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 428,
+        "latency_s": 7.95
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 72,
+        "latency_s": 1.5
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 73,
+        "latency_s": 1.37
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00041",
+    "b_v1": {
+      "triples": 6,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 1,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00041/c0_o1",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Payload": 1
+      }
+    },
+    "c_l1": {
+      "triples": 8,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 1
+      }
+    },
+    "c_full": {
+      "triples": 8,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 悬空对象引用删除: c0_o1.hasOrbit [None]",
+      "L1 R16 造占位轨道: c0_o1→orbit_c0_o1"
+    ],
+    "final_extraction": {
+      "events": [],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "Payload",
+          "slots": {
+            "hasMass": 1700,
+            "hasObjectID": "未提供",
+            "hasObjectName": "未提供",
+            "hasOperatorName": "未提供",
+            "hasSize": 2.9,
+            "hasOrbit": "orbit_c0_o1"
+          }
+        },
+        {
+          "local_id": "orbit_c0_o1",
+          "class": "Orbit",
+          "slots": {}
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

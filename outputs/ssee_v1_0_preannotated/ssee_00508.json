@@ -1,0 +1,114 @@
+{
+  "text_id": "ssee_00508",
+  "issue": "ODQNv24i1",
+  "page": 4,
+  "split": "train",
+  "tags": [
+    "ResponseMeasure"
+  ],
+  "text": "The 2018 U.S. Space Policy Directive-3 (SPD-3), the National Space Traffic Management Policy, specifically directs NASA to lead this effort – “The Administrator of the National Aeronautics and Space Administration (NASA Administrator), in coordination with the Secretaries of State, Defense, Commerce, and Transportation, and the Director of National Intelligence, and in consultation with the Chairman of the Federal Communications Commission (FCC), shall lead efforts to update the U.S. Orbital Debris Mitigation Standard Practices and establish new guidelines for satellite design and operation, as appropriate and consistent with applicable law” [1]. After more than a year’s work by the interagency working group, which consisted of over 80 representatives from 7 departments and agencies,the update was completed in November 2019 (see the announcement on page 1 of this ODQN issue) [2]. This article provides a summary of the key new elements in the 2019 ODMSP and the rationale behind the changes.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 81,
+        "latency_s": 1.46
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 61,
+        "latency_s": 1.11
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 65,
+        "latency_s": 1.18
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.45
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 51,
+        "latency_s": 0.97
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00508",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

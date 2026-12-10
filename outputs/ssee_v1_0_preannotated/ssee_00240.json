@@ -1,0 +1,107 @@
+{
+  "text_id": "ssee_00240",
+  "issue": "ODQNv23i3",
+  "page": 8,
+  "split": "train",
+  "tags": [
+    "DetectionEvent",
+    "CollisionRiskEvent",
+    "ResponseMeasure"
+  ],
+  "text": "The Opening Ceremony highlighted talks from Hiroshi Sasaki, Director, Japan Aerospace Exploration Agency (JAXA) Space Exploration Center (JSEC); Naoki Sato, Director, Space Exploration System Technology Unit, JSEC; Tomohiro Usui, Professor, Department of Solar System Sciences, Institute of Space and Astronautical Science (ISAS); and Tatsuaki Hashimoto, SLS Launched CubeSats Project Team Leader, ISAS. The Deputy Director General of ISAS, Masaki Fujimoto, served as the moderator for the panel discussion “International Space Exploration,” which featured the recent development and plans including mission scenarios to the Moon and Mars. Dr. Sandra Magnus, former NASA astronaut, provided a well-received keynote speech on “Navigating to the Stars: The Challenges and Opportunities for the Space Industry in the Coming Decades.” A total of 24 papers were presented during the space debris sessions on 19 June and 20 June. Papers focused on observation, collision risk assessment, in-situ measurements, cataloging, modeling, protection, and active debris removal.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.49
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 75,
+        "latency_s": 1.33
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.47
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 46,
+        "latency_s": 0.85
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00240",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

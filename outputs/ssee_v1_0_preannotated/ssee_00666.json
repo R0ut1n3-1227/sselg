@@ -1,0 +1,169 @@
+{
+  "text_id": "ssee_00666",
+  "issue": "ODQNv27i1",
+  "page": 1,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent"
+  ],
+  "text": "The 18th Space Defense Squadron (18 SDS) of the U.S. Space Force detected two on-orbit fragmentations during the last quarter of 2022: a major upper stage breakup and the breakup of mission-related debris.",
+  "link_details": [
+    {
+      "mention": "o1",
+      "old_id": "o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "o2",
+      "old_id": "o2",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 1,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 491,
+        "latency_s": 8.79
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 0,
+      "tok": 48,
+      "latency_s": 1.05
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00666",
+    "b_v1": {
+      "triples": 34,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "overlapsWithEvent": 2
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 2,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_l1": {
+      "triples": 34,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "overlapsWithEvent": 2
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 2,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_full": {
+      "triples": 34,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "overlapsWithEvent": 2
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 2,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "o1",
+            "hasEndTime": "2022-12-31T23:59:59Z",
+            "hasEventID": "fragmentation_2022_q4_upper_stage",
+            "hasOccurrenceTime": "2022-10-01T00:00:00Z",
+            "hasStartTime": "2022-10-01T00:00:00Z",
+            "involvesObject": "o1",
+            "occursInOrbit": "orbit1"
+          },
+          "evidence_quote": "a major upper stage breakup"
+        },
+        {
+          "local_id": "e2",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "o2",
+            "hasEndTime": "2022-12-31T23:59:59Z",
+            "hasEventID": "fragmentation_2022_q4_debris",
+            "hasOccurrenceTime": "2022-10-01T00:00:00Z",
+            "hasStartTime": "2022-10-01T00:00:00Z",
+            "involvesObject": "o2",
+            "occursInOrbit": "orbit1"
+          },
+          "evidence_quote": "the breakup of mission-related debris"
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasOrbit": "orbit1"
+          }
+        },
+        {
+          "local_id": "o2",
+          "class": "SpaceObject",
+          "slots": {
+            "hasOrbit": "orbit1"
+          }
+        },
+        {
+          "local_id": "orbit1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "text_id": "ssee_00770",
+  "issue": "ODQNv19i2",
+  "page": 3,
+  "split": "test",
+  "tags": [
+    "ResponseMeasure"
+  ],
+  "text": "www.orbitaldebris.jsc.nasa.gov 3 IADC Meeting continued from page 2 Its fundamental purposes are to exchange information on space debris research activities, to facilitate cooperative research, to manage and review progress on cooperative research, and to identify debris mitigation actions. Four permanent working groups address the measurement of orbital debris, modeling and databases, protection, and mitigation. Measurements may be collected using remote (radar, optical) or in situ sensors, with historical emphasis on the former. The Modeling and Databases Working Group addresses short and long-term modeling projects, as well as auxiliary or support activities such as space traffic databases, computational methods, and computational performance. The Protection Working Group’s concerns are theoretical and experimental aspects of space vehicle shielding and protection from hypervelocity impact phenomena. Finally, the Mitigation Working Group encourages the discussion of all aspects of debris mitigation and relevant space policy, coordinates and formulates debris mitigation strategies, techniques, and best practices, and promulgates these through the IADC Space Debris Mitigation Guidelines and supporting documents. Coordination and overall guidance is provided by the Steering Group. Interested readers are encouraged to visit the IADC public website at www.iadc-online.org.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 85,
+        "latency_s": 1.54
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 75,
+        "latency_s": 1.37
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 80,
+        "latency_s": 1.6
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 74,
+        "latency_s": 1.38
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 70,
+        "latency_s": 1.36
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00770",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

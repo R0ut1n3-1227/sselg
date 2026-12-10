@@ -1,0 +1,123 @@
+{
+  "text_id": "ssee_00506",
+  "issue": "ODQNv27i2",
+  "page": 3,
+  "split": "train",
+  "tags": [
+    "TrackingEvent"
+  ],
+  "text": "A simple test matrix of 24 cases was designed to establish a performance baseline for the wind tunnel (see Table). Some of the test samples, made from aluminum and 3D-printed photopolymer, can be seen in Figure 1. All test cases were intended to run at a stagnation temperature of 700 K and a stagnation pressure of approximately 90 to 120 psi; the wind tunnel configuration [3] determined a test run time of around 0.1 seconds, sufficient to provide steadystate flow that could be compared with simulations using NASA’s hypersonic computational fluid dynamics solver Data Parallel Line Relaxation Code. The test objects were released at the beginning of each run, allowing them to fly freely in the test section. The UTSA Hypersonics Lab developed a 3-D object tracking code incorporating multiple highspeed cameras. This new tracking code produces both Cross Section Diameter or Width (inches) Length (inches) Inner Hole Size (inches) Circle 0.5 0.125 0 (Solid) Circle 0.5 0.125 0.05 Circle 0.5 0.125 0.25 Circle 0.5 0.125 0.45 Circle 0.5 0.5 0 (Solid) Circle 0.5 0.5 0.05 Circle 0.5 0.5 0.25 Circle 0.5 0.5 0.45 Circle 0.5 1.5 0 (Solid) Circle 0.5 1.5 0.05 Circle 0.5 1.5 0.25 Circle 0.5 1.5 0.45 Square 0.5 0.125 0 (Solid) Square 0.5 0.125 0.05 Square 0.5 0.125 0.25 Square 0.5 0.125 0.45 Square 0.5 0.5 0 (Solid) Square 0.5 0.5 0.05 Square 0.5 0.5 0.25 Square 0.5 0.5 0.45 Square 0.5 1.5 0 (Solid) Square 0.5 1.5 0.05 Square 0.5 1.5 0.25 Square 0.5 1.5 0.45 Table. List of geometric variables for wind tunnel test series. Figure 1. A selection of square and right circular cylinder wind tunnel test samples. continued on page 4",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 6,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 88,
+        "latency_s": 1.65
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 78,
+        "latency_s": 1.42
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 67,
+        "latency_s": 1.25
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 74,
+        "latency_s": 1.45
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 74,
+        "latency_s": 1.38
+      },
+      {
+        "chunk": 5,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 67,
+        "latency_s": 1.2
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00506",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

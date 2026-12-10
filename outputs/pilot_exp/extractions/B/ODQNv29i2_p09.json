@@ -1,0 +1,14 @@
+{
+  "text_id": "ODQNv29i2_p09",
+  "group": "B",
+  "extraction": null,
+  "meta": {
+    "json_valid": false,
+    "finish_reason": "error",
+    "error": "BadRequestError: Error code: 400 - {'object': 'error', 'message': \"This model's maximum context length is 4096 tokens. However, you requested 4682 tokens (3182 in the messages, 1500 in the completion). Please reduce the length of the messages or completion. None\", 'type': 'BadRequestError', 'param': None, 'code': 400}",
+    "latency_s": 0.012,
+    "prompt_tokens": null,
+    "completion_tokens": null
+  },
+  "raw_output": ""
+}

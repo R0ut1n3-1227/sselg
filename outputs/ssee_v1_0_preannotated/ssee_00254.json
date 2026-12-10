@@ -1,0 +1,88 @@
+{
+  "text_id": "ssee_00254",
+  "issue": "ODQNv18i3",
+  "page": 7,
+  "split": "test",
+  "tags": [
+    "ApproachEvent",
+    "ResponseMeasure"
+  ],
+  "text": "www.orbitaldebris.jsc.nasa.gov 7 continued from page 6 Third European Workshop environment modeling, identification of potential removal targets, and overviews of mission concept studies. The second day included several Phase 0 and Phase A debris removal studies funded by the European Space Agency and the European Union. Laser removal technologies were also presented. The third day’s activities included technology development on GNC and proximity operations as well as discussions on nontechnical challenges for active debris removal. Overall, this was a very successful workshop. It brought technical experts from different communities together for cross-disciplinary discussions on issues and progress related to environment modeling and remediation. ♦",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.52
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.49
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00254",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

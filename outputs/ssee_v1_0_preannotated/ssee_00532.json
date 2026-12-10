@@ -1,0 +1,114 @@
+{
+  "text_id": "ssee_00532",
+  "issue": "ODQNv25i3",
+  "page": 6,
+  "split": "train",
+  "tags": [
+    "TrackingEvent"
+  ],
+  "text": "is the density of the virgin material, Vv is the volume of the virgin material, and Vc is the char volume.The value of char volume and char density for each type of material scanned are shown in Figures 2 and 3, respectively. As expected, the char volume increases relatively linearly over the course of exposure to the plasma torch, though the rate slows down for G10 after 40 seconds and increases for carbon fiber/ epoxy after 40 seconds by approximately the same factor. For all of the materials, the char density shown in Figure 3 approaches a constant value of approximately 1 g/cc, which is consistent with the formation of a thin pyrolysis zone separating a volume of virgin material and a volume of completely charred material with only a small amount of the original matrix mass and most or all of the fiber mass remaining. From the images in Figure 1, it can be concluded that this trend in the G10 is due to rapid delamination in the G10 followed by melting and ablation of the fiber bundles.The opposite trend in the carbon fiber/ epoxy is due to an initial lack of delamination to increase the char volume beyond that achieved through motion of the pyrolysis front. The linear nature of the increase in char volume for the carbon fiber/cyanate ester is explained by a complete lack of delamination of the woven fiber layers. FRP Char Model",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 66,
+        "latency_s": 1.21
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 59,
+        "latency_s": 1.1
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 60,
+        "latency_s": 1.22
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 63,
+        "latency_s": 1.23
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 56,
+        "latency_s": 1.01
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00532",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

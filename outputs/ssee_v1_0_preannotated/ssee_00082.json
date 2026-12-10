@@ -1,0 +1,237 @@
+{
+  "text_id": "ssee_00082",
+  "issue": "ODQNv22i3",
+  "page": 7,
+  "split": "train",
+  "tags": [
+    "OrbitManeuverEvent",
+    "DetectionEvent",
+    "DebrisRiskEvent",
+    "ResponseMeasure"
+  ],
+  "text": "0 5,000 10,000 15,000 20,000 25,000 30,000 200 400 600 800 1000 1200 1400 1600 1800 2000 Effective # of Objects per 25‐km Altitude Bin Altitude (km) Year 2215, Large Constellation (LC) PMD 90% 50‐year Constellation Replenishment BG_exp_PMD 90%, LC Pexp = 1/100 over 5 yrs BG_exp_PMD 90%, LC Pexp = 1/1000 over 5 yrs BG_exp_PMD 90%, LC Pexp = 1/10000 over 5 yrs BG_exp_PMD 90%, LC Pexp = 0 BG_exp_PMD 90%, no large constellations deployment,throughoperations,thentosuccessful PMD maneuvers at the end of mission.The second is the allocation of sufficient resources/fuel needed to sustain mission operations, including PMD maneuvers.The third is the implementation of adequate micrometeoroid and orbital debris (MMOD) impact protection for subsystems needed to maintain mission operations and conduct PMD maneuvers. Because of the weak atmospheric drag above 1000 km altitude, defunct spacecraft in that region have orbital lifetimes on the order of thousands of years or longer. They are a danger to the operations of LCs and more importantly, are a long-term threat to the LEO environment—defunct spacecraft can and will collide with other debris over time, increasing the potential of generating more debris to trigger a collision cascade effect in the region.",
+  "link_details": [
+    {
+      "mention": "c1_satellite1",
+      "old_id": "c1_satellite1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 71,
+        "latency_s": 1.45
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 511,
+        "latency_s": 9.27
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 78,
+        "latency_s": 1.41
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 223,
+        "latency_s": 4.0
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 2,
+      "tok": 574,
+      "latency_s": 11.13
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00082",
+    "b_v1": {
+      "triples": 67,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 1,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00082/c3_o1",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {
+        "causesEvent": 2
+      },
+      "map_stats": {
+        "entity_typed:Satellite": 1,
+        "entity_typed:Orbit": 2,
+        "event_typed:OrbitManeuverEvent": 1,
+        "event_typed:DebrisRiskEvent": 2,
+        "provenance:ObservationData": 3,
+        "provenance:AssessmentData": 2,
+        "causal_typed:InhibitingCausalAssertion": 1,
+        "causal_typed:PromotingCausalAssertion": 1
+      }
+    },
+    "c_l1": {
+      "triples": 56,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:Satellite": 1,
+        "entity_typed:Orbit": 2,
+        "event_typed:OrbitManeuverEvent": 1,
+        "event_typed:DebrisRiskEvent": 2,
+        "provenance:ObservationData": 3,
+        "provenance:AssessmentData": 2,
+        "causal_typed:PromotingCausalAssertion": 1
+      }
+    },
+    "c_full": {
+      "triples": 56,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:Satellite": 1,
+        "entity_typed:Orbit": 2,
+        "event_typed:OrbitManeuverEvent": 1,
+        "event_typed:DebrisRiskEvent": 2,
+        "provenance:ObservationData": 3,
+        "provenance:AssessmentData": 2,
+        "causal_typed:PromotingCausalAssertion": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 因果证据无机制词支撑删除: c1 quote='large constellations deployment, through operations, then to'",
+      "L1 类型错配引用移除: c3_e1.involvesObject c3_o1(Orbit 非 SpaceObject 族)",
+      "L1 类型错配引用移除: c3_e1.affectsObject c3_o1(Orbit 非 SpaceObject 族)",
+      "L1 补齐 affectsObject: c1_e1"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c1_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "c1_orbit1",
+            "hasManeuverType": "PMD",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z",
+            "involvesObject": "c1_satellite1",
+            "occursInOrbit": "c1_orbit1",
+            "affectsObject": "c1_satellite1"
+          },
+          "evidence_quote": "large constellations deployment, through operations, then to successful PMD maneuvers at the end of mission."
+        },
+        {
+          "local_id": "c1_e2",
+          "class": "DebrisRiskEvent",
+          "slots": {
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z",
+            "involvesObject": "c1_satellite1",
+            "occursInOrbit": "c1_orbit1"
+          },
+          "evidence_quote": "the implementation of adequate micrometeoroid and orbital debris (MMOD) impact protection for subsystems needed to maintain mission operations and conduct PMD maneuvers."
+        },
+        {
+          "local_id": "c3_e1",
+          "class": "DebrisRiskEvent",
+          "slots": {
+            "hasEndTime": null,
+            "hasEventID": "debris_risk_event_1",
+            "hasOccurrenceTime": null,
+            "hasStartTime": null,
+            "occursInOrbit": "c3_o1"
+          },
+          "evidence_quote": "They are a danger to the operations of LCs and more importantly, are a long-term threat to the LEO environment—defunct spacecraft can and will collide with other debris over time, increasing the potential of generating more debris to trigger a collision cascade effect in the region."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c1_satellite1",
+          "class": "Satellite",
+          "slots": {
+            "hasOrbit": "c1_orbit1"
+          }
+        },
+        {
+          "local_id": "c1_orbit1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c3_o1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": [
+        {
+          "local_id": "c2",
+          "class": "PromotingCausalAssertion",
+          "cause": "c1_e2",
+          "effect": "c3_e1",
+          "slots": {
+            "hasCausalMechanism": "failure to implement adequate MMOD impact protection increases the risk of collisions and debris generation",
+            "hasCausalConfidence": 0.9
+          },
+          "evidence_quote": "They are a danger to the operations of LCs and more importantly, are a long-term threat to the LEO environment—defunct spacecraft can and will collide with other debris over time, increasing the potential of generating more debris to trigger a collision cascade effect in the region."
+        }
+      ]
+    }
+  }
+}

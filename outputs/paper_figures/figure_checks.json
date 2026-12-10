@@ -1,0 +1,134 @@
+{
+  "fig6": {
+    "silver_events": {
+      "FragmentationEvent": 208,
+      "OrbitManeuverEvent": 122,
+      "CollisionRiskEvent": 52,
+      "DetectionEvent": 125,
+      "DebrisRiskEvent": 32,
+      "ResponseMeasure": 5,
+      "AvoidanceMeasure": 3,
+      "TrackingEvent": 20,
+      "TestEvent": 1,
+      "SpaceEvent": 2
+    },
+    "gold_events": {
+      "FragmentationEvent": 148,
+      "TrackingEvent": 14,
+      "OrbitManeuverEvent": 31,
+      "DetectionEvent": 37,
+      "CollisionRiskEvent": 22,
+      "DebrisRiskEvent": 17
+    },
+    "silver_causals": {
+      "DirectCausalAssertion": 22,
+      "InhibitingCausalAssertion": 30,
+      "PromotingCausalAssertion": 4,
+      "IndirectCausalAssertion": 7
+    },
+    "gold_causals": {
+      "InhibitingCausalAssertion": 15,
+      "PromotingCausalAssertion": 1,
+      "IndirectCausalAssertion": 4,
+      "DirectCausalAssertion": 4
+    }
+  },
+  "fig8": {
+    "stages": [
+      "Raw",
+      "L1",
+      "L2-1",
+      "L2-2",
+      "L2-3",
+      "Final"
+    ],
+    "full_mean": [
+      0.1598,
+      0.0447,
+      0.0249,
+      0.0189,
+      0.018,
+      0.0
+    ],
+    "full_pct": [
+      10.4,
+      2.66,
+      1.63,
+      1.37,
+      1.29,
+      0.0
+    ],
+    "gold_mean": [
+      0.0172,
+      0.0129,
+      0.0129,
+      0.0129,
+      0.0129,
+      0.0043
+    ],
+    "gold_pct": [
+      1.72,
+      1.29,
+      1.29,
+      1.29,
+      1.29,
+      0.43
+    ]
+  },
+  "fig9": {
+    "nodes": 16,
+    "edge_records": 68
+  },
+  "fig10": {
+    "prob_matrix": [
+      [
+        0.9884,
+        0.0115,
+        0.0001,
+        0.0
+      ],
+      [
+        0.1739,
+        0.8208,
+        0.0053,
+        0.0
+      ],
+      [
+        0.0711,
+        0.1892,
+        0.7397,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "theta_sweep_n": 3
+  },
+  "fig11": {
+    "n_days": 2904,
+    "n_detected": 111,
+    "pdam_hits": 9
+  },
+  "fig7": {
+    "classes": [
+      "FragmentationEvent",
+      "DetectionEvent",
+      "OrbitManeuverEvent",
+      "TrackingEvent",
+      "CollisionRiskEvent",
+      "DebrisRiskEvent"
+    ],
+    "means": [
+      0.4744,
+      0.4784,
+      0.5651,
+      0.0,
+      0.5691,
+      0.1747
+    ]
+  }
+}

@@ -1,0 +1,228 @@
+{
+  "text_id": "ssee_00387",
+  "issue": "ODQNv25i4",
+  "page": 5,
+  "split": "test",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "The U.S. National Oceanic and Atmospheric Administration (NOAA) 17 meteorological satellite (International Designator 2002-032A, Catalog number 27453) was launched in 2002 and decommissioned in 2013. The spacecraft experienced a breakup on 10 March 2021 (ODQN, Vol. 25, issue 2, p.1). The 18th Space Control Squadron of the U.S. Space Force has detected and cataloged 96 fragments associated with the breakup through 15 September 2021. Major breakups associated with spacecraft similar to NOAA-17, including NOAA-16 and two Defense Meteorological Satellite Program (DMSP) spacecraft – F11 and F13 – have been documented in the past (ODQN, Vol. 8, issue 4, p.1; ODQN, Vol. 19, issue 2, p.1; ODQN, Vol. 20, issue 1&2, p.1).",
+  "link_details": [
+    {
+      "mention": "2002-032A",
+      "old_id": "c0_o1",
+      "method": "cospar",
+      "norad": 27453,
+      "cospar": "2002-032A",
+      "class": "Satellite→Payload",
+      "orbit": "SSO/LowEarthOrbit/T=100.96min",
+      "global_id": "obj_norad_27453"
+    },
+    {
+      "mention": "NOAA-17",
+      "old_id": "c1_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 378,
+        "latency_s": 6.74
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 306,
+        "latency_s": 5.47
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 1,
+      "tok": 209,
+      "latency_s": 3.86
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00387",
+    "b_v1": {
+      "triples": 54,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1,
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 2,
+        "entity_typed:SpaceObject": 1,
+        "event_typed:FragmentationEvent": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 2,
+        "causal_typed:DirectCausalAssertion": 1
+      }
+    },
+    "c_l1": {
+      "triples": 44,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 2,
+        "entity_typed:SpaceObject": 1,
+        "event_typed:FragmentationEvent": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_full": {
+      "triples": 44,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 2,
+        "entity_typed:SpaceObject": 1,
+        "event_typed:FragmentationEvent": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 2
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 因果证据无机制词支撑删除: c1 quote='The spacecraft experienced a breakup on 10 March 2021 (ODQN,'"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_27453",
+            "hasEndTime": "2021-03-10T00:00:00Z",
+            "hasEventID": "2021-03-10 NOAA 17 breakup",
+            "hasOccurrenceTime": "2021-03-10T00:00:00Z",
+            "hasStartTime": "2021-03-10T00:00:00Z",
+            "involvesObject": "obj_norad_27453",
+            "occursInOrbit": "c0_o2"
+          },
+          "evidence_quote": "The spacecraft experienced a breakup on 10 March 2021 (ODQN, Vol. 25, issue 2, p.1)"
+        },
+        {
+          "local_id": "c1_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "affectsObject": "c1_o1",
+            "hasEndTime": "2021-09-15T00:00:00Z",
+            "hasEventID": "fragment_detection_noaa_17",
+            "hasOccurrenceTime": "2021-09-15T00:00:00Z",
+            "hasStartTime": "2021-09-15T00:00:00Z",
+            "involvesObject": "c1_o1",
+            "occursInOrbit": "c1_o_orbit"
+          },
+          "evidence_quote": "Space Force has detected and cataloged 96 fragments associated with the breakup through 15 September 2021."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_27453",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 100.96
+          }
+        },
+        {
+          "local_id": "obj_norad_27453",
+          "class": "Payload",
+          "slots": {
+            "hasLaunchCountry": "USA",
+            "hasMass": null,
+            "hasObjectID": "2002-032A",
+            "hasObjectName": "NOAA 17",
+            "hasOperatorName": "U.S. National Oceanic and Atmospheric Administration (NOAA)",
+            "hasOrbit": "orbit_norad_27453",
+            "hasSize": null
+          },
+          "_linked": {
+            "norad": 27453,
+            "method": "cospar",
+            "satcat_name": "NOAA 17",
+            "object_type": "PAY",
+            "launch_date": "2002-06-24"
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c1_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "NOAA-17",
+            "hasOrbit": "c1_o_orbit"
+          }
+        },
+        {
+          "local_id": "c1_o_orbit",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

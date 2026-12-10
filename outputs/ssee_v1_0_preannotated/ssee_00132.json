@@ -1,0 +1,273 @@
+{
+  "text_id": "ssee_00132",
+  "issue": "ODQNv18i1",
+  "page": 2,
+  "split": "test",
+  "tags": [
+    "OrbitManeuverEvent",
+    "ApproachEvent",
+    "ResponseMeasure"
+  ],
+  "text": "During its first 15 years of operations, the ISS successfully conducted 16 collision avoidance maneuvers, and on a separate occasion in 1999 a planned maneuver attempt failed. In addition, three incidents arose when insufficient time permitted a collision avoidance maneuver, forcing the crew of the ISS to retreat to the Soyuz return craft during the time of closest approach, where they were prepared to undock from the ISS quickly in the event of a collision. In total, the collision avoidance maneuver threshold level has been reached only 20 times for an average of once per year.",
+  "link_details": [
+    {
+      "mention": "ISS",
+      "old_id": "c0_o1",
+      "method": "alias",
+      "norad": 25544,
+      "cospar": "1998-067A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=92.93min",
+      "global_id": "obj_norad_25544"
+    },
+    {
+      "mention": "ISS",
+      "old_id": "c1_o1",
+      "method": "alias",
+      "norad": 25544,
+      "merged_into": "obj_norad_25544"
+    },
+    {
+      "mention": "Soyuz return craft",
+      "old_id": "c1_o2",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "(清理未引用占位轨道 ×1)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 476,
+        "latency_s": 8.48
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 361,
+        "latency_s": 6.48
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 2,
+      "tok": 246,
+      "latency_s": 4.79
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00132",
+    "b_v1": {
+      "triples": 79,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 3,
+        "followsEvent": 3,
+        "causesEvent": 2
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:OrbitManeuverEvent": 2,
+        "event_typed:CollisionRiskEvent": 1,
+        "provenance:ObservationData": 3,
+        "provenance:AssessmentData": 1,
+        "causal_typed:InhibitingCausalAssertion": 2
+      }
+    },
+    "c_l1": {
+      "triples": 79,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 3,
+        "followsEvent": 3,
+        "causesEvent": 2
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:OrbitManeuverEvent": 2,
+        "event_typed:CollisionRiskEvent": 1,
+        "provenance:ObservationData": 3,
+        "provenance:AssessmentData": 1,
+        "causal_typed:InhibitingCausalAssertion": 2
+      }
+    },
+    "c_full": {
+      "triples": 79,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 3,
+        "followsEvent": 3,
+        "causesEvent": 2
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:OrbitManeuverEvent": 2,
+        "event_typed:CollisionRiskEvent": 1,
+        "provenance:ObservationData": 3,
+        "provenance:AssessmentData": 1,
+        "causal_typed:InhibitingCausalAssertion": 2
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 因果证据锚定放宽(端点证据含机制词): c2"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "obj_norad_25544",
+            "hasManeuverType": "collision avoidance",
+            "affectsObject": "obj_norad_25544",
+            "hasOccurrenceTime": "2004-01-01T00:00:00Z",
+            "hasStartTime": "2004-01-01T00:00:00Z",
+            "hasEndTime": "2004-01-01T00:00:00Z",
+            "occursInOrbit": "obj_norad_25544"
+          },
+          "evidence_quote": "During its first 15 years of operations, the ISS successfully conducted 16 collision avoidance maneuvers"
+        },
+        {
+          "local_id": "c0_e2",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "obj_norad_25544",
+            "hasManeuverType": "planned maneuver",
+            "affectsObject": "obj_norad_25544",
+            "hasOccurrenceTime": "1999-01-01T00:00:00Z",
+            "hasStartTime": "1999-01-01T00:00:00Z",
+            "hasEndTime": "1999-01-01T00:00:00Z",
+            "occursInOrbit": "obj_norad_25544"
+          },
+          "evidence_quote": "on a separate occasion in 1999 a planned maneuver attempt failed"
+        },
+        {
+          "local_id": "c1_e1",
+          "class": "CollisionRiskEvent",
+          "slots": {
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z",
+            "hasStartTime": "2023-01-01T00:00:00Z",
+            "hasEndTime": "2023-01-01T00:00:00Z",
+            "involvesObject": "obj_norad_25544",
+            "occursInOrbit": "c1_o2",
+            "hasPrimaryObject": "obj_norad_25544",
+            "hasSecondaryObject": "c1_o2",
+            "hasSpatialRelationship": "closest approach"
+          },
+          "evidence_quote": "three incidents arose when insufficient time permitted a collision avoidance maneuver, forcing the crew of the ISS to retreat to the Soyuz return craft during the time of closest approach"
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_25544",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 92.93
+          }
+        },
+        {
+          "local_id": "obj_norad_25544",
+          "class": "Payload",
+          "slots": {
+            "hasObjectName": "ISS (ZARYA)",
+            "hasOrbit": "orbit_norad_25544",
+            "hasObjectID": "1998-067A"
+          },
+          "_linked": {
+            "norad": 25544,
+            "method": "alias",
+            "satcat_name": "ISS (ZARYA)",
+            "object_type": "PAY",
+            "launch_date": "1998-11-20"
+          }
+        },
+        {
+          "local_id": "c1_o2",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectName": "Soyuz return craft",
+            "hasOrbit": "c1_o3"
+          }
+        },
+        {
+          "local_id": "c1_o3",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": [
+        {
+          "local_id": "c1",
+          "class": "InhibitingCausalAssertion",
+          "cause": "c0_e1",
+          "effect": "c1_e1",
+          "slots": {
+            "hasCausalMechanism": "collision avoidance maneuvers inhibit collision risks by altering the orbit to avoid potential collisions",
+            "hasCausalConfidence": 0.9
+          },
+          "evidence_quote": "During its first 15 years of operations, the ISS successfully conducted 16 collision avoidance maneuvers"
+        },
+        {
+          "local_id": "c2",
+          "class": "InhibitingCausalAssertion",
+          "cause": "c0_e2",
+          "effect": "c1_e1",
+          "slots": {
+            "hasCausalMechanism": "planned maneuver attempts can fail but still contribute to overall collision avoidance strategy",
+            "hasCausalConfidence": 0.8
+          },
+          "evidence_quote": "on a separate occasion in 1999 a planned maneuver attempt failed"
+        }
+      ]
+    }
+  }
+}

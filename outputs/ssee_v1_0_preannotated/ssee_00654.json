@@ -1,0 +1,141 @@
+{
+  "text_id": "ssee_00654",
+  "issue": "ODQNv28i3",
+  "page": 8,
+  "split": "train",
+  "tags": [
+    "DebrisRiskEvent"
+  ],
+  "text": "Each shield category has been selected based upon its impact physics. The double-wall shield system has been widely studied for impacts using spherical projectiles [5]. This configuration allows spreading of the debris cloud between the first wall (bumper) and rear (shield) walls; a much lighter wall is necessary to shield against a given projectile than for a single-wall shield, resulting in an overall lower-mass shield system. In general, the spherical shape of the projectile assists the spread of material through two mechanisms. First, the spherical shape is the most concentrated mass (meaning more of the projectile will see a strong shock wave, leading to more melt and/or vaporization); second, the spherical shape helps laterally spread debris because of divergent shock waves in the bumper and reflecting shock waves from the curved rear surface of the projectile [8]. The next two categories: monolithic-metallic and monolithic-porous, do not have an expansion gap, resulting in only a measurement of cratering in the material, though monolithic-porous results in a much deeper cratering process. The final multi-wall structure does have an expansion gap, but each subsequent layer of the shield faces less material with non-spherical characteristics. Even with these simplifications, the parameter space facing the implementation of non-spherical projectiles is vast. As a result of these high complexities, an approach for non-spherical projectiles uses a symbiotic approach combining experimental data and numerical simulation results to extend the experimental conditions to a large variety of impact conditions (projectile orientation, impact speed, impact angle/obliquity, and projectile density). In this context, the experiments performed to-date with non-spherical projectiles are used to verify numerical simulation models, which give informed extrapolations to other impact conditions for BLE development. Future HVI testing efforts will continue to employ these techniques to develop anchor points for model development of shield response against non-spherical projectile impacts.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 8,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 74,
+        "latency_s": 1.5
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 69,
+        "latency_s": 1.35
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 58,
+        "latency_s": 1.04
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 74,
+        "latency_s": 1.37
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 67,
+        "latency_s": 1.19
+      },
+      {
+        "chunk": 5,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 50,
+        "latency_s": 0.92
+      },
+      {
+        "chunk": 6,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 66,
+        "latency_s": 1.21
+      },
+      {
+        "chunk": 7,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 85,
+        "latency_s": 1.95
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00654",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

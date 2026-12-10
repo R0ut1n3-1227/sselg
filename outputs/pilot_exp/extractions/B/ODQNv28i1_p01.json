@@ -1,0 +1,35 @@
+{
+  "text_id": "ODQNv28i1_p01",
+  "group": "B",
+  "extraction": {
+    "events": [],
+    "entities": [
+      {
+        "local_id": "odpo",
+        "class": "Entity",
+        "slots": {
+          "hasObjectName": "NASA Orbital Debris Program Office (ODPO)",
+          "hasObjectID": "ODPO"
+        }
+      },
+      {
+        "local_id": "ioc",
+        "class": "Entity",
+        "slots": {
+          "hasObjectName": "Second International Orbital Debris Conference (IOC)",
+          "hasObjectID": "IOC"
+        }
+      }
+    ],
+    "causal_assertions": []
+  },
+  "meta": {
+    "json_valid": true,
+    "finish_reason": "stop",
+    "error": null,
+    "latency_s": 3.204,
+    "prompt_tokens": 2008,
+    "completion_tokens": 132
+  },
+  "raw_output": "```json\n{\n  \"events\": [],\n  \"entities\": [\n    {\n      \"local_id\": \"odpo\",\n      \"class\": \"Entity\",\n      \"slots\": {\n        \"hasObjectName\": \"NASA Orbital Debris Program Office (ODPO)\",\n        \"hasObjectID\": \"ODPO\"\n      }\n    },\n    {\n      \"local_id\": \"ioc\",\n      \"class\": \"Entity\",\n      \"slots\": {\n        \"hasObjectName\": \"Second International Orbital Debris Conference (IOC)\",\n        \"hasObjectID\": \"IOC\"\n      }\n    }\n  ],\n  \"causal_assertions\": []\n}\n```"
+}

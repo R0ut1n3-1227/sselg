@@ -1,0 +1,398 @@
+{
+  "text_id": "ssee_00583",
+  "issue": "ODQNv25i4",
+  "page": 1,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent",
+    "TrackingEvent"
+  ],
+  "text": "Experimental Hypervelocity Impacts of Non-Spherical Projectiles on Whipple Shields 2 Analysis of NOAA-17 Breakup Fragments 5 Conference and Meeting Reports 8 Abstracts from NASA Orbital Debris Program Office 9 Space Missions and Satellite Box Score 14 Volume 25, Issue 4 December 2021 The 18th Space Control Squadron (18 SPCS) of the U.S. Space Force has identified the breakup of China’s YunHai 1-02 meteorological spacecraft (International Designator 2019-063A, Catalog number 44547) on 18 March 2021 (ODQN, vol. 25, issue 2, p.1) to be an accidental collision with a tracked object. That object (International Designator 1996-051Q,Catalog number 48078) was a small,mission-related debris associated with the SL-16 launch vehicle for the deployment of Cosmos 2333 in 1996. The YunHai 1-02 breakup marked the fifth confirmed accidental collision between two cataloged objects. A total of 37 fragments from the collision have been cataloged by the 18 SPCS and as of 1 October 2021, 4 of them have decayed. ♦",
+  "link_details": [
+    {
+      "mention": "2019-063A",
+      "old_id": "c1_o1",
+      "method": "cospar",
+      "norad": 44547,
+      "cospar": "2019-063A",
+      "class": "Satellite→Payload",
+      "orbit": "SSO/LowEarthOrbit/T=100.52min",
+      "global_id": "obj_norad_44547"
+    },
+    {
+      "mention": "c1_o3",
+      "old_id": "c1_o3",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "1996-051Q",
+      "old_id": "c2_o1",
+      "method": "cospar",
+      "norad": 48078,
+      "cospar": "1996-051Q",
+      "class": "SpaceDebris",
+      "orbit": "LEO/LowEarthOrbit/T=101.8min",
+      "global_id": "obj_norad_48078"
+    },
+    {
+      "mention": "Cosmos 2333",
+      "old_id": "c2_o2",
+      "method": "name",
+      "norad": 24297,
+      "cospar": "1996-051A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=101.85min",
+      "global_id": "obj_norad_24297"
+    },
+    {
+      "mention": "collision_fragments",
+      "old_id": "c3_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 69,
+        "latency_s": 1.4
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 735,
+        "latency_s": 13.19
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 532,
+        "latency_s": 9.63
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 320,
+        "latency_s": 5.82
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 2,
+      "tok": 359,
+      "latency_s": 6.94
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00583",
+    "b_v1": {
+      "triples": 116,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1,
+        "causesEvent": 2
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 3,
+        "entity_typed:Payload": 2,
+        "entity_typed:Orbit": 3,
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:SpaceDebris": 2,
+        "unknown_slot:hasCatalogNumber": 1,
+        "event_typed:FragmentationEvent": 1,
+        "event_typed:CollisionRiskEvent": 1,
+        "event_typed:DebrisRiskEvent": 1,
+        "coercion_failure": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 4,
+        "provenance:AssessmentData": 2,
+        "causal_typed:DirectCausalAssertion": 1,
+        "causal_typed:PromotingCausalAssertion": 1
+      }
+    },
+    "c_l1": {
+      "triples": 96,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 3,
+        "entity_typed:Payload": 2,
+        "entity_typed:Orbit": 3,
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:SpaceDebris": 2,
+        "unknown_slot:hasCatalogNumber": 1,
+        "event_typed:FragmentationEvent": 1,
+        "event_typed:CollisionRiskEvent": 1,
+        "event_typed:DebrisRiskEvent": 1,
+        "coercion_failure": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 4,
+        "provenance:AssessmentData": 2
+      }
+    },
+    "c_full": {
+      "triples": 96,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 3,
+        "entity_typed:Payload": 2,
+        "entity_typed:Orbit": 3,
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:SpaceDebris": 2,
+        "unknown_slot:hasCatalogNumber": 1,
+        "event_typed:FragmentationEvent": 1,
+        "event_typed:CollisionRiskEvent": 1,
+        "event_typed:DebrisRiskEvent": 1,
+        "coercion_failure": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 4,
+        "provenance:AssessmentData": 2
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 因果证据无机制词支撑删除: c1 quote='The 18th Space Control Squadron (18 SPCS) of the U.S. Space '",
+      "L1 因果证据无机制词支撑删除: c2 quote='That object (International Designator 1996-051Q,Catalog numb'",
+      "L1 非法数值移除: c1_e2.hasCollisionProbability=None",
+      "L1 非法数值移除: c1_e2.hasPredictedMissDistance=None",
+      "L1 非法数值移除: c1_e2.hasCombinedHardBodyRadius=None"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c1_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_44547",
+            "hasEndTime": "2021-03-18T00:00:00Z",
+            "hasEventID": "2021-03-18 YunHai 1-02 breakup",
+            "hasOccurrenceTime": "2021-03-18T00:00:00Z",
+            "hasStartTime": "2021-03-18T00:00:00Z",
+            "involvesObject": "obj_norad_44547",
+            "occursInOrbit": "c1_o2"
+          },
+          "evidence_quote": "Space Force has identified the breakup of China’s YunHai 1-02 meteorological spacecraft (International Designator 2019-063A, Catalog number 44547) on 18 March 2021 (ODQN, vol. 25, issue 2, p.1) to be an accidental collision with a tracked object."
+        },
+        {
+          "local_id": "c1_e2",
+          "class": "CollisionRiskEvent",
+          "slots": {
+            "affectsObject": [
+              "obj_norad_44547",
+              "c1_o3"
+            ],
+            "hasEncounterID": "2021-03-18 YunHai 1-02 collision",
+            "hasPrimaryObject": "obj_norad_44547",
+            "hasSecondaryObject": "c1_o3",
+            "hasSpatialRelationship": "collision",
+            "occursInOrbit": "c1_o2"
+          },
+          "evidence_quote": "Space Force has identified the breakup of China’s YunHai 1-02 meteorological spacecraft (International Designator 2019-063A, Catalog number 44547) on 18 March 2021 (ODQN, vol. 25, issue 2, p.1) to be an accidental collision with a tracked object."
+        },
+        {
+          "local_id": "c2_e1",
+          "class": "DebrisRiskEvent",
+          "slots": {
+            "hasOccurrenceTime": "1996",
+            "involvesObject": [
+              "obj_norad_48078",
+              "obj_norad_24297"
+            ],
+            "occursInOrbit": "c2_orbit1"
+          },
+          "evidence_quote": "That object (International Designator 1996-051Q,Catalog number 48078) was a small,mission-related debris associated with the SL-16 launch vehicle for the deployment of Cosmos 2333 in 1996."
+        },
+        {
+          "local_id": "c3_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "affectsObject": "c3_o1",
+            "hasEndTime": "2021-10-01T00:00:00Z",
+            "hasEventID": "fragment_cataloging",
+            "hasOccurrenceTime": "2021-10-01T00:00:00Z",
+            "hasStartTime": "2021-10-01T00:00:00Z",
+            "involvesObject": "c3_o1",
+            "occursInOrbit": "c3_o_orbit"
+          },
+          "evidence_quote": "A total of 37 fragments from the collision have been cataloged by the 18 SPCS and as of  Yöntem 1 October 2021, 4 of them have decayed."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_44547",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 100.52
+          }
+        },
+        {
+          "local_id": "obj_norad_44547",
+          "class": "Payload",
+          "slots": {
+            "hasLaunchCountry": "China",
+            "hasMass": null,
+            "hasObjectID": "2019-063A",
+            "hasObjectName": "YUNHAI-1 02",
+            "hasOperatorName": null,
+            "hasOrbit": "orbit_norad_44547",
+            "hasSize": null
+          },
+          "_linked": {
+            "norad": 44547,
+            "method": "cospar",
+            "satcat_name": "YUNHAI-1 02",
+            "object_type": "PAY",
+            "launch_date": "2019-09-25"
+          }
+        },
+        {
+          "local_id": "c1_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c1_o3",
+          "class": "SpaceObject",
+          "slots": {
+            "hasLaunchCountry": null,
+            "hasMass": null,
+            "hasObjectID": null,
+            "hasObjectName": null,
+            "hasOperatorName": null,
+            "hasOrbit": "c1_o2",
+            "hasSize": null
+          }
+        },
+        {
+          "local_id": "orbit_norad_48078",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 101.8
+          }
+        },
+        {
+          "local_id": "obj_norad_48078",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasObjectID": "1996-051Q",
+            "hasCatalogNumber": "48078",
+            "hasLaunchCountry": "Unknown",
+            "hasOrbit": "orbit_norad_48078",
+            "hasObjectName": "SL-16 DEB"
+          },
+          "_linked": {
+            "norad": 48078,
+            "method": "cospar",
+            "satcat_name": "SL-16 DEB",
+            "object_type": "DEB",
+            "launch_date": "1996-09-04"
+          }
+        },
+        {
+          "local_id": "orbit_norad_24297",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 101.85
+          }
+        },
+        {
+          "local_id": "obj_norad_24297",
+          "class": "Payload",
+          "slots": {
+            "hasObjectName": "COSMOS 2333",
+            "hasLaunchCountry": "Unknown",
+            "hasOrbit": "orbit_norad_24297",
+            "hasObjectID": "1996-051A"
+          },
+          "_linked": {
+            "norad": 24297,
+            "method": "name",
+            "satcat_name": "COSMOS 2333",
+            "object_type": "PAY",
+            "launch_date": "1996-09-04"
+          }
+        },
+        {
+          "local_id": "c2_orbit1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c3_o1",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasObjectID": "collision_fragments",
+            "hasOrbit": "c3_o_orbit"
+          }
+        },
+        {
+          "local_id": "c3_o_orbit",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

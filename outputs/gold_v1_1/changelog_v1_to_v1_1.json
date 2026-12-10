@@ -1,0 +1,67 @@
+{
+ "final_rulings": [
+  {
+   "op": "delete",
+   "split": "test",
+   "ssee_id": "ssee_00999",
+   "causal_id": "c1",
+   "detail": "Inhibiting e2->e1",
+   "ruling": "删除：机动前概率已越线，抑制时序不成立"
+  },
+  {
+   "op": "add",
+   "split": "test",
+   "ssee_id": "ssee_00519",
+   "causal_id": "c1",
+   "detail": "Promoting e1->e2",
+   "evidence_quote": "For example, following the anti-satellite (ASAT) test on Cosmos 1408 conducted by the Russian Federation in November 2021, the ODPO worked closely with the ISS Program to assess the immediate risk to the ISS",
+   "ruling": "补入：证据含 Cosmos 1408 解体与碎片及对 ISS immediate risk，两端点均有依据"
+  },
+  {
+   "op": "add",
+   "split": "test",
+   "ssee_id": "ssee_00106",
+   "causal_id": "c1",
+   "detail": "Inhibiting e2->e1",
+   "evidence_quote": "resulting in two collision avoidance maneuvers",
+   "ruling": "补入：证据仅覆盖两次已实施 CAM，乘员撤离不并入"
+  },
+  {
+   "op": "add",
+   "split": "test",
+   "ssee_id": "ssee_00201",
+   "causal_id": "c1",
+   "detail": "Indirect e1->e3",
+   "evidence_quote": "At the time of the second maneuver, flight controllers were tracking two potential conjunctions approximately 6 hours apart in time. Fig. 2 depicts the encounter geometry. Both objects were debris fragments. The first fragment (International Designator 1994-029AGH, USSTRATCOM SSN catalog number 40241) was created from the Hydrazine Auxiliary Propulsion System (HAPS) Pegasus fragmentation from June 1996",
+   "ruling": "补入：1996 HAPS 解体产生第一块碎片（o4/SSN 40241）并参与潜在交会；不连 e4"
+  },
+  {
+   "op": "add_event+add_causal",
+   "split": "dev",
+   "ssee_id": "ssee_00629",
+   "new_event": {
+    "local_id": "e2",
+    "class": "FragmentationEvent",
+    "evidence_quote": "Years Since Breakup 90% of cataloged Fengyun‐1C debris remain in orbit"
+   },
+   "causal_id": "c1",
+   "detail": "Promoting e2->e1",
+   "ruling": "补入：e2 证据含 FY-1C 与 breakup（禁复用 pose threats 句）"
+  },
+  {
+   "op": "add_event+add_causal",
+   "split": "dev",
+   "ssee_id": "ssee_00263",
+   "new_event": {
+    "local_id": "e3",
+    "class": "CollisionRiskEvent",
+    "evidence_quote": "Numerous spacecraft have already been forced to execute evasive maneuvers to avoid potentially catastrophic collisions with debris from Fengyun-1C. The International Space Station conducted such a maneuver in January 2012"
+   },
+   "causal_id": "c1",
+   "detail": "Inhibiting e1->e3",
+   "ruling": "补入：证据同时含避开 FY-1C 碎片碰撞与 2012-01 ISS 实施机动两句"
+  }
+ ],
+ "verdict_source": "Batch 9.5 最终裁定（人工拍板 8 条）",
+ "uncertain_candidates": "uncertain_candidates_v1_1.json（2 条，排除主集）"
+}

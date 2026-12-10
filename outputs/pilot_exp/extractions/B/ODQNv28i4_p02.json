@@ -1,0 +1,82 @@
+{
+  "text_id": "ODQNv28i4_p02",
+  "group": "B",
+  "extraction": {
+    "events": [
+      {
+        "local_id": "e1",
+        "class": "FragmentationEvent",
+        "slots": {
+          "affectsObject": "o1",
+          "occursInOrbit": "o2",
+          "hasEventID": "2022-151B",
+          "hasOccurrenceTime": "2022-03-01T00:00:00Z",
+          "hasStartTime": "2022-03-01T00:00:00Z",
+          "hasEndTime": "2022-03-01T00:00:00Z"
+        },
+        "evidence_quote": "To date, 793 large fragments from the breakup of 2022-151B have been cataloged, making it the fourth worst historical breakup event and the number one worst breakup of an upper stage in history."
+      },
+      {
+        "local_id": "e2",
+        "class": "FragmentationEvent",
+        "slots": {
+          "affectsObject": "o3",
+          "occursInOrbit": "o4",
+          "hasEventID": "2022-151A",
+          "hasOccurrenceTime": "2022-03-01T00:00:00Z",
+          "hasStartTime": "2022-03-01T00:00:00Z",
+          "hasEndTime": "2022-03-01T00:00:00Z"
+        },
+        "evidence_quote": "Prior to this breakup, another CZ-6A upper stage, 2022-151B, also experienced a major breakup at 847 km x 813 km in 2022 (ODQN vol. 27, issue 1, March 2023, pp. 1-2)."
+      }
+    ],
+    "entities": [
+      {
+        "local_id": "o1",
+        "class": "SpaceDebris",
+        "slots": {
+          "hasObjectName": "2022-151B",
+          "hasObjectID": "2022-151B",
+          "hasOperatorName": "Unknown"
+        }
+      },
+      {
+        "local_id": "o2",
+        "class": "Orbit",
+        "slots": {
+          "hasObjectName": "847 km x 813 km",
+          "hasObjectID": "847 km x 813 km",
+          "hasOperatorName": "Unknown"
+        }
+      },
+      {
+        "local_id": "o3",
+        "class": "SpaceDebris",
+        "slots": {
+          "hasObjectName": "2022-151A",
+          "hasObjectID": "2022-151A",
+          "hasOperatorName": "Unknown"
+        }
+      },
+      {
+        "local_id": "o4",
+        "class": "Orbit",
+        "slots": {
+          "hasObjectName": "847 km x 813 km",
+          "hasObjectID": "847 km x 813 km",
+          "hasOperatorName": "Unknown"
+        }
+      }
+    ],
+    "causal_assertions": []
+  },
+  "meta": {
+    "json_valid": true,
+    "finish_reason": "stop",
+    "error": null,
+    "latency_s": 16.968,
+    "prompt_tokens": 2208,
+    "completion_tokens": 755
+  },
+  "raw_output": "```json\n{\n  \"events\": [\n    {\n      \"local_id\": \"e1\",\n      \"class\": \"FragmentationEvent\",\n      \"slots\": {\n        \"affectsObject\": \"o1\",\n        \"occursInOrbit\": \"o2\",\n        \"hasEventID\": \"2022-151B\",\n        \"hasOccurrenceTime\": \"2022-03-01T00:00:00Z\",\n        \"hasStartTime\": \"2022-03-01T00:00:00Z\",\n        \"hasEndTime\": \"2022-03-01T00:00:00Z\"\n      },\n      \"evidence_quote\": \"To date, 793 large fragments from the breakup of 2022-151B have been cataloged, making it the fourth worst historical breakup event and the number one worst breakup of an upper stage in history.\"\n    },\n    {\n      \"local_id\": \"e2\",\n      \"class\": \"FragmentationEvent\",\n      \"slots\": {\n        \"affectsObject\": \"o3\",\n        \"occursInOrbit\": \"o4\",\n        \"hasEventID\": \"2022-151A\",\n        \"hasOccurrenceTime\": \"2022-03-01T00:00:00Z\",\n        \"hasStartTime\": \"2022-03-01T00:00:00Z\",\n        \"hasEndTime\": \"2022-03-01T00:00:00Z\"\n      },\n      \"evidence_quote\": \"Prior to this breakup, another CZ-6A upper stage, 2022-151B, also experienced a major breakup at 847 km x 813 km in 2022 (ODQN vol. 27, issue 1, March 2023, pp. 1-2).\"\n    }\n  ],\n  \"entities\": [\n    {\n      \"local_id\": \"o1\",\n      \"class\": \"SpaceDebris\",\n      \"slots\": {\n        \"hasObjectName\": \"2022-151B\",\n        \"hasObjectID\": \"2022-151B\",\n        \"hasOperatorName\": \"Unknown\"\n      }\n    },\n    {\n      \"local_id\": \"o2\",\n      \"class\": \"Orbit\",\n      \"slots\": {\n        \"hasObjectName\": \"847 km x 813 km\",\n        \"hasObjectID\": \"847 km x 813 km\",\n        \"hasOperatorName\": \"Unknown\"\n      }\n    },\n    {\n      \"local_id\": \"o3\",\n      \"class\": \"SpaceDebris\",\n      \"slots\": {\n        \"hasObjectName\": \"2022-151A\",\n        \"hasObjectID\": \"2022-151A\",\n        \"hasOperatorName\": \"Unknown\"\n      }\n    },\n    {\n      \"local_id\": \"o4\",\n      \"class\": \"Orbit\",\n      \"slots\": {\n        \"hasObjectName\": \"847 km x 813 km\",\n        \"hasObjectID\": \"847 km x 813 km\",\n        \"hasOperatorName\": \"Unknown\"\n      }\n    }\n  ],\n  \"causal_assertions\": []\n}\n```"
+}

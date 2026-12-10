@@ -1,0 +1,258 @@
+{
+  "text_id": "ssee_00322",
+  "issue": "ODQNv23i4",
+  "page": 1,
+  "split": "dev",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "No Transtage No. 30 fragments have, to date, entered the SSN catalog. Additional fragments may be cataloged in the future, and the reader is reminded that cataloging debris in geosynchronous orbit is difficult. The second event occurred on 13 August 2019 and is associated with theAriane 42P third stage rocket body (InternationalDesignator1992-052D,SSN#22079)that launched theTOPEX-Poseidon oceanographic spacecraft and two smaller payloads in Arianespace mission V-52. The approximately 1720 kg (dry mass) third stage was in a 66° inclination, 1404 × 1296 km-altitude orbit at the time of the event. Like other low Earth orbit missions New Orbital Debris Program Office Website Update 3 HUSIR Measurements of the Orbital Debris Environment:",
+  "link_details": [
+    {
+      "mention": "Transtage No. 30 fragments",
+      "old_id": "c0_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "1992-052D",
+      "old_id": "c1_o1",
+      "method": "cospar",
+      "norad": 22079,
+      "cospar": "1992-052D",
+      "class": "RocketBody",
+      "orbit": "LEO/LowEarthOrbit/T=112.68min",
+      "global_id": "obj_norad_22079"
+    },
+    {
+      "mention": "third stage",
+      "old_id": "c2_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 395,
+        "latency_s": 7.14
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 423,
+        "latency_s": 7.75
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 384,
+        "latency_s": 6.89
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 0,
+      "tok": 143,
+      "latency_s": 2.65
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00322",
+    "b_v1": {
+      "triples": 47,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:Orbit": 3,
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:RocketBody": 1,
+        "entity_typed:SpaceObject": 1,
+        "event_typed:DetectionEvent": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_l1": {
+      "triples": 47,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:Orbit": 3,
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:RocketBody": 1,
+        "entity_typed:SpaceObject": 1,
+        "event_typed:DetectionEvent": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_full": {
+      "triples": 47,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:Orbit": 3,
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:RocketBody": 1,
+        "entity_typed:SpaceObject": 1,
+        "event_typed:DetectionEvent": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 2
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "occursInOrbit": "c0_o1",
+            "involvesObject": "c0_o1",
+            "affectsObject": "c0_o1",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z"
+          },
+          "evidence_quote": "Additional fragments may be cataloged in the future, and the reader is reminded that cataloging debris in geosynchronous orbit is difficult."
+        },
+        {
+          "local_id": "c1_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_22079",
+            "hasEndTime": "2019-08-13T00:00:00Z",
+            "hasEventID": "FragmentationEvent_2019_08_13",
+            "hasOccurrenceTime": "2019-08-13T00:00:00Z",
+            "hasStartTime": "2019-08-13T00:00:00Z",
+            "involvesObject": "obj_norad_22079",
+            "occursInOrbit": "c1_o_orbit"
+          },
+          "evidence_quote": "The second event occurred on 13 August 2019 and is associated with the Ariane 42P third stage rocket body (International Designator 1992-052D, SSN#22079) that launched the TOPEX-Poseidon oceanographic spacecraft and two smaller payloads in Arianespace mission V-52."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasObjectName": "Transtage No. 30 fragments",
+            "hasOrbit": "c0_o2"
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "GEO"
+          }
+        },
+        {
+          "local_id": "orbit_norad_22079",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 112.68
+          }
+        },
+        {
+          "local_id": "obj_norad_22079",
+          "class": "RocketBody",
+          "slots": {
+            "hasLaunchCountry": "France",
+            "hasMass": null,
+            "hasObjectID": "1992-052D",
+            "hasObjectName": "ARIANE 42P R/B",
+            "hasOperatorName": "Arianespace",
+            "hasOrbit": "orbit_norad_22079",
+            "hasSize": null
+          },
+          "_linked": {
+            "norad": 22079,
+            "method": "cospar",
+            "satcat_name": "ARIANE 42P R/B",
+            "object_type": "R/B",
+            "launch_date": "1992-08-10"
+          }
+        },
+        {
+          "local_id": "c1_o_orbit",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c2_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasLaunchCountry": "",
+            "hasMass": 1720,
+            "hasObjectID": "",
+            "hasObjectName": "third stage",
+            "hasOperatorName": "",
+            "hasOrbit": "c2_o2"
+          }
+        },
+        {
+          "local_id": "c2_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

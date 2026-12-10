@@ -1,0 +1,310 @@
+{
+  "text_id": "ssee_00891",
+  "issue": "ODQNv19i4",
+  "page": 2,
+  "split": "dev",
+  "tags": [
+    "OrbitManeuverEvent",
+    "FragmentationEvent",
+    "TrackingEvent",
+    "ApproachEvent"
+  ],
+  "text": "The second debris piece being tracked was from the Chinese ASAT test target, Fengyun-1C (International Designator 1999-025AZ, USSTRATCOM SSN catalog number 29759) (ODQN, vol. 11, issue 2, April 2007, pp. 2-3). The probability of collision for conjunction with the Fengyun debris was below the threshold for performing a maneuver; however, the HAPS Pegasus debris probability exceeded the red threshold requiring a maneuver.",
+  "link_details": [
+    {
+      "mention": "1999-025AZ",
+      "old_id": "c0_o1",
+      "method": "cospar",
+      "norad": 29759,
+      "cospar": "1999-025AZ",
+      "class": "SpaceDebris",
+      "orbit": "SSO/LowEarthOrbit/T=88.27min",
+      "global_id": "obj_norad_29759"
+    },
+    {
+      "mention": "Fengyun debris",
+      "old_id": "c1_fengyun_debris",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "HAPS Pegasus debris",
+      "old_id": "c1_haps_pegasus_debris",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 295,
+        "latency_s": 5.23
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 416,
+        "latency_s": 7.57
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 2,
+      "tok": 371,
+      "latency_s": 6.7
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00891",
+    "b_v1": {
+      "triples": 76,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 1,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00891/unspecified_object",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {
+        "causesEvent": 2
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:SpaceDebris": 3,
+        "entity_typed:Orbit": 1,
+        "event_typed:TrackingEvent": 1,
+        "coercion_failure": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "event_typed:CollisionRiskEvent": 2,
+        "provenance:ObservationData": 3,
+        "provenance:AssessmentData": 2,
+        "causal_typed:InhibitingCausalAssertion": 1,
+        "causal_typed:DirectCausalAssertion": 1
+      }
+    },
+    "c_l1": {
+      "triples": 55,
+      "formal_ran": false,
+      "p_codes": [
+        "P16",
+        "P18"
+      ],
+      "formal_error": "Formal RDF input refused: P16-P18: https://w3id.org/tc-sssao/inst/ssee_00891/c1_e2: invalid cardinality for https://w3id.org/tc-sssao#hasSecondaryObject: 0",
+      "n_violations": 1,
+      "violations_by_shape": {
+        "CollisionRiskEventSpatialPairShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "CollisionRiskEventSpatialPairShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00891/c1_e2",
+          "message": "碰撞风险事件的次要目标（hasSecondaryObject）必须恰好一个且为 IRI",
+          "path": "hasSecondaryObject",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:SpaceDebris": 3,
+        "entity_typed:Orbit": 1,
+        "event_typed:TrackingEvent": 1,
+        "coercion_failure": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "event_typed:CollisionRiskEvent": 2,
+        "provenance:ObservationData": 3,
+        "provenance:AssessmentData": 2
+      }
+    },
+    "c_full": {
+      "triples": 41,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:SpaceDebris": 3,
+        "entity_typed:Orbit": 1,
+        "event_typed:TrackingEvent": 1,
+        "coercion_failure": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "event_typed:CollisionRiskEvent": 1,
+        "provenance:ObservationData": 2,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 1,
+        "formal_ran": false,
+        "p_codes": [
+          "P16",
+          "P18"
+        ]
+      },
+      {
+        "k": 1,
+        "n_violations": 1,
+        "formal_ran": false,
+        "p_codes": [
+          "P16",
+          "P18"
+        ],
+        "n_instructions": 2
+      },
+      {
+        "k": 2,
+        "n_violations": 1,
+        "formal_ran": false,
+        "p_codes": [
+          "P16",
+          "P18"
+        ],
+        "n_instructions": 2
+      },
+      {
+        "k": 3,
+        "n_violations": 1,
+        "formal_ran": false,
+        "p_codes": [
+          "P16",
+          "P18"
+        ],
+        "n_instructions": 2
+      },
+      {
+        "k": "prune",
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 因果证据无机制词支撑删除: c1 quote='The probability of collision for conjunction with the Fengyu'",
+      "L1 因果证据无机制词支撑删除: c2 quote='however, the HAPS Pegasus debris probability exceeded the re'",
+      "L1 悬空对象引用删除: c1_e2.hasSecondaryObject ['unspecified_object']",
+      "L1 悬空对象引用删除: c1_fengyun_debris.hasOrbit ['orbit_fengyun_debris']",
+      "L1 悬空对象引用删除: c1_haps_pegasus_debris.hasOrbit ['orbit_haps_pegasus_debris']",
+      "L1 非法数值移除: c1_e1.hasCollisionProbability=None",
+      "L1 非法数值移除: c1_e1.hasPredictedMissDistance=None",
+      "L1 非法数值移除: c1_e1.hasCombinedHardBodyRadius=None",
+      "L1 非法数值移除: c1_e2.hasCollisionProbability=None",
+      "L1 非法数值移除: c1_e2.hasPredictedMissDistance=None",
+      "L1 非法数值移除: c1_e2.hasCombinedHardBodyRadius=None",
+      "L1 R16 补轨道链接: c1_fengyun_debris→orbit_norad_29759",
+      "L1 R16 补轨道链接: c1_haps_pegasus_debris→orbit_norad_29759",
+      "L2 轮次: targets=['c1_e2'] finish=stop 2.2s patched=OK",
+      "L1 悬空对象引用删除: c1_e2.hasSecondaryObject ['http://example.org/Fengyun-1C']",
+      "L2 轮次: targets=['c1_e2'] finish=stop 2.0s patched=OK",
+      "L1 悬空对象引用删除: c1_e2.hasSecondaryObject ['http://example.org/Fengyun-1C']",
+      "L2 轮次: targets=['c1_e2'] finish=stop 2.0s patched=OK",
+      "L1 悬空对象引用删除: c1_e2.hasSecondaryObject ['http://example.org/Fengyun-1C']",
+      "确定性裁剪: 删因果 [] 删事件 ['c1_e2']; 事件 3→2, 因果 0→0"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "TrackingEvent",
+          "slots": {
+            "involvesObject": "obj_norad_29759",
+            "occursInOrbit": "c0_o2",
+            "hasOccurrenceTime": "2007-04"
+          },
+          "evidence_quote": "The second debris piece being tracked was from the Chinese ASAT test target, Fengyun-1C (International Designator 1999-025AZ, USSTRATCOM SSN catalog number 29759) (ODQN, vol. 11, issue 2, April 2007, pp. 2-3)."
+        },
+        {
+          "local_id": "c1_e1",
+          "class": "CollisionRiskEvent",
+          "slots": {
+            "hasEncounterID": "fengyun_debris_conjunction",
+            "hasPrimaryObject": "c1_fengyun_debris",
+            "hasSecondaryObject": "c1_haps_pegasus_debris",
+            "hasSpatialRelationship": "conjunction"
+          },
+          "evidence_quote": "The probability of collision for conjunction with the Fengyun debris was below the threshold for performing a maneuver;"
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_29759",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 88.27
+          }
+        },
+        {
+          "local_id": "obj_norad_29759",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasObjectID": "1999-025AZ",
+            "hasOperatorName": "Chinese ASAT test",
+            "hasOrbit": "orbit_norad_29759",
+            "hasSize": null,
+            "hasMass": null,
+            "hasObjectName": "FENGYUN 1C DEB"
+          },
+          "_linked": {
+            "norad": 29759,
+            "method": "cospar",
+            "satcat_name": "FENGYUN 1C DEB",
+            "object_type": "DEB",
+            "launch_date": "1999-05-10"
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c1_fengyun_debris",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasObjectID": "Fengyun debris",
+            "hasOrbit": "orbit_norad_29759"
+          }
+        },
+        {
+          "local_id": "c1_haps_pegasus_debris",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasObjectID": "HAPS Pegasus debris",
+            "hasOrbit": "orbit_norad_29759"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

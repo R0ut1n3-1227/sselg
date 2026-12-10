@@ -1,0 +1,298 @@
+{
+  "text_id": "ssee_00323",
+  "issue": "ODQNv27i2",
+  "page": 12,
+  "split": "train",
+  "tags": [],
+  "text": "Debris 2023-015A STARLINK-5699 US 552 555 43.0 52 0 4 2023-016A ELEKTRO-L 4 CIS 35778 35796 0.4 0 1 0 2023-017A AMAZONAS 6 BRAZ EN ROUTE TO GEO 0 1 0 2023-018A PROGRESS MS-22 CIS 412 419 51.6 0 1 0 2023-019A EOS-7 IND 431 438 37.2 0 2 5 2023-019B AZAADISAT-2 IND 407 431 37.2 2023-019C JANUS-1 US 373 401 37.2 2023-020A STARLINK-5749 US 558 560 43.0 54 0 4 2023-021A STARLINK-5484 US 567 572 70.0 50 0 4 2023-022A INMARSAT 6-F2 IM EN ROUTE TO GEO 0 1 0 2023-023A CHINASAT-26 PRC 35771 35802 0.1 0 1 0 2023-024A SOYUZ MS-23 CIS 412 419 51.6 0 1 0 2023-025A HORUS 1 EGYP 486 506 97.5 0 1 2 2023-026A STARLINK-30050 US 355 355 43.0 20 0 0 2023-027A DRAGON ENDEAVOUR 4 US 412 419 51.6 0 0 0 2023-028A STARLINK-5592 US 533 538 70.0 50 0 4 2023-029A ONEWEB-0530 UK 591 593 86.5 39 0 0 2023-030A OBJECT A PRC 891 892 99.0 0 2023-030B OBJECT B PRC 878 884 99.0 2023-030C OBJECT C PRC 759 883 99.0 2023-030D OBJECT D PRC 891 892 99.0 2023-031A LUCH (OLYMP) 2 CIS 35784 35789 0.1 0 1 1 2023-032A HORUS 2 EGYP 490 501 97.5 0 1 4 2023-033A DRAGON CRS-27 US 260 409 51.6 0 0 1 2023-034A SHIYAN 19 (SY-19) PRC 492 514 97.5 0 0 0 2023-035B CAPELLA-10 (WHITNEY) US 590 595 44.0 0 2 0 2023-035C CAPELLA-9 (WHITNEY) US",
+  "link_details": [
+    {
+      "mention": "2023-024A",
+      "old_id": "c2_soyuz_ms_23",
+      "method": "cospar",
+      "norad": 55688,
+      "cospar": "2023-024A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=92.92min",
+      "global_id": "obj_norad_55688"
+    },
+    {
+      "mention": "2023-025A",
+      "old_id": "c2_horus_1",
+      "method": "cospar",
+      "norad": 55690,
+      "cospar": "2023-025A",
+      "class": "Satellite→Payload",
+      "orbit": "SSO/LowEarthOrbit/T=94.52min",
+      "global_id": "obj_norad_55690"
+    },
+    {
+      "mention": "2023-026A",
+      "old_id": "c2_starlink_30050",
+      "method": "cospar",
+      "norad": 55695,
+      "cospar": "2023-026A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=87.93min",
+      "global_id": "obj_norad_55695"
+    },
+    {
+      "mention": "2023-027A",
+      "old_id": "c2_dragon_endeavour_4",
+      "method": "cospar",
+      "norad": 55740,
+      "cospar": "2023-027A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=92.78min",
+      "global_id": "obj_norad_55740"
+    },
+    {
+      "mention": "2023-028A",
+      "old_id": "c2_starlink_5592",
+      "method": "cospar",
+      "norad": 55741,
+      "cospar": "2023-028A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=94.09min",
+      "global_id": "obj_norad_55741"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 87,
+        "latency_s": 1.57
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 69,
+        "latency_s": 1.33
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 535,
+        "latency_s": 9.63
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 76,
+        "latency_s": 1.43
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 69,
+        "latency_s": 1.33
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00323",
+    "b_v1": {
+      "triples": 40,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 5,
+        "entity_typed:Payload": 5
+      }
+    },
+    "c_l1": {
+      "triples": 40,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 5,
+        "entity_typed:Payload": 5
+      }
+    },
+    "c_full": {
+      "triples": 40,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 5,
+        "entity_typed:Payload": 5
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [
+        {
+          "local_id": "orbit_norad_55688",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 92.92
+          }
+        },
+        {
+          "local_id": "obj_norad_55688",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2023-024A",
+            "hasObjectName": "SOYUZ-MS 23",
+            "hasLaunchCountry": "CIS",
+            "hasOrbit": "orbit_norad_55688"
+          },
+          "_linked": {
+            "norad": 55688,
+            "method": "cospar",
+            "satcat_name": "SOYUZ-MS 23",
+            "object_type": "PAY",
+            "launch_date": "2023-02-24"
+          }
+        },
+        {
+          "local_id": "orbit_norad_55690",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 94.52
+          }
+        },
+        {
+          "local_id": "obj_norad_55690",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2023-025A",
+            "hasObjectName": "HORUS 1",
+            "hasLaunchCountry": "EGYP",
+            "hasOrbit": "orbit_norad_55690"
+          },
+          "_linked": {
+            "norad": 55690,
+            "method": "cospar",
+            "satcat_name": "HORUS 1",
+            "object_type": "PAY",
+            "launch_date": "2023-02-24"
+          }
+        },
+        {
+          "local_id": "orbit_norad_55695",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 87.93
+          }
+        },
+        {
+          "local_id": "obj_norad_55695",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2023-026A",
+            "hasObjectName": "STARLINK-30050",
+            "hasLaunchCountry": "US",
+            "hasOrbit": "orbit_norad_55695"
+          },
+          "_linked": {
+            "norad": 55695,
+            "method": "cospar",
+            "satcat_name": "STARLINK-30050",
+            "object_type": "PAY",
+            "launch_date": "2023-02-27"
+          }
+        },
+        {
+          "local_id": "orbit_norad_55740",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 92.78
+          }
+        },
+        {
+          "local_id": "obj_norad_55740",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2023-027A",
+            "hasObjectName": "CREW DRAGON 6",
+            "hasLaunchCountry": "US",
+            "hasOrbit": "orbit_norad_55740"
+          },
+          "_linked": {
+            "norad": 55740,
+            "method": "cospar",
+            "satcat_name": "CREW DRAGON 6",
+            "object_type": "PAY",
+            "launch_date": "2023-03-02"
+          }
+        },
+        {
+          "local_id": "orbit_norad_55741",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 94.09
+          }
+        },
+        {
+          "local_id": "obj_norad_55741",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2023-028A",
+            "hasObjectName": "STARLINK-5592",
+            "hasLaunchCountry": "US",
+            "hasOrbit": "orbit_norad_55741"
+          },
+          "_linked": {
+            "norad": 55741,
+            "method": "cospar",
+            "satcat_name": "STARLINK-5592",
+            "object_type": "PAY",
+            "launch_date": "2023-03-03"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

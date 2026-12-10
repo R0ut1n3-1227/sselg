@@ -1,0 +1,228 @@
+{
+  "text_id": "ssee_00623",
+  "issue": "ODQNv27i2",
+  "page": 2,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent"
+  ],
+  "text": "The third breakup of 2023 was that of the ORBCOMM FM 36 spacecraft (1999-065E, Catalog Number 25984), which broke up on 11 March 2023, 23.28 years after launch. This small, 45 kg communications spacecraft was the third of its kind to breakup, following FM 5 (ODQN vol. 26, issue 1, March 2022, p. 7) and FM 16 (ODQN vol. 23, issues 1 & 2, May 2019, pp. 1-2); readers are referred to the FM 16 article for a description of the vehicle and its inventory of stored energy. The spacecraft was in a 793 × 776 km altitude, 45.0° inclination orbit at the time of the event. As of 25 April 2023, no debris objects other than the parent body have entered the catalog. ♦",
+  "link_details": [
+    {
+      "mention": "1999-065E",
+      "old_id": "c0_o1",
+      "method": "cospar",
+      "norad": 25984,
+      "cospar": "1999-065E",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=100.04min",
+      "global_id": "obj_norad_25984"
+    },
+    {
+      "mention": "c1_o1",
+      "old_id": "c1_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 409,
+        "latency_s": 7.47
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 472,
+        "latency_s": 8.48
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 0,
+      "tok": 76,
+      "latency_s": 1.61
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00623",
+    "b_v1": {
+      "triples": 45,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1,
+        "overlapsWithEvent": 2
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "coercion_failure": 1,
+        "coercion_failure:hasSize": 1,
+        "entity_typed:Orbit": 2,
+        "entity_typed:Satellite": 1,
+        "event_typed:FragmentationEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_l1": {
+      "triples": 45,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1,
+        "overlapsWithEvent": 2
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "coercion_failure": 1,
+        "coercion_failure:hasSize": 1,
+        "entity_typed:Orbit": 2,
+        "entity_typed:Satellite": 1,
+        "event_typed:FragmentationEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_full": {
+      "triples": 45,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1,
+        "overlapsWithEvent": 2
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "coercion_failure": 1,
+        "coercion_failure:hasSize": 1,
+        "entity_typed:Orbit": 2,
+        "entity_typed:Satellite": 1,
+        "event_typed:FragmentationEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_25984",
+            "hasEndTime": "2023-03-11T23:28:00Z",
+            "hasEventID": "ORBCOMM FM 36 breakup",
+            "hasOccurrenceTime": "2023-03-11T23:28:00Z",
+            "hasStartTime": "2023-03-11T23:28:00Z",
+            "involvesObject": "obj_norad_25984",
+            "occursInOrbit": "c0_o1_orbit"
+          },
+          "evidence_quote": "The third breakup of 2023 was that of the ORBCOMM FM 36 spacecraft (1999-065E, Catalog Number 25984), which broke up on 11 March 2023, 23.28 years after launch."
+        },
+        {
+          "local_id": "c1_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c1_o1",
+            "hasEndTime": "2023-04-25T00:00:00Z",
+            "hasEventID": "fragmentation_event_2023",
+            "hasOccurrenceTime": "2019-05-01T00:00:00Z",
+            "hasStartTime": "2019-05-01T00:00:00Z",
+            "involvesObject": "c1_o1",
+            "occursInOrbit": "c1_o2"
+          },
+          "evidence_quote": "The spacecraft was in a 793 × 776 km altitude, 45.0° inclination orbit at the time of the event. As of 25 April 2023, no debris objects other than the parent body have entered the catalog."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_25984",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 100.04
+          }
+        },
+        {
+          "local_id": "obj_norad_25984",
+          "class": "Payload",
+          "slots": {
+            "hasLaunchCountry": "Unknown",
+            "hasMass": 45,
+            "hasObjectID": "1999-065E",
+            "hasObjectName": "ORBCOMM FM36",
+            "hasOperatorName": "ORBCOMM",
+            "hasOrbit": "orbit_norad_25984",
+            "hasSize": "Unknown"
+          },
+          "_linked": {
+            "norad": 25984,
+            "method": "cospar",
+            "satcat_name": "ORBCOMM FM36",
+            "object_type": "PAY",
+            "launch_date": "1999-12-04"
+          }
+        },
+        {
+          "local_id": "c0_o1_orbit",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c1_o1",
+          "class": "Satellite",
+          "slots": {
+            "hasOrbit": "c1_o2"
+          }
+        },
+        {
+          "local_id": "c1_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "text_id": "ssee_00247",
+  "issue": "ODQNv28i4",
+  "page": 5,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent",
+    "ResponseMeasure"
+  ],
+  "text": "Following the successful pre-test, DebrisLV (“launch vehicle”) was constructed by The Aerospace Corporation as a lowerfidelity target for the dress rehearsal test using shot parameters similar to the HVIT pretest. Also included in the DebrisLV test were three-density polyurethane foam stacks to verify that the build of the soft-catch material lining walls of the tank would be sufficient for a successful DebriSat impact test. This second shot also provided technical benefits to studying breakup events of a scaled-down launch vehicle upper stage composed primarily of metal components. The DebrisLV was a success, but the impact highlighted the need for additional soft-catch foam build-up behind the target to mitigate a blowout downrange.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 73,
+        "latency_s": 1.61
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 69,
+        "latency_s": 1.48
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 269,
+        "latency_s": 4.87
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00247",
+    "b_v1": {
+      "triples": 14,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 1,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00247/unknown",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {},
+      "map_stats": {
+        "event_typed:FragmentationEvent": 1,
+        "coercion_failure": 3,
+        "coercion_failure:hasEndTime": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "coercion_failure:hasStartTime": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 11,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "event_typed:FragmentationEvent": 1,
+        "coercion_failure": 3,
+        "coercion_failure:hasEndTime": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "coercion_failure:hasStartTime": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 11,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "event_typed:FragmentationEvent": 1,
+        "coercion_failure": 3,
+        "coercion_failure:hasEndTime": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "coercion_failure:hasStartTime": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 悬空对象引用删除: c2_e1.affectsObject ['unknown']",
+      "L1 悬空对象引用删除: c2_e1.involvesObject ['unknown']",
+      "L1 悬空对象引用删除: c2_e1.occursInOrbit ['unknown']"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c2_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "hasEndTime": "unknown",
+            "hasEventID": "fragmentation_study",
+            "hasOccurrenceTime": "unknown",
+            "hasStartTime": "unknown"
+          },
+          "evidence_quote": "This second shot also provided technical benefits to studying breakup events of a scaled-down launch vehicle upper stage composed primarily of metal components."
+        }
+      ],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

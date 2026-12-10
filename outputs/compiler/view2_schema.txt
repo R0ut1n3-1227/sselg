@@ -1,0 +1,9 @@
+# View-2：细粒度因果断言 抽取视图
+标记同 View-1。因果断言类（5 选 1）：
+■ DirectCausalAssertion: 直接致因（A 直接导致 B）
+■ IndirectCausalAssertion: 间接致因（经中间环节）
+■ PromotingCausalAssertion: 促进/加剧
+■ InhibitingCausalAssertion: 抑制/规避（如机动降低了风险）
+■ MultiCauseAssertion: 多因共同作用
+公共槽位: hasCausalConfidence:float; hasCausalEvidence:IRI[REQ]; hasCausalMechanism:string; hasCause:IRI[RC:B1][REQ]; hasEffect:IRI[RC:B1][REQ]
+硬约束：hasCause/hasEffect 引用 View-1 事件 local_id 且不得相同；原因事件时间不得晚于结果事件（R9）；不得双向（R10）、不得成环（R11）；每条断言必须给 evidence_quote 原文证据句（系统据此自动挂载 SSAData 证据）。

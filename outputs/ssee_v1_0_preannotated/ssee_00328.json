@@ -1,0 +1,94 @@
+{
+  "text_id": "ssee_00328",
+  "issue": "ODQNv18i1",
+  "page": 7,
+  "split": "test",
+  "tags": [],
+  "text": "The ORDEM 3.0 three-dimensional orbital view must also be accompanied by an appropriate visualization package. The population orbit binning scheme is mapped to a color-contoured, two-dimensional, directional flux diagram in local spacecraft elevation and azimuth. Figure 2 depicts this Mollweide projection for the ISS in 2010 with continued from page 6 continued on page 8 ORDEM 3.0 Figure 2. ORDEM 3.0 ISS 2-D flux chart (GUI output). Direction relative to the spacecraft is noted in (Local Azimuth, Local Elevation) coordinates: where Azimuth runs along the horizontal and ranges from [-180º, 180º], and Elevation runs vertically and ranges from [-90º, 90º]. Ram direction is defined by an (Azimuth, Elevation) of (0, 0), wake by (+180, 0), zenith by (Undefined, 90), and nadir by (Undefined, -90).",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 73,
+        "latency_s": 1.28
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 67,
+        "latency_s": 1.23
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 56,
+        "latency_s": 1.07
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00328",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

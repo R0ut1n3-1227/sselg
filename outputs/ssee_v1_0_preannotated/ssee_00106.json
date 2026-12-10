@@ -1,0 +1,213 @@
+{
+  "text_id": "ssee_00106",
+  "issue": "ODQNv18i1",
+  "page": 2,
+  "split": "test",
+  "tags": [
+    "OrbitManeuverEvent"
+  ],
+  "text": "In addition to the cataloged satellites, the SSN maintains orbits on a large number (on the order of 5000 or more) of objects which have not yet been officially cataloged. For October 2013, the number of such objects with orbits passing through the ISS altitude regime exceeded 200. Three of the 20 close approaches noted above involved uncataloged objects, resulting in two collision avoidance maneuvers and one crew retreat to Soyuz spacecraft. ♦",
+  "link_details": [
+    {
+      "mention": "c1_o1",
+      "old_id": "c1_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "c1_o2",
+      "old_id": "c1_o2",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "c1_o3",
+      "old_id": "c1_o3",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 72,
+        "latency_s": 1.85
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 604,
+        "latency_s": 10.61
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 1,
+      "tok": 317,
+      "latency_s": 5.72
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00106",
+    "b_v1": {
+      "triples": 48,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 3,
+        "entity_typed:Orbit": 1,
+        "event_typed:CollisionRiskEvent": 2,
+        "provenance:ObservationData": 2,
+        "provenance:AssessmentData": 2,
+        "causal_typed:DirectCausalAssertion": 1
+      }
+    },
+    "c_l1": {
+      "triples": 48,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 3,
+        "entity_typed:Orbit": 1,
+        "event_typed:CollisionRiskEvent": 2,
+        "provenance:ObservationData": 2,
+        "provenance:AssessmentData": 2,
+        "causal_typed:DirectCausalAssertion": 1
+      }
+    },
+    "c_full": {
+      "triples": 48,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 3,
+        "entity_typed:Orbit": 1,
+        "event_typed:CollisionRiskEvent": 2,
+        "provenance:ObservationData": 2,
+        "provenance:AssessmentData": 2,
+        "causal_typed:DirectCausalAssertion": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 非法数值移除: c1_e1.hasCollisionProbability=None",
+      "L1 非法数值移除: c1_e1.hasPredictedMissDistance=None",
+      "L1 非法数值移除: c1_e1.hasCombinedHardBodyRadius=None",
+      "L1 非法数值移除: c1_e2.hasCollisionProbability=None",
+      "L1 非法数值移除: c1_e2.hasPredictedMissDistance=None",
+      "L1 非法数值移除: c1_e2.hasCombinedHardBodyRadius=None"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c1_e1",
+          "class": "CollisionRiskEvent",
+          "slots": {
+            "hasEncounterID": "close_approach_1",
+            "hasPrimaryObject": "c1_o1",
+            "hasSecondaryObject": "c1_o2",
+            "hasSpatialRelationship": "uncataloged_object"
+          },
+          "evidence_quote": "Three of the 20 close approaches noted above involved uncataloged objects, resulting in two collision avoidance maneuvers and one crew retreat to Soyuz spacecraft."
+        },
+        {
+          "local_id": "c1_e2",
+          "class": "CollisionRiskEvent",
+          "slots": {
+            "hasEncounterID": "close_approach_2",
+            "hasPrimaryObject": "c1_o1",
+            "hasSecondaryObject": "c1_o3",
+            "hasSpatialRelationship": "uncataloged_object"
+          },
+          "evidence_quote": "Three of the 20 close approaches noted above involved uncataloged objects, resulting in two collision avoidance maneuvers and one crew retreat to Soyuz spacecraft."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c1_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasOrbit": "c1_o4"
+          },
+          "evidence_quote": "Three of the 20 close approaches noted above involved uncataloged objects, resulting in two collision avoidance maneuvers and one crew retreat to Soyuz spacecraft."
+        },
+        {
+          "local_id": "c1_o2",
+          "class": "SpaceObject",
+          "slots": {
+            "hasOrbit": "c1_o4"
+          },
+          "evidence_quote": "Three of the 20 close approaches noted above involved uncataloged objects, resulting in two collision avoidance maneuvers and one crew retreat to Soyuz spacecraft."
+        },
+        {
+          "local_id": "c1_o3",
+          "class": "SpaceObject",
+          "slots": {
+            "hasOrbit": "c1_o4"
+          },
+          "evidence_quote": "Three of the 20 close approaches noted above involved uncataloged objects, resulting in two collision avoidance maneuvers and one crew retreat to Soyuz spacecraft."
+        },
+        {
+          "local_id": "c1_o4",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          },
+          "evidence_quote": "For October 2013, the number of such objects with orbits passing through the ISS altitude regime exceeded 200."
+        }
+      ],
+      "causal_assertions": [
+        {
+          "local_id": "c1_a1",
+          "class": "DirectCausalAssertion",
+          "cause": "c1_e1",
+          "effect": "c1_e2",
+          "slots": {
+            "hasCausalMechanism": "uncataloged objects involved in close approaches resulted in collision avoidance maneuvers and crew retreat",
+            "hasCausalConfidence": 0.9
+          },
+          "evidence_quote": "Three of the 20 close approaches noted above involved uncataloged objects, resulting in two collision avoidance maneuvers and one crew retreat to Soyuz spacecraft."
+        }
+      ]
+    }
+  }
+}

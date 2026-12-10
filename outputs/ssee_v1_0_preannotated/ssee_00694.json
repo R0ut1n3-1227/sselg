@@ -1,0 +1,264 @@
+{
+  "text_id": "ssee_00694",
+  "issue": "ODQNv26i1",
+  "page": 1,
+  "split": "test",
+  "tags": [
+    "OrbitManeuverEvent",
+    "FragmentationEvent",
+    "DetectionEvent"
+  ],
+  "text": "ORDEM 3.2 Release 5 DAS 3.2 Release 6 International Space Station Maneuvers Twice to Avoid Fragmentation Debris 6 Two Minor Breakup Events in Fourth Quarter of 2021 7 Conference and Workshop Reports 8 Upcoming Meetings 9 Space Missions and Satellite Box Score 10 Volume 26, Issue 1 March 2022 The Russian Federation conducted a direct-ascent antisatellite (ASAT) test in the early hours (Universal Time) of 15 November 2021. The target of the test was Cosmos 1408 (International Designator 1982092A, Catalog Number 13552), a derelict Soviet Electronic and Signals Intelligence (ELINT) Tselina-D-class spacecraft. The 1750 kg spacecraft was launched in 1982 into a mission orbit of 666 × 636 km altitude with an inclination of 82.6 degrees. Prior to the ASAT test, Cosmos 1408 had decayed to an orbit of 490 × 465 km altitude (Figure 1).",
+  "link_details": [
+    {
+      "mention": "International Space Station",
+      "old_id": "c0_o1",
+      "method": "alias",
+      "norad": 25544,
+      "cospar": "1998-067A",
+      "class": "SpaceObject→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=92.93min",
+      "global_id": "obj_norad_25544"
+    },
+    {
+      "mention": "Cosmos 1408",
+      "old_id": "c1_o1",
+      "method": "name",
+      "norad": 13552,
+      "cospar": "1982-092A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=87.4min",
+      "global_id": "obj_norad_13552"
+    },
+    {
+      "mention": "Cosmos 1408",
+      "old_id": "c2_o1",
+      "method": "name",
+      "norad": 13552,
+      "merged_into": "obj_norad_13552"
+    },
+    {
+      "mention": "(清理未引用占位轨道 ×2)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 344,
+        "latency_s": 6.18
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 288,
+        "latency_s": 5.47
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 629,
+        "latency_s": 11.76
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 0,
+      "tok": 189,
+      "latency_s": 3.57
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00694",
+    "b_v1": {
+      "triples": 46,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:Payload": 2,
+        "entity_typed:Orbit": 1,
+        "unknown_slot:hasPerigeeAltitude": 1,
+        "unknown_slot:hasApogeeAltitude": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "coercion_failure": 3,
+        "coercion_failure:hasEndTime": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "coercion_failure:hasStartTime": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_l1": {
+      "triples": 46,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:Payload": 2,
+        "entity_typed:Orbit": 1,
+        "unknown_slot:hasPerigeeAltitude": 1,
+        "unknown_slot:hasApogeeAltitude": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "coercion_failure": 3,
+        "coercion_failure:hasEndTime": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "coercion_failure:hasStartTime": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_full": {
+      "triples": 46,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:Payload": 2,
+        "entity_typed:Orbit": 1,
+        "unknown_slot:hasPerigeeAltitude": 1,
+        "unknown_slot:hasApogeeAltitude": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "coercion_failure": 3,
+        "coercion_failure:hasEndTime": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "coercion_failure:hasStartTime": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 2
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "obj_norad_25544",
+            "hasManeuverType": "avoidance",
+            "affectsObject": "obj_norad_25544",
+            "hasEndTime": "2022-03-XXTXX:XX:XXZ",
+            "hasOccurrenceTime": "2022-03-XXTXX:XX:XXZ",
+            "hasStartTime": "2022-03-XXTXX:XX:XXZ",
+            "involvesObject": "obj_norad_25544",
+            "occursInOrbit": "obj_norad_25544"
+          },
+          "evidence_quote": "International Space Station Maneuvers Twice to Avoid Fragmentation Debris"
+        },
+        {
+          "local_id": "c2_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_13552",
+            "hasEndTime": "2022-01-01T00:00:00Z",
+            "hasEventID": "fragmentation-of-cosmos-1408",
+            "hasOccurrenceTime": "2022-01-01T00:00:00Z",
+            "hasStartTime": "2022-01-01T00:00:00Z",
+            "occursInOrbit": "c2_o1_orbit"
+          },
+          "evidence_quote": "Prior to the ASAT test, Cosmos 1408 had decayed to an orbit of 490 × 465 km altitude."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_25544",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 92.93
+          }
+        },
+        {
+          "local_id": "obj_norad_25544",
+          "class": "Payload",
+          "slots": {
+            "hasObjectName": "ISS (ZARYA)",
+            "hasOrbit": "orbit_norad_25544",
+            "hasObjectID": "1998-067A"
+          },
+          "_linked": {
+            "norad": 25544,
+            "method": "alias",
+            "satcat_name": "ISS (ZARYA)",
+            "object_type": "PAY",
+            "launch_date": "1998-11-20"
+          }
+        },
+        {
+          "local_id": "orbit_norad_13552",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 87.4
+          }
+        },
+        {
+          "local_id": "obj_norad_13552",
+          "class": "Payload",
+          "slots": {
+            "hasLaunchCountry": "Soviet Union",
+            "hasMass": 1750,
+            "hasObjectID": "1982-092A",
+            "hasObjectName": "COSMOS 1408",
+            "hasOperatorName": "",
+            "hasOrbit": "orbit_norad_13552"
+          },
+          "_linked": {
+            "norad": 13552,
+            "method": "name",
+            "satcat_name": "COSMOS 1408",
+            "object_type": "PAY",
+            "launch_date": "1982-09-16"
+          }
+        },
+        {
+          "local_id": "c2_o1_orbit",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasPerigeeAltitude": 465,
+            "hasApogeeAltitude": 490
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

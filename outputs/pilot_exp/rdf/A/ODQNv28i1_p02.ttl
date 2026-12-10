@@ -1,0 +1,29 @@
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix tc: <https://w3id.org/tc-sssao#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv28i1_p02/c1> a tc:DirectCausalAssertion ;
+    tc:hasCausalEvidence <https://w3id.org/tc-sssao/inst/ODQNv28i1_p02/data_c1> ;
+    tc:hasCause <https://w3id.org/tc-sssao/inst/ODQNv28i1_p02/e1> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv28i1_p02/o1> a tc:Satellite ;
+    tc:hasObjectName "ISS"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv28i1_p02/o2> a tc:SpaceDebris ;
+    tc:hasObjectName "SL-16 debris"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv28i1_p02/data_c1> a tc:AssessmentData ;
+    rdfs:comment "The International Space Station (ISS) performed a Predetermined Debris Avoidance Maneuver (PDAM) on 10 November 2023 at 15:07 GMT to mitigate a projected high-risk conjunction with SL-16 debris."^^xsd:string ;
+    tc:hasDataID "ODQNv28i1_p02/c1/evidence"^^xsd:string ;
+    tc:hasDataSource "ODQNv28i1_p02"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv28i1_p02/e1> a tc:OrbitManeuverEvent ;
+    tc:detectedFromData <https://w3id.org/tc-sssao/inst/ODQNv28i1_p02/data_e1> ;
+    tc:hasOccurrenceTime "2023-11-10T15:07:00+00:00"^^xsd:dateTime ;
+    tc:supportedByData <https://w3id.org/tc-sssao/inst/ODQNv28i1_p02/data_e1> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv28i1_p02/data_e1> a tc:ObservationData ;
+    rdfs:comment "The International Space Station (ISS) performed a Predetermined Debris Avoidance Maneuver (PDAM) on 10 November 2023 at 15:07 GMT to mitigate a projected high-risk conjunction with SL-16 debris (International Designator 1992-093KT, U.S. Satellite Catalog Number 39841)."^^xsd:string ;
+    tc:hasDataID "ODQNv28i1_p02/e1/provenance"^^xsd:string ;
+    tc:hasDataSource "ODQNv28i1_p02"^^xsd:string .
+

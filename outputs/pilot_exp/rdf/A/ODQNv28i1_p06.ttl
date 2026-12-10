@@ -1,0 +1,17 @@
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix tc: <https://w3id.org/tc-sssao#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv28i1_p06/e1> a tc:FragmentationEvent ;
+    tc:detectedFromData <https://w3id.org/tc-sssao/inst/ODQNv28i1_p06/data_e1> ;
+    tc:hasOccurrenceTime "2014" ;
+    tc:supportedByData <https://w3id.org/tc-sssao/inst/ODQNv28i1_p06/data_e1> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv28i1_p06/o1> a tc:SpaceDebris ;
+    tc:hasObjectName "DebriSat"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv28i1_p06/data_e1> a tc:ObservationData ;
+    rdfs:comment "In 2014, a successful laboratory hypervelocity impact test was conducted at AEDC using DebriSat as the target to simulate a catastrophic fragmentation event."^^xsd:string ;
+    tc:hasDataID "ODQNv28i1_p06/e1/provenance"^^xsd:string ;
+    tc:hasDataSource "ODQNv28i1_p06"^^xsd:string .
+

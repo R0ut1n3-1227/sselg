@@ -1,0 +1,117 @@
+{
+  "text_id": "ssee_00716",
+  "issue": "ODQNv24i3",
+  "page": 4,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent",
+    "DebrisRiskEvent",
+    "ResponseMeasure"
+  ],
+  "text": "While numerous shield types are currently in use for impact mitigation from orbital debris and meteoroids, the most common shield in use is the double-wall shield commonly known as a Whipple shield [6].This shield achieves a high level of ballistic performance for minimal weight because the stresses induced in a projectile during impact are far above the stresses the solid particle can withstand, resulting in a break-up of the particle. In the Whipple shield approach, an empty volume between the two walls of the shield provides a space for the debris cloud to expand, resulting in a distributed impact on the second shield-wall; however, even with the increased performance of this design, the shieldwall reaches a limit, which is the ballistic-limit of the shield-system [7]. The pure, all-metal,Whipple shield is less prevalent in deployment due to operational thermal environments [5].A previous ODQN article, (ODQN, vol. 22, issue 4, November 2018, pp. 2-4), [8] developed a numerical simulation model of a representative International Space Station (ISS) shield with the material configuration shown in Figure 2. This shield carries a higher risk of penetration than most other ISS shields due to its lower ballistic capability, and therefore, its performance is of particular interest to the operation of the ISS.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 102,
+        "latency_s": 1.8
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 67,
+        "latency_s": 1.19
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 78,
+        "latency_s": 1.49
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 66,
+        "latency_s": 1.38
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 74,
+        "latency_s": 1.38
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00716",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "text_id": "ssee_00018",
+  "issue": "ODQNv24i3",
+  "page": 8,
+  "split": "train",
+  "tags": [
+    "ApproachEvent"
+  ],
+  "text": "These particles are then propagated in time and close approaches to the asset are identified (within certain user-defined minimum criteria). The circumstances of each such conjunction are computed – time,miss distance,and the position and velocity state vectors of the asset and debris. From this information, the probability of collision is computed and summed over all possible conjunctions. Then, a new random cloud is generated, the particles are propagated in time, and the collision probabilities are recomputed.This procedure is repeated for each Monte Carlo step, and the total probability is averaged over the Monte Carlo ensemble.",
+  "link_details": [
+    {
+      "mention": "asset",
+      "old_id": "c0_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "debris",
+      "old_id": "c0_o2",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 343,
+        "latency_s": 6.01
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 68,
+        "latency_s": 1.27
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00018",
+    "b_v1": {
+      "triples": 26,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 2,
+        "entity_typed:Orbit": 2,
+        "event_typed:CollisionRiskEvent": 1,
+        "provenance:ObservationData": 1,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 26,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 2,
+        "entity_typed:Orbit": 2,
+        "event_typed:CollisionRiskEvent": 1,
+        "provenance:ObservationData": 1,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "c_full": {
+      "triples": 26,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 2,
+        "entity_typed:Orbit": 2,
+        "event_typed:CollisionRiskEvent": 1,
+        "provenance:ObservationData": 1,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 非法数值移除: c0_e1.hasCollisionProbability=None",
+      "L1 非法数值移除: c0_e1.hasPredictedMissDistance=None"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "CollisionRiskEvent",
+          "slots": {
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z",
+            "hasPrimaryObject": "c0_o1",
+            "hasSecondaryObject": "c0_o2",
+            "hasSpatialRelationship": "close approaches",
+            "hasEncounterID": "encounter1"
+          },
+          "evidence_quote": "The circumstances of each such conjunction are computed – time,miss distance,and the position and velocity state vectors of the asset and debris."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectName": "asset",
+            "hasOrbit": "c0_orbit1"
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectName": "debris",
+            "hasOrbit": "c0_orbit2"
+          }
+        },
+        {
+          "local_id": "c0_orbit1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c0_orbit2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

@@ -1,0 +1,80 @@
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix tc: <https://w3id.org/tc-sssao#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv29i1_p01/e2> a tc:OrbitManeuverEvent ;
+    tc:affectsObject <https://w3id.org/tc-sssao/inst/ODQNv29i1_p01/sat1> ;
+    tc:causesEvent <https://w3id.org/tc-sssao/inst/ODQNv29i1_p01/e1> ;
+    tc:changesOrbit <https://w3id.org/tc-sssao/inst/ODQNv29i1_p01/orbit2> ;
+    tc:detectedFromData <https://w3id.org/tc-sssao/inst/ODQNv29i1_p01/data_e2> ;
+    tc:hasEndTime "2024-09-06T00:00:00+00:00"^^xsd:dateTime ;
+    tc:hasEventID "maneuver1"^^xsd:string ;
+    tc:hasOccurrenceTime "2024-09-06T00:00:00+00:00"^^xsd:dateTime ;
+    tc:hasStartTime "2024-09-06T00:00:00+00:00"^^xsd:dateTime ;
+    tc:involvesObject <https://w3id.org/tc-sssao/inst/ODQNv29i1_p01/sat1> ;
+    tc:occursInOrbit <https://w3id.org/tc-sssao/inst/ODQNv29i1_p01/orbit1> ;
+    tc:precedesEvent <https://w3id.org/tc-sssao/inst/ODQNv29i1_p01/e1> ;
+    tc:supportedByData <https://w3id.org/tc-sssao/inst/ODQNv29i1_p01/data_e2> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv29i1_p01/e3> a tc:FragmentationEvent ;
+    tc:affectsObject <https://w3id.org/tc-sssao/inst/ODQNv29i1_p01/sat2> ;
+    tc:detectedFromData <https://w3id.org/tc-sssao/inst/ODQNv29i1_p01/data_e3> ;
+    tc:hasEndTime "2024-10-19T04:30:00+00:00"^^xsd:dateTime ;
+    tc:hasEventID "2016-053B"^^xsd:string ;
+    tc:hasOccurrenceTime "2024-10-19T04:30:00+00:00"^^xsd:dateTime ;
+    tc:hasStartTime "2024-10-19T04:30:00+00:00"^^xsd:dateTime ;
+    tc:involvesObject <https://w3id.org/tc-sssao/inst/ODQNv29i1_p01/sat2> ;
+    tc:occursInOrbit <https://w3id.org/tc-sssao/inst/ODQNv29i1_p01/orbit3> ;
+    tc:supportedByData <https://w3id.org/tc-sssao/inst/ODQNv29i1_p01/data_e3> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv29i1_p01/orbit2> a tc:Orbit ;
+    tc:hasObjectID "2018-022B"^^xsd:string ;
+    tc:hasObjectName "Atlas V Centaur"^^xsd:string ;
+    tc:hasOperatorName "NOAA"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv29i1_p01/orbit3> a tc:Orbit ;
+    tc:hasObjectID "2016-053B"^^xsd:string ;
+    tc:hasObjectName "Intelsat 33E"^^xsd:string ;
+    tc:hasOperatorName "Intelsat"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv29i1_p01/data_e1> a tc:ObservationData ;
+    rdfs:comment "The first breakup was an Atlas V Centaur (International Designator 2018-022B, U.S. Satellite Catalog Number 43227) on 6 September 2024."^^xsd:string ;
+    tc:hasDataID "ODQNv29i1_p01/e1/provenance"^^xsd:string ;
+    tc:hasDataSource "ODQNv29i1_p01"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv29i1_p01/data_e2> a tc:ObservationData ;
+    rdfs:comment "After releasing the GOES-17 spacecraft, the Centaur successfully maneuvered to a medium Earth orbit (MEO) disposal orbit."^^xsd:string ;
+    tc:hasDataID "ODQNv29i1_p01/e2/provenance"^^xsd:string ;
+    tc:hasDataSource "ODQNv29i1_p01"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv29i1_p01/data_e3> a tc:ObservationData ;
+    rdfs:comment "The second breakup was associated with Intelsat 33E (International Designator 2016-053B, U.S. Satellite Catalog Number 41748) in geosynchronous orbit (GEO) at approximately 04:30 UTC on 19 October 2024."^^xsd:string ;
+    tc:hasDataID "ODQNv29i1_p01/e3/provenance"^^xsd:string ;
+    tc:hasDataSource "ODQNv29i1_p01"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv29i1_p01/e1> a tc:FragmentationEvent ;
+    tc:affectsObject <https://w3id.org/tc-sssao/inst/ODQNv29i1_p01/sat1> ;
+    tc:detectedFromData <https://w3id.org/tc-sssao/inst/ODQNv29i1_p01/data_e1> ;
+    tc:hasEndTime "2024-09-06T00:00:00+00:00"^^xsd:dateTime ;
+    tc:hasEventID "2018-022B"^^xsd:string ;
+    tc:hasOccurrenceTime "2024-09-06T00:00:00+00:00"^^xsd:dateTime ;
+    tc:hasStartTime "2024-09-06T00:00:00+00:00"^^xsd:dateTime ;
+    tc:involvesObject <https://w3id.org/tc-sssao/inst/ODQNv29i1_p01/sat1> ;
+    tc:occursInOrbit <https://w3id.org/tc-sssao/inst/ODQNv29i1_p01/orbit1> ;
+    tc:supportedByData <https://w3id.org/tc-sssao/inst/ODQNv29i1_p01/data_e1> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv29i1_p01/orbit1> a tc:Orbit ;
+    tc:hasObjectID "2018-022B"^^xsd:string ;
+    tc:hasObjectName "Atlas V Centaur"^^xsd:string ;
+    tc:hasOperatorName "NOAA"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv29i1_p01/sat2> a tc:Satellite ;
+    tc:hasObjectID "2016-053B"^^xsd:string ;
+    tc:hasObjectName "Intelsat 33E"^^xsd:string ;
+    tc:hasOperatorName "Intelsat"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv29i1_p01/sat1> a tc:Satellite ;
+    tc:hasObjectID "2018-022B"^^xsd:string ;
+    tc:hasObjectName "Atlas V Centaur"^^xsd:string ;
+    tc:hasOperatorName "NOAA"^^xsd:string .
+

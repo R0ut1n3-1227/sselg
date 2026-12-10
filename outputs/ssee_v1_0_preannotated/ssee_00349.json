@@ -1,0 +1,225 @@
+{
+  "text_id": "ssee_00349",
+  "issue": "ODQNv22i3",
+  "page": 7,
+  "split": "train",
+  "tags": [
+    "DebrisRiskEvent",
+    "ResponseMeasure"
+  ],
+  "text": "The only option to address the problem of defunct LC spacecraft is active debris removal, which by itself, is a challenge in technical readiness, operations, and cost. Based on results from the parametric study, a 99% spacecraft PMD reliability is needed to mitigate the serious longterm debris generation potential from LCs similar in scope to the study scenarios.For MMOD impact protection, the NASA orbital debris requirement to limit the probability of accidental collisions with small MMOD to ensure successful PMD operations to 0.01 also appears to be necessary for the LC spacecraft [3].",
+  "link_details": [
+    {
+      "mention": "LC spacecraft",
+      "old_id": "c2_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 76,
+        "latency_s": 1.33
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 102,
+        "latency_s": 1.81
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 393,
+        "latency_s": 6.91
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00349",
+    "b_v1": {
+      "triples": 19,
+      "formal_ran": false,
+      "p_codes": [
+        "P16",
+        "P18"
+      ],
+      "formal_error": "Formal RDF input refused: P16-P18: https://w3id.org/tc-sssao/inst/ssee_00349/c2_e1: invalid cardinality for https://w3id.org/tc-sssao#hasPrimaryObject: 0; P16-P18: https://w3id.org/tc-sssao/inst/ssee_00349/c2_e1: invalid cardinality for https://w3id.org/tc-sssao#hasSecondaryObject: 0",
+      "n_violations": 2,
+      "violations_by_shape": {
+        "CollisionRiskEventSpatialPairShape": 2
+      },
+      "violation_details": [
+        {
+          "shape": "CollisionRiskEventSpatialPairShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00349/c2_e1",
+          "message": "碰撞风险事件的主要目标（hasPrimaryObject）必须恰好一个且为 IRI",
+          "path": "hasPrimaryObject",
+          "value": null,
+          "severity": "Violation"
+        },
+        {
+          "shape": "CollisionRiskEventSpatialPairShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00349/c2_e1",
+          "message": "碰撞风险事件的次要目标（hasSecondaryObject）必须恰好一个且为 IRI",
+          "path": "hasSecondaryObject",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:CollisionRiskEvent": 1,
+        "provenance:ObservationData": 1,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 19,
+      "formal_ran": false,
+      "p_codes": [
+        "P16",
+        "P18"
+      ],
+      "formal_error": "Formal RDF input refused: P16-P18: https://w3id.org/tc-sssao/inst/ssee_00349/c2_e1: invalid cardinality for https://w3id.org/tc-sssao#hasPrimaryObject: 0; P16-P18: https://w3id.org/tc-sssao/inst/ssee_00349/c2_e1: invalid cardinality for https://w3id.org/tc-sssao#hasSecondaryObject: 0",
+      "n_violations": 2,
+      "violations_by_shape": {
+        "CollisionRiskEventSpatialPairShape": 2
+      },
+      "violation_details": [
+        {
+          "shape": "CollisionRiskEventSpatialPairShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00349/c2_e1",
+          "message": "碰撞风险事件的主要目标（hasPrimaryObject）必须恰好一个且为 IRI",
+          "path": "hasPrimaryObject",
+          "value": null,
+          "severity": "Violation"
+        },
+        {
+          "shape": "CollisionRiskEventSpatialPairShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00349/c2_e1",
+          "message": "碰撞风险事件的次要目标（hasSecondaryObject）必须恰好一个且为 IRI",
+          "path": "hasSecondaryObject",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:CollisionRiskEvent": 1,
+        "provenance:ObservationData": 1,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "c_full": {
+      "triples": 5,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 2,
+        "formal_ran": false,
+        "p_codes": [
+          "P16",
+          "P18"
+        ]
+      },
+      {
+        "k": 1,
+        "n_violations": 2,
+        "formal_ran": false,
+        "p_codes": [
+          "P16",
+          "P18"
+        ],
+        "n_instructions": 2
+      },
+      {
+        "k": 2,
+        "n_violations": 1,
+        "formal_ran": false,
+        "p_codes": [
+          "P16",
+          "P18"
+        ],
+        "n_instructions": 2
+      },
+      {
+        "k": 3,
+        "n_violations": 1,
+        "formal_ran": false,
+        "p_codes": [
+          "P16",
+          "P18"
+        ],
+        "n_instructions": 2
+      },
+      {
+        "k": "prune",
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L2 轮次: targets=['c2_e1'] finish=stop 1.6s patched=OK",
+      "L1 悬空对象引用删除: c2_e1.hasPrimaryObject ['https://example.com/c2_o1']",
+      "L2 轮次: targets=['c2_e1'] finish=stop 2.4s patched=OK",
+      "L2 轮次: targets=['c2_e1'] finish=stop 2.7s patched=OK",
+      "L1 类型错配引用移除: c2_e1.hasSecondaryObject c2_o2(Orbit 非 SpaceObject 族)",
+      "确定性裁剪: 删因果 [] 删事件 ['c2_e1']; 事件 1→0, 因果 0→0"
+    ],
+    "final_extraction": {
+      "events": [],
+      "entities": [
+        {
+          "local_id": "c2_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectName": "LC spacecraft",
+            "hasOrbit": "c2_o2"
+          }
+        },
+        {
+          "local_id": "c2_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

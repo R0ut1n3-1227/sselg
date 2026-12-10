@@ -1,0 +1,96 @@
+{
+  "text_id": "ssee_00779",
+  "issue": "ODQNv24i1",
+  "page": 4,
+  "split": "train",
+  "tags": [
+    "ApproachEvent"
+  ],
+  "text": "In addition to improving the existing practices, the SPD-3 also directs the update to “…incorporate sections to address operating practices for large constellations, rendezvous and proximity operations, small satellites, and other classes of space operations….” Because of the mandate, a new section (Objective 5) was created to clarify and identify additional standard practices for such operations.The 2019 ODMSP also includes a preamble to provide the background of the update, summarize the key new elements, and identify necessary implementation of the ODMSP and other best practices to achieve safe space operations. Mission-related Debris,Accidental Explosions, and Accidental Collisions The main update for mission-related debris in Objective 1 is to add a new number-time product limit of “less than 100 object-years” for debris released during normal operations per upper stage or spacecraft in low Earth orbit (LEO).This new limit aims to reduce the long-term presence of mission-related debris in LEO.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 69,
+        "latency_s": 1.31
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 77,
+        "latency_s": 1.44
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 69,
+        "latency_s": 1.33
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00779",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

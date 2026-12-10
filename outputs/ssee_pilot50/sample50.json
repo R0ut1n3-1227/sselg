@@ -1,0 +1,856 @@
+[
+  {
+    "para_id": "ODQNv26i4_pg12_p00573",
+    "issue": "ODQNv26i4",
+    "page": 12,
+    "text": "This year, 6 virtual short courses and 10 additional in-person short courses were provided at the start of the conference. The Space Debris session, co-chaired by representatives from NASA’s Orbital Debris Program Office (ODPO), Purdue University, and Astronomisches Institut Universität Bern, focused on several themes. These included the current environment and all aspects of debris risks in LEO; analysis, modeling, and collision risk associated with the 2021 Cosmos 1408 event; evolution of debris clouds in low lunar orbit; identification of fragmentation epoch from surveillance radar observation; evaluation of collision potential in orbital shells; high-fidelity propagation and visualization for large numbers of resident space objects; statistical collision risk in LEO; detection methods for statistical analysis of satellites and space debris in astronomical images; the relationship between ozone depletion and orbital debris; DebriSat data collection and procedures; active debris removal (ADR) and modeling small orbital debris remediation; and a memo on ADR for the space debris summit.",
+    "n_chars": 1103,
+    "tags": [
+      "FragmentationEvent",
+      "DetectionEvent",
+      "TrackingEvent",
+      "CollisionRiskEvent",
+      "ResponseMeasure"
+    ],
+    "space_vocab": true,
+    "ssee_id": "ssee_00436",
+    "is_negative": false,
+    "event_cluster": "COSMOS1408_ASAT_2021",
+    "split": "train"
+  },
+  {
+    "para_id": "ODQNv25i4_pg08_p00425",
+    "issue": "ODQNv25i4",
+    "page": 8,
+    "text": "DOD personnel presented the Space Surveillance Telescope (SST) status as it proceeds toward initial operating capability. Located in Australia, the SST is anticipated to become operational in late 2022.An update on the satellite catalog transition process to nine-digit catalog numbers was provided by the USSF. Increases in launch traffic and satellite deployments, particularly large constellations, have necessitated transitioning to a nine-digit catalog sooner as the prior five-digit satellite numbers are being assigned at a higher rate in recent years.The USSF then delivered an overview on radar cross section processing updates within the SSN and its uses in sensor tasking and size estimation for conjunction assessment reporting.The final DOD presentation reviewed the recent collision between YunHai 1-02 (International Designator 2019-063A, Catalog number 44547) and SL-16 debris (International Designator 1996-051Q, Catalog number 48078).A breakup forYunHai 1-02 is covered in this issue on p. 1 and was reported in a previous issue (ODQN, vol. 25, issue 2, June 2021, p. 1).",
+    "n_chars": 1089,
+    "tags": [
+      "FragmentationEvent",
+      "DetectionEvent",
+      "TrackingEvent",
+      "ApproachEvent",
+      "CollisionRiskEvent"
+    ],
+    "space_vocab": true,
+    "ssee_id": "ssee_00321",
+    "is_negative": false,
+    "event_cluster": null,
+    "split": "dev"
+  },
+  {
+    "para_id": "ODQNv24i1_pg05_p00101",
+    "issue": "ODQNv24i1",
+    "page": 5,
+    "text": "There are two aspects in limiting accidental collisions in Objective 3. The first is the selection of a safe flight profile, including mission altitude, background debris environment, and end of mission planning to limit the probability of accidental collisions with large objects during the orbital lifetime of a structure.A collision with a 10 cm or larger object is likely to be catastrophic, which could lead to the generation of hundreds of trackable debris and many more small debris to threaten other operational spacecraft.To better mitigate the risk, the 2019 update added a new threshold to limit the probability of a structure’s collision with objects 10 cm and larger during its orbital lifetime to less than 0.001 (1 in 1,000). For a high-altitude mission where a storage orbit is considered for postmission disposal, 100 years is used as the maximum “orbital lifetime” for collision probability calculation. Conjunction assessments and possible collision avoidance maneuvers can further limit the risk of collision with large objects.",
+    "n_chars": 1048,
+    "tags": [
+      "OrbitManeuverEvent",
+      "ApproachEvent",
+      "CollisionRiskEvent",
+      "DebrisRiskEvent",
+      "ResponseMeasure"
+    ],
+    "space_vocab": true,
+    "ssee_id": "ssee_00547",
+    "is_negative": false,
+    "event_cluster": null,
+    "split": "train"
+  },
+  {
+    "para_id": "ODQNv28i3_pg02_p00847",
+    "issue": "ODQNv28i3",
+    "page": 2,
+    "text": "Earth orbit but recognizes the relevance of orbital debris mitigation in cislunar and other environments. It also provides clarifications for missions subject to commercial regulations; removes the operational conjunction assessment aspect from the document; streamlines the Orbital Debris Assessment Report (ODAR) and End of Mission Plan (EOMP) submission and review process; and establishes notification protocol for NASA object reentries and risk assessments associated with new on-orbit fragmentation events.",
+    "n_chars": 512,
+    "tags": [
+      "FragmentationEvent",
+      "ApproachEvent",
+      "CollisionRiskEvent",
+      "DebrisRiskEvent",
+      "ResponseMeasure"
+    ],
+    "space_vocab": true,
+    "ssee_id": "ssee_00183",
+    "is_negative": false,
+    "event_cluster": null,
+    "split": "dev"
+  },
+  {
+    "para_id": "ODQNv27i3_pg08_p00695",
+    "issue": "ODQNv27i3",
+    "page": 8,
+    "text": "factor in the calculation of collision probability with another vehicle, but it does not account for other factors such as joint collision cross section and the relative speed and approach direction between the cloud background and the orbit of the other vehicle. Nonetheless, it is a useful metric for understanding relative risk, recognizing that both spatial density and the associated risk will be higher for objects that are uncataloged and smaller than the detection threshold for the Space Surveillance Network. Objects in and around the millimeter sizes present the highest mission-ending risk for spacecraft in LEO, thus characterizing the evolution of breakup clouds provides general insight into quantifying risk. While Figure 1 establishes the LEO perspective in an absolute sense, it is also useful to examine the relative contributions of each of the fragment clouds to the total environment. Figure 2 provides the ratio of these specific breakup events in relation to the background spatial density for cataloged objects.",
+    "n_chars": 1036,
+    "tags": [
+      "FragmentationEvent",
+      "DetectionEvent",
+      "TrackingEvent",
+      "CollisionRiskEvent"
+    ],
+    "space_vocab": true,
+    "ssee_id": "ssee_00470",
+    "is_negative": false,
+    "event_cluster": null,
+    "split": "train"
+  },
+  {
+    "para_id": "ODQNv24i1_pg07_p00114",
+    "issue": "ODQNv24i1",
+    "page": 7,
+    "text": "Small satellites, especially CubeSats, have revolutionized access to space for the global community in recent years. However, whether or not they need to follow the same ODMSP continues to be questioned. For clarification, the 2019 update explicitly states that they should follow the ODMSP. In addition, a “less than 100 object-years” per mission limit is established for LEO spacecraft smaller than 10 cm × 10 cm × 10 cm when fully deployed.This ensures adequate risk mitigation for missions launching many (tens, hundreds, or more) very small “spacecraft.” Due to the nature of rendezvous and proximity operations (RPO), satellite servicing, and ADR, there are unique considerations to prevent debris generation associated with such operations. RPO may not lead to any physical contact with the target,but satellite servicing starts with RPO and follows by docking with and then operating on the target. Limiting the probability of accidental collision with the target during the planning and execution of RPO is a key mitigation aspect. Satellite servicing may include refueling and mechanical manipulation of hardware components, including pressurized systems, which were not designed for servicing and with unknown conditions after years in space. In general, operations on such targets are difficult to perform, even in a laboratory environment. Therefore, limiting the probability of accidental explosion resulting from these unique operations is another key aspect to preventing debris generation. In addition, objects generated as a result of operations, such as removed bolts and replaced solar arrays,should be properly disposed of and follow the standard practices established for mission-related debris. The“Safety ofADR Operations”section in the 2019 ODMSP focuses on the mitigation aspect of theADR operations rather than usingADR for environment remediation, which is outside the scope of the ODMSP. For the safety ofADR operations, the standard practices for satellite servicing are all applicable, with two additional mitigation practices. First, from the environment management perspective, the first principle of ADR is \"do no harm.\" Fragmentation of the target is not a removal and should be avoided. Second, operations should be designed for the target to follow applicable postmission disposal practices for upper stages and spacecraft, including the reentry human casualty risk limit.WhenADR is performed to deorbit a target with a very long orbital lifetime,the operation shifts the on-orbit collision risks to human casualty risks on Earth. It is responsible to set a reentry human casualty risk limit for such an operation, using the same rationale that the reentry human casualty risk limit is applicable to structures following the 25year rule.",
+    "n_chars": 2774,
+    "tags": [
+      "OrbitManeuverEvent",
+      "FragmentationEvent",
+      "DetectionEvent",
+      "ApproachEvent",
+      "DebrisRiskEvent",
+      "ResponseMeasure"
+    ],
+    "space_vocab": true,
+    "ssee_id": "ssee_00563",
+    "is_negative": false,
+    "event_cluster": null,
+    "split": "train"
+  },
+  {
+    "para_id": "ODQNv26i1_pg06_p00474",
+    "issue": "ODQNv26i1",
+    "page": 6,
+    "text": "high-risk conjunction with a breakup fragment generated from the Fengyun-1C (FY-1C) anti-satellite test conducted by China in 2007. That fragment has an International Designator of 1999-025DKS and a Catalog Number of 35114. Beneficially, this reboost also set up downstream orbit phasing requirements originally planned for a mid-November boost.The 07:58 GMT 3 December maneuver was conducted to avoid an object with International Designator 1994029AFN and Catalog Number 39915, which was generated in the explosion of a Pegasus launch system’s fourth stage, the Hydrazine Auxiliary Propulsion System (HAPS), in 1996. Because of the conjunction’s timing, the ISS Program was able to maintain launch and reentry requirements for the Soyuz mission 66 and mission 65 respectively, while also using the opportunity to decrease the delta velocity magnitude of a planned late-December deboost maneuver. In both instances, the visiting Progress mission 79 vehicle’s thrusters were used to execute the ISS Program’s pre-determined debris avoidance maneuver (PDAM). PDAMs offer a standard catalog of in-plane thruster firings from which an appropriate maneuver may be selected. In these cases, the November maneuver used a +0.7 m/s PDAM while the December deboost used the -0.3 m/s PDAM option.",
+    "n_chars": 1285,
+    "tags": [
+      "OrbitManeuverEvent",
+      "FragmentationEvent",
+      "DetectionEvent",
+      "ApproachEvent",
+      "DebrisRiskEvent",
+      "ResponseMeasure"
+    ],
+    "space_vocab": true,
+    "ssee_id": "ssee_00567",
+    "is_negative": false,
+    "event_cluster": "FY1C_ASAT_2007",
+    "split": "test"
+  },
+  {
+    "para_id": "ODQNv24i4_pg02_p00248",
+    "issue": "ODQNv24i4",
+    "page": 2,
+    "text": "The 18 SPCS also detected the breakup of the retired Russian Resurs-O1 spacecraft on 27 August 2020.The 1.9 metric-ton Resurs-O1 (1994-074A, SSN# 23342) was an Earth observation satellite launched in 1994. Its orbit at the time of the breakup was 660 x 633 km, with an inclination of 97.92 degrees. A total of nine new fragments had been cataloged by the end of September. Resurs-O1 was based on the Meteor-2 bus. Debris shedding events, producing one or more multiple debris objects with low separation velocities, and associated with several spacecraft using this same bus, have been documented before. However, fragments generated from this event seem to have somewhat higher separation velocities implying a minor, though energetic, event. One of the fragments generated from the breakup of the H-2A fairing cover, 2018-084C, reached the operational altitude of the International Space Station (ISS) in September. As the fragment (2018-084CQ, SSN# 46477) approached that altitude, it had repeated high-risk conjunctions with the ISS.To mitigate the risk, the ISS conducted a debris avoidance maneuver on September 22. After passing the ISS altitude, object 46477 continued to decay and reentered on September 27.The ISS maneuvers to avoid potential collisions with tracked objects on a regular basis (ODQN, vol. 24, issue 1, pp. 1-2).The collision avoidance maneuver on September 22 was the third such maneuver in 2020. It brought the total to 28 collision avoidance maneuvers since 1999. ♦ continued on page 3",
+    "n_chars": 1514,
+    "tags": [
+      "OrbitManeuverEvent",
+      "FragmentationEvent",
+      "DetectionEvent",
+      "TrackingEvent",
+      "ResponseMeasure"
+    ],
+    "space_vocab": true,
+    "ssee_id": "ssee_00677",
+    "is_negative": false,
+    "event_cluster": null,
+    "split": "test"
+  },
+  {
+    "para_id": "ODQNv27i1_pg02_p00583",
+    "issue": "ODQNv27i1",
+    "page": 2,
+    "text": "The International Space Station (ISS) maneuvered to avoid a high-probability collision with a cataloged object for the third time in 2022. The avoided object (International Designator 2011037PP, Catalog Number 52960) was a piece of fragmentation debris generated from the 2020 breakup of a Russian Fregat upper stage tank (ODQN, vol. 24, issue 3, August 2020, pp. 2-3). This collision avoidance maneuver took place at 13:42 GMT on 21 December 2022, and it raised the apogee and perigee altitudes of the ISS by 2.9 and 0.7 km, respectively. The number of ISS collision avoidance maneuvers against large, tracked objects since 1999 has now reached a total of 33. ♦",
+    "n_chars": 662,
+    "tags": [
+      "OrbitManeuverEvent",
+      "FragmentationEvent",
+      "TrackingEvent",
+      "ResponseMeasure"
+    ],
+    "space_vocab": true,
+    "ssee_id": "ssee_00347",
+    "is_negative": false,
+    "event_cluster": null,
+    "split": "train"
+  },
+  {
+    "para_id": "ODQNv24i3_pg12_p00243",
+    "issue": "ODQNv24i3",
+    "page": 12,
+    "text": "CNES Headquarters will host the 6th International Workshop on Space Debris Modeling and Remediation.Topics are anticipated to include, but are not necessarily limited to modeling, including specificities coming from small satellites and constellations; high level actions and road-maps associated to debris remediation; remediation system studies, including those relative to small debris; design of specific concepts, including new ideas relative to just-in-time collision avoidance and proposals devoted to large constellations and small satellites; concepts derived from current space tugs initiatives; GNC aspects, rendezvous sensors and algorithms, de-spin, control during de-boost; and policy, economics, insurance, intellectual property, national security, and international cooperation aspects of debris remediation. Workshop attendance is limited to 130.The abstract submission deadline is 14 September 2020, and additional details regarding the process are available from Mr. Christophe Bonnal at Christophe.bonnal@cnes.fr.",
+    "n_chars": 1033,
+    "tags": [
+      "OrbitManeuverEvent",
+      "ApproachEvent",
+      "ResponseMeasure"
+    ],
+    "space_vocab": true,
+    "ssee_id": "ssee_00495",
+    "is_negative": false,
+    "event_cluster": null,
+    "split": "train"
+  },
+  {
+    "para_id": "ODQNv27i1_pg10_p00628",
+    "issue": "ODQNv27i1",
+    "page": 10,
+    "text": "presented details on the response of the 18SDS to the breakup of Cosmos 1408, including the rapid cataloging of fragments in the debris cloud and their incorporation into conjunction assessments. DOD personnel presented a Space Surveillance Telescope update as it proceeded through initial operating capability to operational acceptance into the Space Surveillance Network in September 2022. The final DOD presentation, from the Air Force Research Laboratory, discussed research and operational updates in their efforts to improve tracking and debris mitigation in cislunar space. ♦",
+    "n_chars": 582,
+    "tags": [
+      "FragmentationEvent",
+      "TrackingEvent",
+      "ApproachEvent",
+      "DebrisRiskEvent",
+      "ResponseMeasure"
+    ],
+    "space_vocab": true,
+    "ssee_id": "ssee_00485",
+    "is_negative": false,
+    "event_cluster": "COSMOS1408_ASAT_2021",
+    "split": "train"
+  },
+  {
+    "para_id": "ODQNv24i1_pg11_p00148",
+    "issue": "ODQNv24i1",
+    "page": 11,
+    "text": "If a break-up occurs, surveys of the break-up field can be followed for discovery and investigations of daughter debris fragments from the parent satellite. Discovery can be accomplished by surveying orbits near to and including the parent object’s orbit.Targeted observations of debris can be taken with a suite of broadband filters for characterizing individual objects by rate-tracking their known or calculated orbital elements (twoline element sets,TLEs).These observations can be used in conjunction with NASA’s Standard Satellite Break-up Model (SSBM).",
+    "n_chars": 559,
+    "tags": [
+      "FragmentationEvent",
+      "DetectionEvent",
+      "TrackingEvent",
+      "ApproachEvent"
+    ],
+    "space_vocab": true,
+    "ssee_id": "ssee_00598",
+    "is_negative": false,
+    "event_cluster": null,
+    "split": "train"
+  },
+  {
+    "para_id": "ODQNv29i3_pg07_p01031",
+    "issue": "ODQNv29i3",
+    "page": 7,
+    "text": "Production) attended a presentation concerning questions about Lithium-ion (Li-ion) battery probability of explosion (i.e., debris-producing event) and end-of-mission passivation, which may fall within the scope of a WG1 standard for Li-ion battery design requirements. The joint session also included liaison reports and the topic of terminology harmonization. Liaison representatives reported on activities of the Inter-Agency Space Debris Coordination Committee (IADC); European Cooperation for Space Standardization (ECSS); International Astronautical Federation (IAF); United Nations Committee on the Peaceful Uses of Outer Space (UNCOPUOS); United Nations Office for Outer Space Affairs (UNOOSA); and the Consultative Committee for Space Data Systems (CCSDS, associated with ISO SC13: Space Data and Information Transfer Systems). Delegates also heard unofficial updates of debris-related topics within the Consortium for Execution of Rendezvous and Servicing Operations (CONFERS) and the International Telecommunication Union (ITU).",
+    "n_chars": 1039,
+    "tags": [
+      "FragmentationEvent",
+      "ApproachEvent",
+      "ResponseMeasure"
+    ],
+    "space_vocab": true,
+    "ssee_id": "ssee_00351",
+    "is_negative": false,
+    "event_cluster": null,
+    "split": "test"
+  },
+  {
+    "para_id": "ODQNv24i4_pg07_p00277",
+    "issue": "ODQNv24i4",
+    "page": 7,
+    "text": "relocated to Australia.The SST achieved first light in March 2020 and is expected to reach initial operational capabilities in 2022. DOD participants provided an update on the status of the transition of the satellite catalog (two-line elements) to a nine-digit catalog number, necessitated by increasing space traffic and improved sensor capabilities. Representatives of the USSF/18th Space Control Squadron (SPCS) provided updates on the conjunction assessment process and recent improvements to catalog accuracy following the Space Fence becoming operational. DOD participants presented a briefing on the on-orbit breakups since October 2019,including a lessons learned summary based on these events. ♦",
+    "n_chars": 705,
+    "tags": [
+      "FragmentationEvent",
+      "ApproachEvent",
+      "CollisionRiskEvent"
+    ],
+    "space_vocab": true,
+    "ssee_id": "ssee_00511",
+    "is_negative": false,
+    "event_cluster": null,
+    "split": "test"
+  },
+  {
+    "para_id": "ODQNv28i1_pg02_p00748",
+    "issue": "ODQNv28i1",
+    "page": 2,
+    "text": "10 November 2023 at 15:07 GMT to mitigate a projected highrisk conjunction with SL-16 debris (International Designator 1992-093KT, U.S. Satellite Catalog Number 39841). This fragment was created during one of four known breakup events; the first event occurred on 26 December 1992, within 26 hours of the 25Decemberlaunch,andthelasteventoccurringon30December",
+    "n_chars": 358,
+    "tags": [
+      "FragmentationEvent",
+      "ApproachEvent",
+      "ResponseMeasure"
+    ],
+    "space_vocab": true,
+    "ssee_id": "ssee_00119",
+    "is_negative": false,
+    "event_cluster": null,
+    "split": "train"
+  },
+  {
+    "para_id": "ODQNv29i3_pg08_p01036",
+    "issue": "ODQNv29i3",
+    "page": 8,
+    "text": "followed by a series of presentations from members representing NASA and the DOD. The ODPO opened with a presentation on recent updates to the Debris Assessment Software (DAS) and Object Reentry Survival Analysis Tool (ORSAT). Second, the ODPO presented on NASA’s recent efforts in establishing a common understanding of the requirements levied on spacecraft designers and operators for battery passivation at the end of mission and methods for verifying compliance. This presentation was succeeded by an update on the DebriSat project and the fusion of measurements and analysis from the project into the next generation NASA Orbital Debris Engineering Model (ORDEM) 4.0 and NASA Standard Satellite Breakup Model (SSBM). Following this, the ODPO presented on Haystack Ultrawideband Satellite Imaging Radar (HUSIR) and Goldstone Orbital Debris Radar observations of the orbital debris environment.",
+    "n_chars": 897,
+    "tags": [
+      "FragmentationEvent",
+      "TrackingEvent",
+      "DebrisRiskEvent",
+      "ResponseMeasure"
+    ],
+    "space_vocab": true,
+    "ssee_id": "ssee_00523",
+    "is_negative": false,
+    "event_cluster": "DEBRISAT",
+    "split": "train"
+  },
+  {
+    "para_id": "ODQNv28i2_pg07_p00841",
+    "issue": "ODQNv28i2",
+    "page": 7,
+    "text": "at Vandenberg Space Force Base presented an overview of the on-orbit breakup detection and analysis process. This was followed by an update on the Space Surveillance Telescope as it proceeded through initial operating capability to operational acceptance into the Space Surveillance Network in September 2022. Next, the USSF summarized the flow of observation data for uncorrelated tracks for the Space Fence. The final DOD presentation discussed research and other efforts toward debris mitigation in cislunar space. ♦",
+    "n_chars": 519,
+    "tags": [
+      "FragmentationEvent",
+      "DetectionEvent",
+      "TrackingEvent",
+      "ResponseMeasure"
+    ],
+    "space_vocab": true,
+    "ssee_id": "ssee_00641",
+    "is_negative": false,
+    "event_cluster": null,
+    "split": "train"
+  },
+  {
+    "para_id": "ODQNv24i2_pg02_p00180",
+    "issue": "ODQNv24i2",
+    "page": 2,
+    "text": "modeling efforts is the ODPO-maintained space traffic database, which is largely based upon the Space Surveillance Network (SSN) catalog.The yearly space traffic is propagated forward in time using the NASA LEOto-GEO Environment Debris (LEGEND) model.The historical LEGEND component for ORDEM 3.1 covered launches from 1957 to 2015; the future projection covered years 2016 to 2050 and assumed a repeat of the previous8-yearlaunchtrafficcyclewithapost-missiondisposalsuccessrate of 90% for future rocket bodies and spacecraft. Fragments down to 1 mm in size from confirmed historical fragmentation events and statisticallymodeled future collisions and explosions were created using a special version of the NASA Standard Satellite Breakup Model (SSBM), which extends the standard model to incorporate material density assignments (high, medium, and low) for fragments less than 10 cm.The initial LEO millimeterto centimeter-sized populations modeled by LEGEND were scaled using data from the Haystack Ultrawideband Satellite Imaging Radar (HUSIR) collected with staring directions of 75° elevation,due East (referred to as “75E”) and 20° elevation, due South (referred to as “20S”). Several special populations in LEO were modeled and scaled independently based on comparisons to the HUSIR data. These special populations include 10 breakup events with empirically customized fragment clouds; the major breakup fragment clouds from the 2007 Fengyun-1C (FY-1C) antisatellite test and the 2009 Iridium 33/Cosmos 2251 accidental collision; debris from shedding events by the SNAPSHOT vehicle andTransit-class spacecraft; and NaK reactor coolant droplets.The major breakups of FY-1C, Iridium 33, and Cosmos 2251 were reanalyzed for ORDEM 3.1 and the model results were compared to Haystack data from special observation campaigns around the time of each event to determine the initial state of these breakup fragment clouds. These comparisons indicated the need for an overall scaling of the number of fragments as well as incorporating the observed momentum transfer effects in the modeling of these major fragment clouds. In addition, comparisons were made to the HUSIR calendar year (CY) 2013-2015 data, which represent the state of the fragment clouds after nearly a full solar cycle.This analysis showed that the fragments for these clouds, in particular Iridium 33, appeared to be decaying at a faster rate than predicted by the models, and enhancements were made to the area-to-mass ratios of debris in these clouds to capture this behavior. The NaK model was revised for ORDEM 3.1 to be in steady state.This was based on analysis of the most recent HUSIR data, along with a new screening method for NaK droplets, which suggested there is still a significant contribution of small (< 1 cm) droplets at the highest altitudes, where atmospheric drag should have removed them by now. Data for debris smaller than 1 mm in LEO is provided by the database of impact features on the U.S. SpaceTransportation System (STS) orbiter continued on page 3",
+    "n_chars": 3044,
+    "tags": [
+      "FragmentationEvent",
+      "DetectionEvent",
+      "TrackingEvent"
+    ],
+    "space_vocab": true,
+    "ssee_id": "ssee_00510",
+    "is_negative": false,
+    "event_cluster": "FY1C_ASAT_2007",
+    "split": "test"
+  },
+  {
+    "para_id": "ODQNv25i2_pg07_p00358",
+    "issue": "ODQNv25i2",
+    "page": 7,
+    "text": "The main target for SOCIT was a fully functional 1960’s era U.S. Navy Transit satellite. The DOD and NASA breakup models based on the SOCIT data have supported many applications and matched on-orbit events reasonably well over the years [2]. As new materials and construction techniques are developed for modern satellites, there is a need for new laboratory-based tests to acquire data to improve the existing DOD and NASA breakup models. Thus, the DebriSat project was developed to conduct a hypervelocity impact test of a high-fidelity satellite mock-up, representative of present-day, low Earth orbit spacecraft, and constructed with modern spacecraft materials and techniques. To increase the project’s benefits further, Aerospace designed and built a target simulating a launch vehicle upper stage (“DebrisLV”) for the pre-test shot.The pre-test shot was conducted two weeks prior to the DebriSat impact test with identical conditions to DebriSat (facility set-up, projectile, and impact speed) to guarantee a successful test for the primary target.Table 1 shows a comparison of some SOCIT, DebriSat, and DebrisLV test conditions. The DebriSat project has come a long way since planning efforts initiated in 2009, to successful hypervelocity impact tests of DebriSat and DebrisLV in 2014, to present day as thorough analyses are being conducted of the fragments generated by the tests. Assessing the material, size, mass, density, and shape distributions for improved characterization of fragmentation events will facilitate updates to ORDEM, existing breakup models used by NASA and the DOD, and will improve the fidelity of orbital debris damage assessments for future missions.The collection, measurement, and characterization of all fragments down to approximately 2 mm in size has continued, and preliminary laboratory measurements are underway to support the development of a new optical Size Estimation Model (SEM), followed by radar facility measurements to support updates to the current radar-based SEM.",
+    "n_chars": 2019,
+    "tags": [
+      "FragmentationEvent",
+      "DetectionEvent",
+      "TrackingEvent"
+    ],
+    "space_vocab": true,
+    "ssee_id": "ssee_00466",
+    "is_negative": false,
+    "event_cluster": "DEBRISAT",
+    "split": "train"
+  },
+  {
+    "para_id": "ODQNv24i1_pg13_p00165",
+    "issue": "ODQNv24i1",
+    "page": 13,
+    "text": "The NASA Orbital Debris Program Office (ODPO) has conducted radar observations of the orbital debris environment since the early 1990’s to provide measurement data that supports orbital debris models and risk mitigation activities in support of NASA mission objectives. Orbital debris radar observations are a unique mode for radar operation, employing a fixed beam configuration to statistically sample the environment.An advantage of conducting operations in this fashion is that it enables observations of smaller classes of orbital debris than would otherwise be available from the same sensor operating in a traditional tracking mode. Orbital debris-mode radar observations are used to fill in the gaps, which exist in the currently available data from the Space Surveillance Network (SSN), on small size orbital debris populations that represent significant risk to NASA programs. These gaps have typically covered orbital debris with characteristic sizes less than approximately 10 cm down to approximately 3 mm in low Earth orbit (LEO) – depending upon the altitude and sensor configuration. The value of orbital debris radar measurements lies in the ability to extract partial orbital element information about orbital debris in the centimeter to several millimeter size regimes in low Earth orbit – which are not available from other measurement sources. This paper will discuss observations of this smaller class of orbital debris observed in recent years from the radars at the MIT Haystack Observatory in Westford, Massachusetts, and the Goldstone Solar System Radar near Barstow, California. The former radar is able to observe orbital debris down to approximately 5 mm, and the latter, orbital debris with characteristic sizes near 3 mm – at altitudes less than 1000 km. The characteristics and inferences about the current LEO orbital debris environment, and the different subpopulations that are identifiable in the observations are highlighted. ♦",
+    "n_chars": 1964,
+    "tags": [
+      "TrackingEvent",
+      "DebrisRiskEvent",
+      "ResponseMeasure"
+    ],
+    "space_vocab": true,
+    "ssee_id": "ssee_00683",
+    "is_negative": false,
+    "event_cluster": null,
+    "split": "train"
+  },
+  {
+    "para_id": "ODQNv24i3_pg04_p00216",
+    "issue": "ODQNv24i3",
+    "page": 4,
+    "text": "While numerous shield types are currently in use for impact mitigation from orbital debris and meteoroids, the most common shield in use is the double-wall shield commonly known as a Whipple shield [6].This shield achieves a high level of ballistic performance for minimal weight because the stresses induced in a projectile during impact are far above the stresses the solid particle can withstand, resulting in a break-up of the particle. In the Whipple shield approach, an empty volume between the two walls of the shield provides a space for the debris cloud to expand, resulting in a distributed impact on the second shield-wall; however, even with the increased performance of this design, the shieldwall reaches a limit, which is the ballistic-limit of the shield-system [7]. The pure, all-metal,Whipple shield is less prevalent in deployment due to operational thermal environments [5].A previous ODQN article, (ODQN, vol. 22, issue 4, November 2018, pp. 2-4), [8] developed a numerical simulation model of a representative International Space Station (ISS) shield with the material configuration shown in Figure 2. This shield carries a higher risk of penetration than most other ISS shields due to its lower ballistic capability, and therefore, its performance is of particular interest to the operation of the ISS.",
+    "n_chars": 1325,
+    "tags": [
+      "FragmentationEvent",
+      "DetectionEvent",
+      "DebrisRiskEvent",
+      "ResponseMeasure"
+    ],
+    "space_vocab": true,
+    "ssee_id": "ssee_00284",
+    "is_negative": false,
+    "event_cluster": null,
+    "split": "train"
+  },
+  {
+    "para_id": "ODQNv29i1_pg07_p00959",
+    "issue": "ODQNv29i1",
+    "page": 7,
+    "text": "format 17-20 September 2024. This year’s event hosted a total of 1101 attendees, with 231 joining virtually, including representatives from over 20 countries. The conference kicked off with a special presentation from the AMOS Conference Technical Chair, Paul Kervin, highlighting the evolution of conference topics since 1999, noting the orbital debris session is the longest running technical session since the inaugural conference. The opening keynote speaker was Lieutenant General Phillip A. Garrant, Commander Space Systems Command (SSC), United States Space Force (USSF). Lt. Gen. Garrant provided an historical overview of the changes in the space environment since the beginning of the space race, pivoting to space domain awareness (SDA) and the effects from breakups in orbit and anti-satellite tests, and addressed the need for more SDA in geosynchronous orbit (GEO). The opening technical session for this year’s conference was Space Debris, co-chaired by representatives from the NASA Orbital Debris Program Office (ODPO) and SSC. The NASA ODPO gave the first presentation on “Analysis of Darkened Fragments Resulting from Laboratory Hypervelocity Experiments,” a joint research effort within the ODPO and NASA’s Hypervelocity Impact Technology Team. Other topics presented in the Space Debris session included assessing resilience of low Earth orbit(LEO)constellationsfromfragmentationevents;investigating end-of-life disposal strategies for cislunar missions; the evolution of sub-catalog space debris in high-altitude orbital regimes; and an overview of orbital debris space situational awareness (SSA) activities within NASA’s Heliophysics Division. Additional orbital debris papers were presented as in-person and virtual posters, including targets for active debris removal; a comparison of NASA’s Standard Satellite Breakup Model and Space Fence data; exploring soliton enhancement for ground-based detection of space debris; Poland’s space law for mitigation and remediation of space debris; a feasibility study of spaceborne pulsed laser system for debris removal; DebriSat error analysis; and deep learning applications for classifying space debris lightcurves. The first day of the conference also featured a joint",
+    "n_chars": 2239,
+    "tags": [
+      "FragmentationEvent",
+      "DetectionEvent",
+      "ResponseMeasure"
+    ],
+    "space_vocab": true,
+    "ssee_id": "ssee_00060",
+    "is_negative": false,
+    "event_cluster": "DEBRISAT",
+    "split": "train"
+  },
+  {
+    "para_id": "ODQNv29i3_pg04_p01018",
+    "issue": "ODQNv29i3",
+    "page": 4,
+    "text": "These explosion probabilities integrated over a nominal mission lifetime are about a factor of 4 higher than the requirement in the ODMSP, which states that missions should limit the risk of accidental explosion to less than 0.001 (1 in 1000) during deployment and mission operations. The effect of reducing the explosion probability of S/C over an 8-year mission duration from 0.0045 (as determined from the fit to historical data) to 0.001 (as given in the ODMSP) was assessed for a 200-year future LEGEND simulation by scaling the cumulative probability curve from Equation (3). The results are shown in Figure 5 and compare the effective number of LEO objects 10 cm and larger for the two explosion probabilities assuming a noPMD (“No Mitigation”) scenario and a PMD scenario with 90% success rate and 25-year PMD lifetime (“25-year Rule”). Lowering the explosion probabilities reduces the effective number of objects by approximately 21% and 15% for the no-mitigation and 25-year rule scenarios, respectively. Thus, limiting the risk of accidental explosions is a critical component of orbital debris mitigation strategies to limit the future growth of the orbital debris populations and ensure the continued safe use of space. Activities in space are dynamic and need to be reassessed on a regular basis, especially as launch patterns change, new types of satellites are launched and their explosion behaviors become more evident, additional events occur within the population of long derelict S/C and R/B, and previously undetected explosions of historical objects are identified. Thus, the time-dependent explosion rate model will be reviewed and updated periodically to reflect the ever-changing space environment.",
+    "n_chars": 1723,
+    "tags": [
+      "FragmentationEvent",
+      "DetectionEvent",
+      "ResponseMeasure"
+    ],
+    "space_vocab": true,
+    "ssee_id": "ssee_00427",
+    "is_negative": false,
+    "event_cluster": null,
+    "split": "test"
+  },
+  {
+    "para_id": "ODQNv25i3_pg02_p00372",
+    "issue": "ODQNv25i3",
+    "page": 2,
+    "text": "Modeling the orbital debris environment is a complex process that relies on data for physical characteristics of space objects and debris generating events. Not all debris objects can be tracked due to their small size and/or complex orbits and limitations of available sensors used for detecting debris. In particular, objects approximately 1 mm in size are too small to be detected by ground-based sensors, yet millimeter-sized orbital debris drives mission-ending risk to robotic spacecraft in low Earth orbit (LEO). Models for the orbital debris environment are therefore necessary to assess the evolving orbital debris environment, and engineering models like ORDEM and MASTER allow for evaluation of the effects of this changing environment on planned space missions. As these models are developed by independent processes and using different underlying datasets and assumptions, it is of interest to understand how the models compare. Differences between each model’s results can shed light on aspects of orbital debris modeling that may not be well-understood or regions of space where insufficient data currently exists. Conversely, similarities in their results can indicate a sufficient fundamental understanding of the environment. This project review provides a summary comparison of fluxes produced by ORDEM 3.1 and MASTER-8; a more detailed comparison can be found in [3]. Similar comparisons have been performed for previous versions of these two models (ODQN, vol. 19, issue 2, April 2015, pp. 4-6).These studies provide an objective assessment on regions where the orbital debris environment is well-modeled, as well as regions where additional information may be needed.",
+    "n_chars": 1689,
+    "tags": [
+      "DetectionEvent",
+      "TrackingEvent",
+      "DebrisRiskEvent"
+    ],
+    "space_vocab": true,
+    "ssee_id": "ssee_00292",
+    "is_negative": false,
+    "event_cluster": null,
+    "split": "train"
+  },
+  {
+    "para_id": "ODQNv30i3_pg02_p01085",
+    "issue": "ODQNv30i3",
+    "page": 2,
+    "text": "used ground-based optical sensors to characterize debris in geosynchronous orbit (GEO) smaller than the tracking threshold of the Space Surveillance Network (SSN) since the early 1990s. For early optical surveys, the ODPO used the Ground-Based Electro-Optical Deep Space Surveillance (GEODSS) sensors, the Charge-Coupled Device (CCD) Debris Telescope (CDT), the Liquid Mirror Telescope (LMT), and the Michigan Orbital Debris Survey Telescope (MODEST). Additional sensors – for example the United Kingdom Infrared Telescope (UKIRT), Magellan telescopes, and telescopes at the Cerro Tololo Inter-American Observatory (CTIO) – were used for specialized observations. Following the success of these early surveys and building on lessons learned during nearly a decade of observations using MODEST, the ODPO initiated a plan to develop a dedicated optical sensor that could be tasked directly by the ODPO for GEO surveys and other observation campaigns such as rapid breakup response. These plans culminated in a joint effort between NASA and the Air Force Research Laboratory (AFRL) to build the John Africano Observatory (JAO) on the U.S. Space Force (USSF) Base (Space Launch Delta 45, Detachment 2) near the Ascension Auxiliary Airfield (AAF) on Ascension Island, a British overseas territory in the South Atlantic. JAO consists of the Consolidated Instrumentation Facility (CIF) communication and control room, the weather tower, the James R. Benbrook Telescope (JRBT) facility, and the Eugene Stansbery Meter-Class Autonomous Telescope (ES-MCAT).",
+    "n_chars": 1547,
+    "tags": [
+      "FragmentationEvent",
+      "DetectionEvent",
+      "TrackingEvent"
+    ],
+    "space_vocab": true,
+    "ssee_id": "ssee_00705",
+    "is_negative": false,
+    "event_cluster": null,
+    "split": "dev"
+  },
+  {
+    "para_id": "ODQNv27i3_pg13_p00705",
+    "issue": "ODQNv27i3",
+    "page": 13,
+    "text": "update orbital debris models and mission support tools, such as the Orbital Debris Engineering Model (ORDEM) and Debris Assessment Software (DAS), two of the top-most requested software packages in the NASA Software Catalog. These tools are used by all NASA missions from low Earth orbit to geosynchronous orbit to assess risk from orbital debris and support the implementation of cost-effective protective measures for the safe operation of missions. The tools are also used by hundreds of operators (U.S., industry, international, etc.) from around the world for similar mission support and other applications. The ODPO also leads efforts to develop and improve orbital debris mitigation best practices with the U.S. government, including the establishment of the U.S. Government Orbital Debris Mitigation Standard Practices (ODMSP) in 2001 and the recent update to the ODMSP in 2019. The ODPO also serves as the Agency lead in responding to new on-orbit fragmentation events and assessing risk to protect NASA human spaceflight and robotic missions. For example, following the anti-satellite (ASAT) test on Cosmos 1408 conducted by the Russian Federation in November 2021, the ODPO worked closely with the ISS Program to assess the immediate risk to the ISS and supported the development of mitigation measures to protect the crew. The ODPO also reached out to the Department of Defense, the Massachusetts Institute of Technology Lincoln Laboratory, and the NASA Jet Propulsion Laboratory to collect special and timely radar measurement data on the ASAT fragments. Data from different sources were used to validate the initial risk assessments for the ISS and to support the update to ORDEM 3.2 and DAS 3.2.1 with the new ASAT fragment component. The two models were released to the space community in March 2022 to help the operators to assess and mitigate long-term risk from the ASAT fragments to better protect their missions.",
+    "n_chars": 1933,
+    "tags": [
+      "FragmentationEvent",
+      "DebrisRiskEvent",
+      "ResponseMeasure"
+    ],
+    "space_vocab": true,
+    "ssee_id": "ssee_00317",
+    "is_negative": false,
+    "event_cluster": "COSMOS1408_ASAT_2021",
+    "split": "train"
+  },
+  {
+    "para_id": "ODQNv29i2_pg06_p00989",
+    "issue": "ODQNv29i2",
+    "page": 6,
+    "text": "The 4-day conference comprised 26 sessions with 148 oral presentations and 92 posters, covering topics such as: radar measurements; optical measurements; economics and policy; reentry risk; reentry observations; space traffic coordination; lunar space debris issues; active debris removal; environmental modeling; hypervelocity impact risk; environment capacity and uncertainty; decommissioning and post-mission disposal; attitude dynamics; and space debris missions and products. Each day of the conference also featured a panel session. Day 1’s panel “How can we accelerate mitigation technologies maturation?” covered the increased usage of Earth orbits, the lagging compliance with debris mitigation guidelines, and means for improving the implementation of mitigation technologies. The panel on Day 2, “How re-entry strategies can balance safety and sustainability towards a zero-impact future,” discussed developments in design for demise, measurements of satellite materials in atmospheric aerosols, and future challenges in mitigating the effects of reentering objects on the environment. The panel on Day 3, “From Data to Decision: open points for scalable space traffic coordination architectures,” focused on the new governmental and commercial services and the maturity of space surveillance products and the potential for space traffic coordination. The final panel on Day 4, “Why is cislunar debris a concern?,” covered the challenges in detecting, tracking, cataloging, and mitigating debris in the cislunar regime. Representatives from the NASA Orbital Debris Program",
+    "n_chars": 1583,
+    "tags": [
+      "TrackingEvent",
+      "DebrisRiskEvent",
+      "ResponseMeasure"
+    ],
+    "space_vocab": true,
+    "ssee_id": "ssee_00010",
+    "is_negative": false,
+    "event_cluster": null,
+    "split": "train"
+  },
+  {
+    "para_id": "ODQNv26i1_pg08_p00478",
+    "issue": "ODQNv26i1",
+    "page": 8,
+    "text": "This year, the conference focused on nine primary topics, including, but not limited to: 1) spacecraft charging: simulation and testing, 2) radiation effects on parts and testing, 3) instrument and measurement techniques, 4) space weather environment impacts and modeling, 5) atomic oxygen environment, effects, testing, and mitigation, 6) current and future missions, 7) the micrometeoroid and orbital debris environment, effects, testing, and mitigation, 8) in-flight observations and events, and 9) radiation effects on humans and materials. In addition to the technical discussions, a tutorial was presented on ESA’s Space Environment Information System. ♦ The NASA Aerospace Battery Workshop was conducted virtually from 16-18 November 2021.This annual workshop is hosted by the Marshall Space Flight Center and sponsored by the NASA Engineering and Safety Center.The global battery engineering community was represented by many participants from academia, industry, and government.The workshop was held in a live, virtual format similar to last year’s workshop, which allowed for a larger attendance, maintained the live question-and-answer periods, but returned scheduled breaks based on participant feedback. This year’s workshop included 28 presentations covering topics such as battery health monitoring andsafety;performancecomputermodelingandprediction;causes,modeling, and imaging of thermal runaway; new lithium-ion chemistries and capacities; specific case studies; and the state of the industry.",
+    "n_chars": 1511,
+    "tags": [
+      "TrackingEvent",
+      "DebrisRiskEvent",
+      "ResponseMeasure"
+    ],
+    "space_vocab": true,
+    "ssee_id": "ssee_00067",
+    "is_negative": false,
+    "event_cluster": "COSMOS1408_ASAT_2021",
+    "split": "train"
+  },
+  {
+    "para_id": "ODQNv25i4_pg02_p00411",
+    "issue": "ODQNv25i4",
+    "page": 2,
+    "text": "While numerous shield types are currently in use for impact mitigation from orbital debris and meteoroids, the most common shield in use is the double-wall shield commonly known as a Whipple shield [6].This shield achieves a high level of ballistic performance for minimal weight because the stresses induced in a projectile during impact are far above the stresses the solid particle can withstand, resulting in a breakup of the particle. In the Whipple shield approach, an empty volume between the two walls of the shield creates an empty space for the debris cloud to expand that results in a distributed impact on the second shieldwall; however, even with the increased performance of this design, the shield-wall reaches a limiting size, called the ballistic limit [7]. To guide numerical simulations of this highly prevalent shield, a series of all-metal, Whipple shield research experiments have been performed to validate models. Previous ODQN articles described the development of a numerical simulation model (ODQN, vol. 22, issue 4, November 2018, pp. 2-4) and validation data (ODQN, vol. 24, issue 3, August 2020,pp.5-8) for a specific shield system with an overlying blanket that is representative of an International Space Station shield; however, for a more fundamental understanding of the",
+    "n_chars": 1305,
+    "tags": [
+      "FragmentationEvent",
+      "DebrisRiskEvent",
+      "ResponseMeasure"
+    ],
+    "space_vocab": true,
+    "ssee_id": "ssee_00186",
+    "is_negative": false,
+    "event_cluster": null,
+    "split": "dev"
+  },
+  {
+    "para_id": "ODQNv29i3_pg02_p01005",
+    "issue": "ODQNv29i3",
+    "page": 2,
+    "text": "Office (ODPO) to model the projected future environment based on assumptions of launch traffic rates, postmission disposal (PMD) measures and success rates, remediation measures, solar activity, and probabilistic assessments of explosions and collisions. Explosion probabilities of objects in the future are assessed based on an analysis of historical on-orbit breakup events. A circa 2002 explosion rate model implemented in LEGEND and its predecessor models assigned a probability of explosion based on a type, or family, of either spacecraft (S/C) or rocket bodies (R/B) and applied a constant probability of explosion over a finite time beginning at the object’s deployment. The finite time intervals were subdivided in some cases to reflect variations in the historical explosion behavior of specific families of objects. The probabilities were calculated by evaluating the fraction of objects from a particular family that exploded out of the total number of objects in that family for a given interval or intervals of time. Recently, this methodology was updated to model explosion rates as continuous, time-dependent functions for three broad categories of objects: S/C, R/B, and a specific family of Russian separated Proton 4th",
+    "n_chars": 1237,
+    "tags": [
+      "FragmentationEvent",
+      "DetectionEvent",
+      "ResponseMeasure"
+    ],
+    "space_vocab": true,
+    "ssee_id": "ssee_00004",
+    "is_negative": false,
+    "event_cluster": null,
+    "split": "test"
+  },
+  {
+    "para_id": "ODQNv24i2_pg06_p00197",
+    "issue": "ODQNv24i2",
+    "page": 6,
+    "text": "study the susceptibility of FRPs to fire damage [4-5]. However, the heat flux of a natural decay reentry can be an order of magnitude greater. The in situ, strength-retention test investigated the strength of the material at the elevated temperature of reentry. Similar tests also have been done at lower heat fluxes to study the effect of fire on structural composites [6]. In the current test, we exposed the same size coupons to a constant 4-point bending load, diagrammed in Figure 4, during plasma exposure, and measured (1) the time to mechanical failure and (2) the change in centerline deflection under load as a function of plasma exposure time.To apply the 4-point load, a new upper jaw was installed in the sample holder pictured in Figure 1 with jaws offset from the lower jaws by 14 mm.To keep the upper jaws from overheating due to increased proximity to the plasma, the jaws were encased in LI-2200 insulating tile material. The counterweight ensured a constant load throughout the travel distance of the lower jaw. During the test, the stagnation point and backside temperatures were monitored with infrared thermometry, and a video camera monitored the deflection of the sample under load. After the test, image processing was used to measure the deflection of the sample between the two inner load points of the 4-point bend jig. Accurate char rate, thermal properties, and thermogravimetric data for the materials tested will aid in development of a charring/ablation model for structural composites to replace the melting/shredding assumption currently used. Measured strengths during and after peak heating of the material will help develop a reentry breakup model to more accurately reflect the mechanical behavior of structural materials during destructive reentry. The addition of these models will greatly improve the accuracy of the reentry risk analysis tools maintained by the ODPO. References",
+    "n_chars": 1921,
+    "tags": [
+      "FragmentationEvent",
+      "TrackingEvent",
+      "DebrisRiskEvent"
+    ],
+    "space_vocab": false,
+    "ssee_id": "ssee_00722",
+    "is_negative": false,
+    "event_cluster": null,
+    "split": "test"
+  },
+  {
+    "para_id": "ODQNv25i3_pg02_p00373",
+    "issue": "ODQNv25i3",
+    "page": 2,
+    "text": "geosynchronous Earth orbit (GEO). Both models are based on the U.S. Space Surveillance Network (SSN) catalog, which provides coverage of objects down to approximately 10 cm in LEO and 1 m in GEO, and both include historical and statistically projected future breakup events. The models are tuned using available datasets from in situ and ground-based sensors.Additional details on development and validation of ORDEM 3.1 can be found in [4], and details on MASTER-8 are provided in [2]. One of the primary distinctions between the two models is in their underlying sub-populations. ORDEM 3.1 uses a breakdown by source type to build the underlying populations: intact objects (mission-related debris, spacecraft, and upper stages), fragmentation debris, degradation debris, and Sodium-Potassium (NaK) coolant droplets from the Radar OceanReconnaissanceSatellite(RORSAT)classofspacecraft.However,as originally implemented in ORDEM 3.0 [5], the ORDEM 3.1 output flux includes a breakdown of debris into material density categories to better characterize the potential debris risk posed to upper stages and spacecraft. Five density categories are modeled, including intact objects; low-density (LD, 1.4 g/cm³) fragments; medium-density (MD, 2.8 g/cm³) fragments and degradation debris; high-density (HD, 7.9 g/cm³) fragments and degradation debris; and NaK droplets (0.9 g/cm³). Note while these material density categories represent a range of values, the specific values indicated here are those used for risk assessments.",
+    "n_chars": 1521,
+    "tags": [
+      "FragmentationEvent",
+      "TrackingEvent",
+      "DebrisRiskEvent"
+    ],
+    "space_vocab": true,
+    "ssee_id": "ssee_00273",
+    "is_negative": false,
+    "event_cluster": null,
+    "split": "train"
+  },
+  {
+    "para_id": "ODQNv25i4_pg10_p00439",
+    "issue": "ODQNv25i4",
+    "page": 10,
+    "text": "The increasing number of successfully deployed space missions have resulted in an increased density of man-made objects positioned in orbital domains near Earth. With this steady accumulation of objects in space, it is becoming more imperative to characterize spacecraft materials, which may ultimately be contributors to the orbital debris population. In order to ascertain the potential damage from orbital debris, a laboratory hypervelocity impact test was conducted using a 56-kg modern spacecraft representative satellite (DebriSat) to simulate a catastrophic fragmentation event in low Earth orbit. In an effort to identify unique, material-specific spectroscopic markers, a select number of the spacecraft materials used to construct DebriSat were analyzed using reflectance spectroscopy as a characterization technique for assessment on material type according to optical features. Spectral measurements of DebriSat materials analyzed prior to the laboratory impact are presented in this paper. These data provide a spectral characterization baseline for modern-day spacecraft materials in their pristine conditions and are compared to each other to distinguish spectra of materials belonging to different classifications with an effort of grouping them using color index. The ongoing efforts to classify materials utilizing their reflectance spectroscopic fingerprint are discussed in this study. ♦",
+    "n_chars": 1407,
+    "tags": [
+      "FragmentationEvent",
+      "DetectionEvent",
+      "DebrisRiskEvent"
+    ],
+    "space_vocab": true,
+    "ssee_id": "ssee_00455",
+    "is_negative": false,
+    "event_cluster": "DEBRISAT",
+    "split": "train"
+  },
+  {
+    "para_id": "ODQNv28i3_pg03_p00852",
+    "issue": "ODQNv28i3",
+    "page": 3,
+    "text": "A fundamental characteristic required to model the orbital debris environment is the size of orbital debris objects, especially fragmentation debris. This quantity is not directly measured by radars but must be inferred from the measured radar cross section (RCS). To interpret the observed RCS of orbital debris objects detected by radars as physical sizes, NASA uses an empirical size estimation model (SEM) developed in 1990 and 1991 based on laboratory measurements of breakup fragments generated in hypervelocity impact tests as well as fragments fabricated by NASA and subsequently measured in a radar range [1, 2]. While the fragments measured from those ground-based tests were considered representative of a generic spacecraft collision at the time, the materials, construction techniques, and technology used to build spacecraft has evolved and more modern, lightweight materials are now more prevalent. A ground-based hypervelocity impact experiment was conducted in 2014 that incorporated a high-fidelity engineering model representative of a low Earth orbit spacecraft, referred to as DebriSat [3]. One of the primary goals of DebriSat was to collect fragments down to 2 mm in size and to characterize them in terms of size, mass, area-to-mass ratio, density, shape, and material composition to inform updates to Test Shape Material Dimensions",
+    "n_chars": 1356,
+    "tags": [
+      "FragmentationEvent",
+      "DetectionEvent",
+      "DebrisRiskEvent"
+    ],
+    "space_vocab": true,
+    "ssee_id": "ssee_00524",
+    "is_negative": false,
+    "event_cluster": "DEBRISAT",
+    "split": "train"
+  },
+  {
+    "para_id": "ODQNv25i1_pg02_p00308",
+    "issue": "ODQNv25i1",
+    "page": 2,
+    "text": "To generate populations for ORDEM, it was determined that the observation plan should result in sufficient observations so that every possible orbit in the designated orbital regimes targeted would have an expectation value (EVAL) of 0.3 or greater.The EVAL is used to assign each object a weight, representing the number of times that target should be counted when building populations for ORDEM. This weighting statistically accounts for multiple detections of the same object, as well as detections of objects that are samples from a larger population that is, on average, undetected or under-sampled.With a complete GEO survey, every possible GEO object (bright enough to be detected) in orbits with inclination (INC) and right ascension of ascending node (RAAN) in the region of interest would have a 0.3 or higher probability of being detected sometime during the observation campaign (assuming randomized mean anomaly).This region of interest is defined (see ODQN vol. 24, issue 2, April 2020, p. 4) as an annular area in the Cartesian coordinates of (INC·cos(RAAN), INC·sin(RAAN)) centered at (7.5°, 0°) with a radius of 15°, as shown by the dashed outer circle in Figure 1.The gray and pink dots represent the modeled GEO intact objects and fragmentation debris, respectively, used to develop the ORDEM 3.1 model.",
+    "n_chars": 1322,
+    "tags": [
+      "FragmentationEvent",
+      "DetectionEvent",
+      "DebrisRiskEvent"
+    ],
+    "space_vocab": true,
+    "ssee_id": "ssee_00097",
+    "is_negative": false,
+    "event_cluster": null,
+    "split": "train"
+  },
+  {
+    "para_id": "ODQNv29i1_pg05_p00952",
+    "issue": "ODQNv29i1",
+    "page": 5,
+    "text": "from HUSIR and Goldstone detections in CY 2023 are shown in Figure 1. The Goldstone detections are differentiated by pointing for each pointing geometry, A through D, and gray points indicate detections from outside a pointing’s main beam overlap. Debris families are evident in this view and similar for both datasets. Notable on-orbit fragmentation events are also highlighted in Figure 1 with black circles. The circles are centered on the altitude and inclination of the parent body at the time of the event. A black rectangle outlines detections associated with the Starlink satelliteconstellation spanning approximately43°–53°inclination. Starlink spacecraft also operate in orbits at 70° and between 97° and 98° inclination. While they do not contribute significantly enough to the detection rates at those altitudes and inclinations to be noticeable as separate populations in these figures, the evolution of their contributions will be monitored in the future. Fragments from the November 2021 Cosmos 1408 breakup near 500 km altitude and 82° inclination, which were prominent in the HUSIR CY 2022 data (ODQN vol. 27, issue 4, pp. 3-6), have mostly decayed and are no longer a significant population. Additional groupings, not labeled, correspond to the sodium-potassium (NaK) family near 65°, and a grouping near 900-1100 km altitude, 82° inclination, which has been identified in previous years and may correspond to a low-velocity shedding event [4].",
+    "n_chars": 1462,
+    "tags": [
+      "FragmentationEvent",
+      "DetectionEvent",
+      "TrackingEvent"
+    ],
+    "space_vocab": true,
+    "ssee_id": "ssee_00678",
+    "is_negative": false,
+    "event_cluster": "COSMOS1408_ASAT_2021",
+    "split": "train"
+  },
+  {
+    "para_id": "ODQNv26i4_pg05_p00531",
+    "issue": "ODQNv26i4",
+    "page": 5,
+    "text": "Relative to long-term risk, as presented on the table’s right side, the sources of 3 of these 10 fragmentations were discarded R/Bs or separated fuel tanks that had operated as designed, but later broke up. Modern debris mitigation best practices such as passivationmayhavepreventedthesethreeevents.Theremaining seven fragmentations are diverse in character. The oldest to date is the fragmentation of Cosmos 1275, which Russian authorities report was caused by a battery fragmentation. Two fragmentation events, USA 109 and NOAA 16, share a similar spacecraft bus, and may share a root cause (ODQN, vol. 25, no. 4, December 2021, pp. 5-7). Again, modern design and debris mitigation best practices may have prevented these three events. More recently, the intentional FY-1C and Cosmos 1408 ASAT tests and the first accidental collision of large intact spacecraft, Cosmos 2251 and Iridium 33, account for about 21% of all cataloged RSOs on-orbit. The breakup fragments associated with these four spacecraft account for almost 15% of all objects cataloged since the launch of Sputnik 1 on 04 October 1957.",
+    "n_chars": 1104,
+    "tags": [
+      "FragmentationEvent",
+      "DetectionEvent",
+      "ResponseMeasure"
+    ],
+    "space_vocab": true,
+    "ssee_id": "ssee_00125",
+    "is_negative": false,
+    "event_cluster": "FY1C_ASAT_2007",
+    "split": "test"
+  },
+  {
+    "para_id": "ODQNv25i4_pg12_p00451",
+    "issue": "ODQNv25i4",
+    "page": 12,
+    "text": "continual basis for monitoring and enabling modeling of the orbital debris environment over time. HUSIR observations from 2019 are the most recent snapshot of the environment that has been measured and analyzed to date. In recent years, HUSIR measurements indicated relatively stable populations for the orbital debris objects that it is able to detect. In 2019, several interesting events happened on-orbit, including the start of large constellation deployments into LEO, as well as the Indian anti-satellite test with Microsat-R (International Designator 2019-006A, U.S. Strategic Command Space Surveillance Network catalog number 43947). Due to these events, coupled with a general increase in the number of missions and participants launching missions in recent years, continual monitoring is necessary to determine the effects of this increased activity on the orbital debris environment.This paper will explore the results of the 2019 HUSIR radar measurements, including above-average flux measurements at lower LEO altitudes and the evolution of the flux during the time of observations. ♦",
+    "n_chars": 1097,
+    "tags": [
+      "FragmentationEvent",
+      "TrackingEvent",
+      "DebrisRiskEvent"
+    ],
+    "space_vocab": true,
+    "ssee_id": "ssee_00165",
+    "is_negative": false,
+    "event_cluster": "MICROSATR_2019",
+    "split": "train"
+  },
+  {
+    "para_id": "ODQNv26i4_pg10_p00554",
+    "issue": "ODQNv26i4",
+    "page": 10,
+    "text": "Imaging Radar (HUSIR), operated by the Massachusetts Institute of Technology’s Lincoln Laboratory to perform statistical measurements of debris in LEO too small to be tracked by the SSN, nominally down to 5.5 mm at 1000 km altitude. The ODPO also utilizes the Goldstone Orbital Debris Radar (Goldstone), operated by NASA’s Jet Propulsion Laboratory, to characterize the small debris environment in LEO down to approximately 3 mm at 1000 km altitude. To characterize the small debris component of the Cosmos 1408 ASAT test, a series of observation campaigns were conducted with the HUSIR and Goldstone radars. This paper discusses the observation planning, including beam overlap analysis needed for Goldstone bistatic operation, using a model of the debris cloud produced with the NASA Standard Satellite Breakup Model. A description of the radars and the data processing techniques used to analyze the data are also discussed. Finally, results of the measurement campaigns including cumulative count rate versus size and surface area flux versus altitude and inclination are presented. ♦",
+    "n_chars": 1088,
+    "tags": [
+      "FragmentationEvent",
+      "TrackingEvent",
+      "DebrisRiskEvent"
+    ],
+    "space_vocab": true,
+    "ssee_id": "ssee_00684",
+    "is_negative": false,
+    "event_cluster": "COSMOS1408_ASAT_2021",
+    "split": "train"
+  },
+  {
+    "para_id": "ODQNv25i4_pg12_p00449",
+    "issue": "ODQNv25i4",
+    "page": 12,
+    "text": "The 2019 Update to the United States Government Orbital Debris Mitigation Standard Practices (ODMSP) included CubeSats for the first time as a special class of space operations.This is the first governmentallevel policy document that calls for CubeSats to follow quantitative recommendations for orbital debris mitigation. While CubeSats were never exempt from such recommendations, mission designers often under assess CubeSats due to their small size and historically low level of stored energy. Qualitative assessments of debris potential are less applicable as miniaturized energy systems (propulsive and electrical) become more available and as the “CubeSat” label is applied to larger payloads. Of particular interest to the long-term evolution of the debris environment is the likelihood of accidental explosion or collision; we must also consider the risk to the human population from reentering spacecraft. We discuss the on-orbit history of CubeSats and present guidance to assist in designing for future compliance with the new standard practices. ♦",
+    "n_chars": 1060,
+    "tags": [
+      "FragmentationEvent",
+      "DebrisRiskEvent",
+      "ResponseMeasure"
+    ],
+    "space_vocab": true,
+    "ssee_id": "ssee_00058",
+    "is_negative": false,
+    "event_cluster": null,
+    "split": "dev"
+  },
+  {
+    "para_id": "ODQNv23i4_pg05_p00057",
+    "issue": "ODQNv23i4",
+    "page": 5,
+    "text": "In Fig. 6, the radar observations from Fig. 2 – and for CY2014 – are first filtered in altitude and inclination, resulting in a NaK population cluster that is observable in a plot of polarization as a function of RCS. The RCS indicated are for the PP component, which is left-hand circularly polarized since HUSIR transmits right-hand circular polarization. An ad hoc decision boundary, the dashed line in the figure, is constructed by inspection to separate the NaK population from the rest of the objects detected in this altitude and inclination region. Alternately, clustering techniques may be employed that yield similar results as described in [10]. The NaK count rates, after extracting the NaK droplets from the rest of the orbital debris population are shown in Fig. 7 as a function of RCS, along with the Poisson 2σ uncertainties – the uncertainties are indicated by the shaded areas of the same color as the respective count rate for a given calendar year. As noted for the entire orbital debris population, the count rates for the NaK population are stable for the years considered here, and in general are statistically equivalent to each other.",
+    "n_chars": 1159,
+    "tags": [
+      "DetectionEvent",
+      "TrackingEvent",
+      "DebrisRiskEvent"
+    ],
+    "space_vocab": true,
+    "ssee_id": "ssee_00444",
+    "is_negative": false,
+    "event_cluster": null,
+    "split": "test"
+  },
+  {
+    "para_id": "ODQNv24i4_pg08_p00280",
+    "issue": "ODQNv24i4",
+    "page": 8,
+    "text": "The NASA Orbital Debris Program Office (ODPO) has conducted radar observations of the orbital debris environment since the early 1990’s to provide measurement data that supports orbital debris models and risk mitigation activities in support of NASA mission objectives.Orbital debris radar observations are a unique mode for radar operation, employing a fixed beam configuration to statistically sample the environment. An advantage of conducting operations in this fashion is that it enables observations of smaller classes of orbital debris than would otherwise be available from the same sensor operating in a traditional tracking mode. Orbital debris-mode radar observations are used to fill in the gaps, which exist in the currently available data from the Space Surveillance Network (SSN), on small size orbital debris populations that represent significant risk to NASA programs. These gaps have typically covered orbital debris with characteristic sizes less than approximately 10 cm down to approximately 3 mm in low Earth orbit (LEO) – depending upon the altitude and sensor configuration.",
+    "n_chars": 1099,
+    "tags": [
+      "TrackingEvent",
+      "DebrisRiskEvent",
+      "ResponseMeasure"
+    ],
+    "space_vocab": true,
+    "ssee_id": "ssee_00445",
+    "is_negative": false,
+    "event_cluster": null,
+    "split": "test"
+  },
+  {
+    "para_id": "ODQNv24i3_pg02_p00208",
+    "issue": "ODQNv24i3",
+    "page": 2,
+    "text": "A debris object associated with the launch of Russia’s Spektr-R radio astronomy satellite fragmented on 8 May 2020 between 0402 GMT and 0551 GMT.The object (International Designator 2011-037B, U.S. Space Command Space Surveillance Network [SSN] catalog number 37756) had experienced a prior breakup event, of unknown cause, inAugust 2015. Previously described in the SSN catalog as “SL-23 DEB,” the object is now identified as “FREGAT DEB (TANK)”. The Lavochkin Fregat-SB used in this launch is based on the Fregat upper stage but adds a toroidal hypergolic fuel/oxidizer tank, the sbrasyvaemye blok bakov (SBB) and variously referred to as the jettisoned tanks unit (JTU) or block (JTB). The reader is referred to the previous ODQN news article (ODQN, vol. 20, Issues 1 & 2 joint issue, pp. 2-3*) for detailed illustrations and a description of the physical attributes of the vehicle, including stored energy and possible failure modes.",
+    "n_chars": 937,
+    "tags": [
+      "FragmentationEvent",
+      "DetectionEvent",
+      "TrackingEvent"
+    ],
+    "space_vocab": true,
+    "ssee_id": "ssee_00051",
+    "is_negative": false,
+    "event_cluster": null,
+    "split": "train"
+  },
+  {
+    "para_id": "ODQNv25i4_pg09_p00429",
+    "issue": "ODQNv25i4",
+    "page": 9,
+    "text": "This presentation reviews the current state of NASA orbital debris mitigation requirements with respect to spacecraft batteries. NASA requirements address the probability of accidental explosion during and after mission operations, and probability of human casualty resulting from reentry. Excluding post-mission explosion, these probabilities must be evaluated against quantitative limits. Reentry demisability models provide the quantitative results to assess compliance with the casualty threshold. Some projects show compliance with the explosion requirement using manufacturers’ stated component or assembly reliabilities, while others cite similarity with past accepted projects. With the required threshold included in the USG ODMSP, NASA encourages the use of – and seeks – standardized methods to help quantify the probability of accidental explosion. ♦",
+    "n_chars": 862,
+    "tags": [
+      "FragmentationEvent",
+      "DebrisRiskEvent",
+      "ResponseMeasure"
+    ],
+    "space_vocab": true,
+    "ssee_id": "ssee_00026",
+    "is_negative": false,
+    "event_cluster": null,
+    "split": "dev"
+  },
+  {
+    "para_id": "ODQNv27i3_pg02_p00660",
+    "issue": "ODQNv27i3",
+    "page": 2,
+    "text": "Debate within the ISO working group separated the issues into two categories: “fast-track” issues with broad general agreement, limiting discussion to the specific wording within the standard; and “regular-track” issues likely to require extensive data collection and debate. The fast-track issues were pushed through an accelerated schedule for the fourth edition of ISO 24113, published in May 2023 [2]. Among these many items, three that were previously optional, informative, or external to the ISO Standard, are now mandatory: 1) assessment of the probability (without a required threshold) of meteoroid or orbital debris impact preventing successful post-mission disposal, 2) assessment of ground hazards from reentering objects, and 3) the qualitative requirement that the expected number of casualties from a reentry be less than 10-4",
+    "n_chars": 842,
+    "tags": [
+      "DetectionEvent",
+      "DebrisRiskEvent",
+      "ResponseMeasure"
+    ],
+    "space_vocab": true,
+    "ssee_id": "ssee_00585",
+    "is_negative": false,
+    "event_cluster": null,
+    "split": "train"
+  },
+  {
+    "para_id": "ODQNv24i1_pg10_p00131",
+    "issue": "ODQNv24i1",
+    "page": 10,
+    "text": "The NASA Orbital Debris Program Office at Johnson Space Center has a long history of an optical observational program.The Meter Class Autonomous Telescope, ES-MCAT, was dedicated to Eugene Stansbery in 2017. ES-MCAT, a 1.3-m DFM telescope, has a proven capability for CONFERENCE ABSTRACTS FROM THE NASA",
+    "n_chars": 302,
+    "tags": [],
+    "space_vocab": true,
+    "ssee_id": "ssee_00666",
+    "is_negative": true,
+    "event_cluster": null,
+    "split": "train"
+  },
+  {
+    "para_id": "ODQNv23i4_pg07_p00075",
+    "issue": "ODQNv23i4",
+    "page": 7,
+    "text": "Two NASA ODPO poster papers also were presented over two-day sessions. Dr. Sue Lederer (NASA ODPO) presented a poster on updates and upgrades to the Eugene Stansbery-Meter Class Autonomous Telescope (ES-MCAT). Dr. Cowardin presented on experimentally derived, bidirectional, reflectance distribution function data acquired in the Optical Measurement Center at the NASA Johnson Space Center.",
+    "n_chars": 390,
+    "tags": [],
+    "space_vocab": true,
+    "ssee_id": "ssee_00258",
+    "is_negative": true,
+    "event_cluster": null,
+    "split": "test"
+  },
+  {
+    "para_id": "ODQNv23i4_pg03_p00049",
+    "issue": "ODQNv23i4",
+    "page": 3,
+    "text": "Each page has an Explore Orbital Debris column on the right. Here you can move from topic-to-topic, as shown in the table on page 9. About ODPO acts as a home button to take you back to the opening page. Upcoming Events will bring you the latest ODPO news, such as the upcoming First International Orbital Debris Conference in December 2019.",
+    "n_chars": 341,
+    "tags": [],
+    "space_vocab": true,
+    "ssee_id": "ssee_00687",
+    "is_negative": true,
+    "event_cluster": null,
+    "split": "test"
+  },
+  {
+    "para_id": "ODQNv24i2_pg02_p00178",
+    "issue": "ODQNv24i2",
+    "page": 2,
+    "text": "2. Anz-Meador, P., Opiela, J., Shoots, D., et al. History of OnOrbit Satellite Fragmentations, 15th ed., NASA TM-2018-220037, (Nov. 2018). ♦",
+    "n_chars": 140,
+    "tags": [],
+    "space_vocab": true,
+    "ssee_id": "ssee_00376",
+    "is_negative": true,
+    "event_cluster": null,
+    "split": "test"
+  },
+  {
+    "para_id": "ODQNv30i1_pg06_p01068",
+    "issue": "ODQNv30i1",
+    "page": 6,
+    "text": "3. Gates, D., and Anz-Meador, P. “An 82 Degree Inclination Cloud Revealed by Radar.” First International Orbital Debris Conference. Sugarland, TX, USA (2019).",
+    "n_chars": 158,
+    "tags": [],
+    "space_vocab": true,
+    "ssee_id": "ssee_00184",
+    "is_negative": true,
+    "event_cluster": null,
+    "split": "train"
+  }
+]

@@ -1,0 +1,105 @@
+{
+  "text_id": "ssee_00662",
+  "issue": "ODQNv20i3",
+  "page": 2,
+  "split": "test",
+  "tags": [
+    "ResponseMeasure"
+  ],
+  "text": "LoftusAward continued from page 1 Space Sustainability Award Criteria The criteria for the Joseph P. Loftus Space Sustainability Award is rooted in recognizing individuals, organizations and/or Institutions who have championed preservation and sustainability of the space environment for the greater good of the future generation and the whole mankind. The recipient of this award must have demonstrated contributions in elevating sustainability of space Ecology in par with the traditional mission success/assurance of any space journeyimperatives.Therecipientofthisawardmustbe a fully recognized advocate and promoter of sustainable space environment though mitigation and reduction of manmade debris. The recipient of this award has been actively engaged in institutionalizing a tight connection between space safety and sustainability. The nominee shall meet at least three of following five criteria: 1. Demonstrated contribution and leadership in promoting sustainable space for the past 15 years. 2. Active participant in promoting the development of space systems which will have near zero footprints. 3.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 83,
+        "latency_s": 1.54
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 67,
+        "latency_s": 1.22
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 80,
+        "latency_s": 1.45
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 68,
+        "latency_s": 1.23
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00662",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

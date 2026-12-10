@@ -1,0 +1,114 @@
+{
+  "text_id": "ssee_00514",
+  "issue": "ODQNv18i4",
+  "page": 11,
+  "split": "train",
+  "tags": [
+    "ResponseMeasure"
+  ],
+  "text": "Six papers were presented during the Orbital Debris session; Thomas Schildknecht was the session chair. The first session speaker, Rick Kendrick, discussed light curves of near GEO satellites and debris using the wide field camera system on the United Kingdom Infra-Red Telescope (UKIRT) in J, H, and K bands. Schildknecht then gave a talk about the current state of CMOS detectors for optical telescopes compared to CCDs. Next, Barry Geldzahler provided the latest status and plans for the KaBOOM communications and radar array. Mathew Wilkins discussed automated methods for classifying resident space objects in order to determine the most efficient observation techniques to employ. Jan Stupl presented the results of a simulation that showed the percentages of close orbital conjunctions that could be prevented by their LightForce technique of adjusting orbits using lasers. Finally, the last paper in the session by Aleksander Lidtke, discussed target selection for Active Debris Removal.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.49
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.45
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 105,
+        "latency_s": 1.9
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 84,
+        "latency_s": 1.72
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 77,
+        "latency_s": 1.33
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00514",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

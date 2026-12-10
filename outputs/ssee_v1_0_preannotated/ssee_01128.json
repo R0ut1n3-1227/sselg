@@ -1,0 +1,218 @@
+{
+  "text_id": "ssee_01128",
+  "issue": "ODQNv19i1",
+  "page": 5,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "TrackingEvent"
+  ],
+  "text": "www.orbitaldebris.jsc.nasa.gov 5 November 2014 marked the 50th anniversary of the deliberate destruction of Cosmos 50. Cosmos 50 (International Designator1964-070A,U.S.StrategicCommand [USSTRATCOM] Space Surveillance Network [SSN] catalog #919), a Zenit-2 low-resolution photoreconnaissance spacecraft, fragmented into at least 94 cataloged pieces on 5 November 1964 following a payload recovery failure. This is regarded as the first deliberate destruction of a spacecraft by its operator [1].",
+  "link_details": [
+    {
+      "mention": "1964-070A",
+      "old_id": "c0_o1",
+      "method": "cospar",
+      "norad": 919,
+      "cospar": "1964-070A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=88.71min",
+      "global_id": "obj_norad_919"
+    },
+    {
+      "mention": "Zenit-2",
+      "old_id": "c1_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "(清理未引用占位轨道 ×1)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 430,
+        "latency_s": 7.62
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 374,
+        "latency_s": 6.71
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 1,
+      "tok": 145,
+      "latency_s": 2.74
+    }
+  },
+  "repair": {
+    "text_id": "ssee_01128",
+    "b_v1": {
+      "triples": 55,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Satellite": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DebrisRiskEvent": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 2,
+        "provenance:AssessmentData": 1,
+        "causal_typed:DirectCausalAssertion": 1
+      }
+    },
+    "c_l1": {
+      "triples": 45,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Satellite": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DebrisRiskEvent": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 2,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "c_full": {
+      "triples": 45,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Satellite": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DebrisRiskEvent": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 2,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 因果证据无机制词支撑删除: c1 quote='Zenit-2 low-resolution photoreconnaissance spacecraft, fragm'"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "DebrisRiskEvent",
+          "slots": {
+            "occursInOrbit": "obj_norad_919",
+            "involvesObject": "obj_norad_919",
+            "hasOccurrenceTime": "1964-11-05T00:00:00Z"
+          },
+          "evidence_quote": "www.orbitaldebris.jsc.nasa.gov 5 November 2014 marked the 50th anniversary of the deliberate destruction of Cosmos 50."
+        },
+        {
+          "local_id": "c1_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c1_o1",
+            "hasEndTime": "1964-11-05T00:00:00Z",
+            "hasEventID": "fragmentation-of-zenit-2",
+            "hasOccurrenceTime": "1964-11-05T00:00:00Z",
+            "hasStartTime": "1964-11-05T00:00:00Z",
+            "involvesObject": "c1_o1",
+            "occursInOrbit": "c1_o_orbit"
+          },
+          "evidence_quote": "Zenit-2 low-resolution photoreconnaissance spacecraft, fragmented into at least 94 cataloged pieces on 5 November 1964 following a payload recovery failure."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_919",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 88.71
+          }
+        },
+        {
+          "local_id": "obj_norad_919",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "1964-070A",
+            "hasOperatorName": "U.S. Strategic Command",
+            "hasOrbit": "orbit_norad_919",
+            "hasLaunchCountry": "USA",
+            "hasObjectName": "COSMOS 50"
+          },
+          "_linked": {
+            "norad": 919,
+            "method": "cospar",
+            "satcat_name": "COSMOS 50",
+            "object_type": "PAY",
+            "launch_date": "1964-10-28"
+          }
+        },
+        {
+          "local_id": "c1_o1",
+          "class": "Satellite",
+          "slots": {
+            "hasLaunchCountry": "Soviet Union",
+            "hasMass": null,
+            "hasObjectID": "Zenit-2",
+            "hasObjectName": "Zenit-2 low-resolution photoreconnaissance spacecraft",
+            "hasOperatorName": "Soviet Union",
+            "hasOrbit": "c1_o_orbit",
+            "hasSize": null
+          }
+        },
+        {
+          "local_id": "c1_o_orbit",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

@@ -1,0 +1,298 @@
+{
+  "text_id": "ssee_00391",
+  "issue": "ODQNv19i1",
+  "page": 1,
+  "split": "test",
+  "tags": [
+    "OrbitManeuverEvent",
+    "FragmentationEvent",
+    "TrackingEvent",
+    "ApproachEvent"
+  ],
+  "text": "National Aeronautics and Space Administration Volume 19, Issue 1 January 2015 On 27 October 2014, the International Space Station (ISS) performed a maneuver to avoid the close approach of debris from the 2009 collision of Iridium 33 and Cosmos 2251. In this case, Cosmos 2251debris(InternationalDesignator1993-036ACU, U.S. Strategic Command [USSTRATCOM] Space Surveillance Network [SSN] catalog number 34881) was identified as passing within approximately 4 km of the ISS, with a time of closest approach (TCA) of 20:13 UTC. The small fragment displays an average characteristic diameter of approximately 8 cm.",
+  "link_details": [
+    {
+      "mention": "International Space Station (ISS)",
+      "old_id": "c0_e2",
+      "method": "alias",
+      "norad": 25544,
+      "cospar": "1998-067A",
+      "class": "SpaceObject→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=92.93min",
+      "global_id": "obj_norad_25544"
+    },
+    {
+      "mention": "debris from the 2009 collision of Iridium 33 and Cosmos 2251",
+      "old_id": "c0_e3",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "ISS",
+      "old_id": "c1_o1",
+      "method": "alias",
+      "norad": 25544,
+      "merged_into": "obj_norad_25544"
+    },
+    {
+      "mention": "2251debris",
+      "old_id": "c1_o2",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "(清理未引用占位轨道 ×1)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 396,
+        "latency_s": 7.22
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 465,
+        "latency_s": 8.13
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 1,
+      "tok": 242,
+      "latency_s": 4.33
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00391",
+    "b_v1": {
+      "triples": 61,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 2,
+      "violations_by_shape": {
+        "CauseBeforeEffectShape": 1,
+        "SpaceObjectOrbitShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "CauseBeforeEffectShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00391/c0_e1",
+          "message": "原因事件的发生时间晚于结果事件",
+          "path": null,
+          "value": "https://w3id.org/tc-sssao/inst/ssee_00391/c0_e1",
+          "severity": "Violation"
+        },
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00391/c0_o1",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1,
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:Orbit": 2,
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:SpaceObject": 2,
+        "event_typed:OrbitManeuverEvent": 1,
+        "event_typed:CollisionRiskEvent": 1,
+        "provenance:ObservationData": 2,
+        "provenance:AssessmentData": 1,
+        "causal_typed:InhibitingCausalAssertion": 1
+      }
+    },
+    "c_l1": {
+      "triples": 59,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 1,
+      "violations_by_shape": {
+        "CauseBeforeEffectShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "CauseBeforeEffectShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00391/c0_e1",
+          "message": "原因事件的发生时间晚于结果事件",
+          "path": null,
+          "value": "https://w3id.org/tc-sssao/inst/ssee_00391/c0_e1",
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1,
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:Orbit": 2,
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:SpaceObject": 2,
+        "event_typed:OrbitManeuverEvent": 1,
+        "event_typed:CollisionRiskEvent": 1,
+        "provenance:ObservationData": 2,
+        "provenance:AssessmentData": 1,
+        "causal_typed:InhibitingCausalAssertion": 1
+      }
+    },
+    "c_full": {
+      "triples": 49,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:Orbit": 2,
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:SpaceObject": 2,
+        "event_typed:OrbitManeuverEvent": 1,
+        "event_typed:CollisionRiskEvent": 1,
+        "provenance:ObservationData": 2,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 1,
+        "formal_ran": true,
+        "p_codes": []
+      },
+      {
+        "k": 1,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": [],
+        "n_instructions": 1
+      }
+    ],
+    "repair_log": [
+      "L1 类型错配引用移除: c0_e1.affectsObject c0_o1(Orbit 非 SpaceObject 族)",
+      "L1 非法数值移除: c1_e1.hasCollisionProbability=None",
+      "L1 非法数值移除: c1_e1.hasCombinedHardBodyRadius=None",
+      "L1 数值无原文出处删除: c1_e1.hasPredictedMissDistance=4000",
+      "L2 轮次: targets=['c1'] finish=stop 1.6s patched=OK",
+      "L2 删除不成立因果: c1"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "c0_o1",
+            "hasManeuverType": "avoidance",
+            "hasEndTime": "2014-10-27T00:00:00Z",
+            "hasOccurrenceTime": "2014-10-27T00:00:00Z",
+            "hasStartTime": "2014-10-27T00:00:00Z",
+            "occursInOrbit": "c0_o1"
+          },
+          "evidence_quote": "On 27 October 2014, the International Space Station (ISS) performed a maneuver to avoid the close approach of debris from the 2009 collision of Iridium 33 and Cosmos 2251."
+        },
+        {
+          "local_id": "c1_e1",
+          "class": "CollisionRiskEvent",
+          "slots": {
+            "hasEncounterID": "ISS-2251debris",
+            "hasPrimaryObject": "obj_norad_25544",
+            "hasSecondaryObject": "c1_o2",
+            "hasSpatialRelationship": "passing within approximately 4 km",
+            "hasOccurrenceTime": "2013-02-15T20:13:00Z"
+          },
+          "evidence_quote": "Cosmos 2251 debris (International Designator 1993-036ACU, U.S. Strategic Command [USSTRATCOM] Space Surveillance Network [SSN] catalog number 34881) was identified as passing within approximately 4 km of the ISS, with a time of closest approach (TCA) of 20:13 UTC."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "orbit_norad_25544",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 92.93
+          }
+        },
+        {
+          "local_id": "obj_norad_25544",
+          "class": "Payload",
+          "slots": {
+            "hasObjectName": "ISS (ZARYA)",
+            "hasOrbit": "orbit_norad_25544",
+            "hasObjectID": "1998-067A"
+          },
+          "_linked": {
+            "norad": 25544,
+            "method": "alias",
+            "satcat_name": "ISS (ZARYA)",
+            "object_type": "PAY",
+            "launch_date": "1998-11-20"
+          }
+        },
+        {
+          "local_id": "c0_e3",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectName": "debris from the 2009 collision of Iridium 33 and Cosmos 2251",
+            "hasOrbit": "c0_o1"
+          }
+        },
+        {
+          "local_id": "c1_o2",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "2251debris",
+            "hasObjectName": "Cosmos 2251 debris",
+            "hasLaunchCountry": "Russia",
+            "hasSize": 0.08,
+            "hasOrbit": "c1_o4"
+          }
+        },
+        {
+          "local_id": "c1_o4",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

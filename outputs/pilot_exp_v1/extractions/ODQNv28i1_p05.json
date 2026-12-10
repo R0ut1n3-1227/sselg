@@ -1,0 +1,32 @@
+{
+  "text_id": "ODQNv28i1_p05",
+  "extraction": {
+    "events": [],
+    "entities": [],
+    "causal_assertions": []
+  },
+  "meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "tok": 66,
+        "latency_s": 1.75
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "tok": 50,
+        "latency_s": 1.13
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "text_id": "ssee_00785",
+  "issue": "ODQNv25i4",
+  "page": 3,
+  "split": "train",
+  "tags": [
+    "DetectionEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "For the low-density, “needle-like” geometry, a characteristic image of the CFRP projectile from HITF21187 is shown in Figure 3. In shot HITF21187, a 2.941 mm long by 1.029 mm diameter CFRP rod has been launched at 7.05 km/s normal to the surface of the target. During its flight, the CFRP rod rotated to a pitch of 30.2° during the sabot separation. In Figure 3, the debris cloud evolution within theWhipple shield is shown at 400 ns intervals with time progressing from the top left to the bottom right. In the last frame shown, the debris cloud shock-wave compression begins to superheat the debris-cloud gases and saturates the camera view.",
+  "link_details": [
+    {
+      "mention": "HITF21187",
+      "old_id": "c0_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 440,
+        "latency_s": 8.04
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 70,
+        "latency_s": 1.28
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00785",
+    "b_v1": {
+      "triples": 13,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 1,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00785/c0_o1",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Payload": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 15,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 15,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 悬空对象引用删除: c0_e1.changesOrbit ['']",
+      "L1 悬空对象引用删除: c0_e1.occursInOrbit ['']",
+      "L1 悬空对象引用删除: c0_o1.hasOrbit [None]",
+      "L1 R16 造占位轨道: c0_o1→orbit_c0_o1"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "hasManeuverType": "launch",
+            "affectsObject": "c0_o1",
+            "hasOccurrenceTime": "",
+            "hasStartTime": "",
+            "hasEndTime": ""
+          },
+          "evidence_quote": "A 2.941 mm long by 1.029 mm diameter CFRP rod has been launched at 7.05 km/s normal to the surface of the target."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "HITF21187",
+            "hasObjectName": "CFRP projectile",
+            "hasSize": 2.941,
+            "hasMass": null,
+            "hasLaunchCountry": null,
+            "hasOrbit": "orbit_c0_o1"
+          }
+        },
+        {
+          "local_id": "orbit_c0_o1",
+          "class": "Orbit",
+          "slots": {}
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

@@ -1,0 +1,225 @@
+{
+  "text_id": "ssee_01065",
+  "issue": "ODQNv29i1",
+  "page": 2,
+  "split": "test",
+  "tags": [
+    "DetectionEvent",
+    "TrackingEvent"
+  ],
+  "text": "to aid object detection in optical images from ES-MCAT. ESMCAT is the ODPO’s primary sensor used to statistically survey the geosynchronous orbit (GEO) region in order to characterize debris smaller than the sensitivity limit of the Space Surveillance Network (SSN). Detection of orbital debris in optical images generally involves humans manually reviewing images, along with the use of software algorithms to analyze images and identify detections that correspond to Earth-orbiting objects. ES-MCAT data is processed using the Observatory Control Software (OCS) to identify objects over a series of images [3]. Recently, ML models have been developed to assess performance for detecting debris in GEO survey images from ES-MCAT. A summary of this work is presented here, with more details to be discussed in a proposed paper intended for the upcoming 9th European Conference on Space Debris.",
+  "link_details": [
+    {
+      "mention": "orbital debris",
+      "old_id": "c1_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 258,
+        "latency_s": 4.98
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 383,
+        "latency_s": 7.15
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 567,
+        "latency_s": 10.08
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 74,
+        "latency_s": 1.31
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 0,
+      "tok": 125,
+      "latency_s": 2.39
+    }
+  },
+  "repair": {
+    "text_id": "ssee_01065",
+    "b_v1": {
+      "triples": 36,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 2,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 2
+      },
+      "violation_details": [
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_01065/c2_o1",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        },
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_01065/c2_os1",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ObservationSystem": 2,
+        "unknown_slot:hasName": 1,
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:Orbit": 2,
+        "event_typed:DetectionEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_l1": {
+      "triples": 34,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ObservationSystem": 2,
+        "unknown_slot:hasName": 1,
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:Orbit": 2,
+        "event_typed:DetectionEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_full": {
+      "triples": 34,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ObservationSystem": 2,
+        "unknown_slot:hasName": 1,
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:Orbit": 2,
+        "event_typed:DetectionEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 类型错配引用移除: c2_e1.involvesObject c2_os1(ObservationSystem 非 SpaceObject 族)",
+      "L1 类型错配引用移除: c2_e1.affectsObject c2_o1(Orbit 非 SpaceObject 族)",
+      "L1 观测系统数据挂载: c0_sensor1.generatesData→data_c1_e1（原值 ['data1']）",
+      "L1 观测系统数据挂载: c2_os1.generatesData→data_c1_e1（原值 ['c2_e1']）"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c1_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "involvesObject": "c1_o1",
+            "occursInOrbit": "c1_o2",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z"
+          },
+          "evidence_quote": "Detection of orbital debris in optical images generally involves humans manually reviewing images, along with the use of software algorithms to analyze images and identify detections that correspond to Earth-orbiting objects."
+        },
+        {
+          "local_id": "c2_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "occursInOrbit": "c2_o1",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z",
+            "hasStartTime": "2023-01-01T00:00:00Z",
+            "hasEndTime": "2023-01-01T00:00:00Z"
+          },
+          "evidence_quote": "ML models have been developed to assess performance for detecting debris in GEO survey images from ES-MCAT."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_sensor1",
+          "class": "ObservationSystem",
+          "slots": {
+            "generatesData": "data_c1_e1",
+            "hasLocation": "geosynchronous orbit (GEO)",
+            "hasName": "ESMCAT"
+          }
+        },
+        {
+          "local_id": "c1_o1",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasObjectName": "orbital debris",
+            "hasOrbit": "c1_o2"
+          }
+        },
+        {
+          "local_id": "c1_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c2_os1",
+          "class": "ObservationSystem",
+          "slots": {
+            "generatesData": "data_c1_e1",
+            "hasLocation": "(未提供具体位置)"
+          }
+        },
+        {
+          "local_id": "c2_o1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "GEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "text_id": "ssee_00113",
+  "issue": "ODQNv25i1",
+  "page": 9,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "TrackingEvent"
+  ],
+  "text": "Many more debris too small to be tracked/cataloged by the SSN but large enough to threaten human spaceflight and robotic missions were also generated from these breakup events. Orbital debris mission-ending risk to robotic spacecraft operating in low Earth orbit is actually driven by the small, untracked debris in the millimeter size regime. The breakup of the SL-23 Zenith upper stage Fregat tank on 8 May 2020 was reported in the August 2020 Issue of the Orbital Debris Quarterly News (ODQN,Vol. 24, Issue 3, pp. 2-3).Additional fragments associated with the event have been identified and tracked by the SSN since that time. Based on the new data, this breakup has turned out to be the most severe fragmentation event over the past 5 years. As of 1 February 2021, a total of 325 fragments, including the parent object, were large enough to be tracked and cataloged by the SSN,and only a very small fraction (~5%) of them had decayed/reentered 10 months after the event.The Gabbard diagram below is based on the SSN data on February 1. The parent object is indicated by the diamond and triangle symbols. Because of the orbit of the parent object and the energetic nature of the breakup, the Fregat tank fragments spread over a wide range in altitude, from 100 km to 6,000 km and above. ♦",
+  "link_details": [
+    {
+      "mention": "SL-23 Zenith upper stage Fregat tank",
+      "old_id": "c1_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "Fregat tank",
+      "old_id": "c3_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 63,
+        "latency_s": 1.22
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 370,
+        "latency_s": 6.61
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 81,
+        "latency_s": 1.47
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 527,
+        "latency_s": 9.28
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 1,
+      "tok": 379,
+      "latency_s": 6.94
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00113",
+    "b_v1": {
+      "triples": 44,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1,
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 2,
+        "entity_typed:Orbit": 2,
+        "event_typed:FragmentationEvent": 2,
+        "provenance:ObservationData": 2,
+        "causal_typed:DirectCausalAssertion": 1
+      }
+    },
+    "c_l1": {
+      "triples": 44,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1,
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 2,
+        "entity_typed:Orbit": 2,
+        "event_typed:FragmentationEvent": 2,
+        "provenance:ObservationData": 2,
+        "causal_typed:DirectCausalAssertion": 1
+      }
+    },
+    "c_full": {
+      "triples": 44,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1,
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 2,
+        "entity_typed:Orbit": 2,
+        "event_typed:FragmentationEvent": 2,
+        "provenance:ObservationData": 2,
+        "causal_typed:DirectCausalAssertion": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c1_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c1_o1",
+            "hasEndTime": "2020-08-01T00:00:00Z",
+            "hasEventID": "SL-23 Zenith upper stage Fregat tank breakup",
+            "hasOccurrenceTime": "2020-05-08T00:00:00Z",
+            "hasStartTime": "2020-05-08T00:00:00Z",
+            "occursInOrbit": "c1_o1_orbit"
+          },
+          "evidence_quote": "The breakup of the SL-23 Zenith upper stage Fregat tank on 8 May 2020 was reported in the August 2020 Issue of the Orbital Debris Quarterly News (ODQN,Vol. 24, Issue 3, pp. 2-3). Additional fragments associated with the event have been identified and tracked by the SSN since that time."
+        },
+        {
+          "local_id": "c3_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c3_o1",
+            "hasOccurrenceTime": "2023-02-01T00:00:00Z",
+            "involvesObject": "c3_o1",
+            "occursInOrbit": "c3_o2"
+          },
+          "evidence_quote": "data on February 1. The parent object is indicated by the diamond and triangle symbols. Because of the orbit of the parent object and the energetic nature of the breakup, the Fregat tank fragments spread over a wide range in altitude, from 100 km to 6,000 km and above."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c1_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "SL-23 Zenith upper stage Fregat tank",
+            "hasOrbit": "c1_o1_orbit"
+          }
+        },
+        {
+          "local_id": "c1_o1_orbit",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c3_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectName": "Fregat tank",
+            "hasOrbit": "c3_o2"
+          }
+        },
+        {
+          "local_id": "c3_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": [
+        {
+          "local_id": "c1",
+          "class": "DirectCausalAssertion",
+          "cause": "c1_e1",
+          "effect": "c3_e1",
+          "slots": {
+            "hasCausalMechanism": "The breakup of the SL-23 Zenith upper stage Fregat tank on 8 May 2020 spread over a wide range in altitude, from 100 km to 6,000 km and above.",
+            "hasCausalConfidence": 0.9
+          },
+          "evidence_quote": "Because of the orbit of the parent object and the energetic nature of the breakup, the Fregat tank fragments spread over a wide range in altitude, from 100 km to 6,000 km and above."
+        }
+      ]
+    }
+  }
+}

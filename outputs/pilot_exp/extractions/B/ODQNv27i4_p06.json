@@ -1,0 +1,67 @@
+{
+  "text_id": "ODQNv27i4_p06",
+  "group": "B",
+  "extraction": {
+    "events": [
+      {
+        "local_id": "e1",
+        "class": "CollisionRiskEvent",
+        "slots": {
+          "affectsObject": "o1",
+          "occursInOrbit": "o2",
+          "hasEventID": "ASAT_test_C1408",
+          "hasOccurrenceTime": "1992-12-01T00:00:00Z",
+          "hasStartTime": "1992-12-01T00:00:00Z",
+          "hasEndTime": "1993-08-06T00:00:00Z",
+          "hasPrimaryObject": "o1",
+          "hasSecondaryObject": "o3",
+          "hasSpatialRelationship": "approaching",
+          "hasCollisionProbability": 0.1,
+          "hasPredictedMissDistance": 0.0,
+          "hasCombinedHardBodyRadius": 0.0,
+          "hasEncounterID": "encounter_1"
+        },
+        "evidence_quote": "In late 1992, the comet 109P/Swift-Tuttle returned to the inner Solar System on its 133-year orbit."
+      }
+    ],
+    "entities": [
+      {
+        "local_id": "o1",
+        "class": "SpaceDebris",
+        "slots": {
+          "hasObjectName": "Comet 109P/Swift-Tuttle",
+          "hasObjectID": "comet_109p_swift-tuttle",
+          "hasOperatorName": "Natural"
+        }
+      },
+      {
+        "local_id": "o2",
+        "class": "Orbit",
+        "slots": {
+          "hasObjectName": "Inner Solar System Orbit",
+          "hasObjectID": "inner_solar_system_orbit",
+          "hasOperatorName": "Natural"
+        }
+      },
+      {
+        "local_id": "o3",
+        "class": "Satellite",
+        "slots": {
+          "hasObjectName": "Discovery on Mission STS-51",
+          "hasObjectID": "discovery_sts-51",
+          "hasOperatorName": "NASA"
+        }
+      }
+    ],
+    "causal_assertions": []
+  },
+  "meta": {
+    "json_valid": true,
+    "finish_reason": "stop",
+    "error": null,
+    "latency_s": 11.333,
+    "prompt_tokens": 1978,
+    "completion_tokens": 506
+  },
+  "raw_output": "```json\n{\n  \"events\": [\n    {\n      \"local_id\": \"e1\",\n      \"class\": \"CollisionRiskEvent\",\n      \"slots\": {\n        \"affectsObject\": \"o1\",\n        \"occursInOrbit\": \"o2\",\n        \"hasEventID\": \"ASAT_test_C1408\",\n        \"hasOccurrenceTime\": \"1992-12-01T00:00:00Z\",\n        \"hasStartTime\": \"1992-12-01T00:00:00Z\",\n        \"hasEndTime\": \"1993-08-06T00:00:00Z\",\n        \"hasPrimaryObject\": \"o1\",\n        \"hasSecondaryObject\": \"o3\",\n        \"hasSpatialRelationship\": \"approaching\",\n        \"hasCollisionProbability\": 0.1,\n        \"hasPredictedMissDistance\": 0.0,\n        \"hasCombinedHardBodyRadius\": 0.0,\n        \"hasEncounterID\": \"encounter_1\"\n      },\n      \"evidence_quote\": \"In late 1992, the comet 109P/Swift-Tuttle returned to the inner Solar System on its 133-year orbit.\"\n    }\n  ],\n  \"entities\": [\n    {\n      \"local_id\": \"o1\",\n      \"class\": \"SpaceDebris\",\n      \"slots\": {\n        \"hasObjectName\": \"Comet 109P/Swift-Tuttle\",\n        \"hasObjectID\": \"comet_109p_swift-tuttle\",\n        \"hasOperatorName\": \"Natural\"\n      }\n    },\n    {\n      \"local_id\": \"o2\",\n      \"class\": \"Orbit\",\n      \"slots\": {\n        \"hasObjectName\": \"Inner Solar System Orbit\",\n        \"hasObjectID\": \"inner_solar_system_orbit\",\n        \"hasOperatorName\": \"Natural\"\n      }\n    },\n    {\n      \"local_id\": \"o3\",\n      \"class\": \"Satellite\",\n      \"slots\": {\n        \"hasObjectName\": \"Discovery on Mission STS-51\",\n        \"hasObjectID\": \"discovery_sts-51\",\n        \"hasOperatorName\": \"NASA\"\n      }\n    }\n  ],\n  \"causal_assertions\": []\n}\n```"
+}

@@ -1,0 +1,876 @@
+{
+  "agg": {
+    "n": 50,
+    "t_extract_s": 122.8,
+    "t_repair_s": 217.8,
+    "t_per_para": 6.8,
+    "t_est_1000_min": 114.0,
+    "json_valid": 47,
+    "fabricated": 5,
+    "coercion": 16,
+    "formal": {
+      "B-v1": 49,
+      "C-L1": 49,
+      "C-Full": 50
+    },
+    "violations": {
+      "B-v1": 10,
+      "C-L1": 1,
+      "C-Full": 0
+    },
+    "event_dist": {
+      "CollisionRiskEvent": 9,
+      "FragmentationEvent": 8,
+      "ApproachEvent": 1,
+      "OrbitManeuverEvent": 5,
+      "DetectionEvent": 12,
+      "DebrisRiskEvent": 3
+    },
+    "causal_dist": {
+      "InhibitingCausalAssertion": 4,
+      "IndirectCausalAssertion": 1
+    },
+    "link": {
+      "cospar": 6,
+      "miss": 22,
+      "alias": 4,
+      "norad": 2,
+      "name": 5
+    },
+    "l1_actions": {
+      "L1 非法数值移除:": 22,
+      "L1 因果证据无机制词支撑删除": 4,
+      "L1 悬空对象引用删除:": 5,
+      "L1 补齐": 1,
+      "L1 数值无原文出处删除:": 3,
+      "L1 类型错配引用移除:": 7,
+      "L1 R16": 1,
+      "L1 观测系统数据挂载:": 14,
+      "L2 轮次:": 3,
+      "确定性裁剪 删因果": 1,
+      "L1 删除无数据观测系统:": 2
+    },
+    "l2_rounds": {
+      "0": 49,
+      "3": 1
+    }
+  },
+  "per_para": {
+    "ssee_00436": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00183": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00470": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00321": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00677": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00563": {
+      "b_v1": [
+        1,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00567": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00347": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00495": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00485": {
+      "b_v1": [
+        1,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00598": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00547": {
+      "b_v1": [
+        1,
+        false
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          "prune",
+          0
+        ]
+      ]
+    },
+    "ssee_00351": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00511": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00523": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00641": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00119": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00466": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00510": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00284": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00683": {
+      "b_v1": [
+        2,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00060": {
+      "b_v1": [
+        1,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00427": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00292": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00705": {
+      "b_v1": [
+        2,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00010": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00067": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00317": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00186": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00004": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00722": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00273": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00455": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00524": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00097": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00125": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00678": {
+      "b_v1": [
+        1,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00684": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00165": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00058": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00444": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00445": {
+      "b_v1": [
+        1,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00026": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00051": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00585": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00666": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00258": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00687": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00376": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00184": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    }
+  }
+}

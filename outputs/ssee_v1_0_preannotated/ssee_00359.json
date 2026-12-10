@@ -1,0 +1,105 @@
+{
+  "text_id": "ssee_00359",
+  "issue": "ODQNv27i4",
+  "page": 9,
+  "split": "train",
+  "tags": [
+    "ResponseMeasure"
+  ],
+  "text": "National Space Council provided a virtual keynote address on day two of the conference. Dr. Howard discussed the difficulties with implementing Space Policy Directive-3 due to lack of funding and the need for clearly defined roles in both government and the private sector. The next invited talk was given by Colonel Raj Agrawal, Commander, Space Delta 2-Space Domain Awareness. Col.Agrawalpresentedahigh-leveloverviewonDelta-2andhowhe envisions utilizing SDA understanding for future opportunities and the mitigation of vulnerabilities to help secure national interests. On the last day, a keynote address was provided by Elizabeth Pearce, a/g Director of Space Technology, Office of the Chief Technology Officer, Australian Space Agency. The presentation discussed the technological advancements Australia has made overthedecadestosupportspacesituationalawareness(SSA).The last keynote address was presented by Dr. Kelly Hammett, Director and Program Executive Officer for the Space Rapid Capabilities Office. Dr. Hammett discussed the history of the organization and highlights from recent successes that empower quick movement for technical advancements in support of securing the nation’s interest.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 78,
+        "latency_s": 1.45
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.46
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 83,
+        "latency_s": 1.55
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 75,
+        "latency_s": 1.36
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00359",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

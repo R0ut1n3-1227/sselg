@@ -1,0 +1,160 @@
+{
+  "text_id": "ssee_00463",
+  "issue": "ODQNv21i4",
+  "page": 3,
+  "split": "train",
+  "tags": [
+    "DetectionEvent",
+    "TrackingEvent"
+  ],
+  "text": "The program calculates the EV that the telescope system observed for a particular INC/ RAAN as defined by the simulated target. The EV of detection is quantitatively defined as the sum of detections divided by 1000 within a given FC. The EV is scaled to 1000, thus assuming there were 1000 possible detections along the ~ 24-hour orbit defined by a mean motion of 1.0027 rev/day. This scaling number could be increased,but would very significantly increase the computational time. Fig. 3 shows an example of the EV to define the observational coverage. If the EV is equal to 1.0, then the observational coverage is complete and all simulated orbits defined by an INC/RAAN pair have been detected. If EV is greater than 1.0 then the observational coverage is over sampled. The EV value is color-coded and scaled to 1.0. The detections by MODEST are noted by black dots for objects correlated with the Space Surveillance Network (SSN) catalogue (correlated targets, or CTs) and open circles for targets that could not be correlated with a catalogued object (uncorrelated targets, or UCTs). These detections demonstrate the natural orbital oscillations experienced by UCTs, varying from 0 to 15 deg INC as seen in INC vs. RAAN space, as proposed by Friesen [1]. Due to the short orbital arc over which observations are made, the eccentricity of the object’s orbit is extremely difficult to calculate accurately. Therefore,a circular orbit was assumed when calculating the orbital elements.",
+  "link_details": [
+    {
+      "mention": "c4_o1",
+      "old_id": "c4_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 139,
+        "latency_s": 2.5
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 50,
+        "latency_s": 0.93
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 68,
+        "latency_s": 1.57
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 78,
+        "latency_s": 1.43
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 369,
+        "latency_s": 6.96
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00463",
+    "b_v1": {
+      "triples": 12,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 12,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 12,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c4_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "involvesObject": "c4_o1",
+            "occursInOrbit": "c4_o_orbit"
+          },
+          "evidence_quote": "These detections demonstrate the natural orbital oscillations experienced by UCTs, varying from 0 to 15 deg INC as seen in INC vs. RAAN space, as proposed by Friesen [1]."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c4_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasOrbit": "c4_o_orbit"
+          }
+        },
+        {
+          "local_id": "c4_o_orbit",
+          "class": "Orbit",
+          "slots": {}
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

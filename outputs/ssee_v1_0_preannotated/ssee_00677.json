@@ -1,0 +1,105 @@
+{
+  "text_id": "ssee_00677",
+  "issue": "ODQNv23i3",
+  "page": 8,
+  "split": "train",
+  "tags": [
+    "DebrisRiskEvent"
+  ],
+  "text": "The conference opened with keynotes from George Gafka, the Chief Safety Officer for NASA Johnson Space Center’s Office of Safety and Mission Assurance (SMA); Takumi Ujino, the Associate Director General and Senior Chief Officer of SMA at JAXA; and James Wade, the Vice President of Mission Assurance at Raytheon. The NASA ODPO participated in the “Reentry Safety – I” and “Reentry Safety – II” with three presentations, titled “Effect of Latitude Bias in Entry Angle on Ground Casualty Risk from Naturally Decaying Space Objects,”“Seasonaland Beta-Angle-Dependent Latitude Bias Variations in Natural Decays,” and “Demisability of Various Reinforced Polymer Components of Reentering Orbital Debris: Phase I Test Results,” providing a full overview of the ODPO’s improvements in statistical modeling of atmospheric reentry, as well as the first phase of testing of carbon-fiberand glass-fiber-reinforced plastics (see ODQN, vol.22,issue 3,September 2018,pg.3,”Spacecraft Material AblationTesting at UTAustin”). ♦",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 81,
+        "latency_s": 1.72
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 63,
+        "latency_s": 1.32
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 80,
+        "latency_s": 1.6
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 41,
+        "latency_s": 0.78
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00677",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

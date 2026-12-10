@@ -1,0 +1,890 @@
+{
+  "agg": {
+    "n": 50,
+    "t_extract_s": 167.9,
+    "t_repair_s": 231.9,
+    "t_per_para": 8.0,
+    "t_est_1000_min": 133.0,
+    "json_valid": 49,
+    "fabricated": 4,
+    "coercion": 16,
+    "formal": {
+      "B-v1": 49,
+      "C-L1": 49,
+      "C-Full": 50
+    },
+    "violations": {
+      "B-v1": 19,
+      "C-L1": 6,
+      "C-Full": 0
+    },
+    "event_dist": {
+      "DebrisRiskEvent": 4,
+      "CollisionRiskEvent": 7,
+      "ResponseMeasure": 2,
+      "OrbitManeuverEvent": 9,
+      "DetectionEvent": 11,
+      "FragmentationEvent": 16
+    },
+    "causal_dist": {
+      "InhibitingCausalAssertion": 5,
+      "DirectCausalAssertion": 4
+    },
+    "link": {
+      "cospar": 9,
+      "alias": 6,
+      "miss": 20,
+      "norad": 1,
+      "name": 10
+    },
+    "l1_actions": {
+      "L1 类型错配引用移除:": 5,
+      "L1 非法数值移除:": 14,
+      "L1 悬空对象引用删除:": 14,
+      "L2 轮次:": 6,
+      "L1 顶层属性归位:": 1,
+      "L1 观测系统数据挂载:": 21,
+      "L1 重复ID重命名:": 2,
+      "L1 MultiCause单因": 3,
+      "L1 实体剥离事件槽位:": 2,
+      "L1 补齐": 5,
+      "L1 R16": 5,
+      "L1 数值无原文出处删除:": 1,
+      "L1 因果证据锚定放宽(端点证": 6,
+      "L2 删除不成立因果:": 4,
+      "L1 因果证据无机制词支撑删除": 3,
+      "L1 删除无数据观测系统:": 3
+    },
+    "l2_rounds": {
+      "0": 46,
+      "1": 3,
+      "3": 1
+    }
+  },
+  "per_para": {
+    "ssee_00470": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00183": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00436": {
+      "b_v1": [
+        1,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00321": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00547": {
+      "b_v1": [
+        1,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    "ssee_00563": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00495": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00485": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00567": {
+      "b_v1": [
+        4,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00351": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00598": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00347": {
+      "b_v1": [
+        1,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    "ssee_00677": {
+      "b_v1": [
+        3,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    "ssee_00511": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00641": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00523": {
+      "b_v1": [
+        1,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00119": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00466": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00510": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00683": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00284": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00060": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00427": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00292": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00317": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00705": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00010": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00067": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00186": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00004": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00722": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00273": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00455": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00524": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00097": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00678": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00165": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00684": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00058": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00444": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00445": {
+      "b_v1": [
+        3,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00051": {
+      "b_v1": [
+        1,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00026": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00585": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00666": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00258": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00687": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00376": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00184": {
+      "b_v1": [
+        0,
+        true
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "ssee_00125": {
+      "b_v1": [
+        4,
+        false
+      ],
+      "c_full": [
+        0,
+        true
+      ],
+      "curve": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          0
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,404 @@
+{
+  "text_id": "ssee_01147",
+  "issue": "ODQNv24i3",
+  "page": 1,
+  "split": "dev",
+  "tags": [
+    "OrbitManeuverEvent",
+    "FragmentationEvent",
+    "DetectionEvent",
+    "ApproachEvent",
+    "CollisionRiskEvent",
+    "ResponseMeasure"
+  ],
+  "text": "The July maneuver was to avoid an object with International Designator 1987-079AG and SSN# 27923, which was generated from the explosion of a SOZ (Sistema Obespecheniya Zapuska, “Launch Support System”) ullage motor, or SL-12 auxiliary motor, in 2003. A total of 42 fragments from the explosion of that SOZ motor (International Designator 1987-079H, SSN# 18375) are large enough to catalog, including object 27923. Due to a design flaw, more than 50 SOZ ullage-motor explosions have been documented so far. The ISS has conducted a total of 27 collision avoidance maneuvers since 1999.The avoided objects included two FY-1C debris and five debris from the 2009 collision between Cosmos 2251 and Iridium 33 (two from the former and three from the latter). In addition, there was a high-risk conjunction between the ISS and NASA’s operational Global Precipitation Measurement (GPM) spacecraft in 2017,and the GPM spacecraft maneuvered to mitigate the risk of collision.",
+  "link_details": [
+    {
+      "mention": "1987-079AG",
+      "old_id": "c0_o2",
+      "method": "cospar",
+      "norad": 27923,
+      "cospar": "1987-079AG",
+      "class": "SpaceDebris",
+      "orbit": "LEO/LowEarthOrbit/T=96.08min",
+      "global_id": "obj_norad_27923"
+    },
+    {
+      "mention": "18375",
+      "old_id": "c1_o1",
+      "method": "norad",
+      "norad": 18375,
+      "cospar": "1987-079H",
+      "class": "SpaceObject→RocketBody",
+      "orbit": "HEO/EarthOrbit/T=359.93min",
+      "global_id": "obj_norad_18375"
+    },
+    {
+      "mention": "27923",
+      "old_id": "c1_o2",
+      "method": "norad",
+      "norad": 27923,
+      "merged_into": "obj_norad_27923"
+    },
+    {
+      "mention": "ISS",
+      "old_id": "c2_o2",
+      "method": "alias",
+      "norad": 25544,
+      "cospar": "1998-067A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=92.93min",
+      "global_id": "obj_norad_25544"
+    },
+    {
+      "mention": "International Space Station (ISS)",
+      "old_id": "c3_o1",
+      "method": "alias",
+      "norad": 25544,
+      "merged_into": "obj_norad_25544"
+    },
+    {
+      "mention": "Global Precipitation Measurement (GPM) spacecraft",
+      "old_id": "c3_o2",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 415,
+        "latency_s": 7.23
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 225,
+        "latency_s": 3.98
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 293,
+        "latency_s": 5.2
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 443,
+        "latency_s": 8.13
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 2,
+      "tok": 363,
+      "latency_s": 6.61
+    }
+  },
+  "repair": {
+    "text_id": "ssee_01147",
+    "b_v1": {
+      "triples": 110,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 3,
+        "followsEvent": 3,
+        "causesEvent": 2
+      },
+      "map_stats": {
+        "entity_typed:Orbit": 3,
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:EarthOrbit": 1,
+        "entity_typed:RocketBody": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Satellite": 1,
+        "event_typed:OrbitManeuverEvent": 3,
+        "event_typed:CollisionRiskEvent": 1,
+        "provenance:ObservationData": 4,
+        "provenance:AssessmentData": 1,
+        "causal_typed:InhibitingCausalAssertion": 2
+      }
+    },
+    "c_l1": {
+      "triples": 110,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 3,
+        "followsEvent": 3,
+        "causesEvent": 2
+      },
+      "map_stats": {
+        "entity_typed:Orbit": 3,
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:EarthOrbit": 1,
+        "entity_typed:RocketBody": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Satellite": 1,
+        "event_typed:OrbitManeuverEvent": 3,
+        "event_typed:CollisionRiskEvent": 1,
+        "provenance:ObservationData": 4,
+        "provenance:AssessmentData": 1,
+        "causal_typed:InhibitingCausalAssertion": 2
+      }
+    },
+    "c_full": {
+      "triples": 110,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 3,
+        "followsEvent": 3,
+        "causesEvent": 2
+      },
+      "map_stats": {
+        "entity_typed:Orbit": 3,
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:EarthOrbit": 1,
+        "entity_typed:RocketBody": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Satellite": 1,
+        "event_typed:OrbitManeuverEvent": 3,
+        "event_typed:CollisionRiskEvent": 1,
+        "provenance:ObservationData": 4,
+        "provenance:AssessmentData": 1,
+        "causal_typed:InhibitingCausalAssertion": 2
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 非法数值移除: c3_e1.hasCollisionProbability=None",
+      "L1 非法数值移除: c3_e1.hasPredictedMissDistance=None",
+      "L1 非法数值移除: c3_e1.hasCombinedHardBodyRadius=None"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "c0_o1",
+            "hasManeuverType": "avoidance",
+            "affectsObject": "obj_norad_27923",
+            "hasEndTime": "2023-07-31T23:59:59Z",
+            "hasOccurrenceTime": "2023-07-01T00:00:00Z",
+            "hasStartTime": "2023-07-01T00:00:00Z",
+            "occursInOrbit": "c0_o1"
+          },
+          "evidence_quote": "The July maneuver was to avoid an object with International Designator 1987-079AG and SSN# 27923, which was generated from the explosion of a SOZ (Sistema Obespecheniya Zapuska, “Launch Support System”) ullage motor, or SL-12 auxiliary motor, in 2003."
+        },
+        {
+          "local_id": "c2_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "c2_o1",
+            "hasManeuverType": "collision avoidance",
+            "affectsObject": "obj_norad_25544",
+            "hasEndTime": "2009-02-12T00:00:00Z",
+            "hasOccurrenceTime": "1999-01-01T00:00:00Z",
+            "hasStartTime": "1999-01-01T00:00:00Z",
+            "occursInOrbit": "c2_o1"
+          },
+          "evidence_quote": "The ISS has conducted a total of 27 collision avoidance maneuvers since 1999."
+        },
+        {
+          "local_id": "c3_e1",
+          "class": "CollisionRiskEvent",
+          "slots": {
+            "hasEncounterID": "ISS-GPM-2017",
+            "hasPrimaryObject": "obj_norad_25544",
+            "hasSecondaryObject": "c3_o2",
+            "hasSpatialRelationship": "conjunction",
+            "occursInOrbit": "c3_o3"
+          },
+          "evidence_quote": "there was a high-risk conjunction between the ISS and NASA’s operational Global Precipitation Measurement (GPM) spacecraft in 2017"
+        },
+        {
+          "local_id": "c3_e2",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "c3_o3",
+            "hasManeuverType": "collision avoidance",
+            "affectsObject": "c3_o2",
+            "occursInOrbit": "c3_o3",
+            "hasOccurrenceTime": "2017-01-01T00:00:00Z"
+          },
+          "evidence_quote": "the GPM spacecraft maneuvered to mitigate the risk of collision"
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "orbit_norad_27923",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 96.08
+          }
+        },
+        {
+          "local_id": "obj_norad_27923",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasLaunchCountry": "Unknown",
+            "hasObjectID": "1987-079AG",
+            "hasObjectName": "SL-12 DEB",
+            "hasOperatorName": "Unknown",
+            "hasOrbit": "orbit_norad_27923",
+            "hasSize": 0,
+            "hasMass": 0
+          },
+          "_linked": {
+            "norad": 27923,
+            "method": "cospar",
+            "satcat_name": "SL-12 DEB",
+            "object_type": "DEB",
+            "launch_date": "1987-09-16"
+          }
+        },
+        {
+          "local_id": "orbit_norad_18375",
+          "class": "EarthOrbit",
+          "slots": {
+            "hasOrbitType": "HEO",
+            "hasOrbitalPeriod": 359.93
+          }
+        },
+        {
+          "local_id": "obj_norad_18375",
+          "class": "RocketBody",
+          "slots": {
+            "hasObjectID": "1987-079H",
+            "hasObjectName": "SL-12 R/B(AUX MOTOR)",
+            "hasLaunchCountry": "",
+            "hasOrbit": "orbit_norad_18375"
+          },
+          "_linked": {
+            "norad": 18375,
+            "method": "norad",
+            "satcat_name": "SL-12 R/B(AUX MOTOR)",
+            "object_type": "R/B",
+            "launch_date": "1987-09-16"
+          }
+        },
+        {
+          "local_id": "c2_o1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "orbit_norad_25544",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 92.93
+          }
+        },
+        {
+          "local_id": "obj_norad_25544",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "1998-067A",
+            "hasOrbit": "orbit_norad_25544",
+            "hasObjectName": "ISS (ZARYA)"
+          },
+          "_linked": {
+            "norad": 25544,
+            "method": "alias",
+            "satcat_name": "ISS (ZARYA)",
+            "object_type": "PAY",
+            "launch_date": "1998-11-20"
+          }
+        },
+        {
+          "local_id": "c3_o2",
+          "class": "Satellite",
+          "slots": {
+            "hasObjectName": "Global Precipitation Measurement (GPM) spacecraft",
+            "hasOrbit": "c3_o3"
+          }
+        },
+        {
+          "local_id": "c3_o3",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": [
+        {
+          "local_id": "c1",
+          "class": "InhibitingCausalAssertion",
+          "cause": "c0_e1",
+          "effect": "c3_e1",
+          "slots": {
+            "hasCausalMechanism": "The July maneuver was to avoid an object with International Designator 1987-079AG and SSN# 27923, which was generated from the explosion of a SOZ (Sistema Obespecheniya Zapuska, “Launch Support System”) ullage motor, or SL-12 auxiliary motor, in 2003.",
+            "hasCausalConfidence": 0.9
+          },
+          "evidence_quote": "The July maneuver was to avoid an object with International Designator 1987-079AG and SSN# 27923, which was generated from the explosion of a SOZ (Sistema Obespecheniya Zapuska, “Launch Support System”) ullage motor, or SL-12 auxiliary motor, in 2003."
+        },
+        {
+          "local_id": "c2",
+          "class": "InhibitingCausalAssertion",
+          "cause": "c3_e2",
+          "effect": "c3_e1",
+          "slots": {
+            "hasCausalMechanism": "the GPM spacecraft maneuvered to mitigate the risk of collision",
+            "hasCausalConfidence": 0.9
+          },
+          "evidence_quote": "the GPM spacecraft maneuvered to mitigate the risk of collision"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "text_id": "ssee_01076",
+  "issue": "ODQNv27i4",
+  "page": 7,
+  "split": "train",
+  "tags": [
+    "DetectionEvent"
+  ],
+  "text": "Observations from most of western Europe were stymied by uncooperative weather, but the peak of the shower was visible to observers in Slovenia and southern France, who estimated a rate of 600 to 800 visual meteors per hour. Subsequent analysis conducted by the International Meteor Organization [2] indicated a peak zenithal hourly rate (ZHR) exceeding 300 at about 3h30m UT, with a peak full-width, half-max duration of approximately 2 hours. Figure 2 depicts Perseid activity from 11 August through 14 August. Although this ZHR was notably above the numbers for typical Perseid showers, it was roughly consistent with the 1991 and 1992 showers and orders of magnitude below the worst-case values. This information was transmitted to the STS-51 MMT, and the countdown proceeded, only to see the launch aborted at T-3 seconds because of an errant fuel-flow sensor in one of the orbiter’s main engines. Discovery successfully launched a month later on 12 September, the only crewed NASA mission ever at risk of a schedule slip due to a meteoroid shower. After the Perseids, interest grew in the expected 1999 Leonid meteor storm and the possibility that it would pose an enhanced spacecraft hazard. Marshall Space Flight Center (MSFC) scientists developed strong competencies during the Leonid activity from 1998 to 2002; however, it was NASA Headquarters’ recognition of the importance of fostering an organic meteoroid center of expertise, based on the Columbia Accident Investigation Board findings, that led NASA to create the Meteoroid Environment Office (MEO) at MSFC in 2004 to address these risks for spaceflight.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 7,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 80,
+        "latency_s": 1.52
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 85,
+        "latency_s": 1.57
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 76,
+        "latency_s": 1.43
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 73,
+        "latency_s": 1.46
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 89,
+        "latency_s": 1.73
+      },
+      {
+        "chunk": 5,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 85,
+        "latency_s": 1.47
+      },
+      {
+        "chunk": 6,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 101,
+        "latency_s": 1.76
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_01076",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

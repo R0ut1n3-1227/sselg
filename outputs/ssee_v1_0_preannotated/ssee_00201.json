@@ -1,0 +1,165 @@
+{
+  "text_id": "ssee_00201",
+  "issue": "ODQNv19i4",
+  "page": 1,
+  "split": "test",
+  "tags": [
+    "OrbitManeuverEvent",
+    "FragmentationEvent",
+    "TrackingEvent"
+  ],
+  "text": "At the time of the second maneuver, flight controllers were tracking two potential conjunctions approximately 6 hours apart in time. Fig. 2 depicts the encounter geometry. Both objects were debris fragments. The first fragment (International Designator 1994-029AGH, USSTRATCOM SSN catalog number 40241) was created from the Hydrazine Auxiliary Propulsion System (HAPS) Pegasus fragmentation from June 1996 (ODQN, vol. 1, Figure 1. A view of the ISS (SSN 25544, Zarya)-34356 encounter geometry. Note the apogee of 34356 had almost cleared the ISS orbit at the time of the PDAM.",
+  "link_details": [
+    {
+      "mention": "1994-029AGH",
+      "old_id": "c1_o1",
+      "method": "cospar",
+      "norad": 40241,
+      "cospar": "1994-029AGH",
+      "class": "SpaceObject→SpaceDebris",
+      "orbit": "LEO/LowEarthOrbit/T=89.65min",
+      "global_id": "obj_norad_40241"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": false,
+        "finish": "stop",
+        "err": null,
+        "retried": true,
+        "tok": 313,
+        "latency_s": 5.56
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 347,
+        "latency_s": 6.46
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00201",
+    "b_v1": {
+      "triples": 23,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 23,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 23,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c1_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_40241",
+            "hasEndTime": "1996-06-01T00:00:00Z",
+            "hasEventID": "1994-029AGH",
+            "hasOccurrenceTime": "1996-06-01T00:00:00Z",
+            "hasStartTime": "1996-06-01T00:00:00Z",
+            "involvesObject": "obj_norad_40241",
+            "occursInOrbit": "c1_o2"
+          },
+          "evidence_quote": "The first fragment (International Designator 1994-029AGH, USSTRATCOM SSN catalog number 40241) was created from the Hydrazine Auxiliary Propulsion System (HAPS) Pegasus fragmentation from June 1996"
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_40241",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 89.65
+          }
+        },
+        {
+          "local_id": "obj_norad_40241",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasObjectID": "1994-029AGH",
+            "hasOrbit": "orbit_norad_40241",
+            "hasObjectName": "PEGASUS DEB"
+          },
+          "_linked": {
+            "norad": 40241,
+            "method": "cospar",
+            "satcat_name": "PEGASUS DEB",
+            "object_type": "DEB",
+            "launch_date": "1994-05-19"
+          }
+        },
+        {
+          "local_id": "c1_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

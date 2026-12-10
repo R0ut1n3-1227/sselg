@@ -1,0 +1,418 @@
+{
+  "text_id": "ssee_00260",
+  "issue": "ODQNv29i3",
+  "page": 1,
+  "split": "train",
+  "tags": [
+    "OrbitManeuverEvent",
+    "FragmentationEvent",
+    "DetectionEvent",
+    "TrackingEvent",
+    "DebrisRiskEvent",
+    "ResponseMeasure"
+  ],
+  "text": "NASA’s LEO-to-GEO Environment Debris (LEGEND) model is a long-term evolutionary model spanning low Earth orbit (LEO) to geosynchronous orbit (GEO) altitudes. It was developed by the NASA Orbital Debris Program An Updated Explosion Rate Methodology for Long-Term Orbital Debris Environment Modeling The International Space Station (ISS) conducted its first Predetermined Avoidance Maneuver (PDAM) of 2025 to mitigate repeated high-risk conjunctions with a debris object (International Designator 2005-024L, U.S. Satellite Catalog Number 35272). The PDAM took place at 22:10 GMT on 30 April 2025 and raised the altitude of the ISS by approximately 0.53 km. The avoided object appears to be associated with the CZ-2D upper stage (International Designator 2005-024B, U.S. Satellite Catalog Number 28738) that deployed China’s SJ-7 spacecraft in 2005. This PDAM increased the total number of collision avoidance maneuvers conducted by the ISS to avoid potential collisions with objects tracked by the U.S. Space Surveillance Network (SSN) to a total of 41 since 1999. ♦",
+  "link_details": [
+    {
+      "mention": "International Space Station (ISS)",
+      "old_id": "c1_o1",
+      "method": "alias",
+      "norad": 25544,
+      "cospar": "1998-067A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=92.93min",
+      "global_id": "obj_norad_25544"
+    },
+    {
+      "mention": "2005-024L",
+      "old_id": "c2_o1",
+      "method": "cospar",
+      "norad": 35272,
+      "cospar": "2005-024L",
+      "class": "SpaceObject→SpaceDebris",
+      "orbit": "SSO/LowEarthOrbit/T=88.98min",
+      "global_id": "obj_norad_35272"
+    },
+    {
+      "mention": "35272",
+      "old_id": "c2_o_debris",
+      "method": "norad",
+      "norad": 35272,
+      "merged_into": "obj_norad_35272"
+    },
+    {
+      "mention": "ISS",
+      "old_id": "c3_o2",
+      "method": "alias",
+      "norad": 25544,
+      "merged_into": "obj_norad_25544"
+    },
+    {
+      "mention": "ISS",
+      "old_id": "c4_o1",
+      "method": "alias",
+      "norad": 25544,
+      "merged_into": "obj_norad_25544"
+    },
+    {
+      "mention": "(清理未引用占位轨道 ×3)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 66,
+        "latency_s": 1.19
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 356,
+        "latency_s": 6.23
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 331,
+        "latency_s": 5.58
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 310,
+        "latency_s": 5.37
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 320,
+        "latency_s": 5.86
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 3,
+      "tok": 450,
+      "latency_s": 8.54
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00260",
+    "b_v1": {
+      "triples": 104,
+      "formal_ran": false,
+      "p_codes": [
+        "P18"
+      ],
+      "formal_error": "Formal RDF input refused: P18: 1 events have primary == secondary",
+      "n_violations": 2,
+      "violations_by_shape": {
+        "CauseBeforeEffectShape": 1,
+        "CollisionRiskEventSpatialPairShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "CauseBeforeEffectShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00260/c3_e1",
+          "message": "原因事件的发生时间晚于结果事件",
+          "path": null,
+          "value": "https://w3id.org/tc-sssao/inst/ssee_00260/c3_e1",
+          "severity": "Violation"
+        },
+        {
+          "shape": "CollisionRiskEventSpatialPairShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00260/c2_e1",
+          "message": "碰撞风险事件的主要目标与次要目标不能相同",
+          "path": null,
+          "value": "https://w3id.org/tc-sssao/inst/ssee_00260/c2_e1",
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1,
+        "causesEvent": 3
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:Payload": 1,
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:OrbitManeuverEvent": 3,
+        "coercion_failure": 3,
+        "coercion_failure:hasOccurrenceTime": 2,
+        "event_typed:CollisionRiskEvent": 1,
+        "coercion_failure:hasEndTime": 1,
+        "provenance:ObservationData": 4,
+        "provenance:AssessmentData": 1,
+        "causal_typed:InhibitingCausalAssertion": 3
+      }
+    },
+    "c_l1": {
+      "triples": 103,
+      "formal_ran": false,
+      "p_codes": [
+        "P18"
+      ],
+      "formal_error": "Formal RDF input refused: P18: 1 events have primary == secondary",
+      "n_violations": 2,
+      "violations_by_shape": {
+        "CauseBeforeEffectShape": 1,
+        "CollisionRiskEventSpatialPairShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "CauseBeforeEffectShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00260/c3_e1",
+          "message": "原因事件的发生时间晚于结果事件",
+          "path": null,
+          "value": "https://w3id.org/tc-sssao/inst/ssee_00260/c3_e1",
+          "severity": "Violation"
+        },
+        {
+          "shape": "CollisionRiskEventSpatialPairShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00260/c2_e1",
+          "message": "碰撞风险事件的主要目标与次要目标不能相同",
+          "path": null,
+          "value": "https://w3id.org/tc-sssao/inst/ssee_00260/c2_e1",
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1,
+        "causesEvent": 3
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:Payload": 1,
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:OrbitManeuverEvent": 3,
+        "coercion_failure": 3,
+        "coercion_failure:hasOccurrenceTime": 2,
+        "event_typed:CollisionRiskEvent": 1,
+        "coercion_failure:hasEndTime": 1,
+        "provenance:ObservationData": 4,
+        "provenance:AssessmentData": 1,
+        "causal_typed:InhibitingCausalAssertion": 3
+      }
+    },
+    "c_full": {
+      "triples": 65,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1,
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:Payload": 1,
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:OrbitManeuverEvent": 3,
+        "coercion_failure": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "provenance:ObservationData": 3,
+        "causal_typed:InhibitingCausalAssertion": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 2,
+        "formal_ran": false,
+        "p_codes": [
+          "P18"
+        ]
+      },
+      {
+        "k": 1,
+        "n_violations": 1,
+        "formal_ran": false,
+        "p_codes": [
+          "P16",
+          "P18"
+        ],
+        "n_instructions": 3
+      },
+      {
+        "k": 2,
+        "n_violations": 1,
+        "formal_ran": false,
+        "p_codes": [
+          "P16",
+          "P18"
+        ],
+        "n_instructions": 2
+      },
+      {
+        "k": 3,
+        "n_violations": 1,
+        "formal_ran": false,
+        "p_codes": [
+          "P16",
+          "P18"
+        ],
+        "n_instructions": 2
+      },
+      {
+        "k": "prune",
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 悬空对象引用删除: c3_e1.changesOrbit ['c3_o1']",
+      "L2 轮次: targets=['c2', 'c2_e1', 'c3'] finish=stop 5.6s patched=OK",
+      "L2 删除不成立因果: c2",
+      "L1 悬空对象引用删除: c2_e1.hasSecondaryObject ['obj_norad_35273']",
+      "L2 轮次: targets=['c2_e1'] finish=stop 4.1s patched=OK",
+      "L1 悬空对象引用删除: c2_e1.hasSecondaryObject ['http://example.com/debris_object_2005-024L']",
+      "L2 轮次: targets=['c2_e1'] finish=stop 3.8s patched=OK",
+      "L1 悬空对象引用删除: c2_e1.hasSecondaryObject ['http://example.com/obj_norad_28738']",
+      "确定性裁剪: 删因果 [] 删事件 ['c2_e1']; 事件 4→3, 因果 2→1"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c1_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "obj_norad_25544",
+            "hasManeuverType": "Predetermined Avoidance Maneuver (PDAM)",
+            "affectsObject": "obj_norad_25544",
+            "hasOccurrenceTime": "2025"
+          },
+          "evidence_quote": "The International Space Station (ISS) conducted its first Predetermined Avoidance Maneuver (PDAM) of 2025 to mitigate repeated"
+        },
+        {
+          "local_id": "c3_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "hasManeuverType": "PDAM",
+            "affectsObject": "obj_norad_25544",
+            "hasEndTime": "2025-04-30T22:10:00Z",
+            "hasOccurrenceTime": "2025-04-30T22:10:00Z",
+            "hasStartTime": "2025-04-30T22:10:00Z",
+            "involvesObject": "obj_norad_25544"
+          },
+          "evidence_quote": "The PDAM took place at 22:10 GMT on 30 April 2025 and raised the altitude of the ISS by approximately 0.53 km."
+        },
+        {
+          "local_id": "c4_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "obj_norad_25544",
+            "hasManeuverType": "collision avoidance",
+            "affectsObject": "obj_norad_25544",
+            "hasOccurrenceTime": "1999-01-01T00:00:00Z",
+            "hasStartTime": "1999-01-01T00:00:00Z",
+            "hasEndTime": "2023-01-01T00:00:00Z",
+            "occursInOrbit": "obj_norad_25544"
+          },
+          "evidence_quote": "This PDAM increased the total number of collision avoidance maneuvers conducted by the ISS to avoid potential collisions with objects tracked by the U.S. Space Surveillance Network (SSN) to a total of 41 since 1999."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_25544",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 92.93
+          }
+        },
+        {
+          "local_id": "obj_norad_25544",
+          "class": "Payload",
+          "slots": {
+            "hasObjectName": "ISS (ZARYA)",
+            "hasOrbit": "orbit_norad_25544",
+            "hasObjectID": "1998-067A"
+          },
+          "_linked": {
+            "norad": 25544,
+            "method": "alias",
+            "satcat_name": "ISS (ZARYA)",
+            "object_type": "PAY",
+            "launch_date": "1998-11-20"
+          }
+        },
+        {
+          "local_id": "orbit_norad_35272",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 88.98
+          }
+        },
+        {
+          "local_id": "obj_norad_35272",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasObjectID": "2005-024L",
+            "hasOperatorName": "U.S.",
+            "hasOrbit": "orbit_norad_35272",
+            "hasObjectName": "CZ-2D DEB"
+          },
+          "_linked": {
+            "norad": 35272,
+            "method": "cospar",
+            "satcat_name": "CZ-2D DEB",
+            "object_type": "DEB",
+            "launch_date": "2005-07-05"
+          }
+        },
+        {
+          "local_id": "c2_o_orbit",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": [
+        {
+          "local_id": "c3",
+          "class": "InhibitingCausalAssertion",
+          "cause": "c4_e1",
+          "effect": "c3_e1",
+          "slots": {
+            "hasCausalMechanism": "increased the total number of collision avoidance maneuvers",
+            "hasCausalConfidence": 0.9
+          },
+          "evidence_quote": "This PDAM increased the total number of collision avoidance maneuvers conducted by the ISS to avoid potential collisions with objects tracked by the U.S. Space Surveillance Network (SSN) to a total of 41 since 1999"
+        }
+      ]
+    }
+  }
+}

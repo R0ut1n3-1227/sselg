@@ -1,0 +1,139 @@
+{
+  "text_id": "ssee_00143",
+  "issue": "ODQNv24i2",
+  "page": 2,
+  "split": "train",
+  "tags": [
+    "OrbitManeuverEvent"
+  ],
+  "text": "Atthetimeoftheevent,Cosmos2535wasina645x607km-altitude, 97.9° inclination orbit.There is little, if any, general information available as to the physical configuration, mass, and stored energy inventory of the spacecraft, excepting the presence of fuel/pressure systems and attitude control inferred from its extensive maneuver history. The cause of this event is presently unknown.",
+  "link_details": [
+    {
+      "mention": "Cosmos2535",
+      "old_id": "o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 1,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 404,
+        "latency_s": 7.2
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00143",
+    "b_v1": {
+      "triples": 15,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Satellite": 1,
+        "entity_typed:Orbit": 1,
+        "unknown_slot:hasPerigeeAltitudeKm": 1,
+        "unknown_slot:hasApogeeAltitudeKm": 1,
+        "unknown_slot:hasInclinationDegrees": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 15,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Satellite": 1,
+        "entity_typed:Orbit": 1,
+        "unknown_slot:hasPerigeeAltitudeKm": 1,
+        "unknown_slot:hasApogeeAltitudeKm": 1,
+        "unknown_slot:hasInclinationDegrees": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 15,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Satellite": 1,
+        "entity_typed:Orbit": 1,
+        "unknown_slot:hasPerigeeAltitudeKm": 1,
+        "unknown_slot:hasApogeeAltitudeKm": 1,
+        "unknown_slot:hasInclinationDegrees": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "o1",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z",
+            "occursInOrbit": "o2"
+          },
+          "evidence_quote": "The cause of this event is presently unknown."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "o1",
+          "class": "Satellite",
+          "slots": {
+            "hasObjectID": "Cosmos2535",
+            "hasOrbit": "o2"
+          }
+        },
+        {
+          "local_id": "o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasPerigeeAltitudeKm": 645,
+            "hasApogeeAltitudeKm": 607,
+            "hasInclinationDegrees": 97.9
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

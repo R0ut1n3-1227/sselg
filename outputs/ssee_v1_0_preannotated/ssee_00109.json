@@ -1,0 +1,97 @@
+{
+  "text_id": "ssee_00109",
+  "issue": "ODQNv25i4",
+  "page": 9,
+  "split": "train",
+  "tags": [
+    "DetectionEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "The conference comprised 31 technical sessions and 4 plenary sessions, covering topics from launch safety, human factors, space traffic control, space sustainability, space debris, design-for-safety, laws, regulation and standards, risk management, and reentry safety. Opening keynoteaddressesweregivenbyDonKessler,formerNASAChiefScientist for Orbital Debris, Kathy Lueders, the NASAAssociateAdministrator for Human Exploration and Operations Mission Directorate;Tatsushi Izumi, the Associate Director General and Senior Chief Officer of Safety and Mission Assurance at JAXA; and W. Russ DeLoach, Chief of the NASA Office of Safety and MissionAssurance. Members from the NASA ODPO presented “Design for Minimum Casualty Area – The IXPE Case,” in the Reentry Safety Session, highlighting the collaborative efforts in reducedcost design-for-minimum-risk activities between ODPO, Ball Aerospace, and NASA Marshall Space Flight Center.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 87,
+        "latency_s": 1.63
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 85,
+        "latency_s": 1.7
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 78,
+        "latency_s": 1.4
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00109",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

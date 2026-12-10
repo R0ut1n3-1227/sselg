@@ -1,0 +1,122 @@
+{
+  "text_id": "ssee_01018",
+  "issue": "ODQNv23i1",
+  "page": 7,
+  "split": "dev",
+  "tags": [
+    "OrbitManeuverEvent",
+    "FragmentationEvent"
+  ],
+  "text": "The primary causes of satellite breakups, enumerated in Fig. 3, are propulsion-related events and deliberate actions, although the cause for almost one in four breakups remains unknown. Deliberate actions, often associated with activities related to national security, were formerly the most frequently occurring class, although only one such event occurred during the decade from 1997 until the FY-1C event. Propulsion-related breakups, currently the most frequent class, include catastrophic malfunctions during orbital injection or maneuvers, subsequent explosions based on residual propellants, and failures of active attitude control systems.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 57,
+        "latency_s": 1.0
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 63,
+        "latency_s": 1.13
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 244,
+        "latency_s": 4.5
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_01018",
+    "b_v1": {
+      "triples": 8,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 8,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 8,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 悬空对象引用删除: c2_e1.affectsObject ['']",
+      "L1 悬空对象引用删除: c2_e1.involvesObject ['']",
+      "L1 悬空对象引用删除: c2_e1.occursInOrbit ['']"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c2_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "hasEndTime": "",
+            "hasEventID": "propulsion-related-breakup",
+            "hasOccurrenceTime": "",
+            "hasStartTime": ""
+          },
+          "evidence_quote": "Propulsion-related breakups, currently the most frequent class, include catastrophic malfunctions during orbital injection or maneuvers, subsequent explosions based on residual propellants, and failures of active attitude control systems."
+        }
+      ],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

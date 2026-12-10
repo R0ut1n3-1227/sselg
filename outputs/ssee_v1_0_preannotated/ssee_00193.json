@@ -1,0 +1,184 @@
+{
+  "text_id": "ssee_00193",
+  "issue": "ODQNv24i1",
+  "page": 6,
+  "split": "train",
+  "tags": [
+    "CollisionRiskEvent",
+    "ResponseMeasure"
+  ],
+  "text": "Large constellations (LC) present potential new challenges to the orbital debris community.The 2019 ODMSP highlights three additional standard practices for LC operators: (1) the PMD reliability should be at a level greater than 90% with a goal of 99% or better, (2) the PMD reliability threshold should be established based on mass, collision probability, orbital location, and other relevant parameters, and (3) immediate removal is the preferred PMD option. The second element recognizes the fact that there is not a simple one-size-fits-all number or formula for LCs.For example,an LC operating at 900 km altitude,where failed spacecraft will not naturally decay for more than 1,000 years, should follow a higher PMD reliability than an identical LC operating at 700 km altitude, where failed spacecraft will naturally decay in about 50 years. Collision probability is another factor to be considered.An LC operating at 850 km altitude should have a higher PMD reliability than an identical LC operating at 1,300 km because the collision probability with the current cataloged objects at 850 km altitude is more than 10 times higher than that at 1,300 km altitude. Thus, a failed spacecraft at 850 km altitude has a higher debris-generation potential than an identical failed spacecraft at 1,300 km altitude. Factors outlined in the second element need to be considered to establish an appropriate PMD reliability threshold for a specific LC. Many organizations have studied continued on page 7",
+  "link_details": [
+    {
+      "mention": "c3_o1",
+      "old_id": "c3_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 6,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 74,
+        "latency_s": 1.28
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 104,
+        "latency_s": 1.95
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 103,
+        "latency_s": 1.84
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 511,
+        "latency_s": 9.07
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 78,
+        "latency_s": 1.42
+      },
+      {
+        "chunk": 5,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 61,
+        "latency_s": 1.12
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00193",
+    "b_v1": {
+      "triples": 19,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DebrisRiskEvent": 1,
+        "provenance:ObservationData": 1,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 19,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DebrisRiskEvent": 1,
+        "provenance:ObservationData": 1,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "c_full": {
+      "triples": 19,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DebrisRiskEvent": 1,
+        "provenance:ObservationData": 1,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c3_e1",
+          "class": "DebrisRiskEvent",
+          "slots": {
+            "affectsObject": "c3_o1",
+            "hasEndTime": null,
+            "hasEventID": "DR1",
+            "hasOccurrenceTime": null,
+            "hasStartTime": null,
+            "involvesObject": "c3_o1",
+            "occursInOrbit": "c3_o2"
+          },
+          "evidence_quote": "craft will not naturally decay for more than 1,000 years, should follow a higher PMD reliability than an identical LC operating at 700 km altitude, where failed spacecraft will naturally decay in about 50 years."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c3_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasMass": null,
+            "hasObjectID": null,
+            "hasObjectName": null,
+            "hasOperatorName": null,
+            "hasOrbit": "c3_o2",
+            "hasSize": null
+          }
+        },
+        {
+          "local_id": "c3_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

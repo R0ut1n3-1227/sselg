@@ -1,0 +1,115 @@
+{
+  "text_id": "ssee_00287",
+  "issue": "ODQNv23i4",
+  "page": 6,
+  "split": "dev",
+  "tags": [
+    "DetectionEvent",
+    "ResponseMeasure"
+  ],
+  "text": "The 33rd Annual Small Satellite Conference, 3-8 August 2019, Logan, Utah, USA The 33rdAnnualAmerican Institute ofAeronautics andAstronautics/ Utah State University Conference on Small Satellites was held 8-13August in Logan, Utah. The conference hosted nearly 3500 international participants and 234 exhibitors, both records for this growing annual forum. The topic of this year’s conference was “Driving a Revolution,” and many papers focused on the emerging problems and opportunities as individual small satellites proliferate, large constellations deploy, and launch opportunities expand, notably with simultaneous deployments of enormous numbers of dissimilar small satellites. There was significant movement in the reported accomplishments and future plans to use small satellites beyond Earth orbit in Solar System exploration. The NASA Orbital Debris Program Office (ODPO) gave a side meeting presentation: “Orbital Debris Mitigation Policy and Unique Challenges for Small Satellites,” which included an overview of the use of ODPO’s Debris Assessment Software (DAS) to assure compliance with U.S. Government Agency requirements. The ODPO’s representatives discussed orbital debris issues throughout the conference individually with exhibitors and presenters. A total of 48 side meetings complemented the 140 oral papers and 142 posters presented.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.47
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 73,
+        "latency_s": 1.33
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 91,
+        "latency_s": 1.65
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 93,
+        "latency_s": 1.7
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 88,
+        "latency_s": 1.62
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00287",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

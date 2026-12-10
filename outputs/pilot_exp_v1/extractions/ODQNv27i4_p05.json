@@ -1,0 +1,111 @@
+{
+  "text_id": "ODQNv27i4_p05",
+  "extraction": {
+    "events": [
+      {
+        "local_id": "c0_e1",
+        "class": "FragmentationEvent",
+        "slots": {
+          "affectsObject": "c0_o1",
+          "causesEvent": "e2",
+          "hasEndTime": "2021-11-16T00:00:00Z",
+          "hasEventID": "C1408 ASAT test",
+          "hasOccurrenceTime": "2021-11-15T00:00:00Z",
+          "hasStartTime": "2021-11-15T00:00:00Z",
+          "involvesObject": "c0_o1",
+          "occursInOrbit": "c0_o2"
+        },
+        "evidence_quote": "On 15 November 2021, the C1408 ASAT test generated at least 1500 debris fragments trackable by the SSN as well as many smaller debris fragments."
+      },
+      {
+        "local_id": "c0_e2",
+        "class": "DetectionEvent",
+        "slots": {
+          "affectsObject": "c0_o1",
+          "causesEvent": "c0_e1",
+          "hasEndTime": "2021-12-10T00:00:00Z",
+          "hasEventID": "ODPO study",
+          "hasOccurrenceTime": "2021-11-16T00:00:00Z",
+          "hasStartTime": "2021-11-16T00:00:00Z",
+          "involvesObject": "c0_o1",
+          "occursInOrbit": "c0_o2"
+        },
+        "evidence_quote": "Within a day of the C1408 fragmentation event, the ODPO initiated a 25-day study to monitor the evolution of the resulting debris cloud."
+      },
+      {
+        "local_id": "c1_e1",
+        "class": "FragmentationEvent",
+        "slots": {
+          "affectsObject": "c0_o1",
+          "causesEvent": "c1_e1",
+          "hasEndTime": "2022-12-31T23:59:59Z",
+          "hasEventID": "C1408 ASAT test",
+          "hasOccurrenceTime": "2022-01-01T00:00:00Z",
+          "hasStartTime": "2022-01-01T00:00:00Z",
+          "involvesObject": "c0_o1",
+          "occursInOrbit": "c0_o2"
+        },
+        "evidence_quote": "The effect of the C1408 ASAT test fragments, as well as increased Starlink traffic, is apparent in the broad year-over-year increase in flux at altitudes of 400 km to 600 km."
+      }
+    ],
+    "entities": [
+      {
+        "local_id": "c0_o1",
+        "class": "SpaceObject",
+        "slots": {
+          "hasObjectID": "C1408",
+          "hasOrbit": "c0_o2"
+        }
+      },
+      {
+        "local_id": "c0_o2",
+        "class": "Orbit",
+        "slots": {
+          "hasOrbitType": "LEO"
+        }
+      }
+    ],
+    "causal_assertions": [
+      {
+        "local_id": "c1",
+        "class": "DirectCausalAssertion",
+        "cause": "c0_e1",
+        "effect": "c0_e2",
+        "slots": {
+          "hasCausalMechanism": "The initiation of the 25-day study was directly caused by the C1408 ASAT test.",
+          "hasCausalConfidence": 0.9
+        },
+        "evidence_quote": "Within a day of the C1408 fragmentation event, the ODPO initiated a 25-day study to monitor the evolution of the resulting debris cloud."
+      }
+    ]
+  },
+  "meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "tok": 538,
+        "latency_s": 11.72
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "tok": 634,
+        "latency_s": 13.63
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 1,
+      "tok": 152,
+      "latency_s": 3.83
+    }
+  }
+}

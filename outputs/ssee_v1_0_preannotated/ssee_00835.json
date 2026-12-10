@@ -1,0 +1,380 @@
+{
+  "text_id": "ssee_00835",
+  "issue": "ODQNv25i4",
+  "page": 11,
+  "split": "dev",
+  "tags": [
+    "FragmentationEvent",
+    "TrackingEvent"
+  ],
+  "text": "The MASTER population is an event-based simulation of all known events that generate debris and objects that are part of the U.S. Space Surveillance Network (SSN) catalog, which provides coverage of objects with diameters down to approximately 10 cm in LEO and 1 m in geosynchronous Earth orbit (GEO).Different models are used to simulate the artificial objects and their orbit evolution over time. These models are called “sources” since they assign an origin to each individual object and consist of fragments, solid rocket motor (SRM) remainders, sodiumpotassium (NaK) droplets, paintflakes, ejecta, and multi-layer insulation (MLI) fragments.The objects from each source are characterized by having individual release mechanisms, as well as orbital distributions, material composition, size, and mass distributions. Dedicated radar and telescope observation data is used to calibrate the model for objects larger than 1 cm in LEO and larger than 10 cm in GEO. For calibrating the small-sized objects, below 1 cm, impact data from returned surfaces are analyzed. Because the >1 cm object population is dominated by fragments, the fragmentation event database was updated to include new events, as well as re-evaluate past events.Special attention was drawn to re-evaluating the Fengyun-1C anti-satellite test from 2007 and Cosmos-Iridium collision event from 2009 since these events shape the fragment population because of their severity. After 2009, the two largest fragmentations in terms of number of tracked debris are the Briz-M explosion in 2012 and the NOAA-16 explosion in 2015. In total, there are 261 confirmed fragmentations in the database up to November 2016.",
+  "link_details": [
+    {
+      "mention": "Fengyun-1C",
+      "old_id": "c4_o1",
+      "method": "alias",
+      "norad": 25730,
+      "cospar": "1999-025A",
+      "class": "Satellite→Payload",
+      "orbit": "SSO/LowEarthOrbit/T=100.88min",
+      "global_id": "obj_norad_25730"
+    },
+    {
+      "mention": "smos",
+      "old_id": "c5_o1",
+      "method": "name",
+      "norad": 36036,
+      "cospar": "2009-059A",
+      "class": "SpaceObject→Payload",
+      "orbit": "SSO/LowEarthOrbit/T=100.02min",
+      "global_id": "obj_norad_36036"
+    },
+    {
+      "mention": "iridium",
+      "old_id": "c5_o2",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "(清理未引用占位轨道 ×1)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 7,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 84,
+        "latency_s": 1.63
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 77,
+        "latency_s": 1.41
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 66,
+        "latency_s": 1.34
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 81,
+        "latency_s": 1.55
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 302,
+        "latency_s": 5.57
+      },
+      {
+        "chunk": 5,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 304,
+        "latency_s": 5.3
+      },
+      {
+        "chunk": 6,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 59,
+        "latency_s": 1.07
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 1,
+      "tok": 336,
+      "latency_s": 6.07
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00835",
+    "b_v1": {
+      "triples": 60,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 2,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 2
+      },
+      "violation_details": [
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00835/smos",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        },
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00835/iridium",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:Payload": 2,
+        "entity_typed:Orbit": 2,
+        "entity_typed:SpaceObject": 1,
+        "event_typed:DetectionEvent": 1,
+        "event_typed:CollisionRiskEvent": 1,
+        "coercion_failure": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "provenance:ObservationData": 2,
+        "provenance:AssessmentData": 1,
+        "causal_typed:IndirectCausalAssertion": 1
+      }
+    },
+    "c_l1": {
+      "triples": 58,
+      "formal_ran": false,
+      "p_codes": [
+        "P16",
+        "P18"
+      ],
+      "formal_error": "Formal RDF input refused: P16-P18: https://w3id.org/tc-sssao/inst/ssee_00835/c5_e1: invalid cardinality for https://w3id.org/tc-sssao#hasPrimaryObject: 0; P16-P18: https://w3id.org/tc-sssao/inst/ssee_00835/c5_e1: invalid cardinality for https://w3id.org/tc-sssao#hasSecondaryObject: 0",
+      "n_violations": 2,
+      "violations_by_shape": {
+        "CollisionRiskEventSpatialPairShape": 2
+      },
+      "violation_details": [
+        {
+          "shape": "CollisionRiskEventSpatialPairShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00835/c5_e1",
+          "message": "碰撞风险事件的主要目标（hasPrimaryObject）必须恰好一个且为 IRI",
+          "path": "hasPrimaryObject",
+          "value": null,
+          "severity": "Violation"
+        },
+        {
+          "shape": "CollisionRiskEventSpatialPairShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00835/c5_e1",
+          "message": "碰撞风险事件的次要目标（hasSecondaryObject）必须恰好一个且为 IRI",
+          "path": "hasSecondaryObject",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:Payload": 2,
+        "entity_typed:Orbit": 2,
+        "entity_typed:SpaceObject": 1,
+        "event_typed:DetectionEvent": 1,
+        "event_typed:CollisionRiskEvent": 1,
+        "coercion_failure": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "provenance:ObservationData": 2,
+        "provenance:AssessmentData": 1,
+        "causal_typed:IndirectCausalAssertion": 1
+      }
+    },
+    "c_full": {
+      "triples": 35,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:Payload": 2,
+        "entity_typed:Orbit": 2,
+        "entity_typed:SpaceObject": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 2,
+        "formal_ran": false,
+        "p_codes": [
+          "P16",
+          "P18"
+        ]
+      },
+      {
+        "k": 1,
+        "n_violations": 2,
+        "formal_ran": false,
+        "p_codes": [
+          "P16",
+          "P18"
+        ],
+        "n_instructions": 2
+      },
+      {
+        "k": 2,
+        "n_violations": 2,
+        "formal_ran": false,
+        "p_codes": [
+          "P16",
+          "P18"
+        ],
+        "n_instructions": 2
+      },
+      {
+        "k": 3,
+        "n_violations": 2,
+        "formal_ran": false,
+        "p_codes": [
+          "P16",
+          "P18"
+        ],
+        "n_instructions": 2
+      },
+      {
+        "k": "prune",
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 悬空对象引用删除: c5_e1.hasPrimaryObject ['smos']",
+      "L1 类型错配引用移除: c5_e1.hasSecondaryObject c5_orbit_iridium(Orbit 非 SpaceObject 族)",
+      "L2 轮次: targets=['c5_e1'] finish=stop 2.2s patched=OK",
+      "L1 悬空对象引用删除: c5_e1.hasPrimaryObject ['https://w3id.org/tc-sssao/inst/ssee_00835/c5_e1']",
+      "L2 轮次: targets=['c5_e1'] finish=stop 1.8s patched=OK",
+      "L1 悬空对象引用删除: c5_e1.hasPrimaryObject ['https://w3id.org/tc-sssao/inst/ssee_00835/c5_e1']",
+      "L2 轮次: targets=['c5_e1'] finish=stop 1.9s patched=OK",
+      "L1 悬空对象引用删除: c5_e1.hasPrimaryObject ['https://w3id.org/tc-sssao/inst/ssee_00835/c5_e1']",
+      "确定性裁剪: 删因果 [] 删事件 ['c5_e1']; 事件 2→1, 因果 1→0"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c4_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "affectsObject": "obj_norad_25730",
+            "hasEndTime": "2007-12-31T23:59:59Z",
+            "hasEventID": "Fengyun-1C ASAT Test",
+            "hasOccurrenceTime": "2007-01-11T00:00:00Z",
+            "hasStartTime": "2007-01-11T00:00:00Z",
+            "involvesObject": "obj_norad_25730",
+            "occursInOrbit": "c4_o2"
+          },
+          "evidence_quote": "re-evaluating the Fengyun-1C anti-satellite test from 2007"
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_25730",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 100.88
+          }
+        },
+        {
+          "local_id": "obj_norad_25730",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "1999-025A",
+            "hasOrbit": "orbit_norad_25730",
+            "hasObjectName": "FENGYUN 1C"
+          },
+          "_linked": {
+            "norad": 25730,
+            "method": "alias",
+            "satcat_name": "FENGYUN 1C",
+            "object_type": "PAY",
+            "launch_date": "1999-05-10"
+          }
+        },
+        {
+          "local_id": "c4_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "orbit_norad_36036",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 100.02
+          }
+        },
+        {
+          "local_id": "obj_norad_36036",
+          "class": "Payload",
+          "slots": {
+            "hasObjectName": "SMOS",
+            "hasOrbit": "orbit_norad_36036",
+            "hasObjectID": "2009-059A"
+          },
+          "_linked": {
+            "norad": 36036,
+            "method": "name",
+            "satcat_name": "SMOS",
+            "object_type": "PAY",
+            "launch_date": "2009-11-02"
+          }
+        },
+        {
+          "local_id": "c5_o2",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectName": "iridium",
+            "hasOrbit": "c5_orbit_iridium"
+          }
+        },
+        {
+          "local_id": "c5_orbit_iridium",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

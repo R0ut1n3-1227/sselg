@@ -1,0 +1,131 @@
+{
+  "text_id": "ssee_00994",
+  "issue": "ODQNv20i3",
+  "page": 7,
+  "split": "test",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent"
+  ],
+  "text": "was first observed by theTrinidad ground station, with the first object being cataloged on 6 July and the remainder between 8-12 July, 1966. In total, the stage remnant and 34 additional debris fragments were cataloged. All had reentered by 22 July.",
+  "link_details": [
+    {
+      "mention": "o1",
+      "old_id": "o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 1,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 300,
+        "latency_s": 5.55
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00994",
+    "b_v1": {
+      "triples": 18,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 18,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 18,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "affectsObject": "o1",
+            "hasEndTime": "1966-07-12T00:00:00Z",
+            "hasEventID": "first_observation",
+            "hasOccurrenceTime": "1966-07-06T00:00:00Z",
+            "hasStartTime": "1966-07-06T00:00:00Z",
+            "involvesObject": "o1",
+            "occursInOrbit": "o_orbit"
+          },
+          "evidence_quote": "was first observed by the Trinidad ground station, with the first object being cataloged on 6 July and the remainder between 8-12 July, 1966."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasOrbit": "o_orbit"
+          }
+        },
+        {
+          "local_id": "o_orbit",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

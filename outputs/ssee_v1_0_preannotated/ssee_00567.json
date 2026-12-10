@@ -1,0 +1,319 @@
+{
+  "text_id": "ssee_00567",
+  "issue": "ODQNv22i3",
+  "page": 4,
+  "split": "test",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent",
+    "ResponseMeasure"
+  ],
+  "text": "To better understand the nature of the problem,theNASAOrbitalDebrisProgramOffice (ODPO) recently completed a parametric study on LCs.The objective was to quantify the potential negative debris-generation effects from LCs to the LEO environment and provide recommendations for mitigation measures. The tool used for the LC study was the ODPO’s LEO-to-GEO Environment Debris (LEGEND) numerical simulation model, which has been used for various mitigation and remediation studies in the past [1, 2]. For the LC study, more than 300 scenarios based on different user-specified assumptions and parameters were defined. Selected results from key scenarios are summarized in this article. The LEO Environment without Large Constellations To establish a benchmark to assess the effects from LCs, several baseline scenarios were completed first. Fig. 2 shows the environment projection without LCs. The historical curve reflects the documented launches and breakup events between 1957 and 2015. The antisatellite test conducted by China and the accidental collision between Iridium 33 and Cosmos 2251 were the reasons for the jump in 2007 and 2009, respectively. Future launch traffic is a repeat of the launches over the last 8 years of the historical space activities (2008-2015). The environment is projected 200 years into the future, through the year 2215.",
+  "link_details": [
+    {
+      "mention": "c3_o1",
+      "old_id": "c3_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "c3_o3",
+      "old_id": "c3_o3",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "Iridium 33",
+      "old_id": "c3_o4",
+      "method": "name",
+      "norad": 24946,
+      "cospar": "1997-051C",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=100.33min",
+      "global_id": "obj_norad_24946"
+    },
+    {
+      "mention": "Cosmos 2251",
+      "old_id": "c3_o5",
+      "method": "name",
+      "norad": 22675,
+      "cospar": "1993-036A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=100.47min",
+      "global_id": "obj_norad_22675"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 101,
+        "latency_s": 1.88
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 69,
+        "latency_s": 1.28
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.48
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 712,
+        "latency_s": 12.8
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 80,
+        "latency_s": 1.41
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 1,
+      "tok": 259,
+      "latency_s": 4.78
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00567",
+    "b_v1": {
+      "triples": 66,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 1,
+      "violations_by_shape": {
+        "CauseBeforeEffectShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "CauseBeforeEffectShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00567/c3_e2",
+          "message": "原因事件的发生时间晚于结果事件",
+          "path": null,
+          "value": "https://w3id.org/tc-sssao/inst/ssee_00567/c3_e2",
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1,
+        "overlapsWithEvent": 2,
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 2,
+        "entity_typed:Orbit": 2,
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:Payload": 2,
+        "event_typed:FragmentationEvent": 1,
+        "event_typed:CollisionRiskEvent": 1,
+        "provenance:ObservationData": 2,
+        "provenance:AssessmentData": 1,
+        "causal_typed:DirectCausalAssertion": 1
+      }
+    },
+    "c_l1": {
+      "triples": 56,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1,
+        "overlapsWithEvent": 2
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 2,
+        "entity_typed:Orbit": 2,
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:Payload": 2,
+        "event_typed:FragmentationEvent": 1,
+        "event_typed:CollisionRiskEvent": 1,
+        "provenance:ObservationData": 2,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "c_full": {
+      "triples": 56,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1,
+        "overlapsWithEvent": 2
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 2,
+        "entity_typed:Orbit": 2,
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:Payload": 2,
+        "event_typed:FragmentationEvent": 1,
+        "event_typed:CollisionRiskEvent": 1,
+        "provenance:ObservationData": 2,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 因果证据无机制词支撑删除: c1 quote='The accidental collision between Iridium 33 and Cosmos 2251 '",
+      "L1 非法数值移除: c3_e2.hasCollisionProbability=None",
+      "L1 非法数值移除: c3_e2.hasPredictedMissDistance=None",
+      "L1 非法数值移除: c3_e2.hasCombinedHardBodyRadius=None"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c3_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c3_o1",
+            "hasEndTime": "2015-12-31T23:59:59Z",
+            "hasEventID": "breakup_events",
+            "hasOccurrenceTime": "1957-01-01T00:00:00Z",
+            "hasStartTime": "1957-01-01T00:00:00Z",
+            "involvesObject": "c3_o1",
+            "occursInOrbit": "c3_o2"
+          },
+          "evidence_quote": "The historical curve reflects the documented launches and breakup events between 1957 and 2015."
+        },
+        {
+          "local_id": "c3_e2",
+          "class": "CollisionRiskEvent",
+          "slots": {
+            "affectsObject": "c3_o3",
+            "hasEndTime": "2009-02-12T16:56:00Z",
+            "hasEventID": "Iridium 33 and Cosmos 2251 collision",
+            "hasOccurrenceTime": "2009-02-12T16:56:00Z",
+            "hasPrimaryObject": "obj_norad_24946",
+            "hasSecondaryObject": "obj_norad_22675",
+            "hasStartTime": "2009-02-12T16:56:00Z",
+            "involvesObject": "c3_o3",
+            "occursInOrbit": "c3_o6"
+          },
+          "evidence_quote": "The accidental collision between Iridium 33 and Cosmos 2251 were the reasons for the jump"
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c3_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasOrbit": "c3_o2"
+          }
+        },
+        {
+          "local_id": "c3_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c3_o3",
+          "class": "SpaceObject",
+          "slots": {
+            "hasOrbit": "c3_o6"
+          }
+        },
+        {
+          "local_id": "orbit_norad_24946",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 100.33
+          }
+        },
+        {
+          "local_id": "obj_norad_24946",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "1997-051C",
+            "hasOrbit": "orbit_norad_24946",
+            "hasObjectName": "IRIDIUM 33"
+          },
+          "_linked": {
+            "norad": 24946,
+            "method": "name",
+            "satcat_name": "IRIDIUM 33",
+            "object_type": "PAY",
+            "launch_date": "1997-09-14"
+          }
+        },
+        {
+          "local_id": "orbit_norad_22675",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 100.47
+          }
+        },
+        {
+          "local_id": "obj_norad_22675",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "1993-036A",
+            "hasOrbit": "orbit_norad_22675",
+            "hasObjectName": "COSMOS 2251"
+          },
+          "_linked": {
+            "norad": 22675,
+            "method": "name",
+            "satcat_name": "COSMOS 2251",
+            "object_type": "PAY",
+            "launch_date": "1993-06-16"
+          }
+        },
+        {
+          "local_id": "c3_o6",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

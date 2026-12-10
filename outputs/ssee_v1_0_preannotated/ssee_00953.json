@@ -1,0 +1,87 @@
+{
+  "text_id": "ssee_00953",
+  "issue": "ODQNv29i2",
+  "page": 10,
+  "split": "train",
+  "tags": [
+    "TrackingEvent"
+  ],
+  "text": "25-012D OBJECT D PRC 515 527 97.5 2025-013A OBJECT A PRC 527 546 97.6 0 2025-013B OBJECT B PRC 531 551 97.6 2025-013C OBJECT C PRC 528 547 97.6 2025-013D OBJECT D PRC 528 547 97.6 2025-013E OBJECT E PRC 528 547 97.6 2025-014A STARLINK-32806 US 359 361 43.0 22 0 0 2025-015A STARLINK-33596 US 330 332 53.2 26 0 0 2025-016A QIANFAN-55 PRC 1057 1081 89.0 17 1 0 2025-017A TJS-14 PRC EN ROUTE TO GEO 0 1 0 2025-018A STARLINK-32883 US 304 306 53.2 22 0 0 2025-019A STARLINK-11548 US 334 339 43.0 20 0 0 2025-020A NVS-02 IND 185 37442 21.0 0 1 0 2025-021A SPAINSAT NG1 SPN EN ROUTE TO GEO 0 1 0 (as of 3 March 2025, cataloged by the U.S. SPACE SURVEILLANCE NETWORK) continued from page 9",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 95,
+        "latency_s": 1.86
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 72,
+        "latency_s": 1.38
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00953",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

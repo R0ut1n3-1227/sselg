@@ -1,0 +1,238 @@
+{
+  "text_id": "ssee_00692",
+  "issue": "ODQNv18i3",
+  "page": 2,
+  "split": "test",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent"
+  ],
+  "text": "Three additional breakups occurred during early-tomid-May. Twoof thesewereSOZullage motors from separate Proton Block DM fourth stages. Ullage motors, used to settle propellants prior to an engine restart, are routinely ejected after the Block DM stage ignites for the final time. The two breakups were the 40th and 41st known fragmentations of this type of object since 1984. SSN# 23402 (International Designator 1994-076G) fragmented on 8 May. It was in a 420 x 18,990 km elliptical orbit at a 65° inclination. The SSN has detected about 15 pieces.",
+  "link_details": [
+    {
+      "mention": "Proton Block DM fourth stage ullage motors",
+      "old_id": "c0_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "SSN# 23402 (International Designator 1994-076G)",
+      "old_id": "c1_o1",
+      "method": "cospar",
+      "norad": 23402,
+      "cospar": "1994-076G",
+      "class": "SpaceObject→RocketBody",
+      "orbit": "HEO/EarthOrbit/T=336.84min",
+      "global_id": "obj_norad_23402"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 333,
+        "latency_s": 6.08
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 406,
+        "latency_s": 7.35
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 1,
+      "tok": 331,
+      "latency_s": 6.11
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00692",
+    "b_v1": {
+      "triples": 53,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1,
+        "overlapsWithEvent": 2,
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 2,
+        "entity_typed:EarthOrbit": 1,
+        "entity_typed:RocketBody": 1,
+        "unknown_slot:hasPerigeeAltitudeKm": 1,
+        "unknown_slot:hasApogeeAltitudeKm": 1,
+        "unknown_slot:hasInclinationDegrees": 1,
+        "event_typed:FragmentationEvent": 2,
+        "provenance:ObservationData": 2,
+        "causal_typed:DirectCausalAssertion": 1
+      }
+    },
+    "c_l1": {
+      "triples": 43,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1,
+        "overlapsWithEvent": 2
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 2,
+        "entity_typed:EarthOrbit": 1,
+        "entity_typed:RocketBody": 1,
+        "unknown_slot:hasPerigeeAltitudeKm": 1,
+        "unknown_slot:hasApogeeAltitudeKm": 1,
+        "unknown_slot:hasInclinationDegrees": 1,
+        "event_typed:FragmentationEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_full": {
+      "triples": 43,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1,
+        "overlapsWithEvent": 2
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 2,
+        "entity_typed:EarthOrbit": 1,
+        "entity_typed:RocketBody": 1,
+        "unknown_slot:hasPerigeeAltitudeKm": 1,
+        "unknown_slot:hasApogeeAltitudeKm": 1,
+        "unknown_slot:hasInclinationDegrees": 1,
+        "event_typed:FragmentationEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 因果证据无机制词支撑删除: c1 quote='Three additional breakups occurred during early-tomid-May.'"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c0_o1",
+            "hasEndTime": "2023-05-15T00:00:00Z",
+            "hasEventID": "fragmentation_early_mid_may",
+            "hasOccurrenceTime": "2023-05-05T00:00:00Z",
+            "hasStartTime": "2023-05-05T00:00:00Z",
+            "involvesObject": "c0_o1",
+            "occursInOrbit": "c0_orbit1"
+          },
+          "evidence_quote": "Three additional breakups occurred during early-tomid-May."
+        },
+        {
+          "local_id": "c1_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_23402",
+            "hasEndTime": "2023-05-08T00:00:00Z",
+            "hasEventID": "SSN# 23402 (International Designator 1994-076G)",
+            "hasOccurrenceTime": "2023-05-08T00:00:00Z",
+            "hasStartTime": "2023-05-08T00:00:00Z",
+            "occursInOrbit": "c1_o2"
+          },
+          "evidence_quote": "SSN# 23402 (International Designator 1994-076G) fragmented on 8 May. It was in a 420 x 18,990 km elliptical orbit at a 65° inclination."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasLaunchCountry": "Russia",
+            "hasMass": null,
+            "hasObjectID": "Proton Block DM fourth stage ullage motors",
+            "hasObjectName": "Proton Block DM fourth stage ullage motors",
+            "hasOperatorName": null,
+            "hasOrbit": "c0_orbit1"
+          }
+        },
+        {
+          "local_id": "c0_orbit1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "orbit_norad_23402",
+          "class": "EarthOrbit",
+          "slots": {
+            "hasOrbitType": "HEO",
+            "hasOrbitalPeriod": 336.84
+          }
+        },
+        {
+          "local_id": "obj_norad_23402",
+          "class": "RocketBody",
+          "slots": {
+            "hasObjectID": "1994-076G",
+            "hasOrbit": "orbit_norad_23402",
+            "hasObjectName": "SL-12 R/B(AUX MOTOR)"
+          },
+          "_linked": {
+            "norad": 23402,
+            "method": "cospar",
+            "satcat_name": "SL-12 R/B(AUX MOTOR)",
+            "object_type": "R/B",
+            "launch_date": "1994-11-20"
+          }
+        },
+        {
+          "local_id": "c1_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "elliptical",
+            "hasPerigeeAltitudeKm": 420,
+            "hasApogeeAltitudeKm": 18990,
+            "hasInclinationDegrees": 65
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

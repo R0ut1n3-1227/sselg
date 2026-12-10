@@ -1,0 +1,173 @@
+{
+  "text_id": "ssee_00558",
+  "issue": "ODQNv25i2",
+  "page": 6,
+  "split": "train",
+  "tags": [
+    "TrackingEvent"
+  ],
+  "text": "From 2011 and later,the flux appears to be relatively stable,aside from a possible drop in the observed flux in 2016. Due to the low number of hours for the Goldstone 75E pointing, as well as the typically sparse counts in the 400 km to 450 km altitude region, there were no OD observations with SEM sizes > 3.2 mm in this altitude band for 2007. In addition to summarizing the flux to a limiting size in several key altitude regimes, it is of interest to review the SEM size distribution of orbital debris in the important 700 km to 750 km altitude region. The 700 km to 750 km altitude band contains the nominal orbit altitudes of A-Train Earth-observing satellite constellation. In Figure 4, the cumulative flux as a function of SEM size in this altitude band is presented for three different years (CY2008, CY2016, and CY2017 B). For comparison, data acquired in 2016 from the Haystack Ultrawideband Satellite Imaging Radar (HUSIR) and cataloged data from 2016-2017 (down to a completeness of 10 cm in LEO) is shown. The Space Surveillance Network (SSN) catalog data point is the flux that the radar is expected to observe based on the SSN catalog population, sampling the SSN catalog from day of year (DOY) 180 in 2016 through DOY 180 in 2017. Goldstone data from 2016 and 2017 B are combined in Figure 4 due to the relatively small number of hours in the 2017 B dataset, as well as",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 80,
+        "latency_s": 1.46
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 77,
+        "latency_s": 1.57
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 68,
+        "latency_s": 1.21
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 573,
+        "latency_s": 10.29
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 69,
+        "latency_s": 1.35
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00558",
+    "b_v1": {
+      "triples": 19,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 1,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00558/c3_o1",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ObservationSystem": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 17,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ObservationSystem": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 17,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ObservationSystem": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 类型错配引用移除: c3_e1.involvesObject c3_o1(ObservationSystem 非 SpaceObject 族)",
+      "L1 类型错配引用移除: c3_e1.affectsObject c3_o1(ObservationSystem 非 SpaceObject 族)",
+      "L1 观测系统数据挂载: c3_o1.generatesData→data_c3_e1（原值 ['d1']）"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c3_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "hasEndTime": "2017-12-31T23:59:59Z",
+            "hasEventID": "DetectionEvent_2016_2017",
+            "hasOccurrenceTime": "2016-01-01T00:00:00Z",
+            "hasStartTime": "2016-01-01T00:00:00Z",
+            "occursInOrbit": "c3_o2"
+          },
+          "evidence_quote": "For comparison, data acquired in 2016 from the Haystack Ultrawideband Satellite Imaging Radar (HUSIR) and cataloged data from 2016-2017 (down to a completeness of 10 cm in LEO) is shown."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c3_o1",
+          "class": "ObservationSystem",
+          "slots": {
+            "generatesData": "data_c3_e1",
+            "hasLocation": "Haystack Observatory"
+          }
+        },
+        {
+          "local_id": "c3_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

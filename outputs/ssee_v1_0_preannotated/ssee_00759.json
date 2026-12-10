@@ -1,0 +1,235 @@
+{
+  "text_id": "ssee_00759",
+  "issue": "ODQNv25i2",
+  "page": 1,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent"
+  ],
+  "text": "Historical Review from a Decade of Observations (2007-2017) 3 DebriSat Project Status Update 7 Meeting Report 10 Upcoming Meetings 11 Space Missions and Satellite Box Score 12 continued on page 2 The 18th Space Control Squadron (18 SPCS) of the U.S. Space Force detected thefirsttwoon-orbitbreakupeventsof2021 in March.The first breakup was associated with NOAA 17 (International Designator 2002-032A, Catalog number 27453) on 10 March at approximately 7:11 GMT and the second breakup was associated with YunHai 1-02 (International Designator 2019-063A, Catalog number 44547) on 18 March at approximately 7:41 GMT.",
+  "link_details": [
+    {
+      "mention": "2002-032A",
+      "old_id": "c1_o1",
+      "method": "cospar",
+      "norad": 27453,
+      "cospar": "2002-032A",
+      "class": "Satellite→Payload",
+      "orbit": "SSO/LowEarthOrbit/T=100.96min",
+      "global_id": "obj_norad_27453"
+    },
+    {
+      "mention": "2019-063A",
+      "old_id": "c1_o3",
+      "method": "cospar",
+      "norad": 44547,
+      "cospar": "2019-063A",
+      "class": "Satellite→Payload",
+      "orbit": "SSO/LowEarthOrbit/T=100.52min",
+      "global_id": "obj_norad_44547"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 62,
+        "latency_s": 1.21
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 696,
+        "latency_s": 12.37
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 0,
+      "tok": 75,
+      "latency_s": 1.55
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00759",
+    "b_v1": {
+      "triples": 48,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:Payload": 2,
+        "entity_typed:Orbit": 2,
+        "event_typed:FragmentationEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_l1": {
+      "triples": 48,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:Payload": 2,
+        "entity_typed:Orbit": 2,
+        "event_typed:FragmentationEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_full": {
+      "triples": 48,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:Payload": 2,
+        "entity_typed:Orbit": 2,
+        "event_typed:FragmentationEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c1_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_27453",
+            "hasEndTime": "2021-03-10T07:11:00Z",
+            "hasEventID": "NOAA 17 breakup event",
+            "hasOccurrenceTime": "2021-03-10T07:11:00Z",
+            "hasStartTime": "2021-03-10T07:11:00Z",
+            "involvesObject": "obj_norad_27453",
+            "occursInOrbit": "c1_o2"
+          },
+          "evidence_quote": "The first breakup was associated with NOAA 17 (International Designator 2002-032A, Catalog number 27453) on 10 March at approximately 7:11 GMT."
+        },
+        {
+          "local_id": "c1_e2",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_44547",
+            "hasEndTime": "2021-03-18T07:41:00Z",
+            "hasEventID": "YunHai 1-02 breakup event",
+            "hasOccurrenceTime": "2021-03-18T07:41:00Z",
+            "hasStartTime": "2021-03-18T07:41:00Z",
+            "involvesObject": "obj_norad_44547",
+            "occursInOrbit": "c1_o4"
+          },
+          "evidence_quote": "The second breakup was associated with YunHai 1-02 (International Designator 2019-063A, Catalog number 44547) on 18 March at approximately 7:41 GMT."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_27453",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 100.96
+          }
+        },
+        {
+          "local_id": "obj_norad_27453",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2002-032A",
+            "hasObjectName": "NOAA 17",
+            "hasOperatorName": "NOAA",
+            "hasOrbit": "orbit_norad_27453"
+          },
+          "_linked": {
+            "norad": 27453,
+            "method": "cospar",
+            "satcat_name": "NOAA 17",
+            "object_type": "PAY",
+            "launch_date": "2002-06-24"
+          }
+        },
+        {
+          "local_id": "c1_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "orbit_norad_44547",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 100.52
+          }
+        },
+        {
+          "local_id": "obj_norad_44547",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2019-063A",
+            "hasObjectName": "YUNHAI-1 02",
+            "hasOperatorName": "CNSA",
+            "hasOrbit": "orbit_norad_44547"
+          },
+          "_linked": {
+            "norad": 44547,
+            "method": "cospar",
+            "satcat_name": "YUNHAI-1 02",
+            "object_type": "PAY",
+            "launch_date": "2019-09-25"
+          }
+        },
+        {
+          "local_id": "c1_o4",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

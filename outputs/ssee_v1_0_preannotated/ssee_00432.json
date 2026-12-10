@@ -1,0 +1,106 @@
+{
+  "text_id": "ssee_00432",
+  "issue": "ODQNv25i3",
+  "page": 8,
+  "split": "train",
+  "tags": [
+    "DetectionEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "The Spacecraft Anomalies and Failures (SCAF)Workshop, 11-12 May 2021 (Virtual) The annual two-day Space Systems Anomalies and Failures (SCAF) Workshop was held virtually on 11-12 May 2021.The NASA Engineering and Safety Center hosted the unclassified Day 1 sessions and the National Reconnaissance Office hosted the Day 2 classified sessions. There were 146 attendees and 10 presentations for Day 1.Attendees and presenters included representatives from academia, industry, civil, and military space organizations. The theme this year was “Integrating Ground and Flight Anomalies”, in an attempt to broaden the scope of the workshop. The original “Spacecraft Anomalies and Failures” workshop name was changed this year to “Space Systems Anomalies and Failures” to broaden the scope of the event by adding the ground and launch system elements to the spacecraft bus and instrumentation systems that are critical to the overall success of a space program. For now, the organizers have retained the SCAF acronym to maintain the context with the long history of successful SCAF workshops.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.44
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 87,
+        "latency_s": 1.55
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.62
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 55,
+        "latency_s": 1.05
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00432",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

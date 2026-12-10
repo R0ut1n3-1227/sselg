@@ -1,0 +1,239 @@
+{
+  "text_id": "ssee_00729",
+  "issue": "ODQNv29i2",
+  "page": 4,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "On 8 July 2022, the trunk section from the SpaceX Dragon Crew-1 mission reentered over New South Wales, Australia, and over the following month, several fragments were recovered. One of the surviving fragments located was a portion of the trunk, constructed largely of carbon fiber-reinforced polymer (CFRP) composite, a material that has garnered profound interest from the space safety community in recent years due to the nature of the material to not completely demise upon reentry (ODQN vol. 28, issue 4, pp. 3-5; ODQN vol. 24, issue 2, pp. 5-6). Working with SpaceX and the Australian Space Agency, the NASA Orbital Debris Program Office (ODPO) obtained a 1 m x 1 m recovered fragment from the forward end of the Dragon Crew-1 trunk to characterize the extent of the reentry damage experienced by the fragment and compare it to reentry model predictions. All analyses for the fragment are being acquired with the ODPO’s Fragment Analysis Facility, which features several analytical instruments to support material and target inspections on-site at Johnson Space Center (ODQN vol. 28, issue 1, pp. 5-8). Phase I of the study focuses on surface characterization using microscopy and laser ablation element analysis. Thirty-two sites of interest have been identified for study (Figure 1). These sites include exposed but unpyrolized carbon fiber/epoxy composite, pyrolized composite, thermal protection material, melted metal surfaces, and fractured metal surfaces. Microscope observations performed for the pyrolized and unpyrolized composite surfaces show a striking variability in degree of charring, indicative of extended periods of protection of some parts of the trunk structure from reentry heating.",
+  "link_details": [
+    {
+      "mention": "Dragon-Crew-1-Trunk",
+      "old_id": "c0_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "Dragon Crew-1 fragment",
+      "old_id": "c3_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 7,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 322,
+        "latency_s": 6.05
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 76,
+        "latency_s": 1.38
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 39,
+        "latency_s": 0.73
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 279,
+        "latency_s": 4.83
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 77,
+        "latency_s": 1.49
+      },
+      {
+        "chunk": 5,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 76,
+        "latency_s": 1.49
+      },
+      {
+        "chunk": 6,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 85,
+        "latency_s": 1.55
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 0,
+      "tok": 129,
+      "latency_s": 2.54
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00729",
+    "b_v1": {
+      "triples": 35,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 2,
+        "entity_typed:SpaceDebris": 1,
+        "event_typed:SpaceEvent": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_l1": {
+      "triples": 35,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 2,
+        "entity_typed:SpaceDebris": 1,
+        "event_typed:SpaceEvent": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_full": {
+      "triples": 35,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 2,
+        "entity_typed:SpaceDebris": 1,
+        "event_typed:SpaceEvent": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 2
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "SpaceEvent",
+          "slots": {
+            "affectsObject": "c0_o1",
+            "hasEndTime": "2022-08-08T00:00:00Z",
+            "hasEventID": "Dragon-Crew-1-Trunk-Reentry",
+            "hasOccurrenceTime": "2022-07-08T00:00:00Z",
+            "hasStartTime": "2022-07-08T00:00:00Z",
+            "involvesObject": "c0_o1",
+            "occursInOrbit": "c0_o2"
+          },
+          "evidence_quote": "On 8 July 2022, the trunk section from the SpaceX Dragon Crew-1 mission reentered over New South Wales, Australia, and over the following month, several fragments were recovered."
+        },
+        {
+          "local_id": "c3_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "involvesObject": "c3_o1",
+            "occursInOrbit": "c3_o2",
+            "hasOccurrenceTime": "2022-01-01T00:00:00Z"
+          },
+          "evidence_quote": "Working with SpaceX and the Australian Space Agency, the NASA Orbital Debris Program Office (ODPO) obtained a 1 m x 1 m recovered fragment from the forward end of the Dragon Crew-1 trunk to characterize the extent of the reentry damage experienced by the fragment and compare it to reentry model predictions."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "Dragon-Crew-1-Trunk",
+            "hasOrbit": "c0_o2"
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c3_o1",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasObjectID": "Dragon Crew-1 fragment",
+            "hasOrbit": "c3_o2",
+            "hasSize": 1,
+            "hasMass": null
+          }
+        },
+        {
+          "local_id": "c3_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "reentry"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

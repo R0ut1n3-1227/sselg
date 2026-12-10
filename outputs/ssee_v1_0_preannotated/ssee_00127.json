@@ -1,0 +1,270 @@
+{
+  "text_id": "ssee_00127",
+  "issue": "ODQNv22i2",
+  "page": 2,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent",
+    "TrackingEvent"
+  ],
+  "text": "Orbital Debris Quarterly News 2 The separable fuel/oxidizer tank discarded by a Fregat-SB upper stage fragmented on 12 February 2018 at approximately 0957GMT ± 2 minutes; the tank is associated with the Zenit-3F launch of Angola’s AngoSat 1 geosynchronous communicationssatellite.Theobject(International Designator 2017-086C, U.S. Strategic Command [USSTRATCOM] Space Surveillance Network [SSN] catalog number 43089) is described in the SSN catalog as “FREGAT DEB (TANK),” one of five debris objects initially cataloged with this launch. Four of the debris objects, piece tags D, E, F, and G, are likely the launch vehicle second stage’s solid rocket motor separation caps, and are typically observed with launches of the SL-23/ Zenit-3F launch vehicle.",
+  "link_details": [
+    {
+      "mention": "2017-086C",
+      "old_id": "c0_o1",
+      "method": "cospar",
+      "norad": 43089,
+      "cospar": "2017-086C",
+      "class": "SpaceObject→SpaceDebris",
+      "orbit": "HEO/EarthOrbit/T=109.32min",
+      "global_id": "obj_norad_43089"
+    },
+    {
+      "mention": "43089",
+      "old_id": "c1_o1",
+      "method": "norad",
+      "norad": 43089,
+      "merged_into": "obj_norad_43089"
+    },
+    {
+      "mention": "D",
+      "old_id": "c2_d",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "E",
+      "old_id": "c2_e",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "F",
+      "old_id": "c2_f",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "G",
+      "old_id": "c2_g",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "(清理未引用占位轨道 ×1)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 333,
+        "latency_s": 5.81
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 252,
+        "latency_s": 4.64
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 436,
+        "latency_s": 7.82
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00127",
+    "b_v1": {
+      "triples": 46,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:EarthOrbit": 1,
+        "entity_typed:SpaceDebris": 5,
+        "entity_typed:Orbit": 1,
+        "coercion_failure": 8,
+        "coercion_failure:hasMass": 4,
+        "coercion_failure:hasSize": 4,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 46,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:EarthOrbit": 1,
+        "entity_typed:SpaceDebris": 5,
+        "entity_typed:Orbit": 1,
+        "coercion_failure": 8,
+        "coercion_failure:hasMass": 4,
+        "coercion_failure:hasSize": 4,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 46,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:EarthOrbit": 1,
+        "entity_typed:SpaceDebris": 5,
+        "entity_typed:Orbit": 1,
+        "coercion_failure": 8,
+        "coercion_failure:hasMass": 4,
+        "coercion_failure:hasSize": 4,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 悬空对象引用删除: c2_d.hasOrbit ['未知']",
+      "L1 悬空对象引用删除: c2_e.hasOrbit ['未知']",
+      "L1 悬空对象引用删除: c2_f.hasOrbit ['未知']",
+      "L1 悬空对象引用删除: c2_g.hasOrbit ['未知']",
+      "L1 R16 补轨道链接: c2_d→orbit_norad_43089",
+      "L1 R16 补轨道链接: c2_e→orbit_norad_43089",
+      "L1 R16 补轨道链接: c2_f→orbit_norad_43089",
+      "L1 R16 补轨道链接: c2_g→orbit_norad_43089"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_43089",
+            "hasEndTime": "2018-02-12T09:59:00Z",
+            "hasEventID": "2018-02-12-Fragmentation",
+            "hasOccurrenceTime": "2018-02-12T09:57:00Z",
+            "hasStartTime": "2018-02-12T09:57:00Z",
+            "occursInOrbit": "c0_o2"
+          },
+          "evidence_quote": "The separable fuel/oxidizer tank discarded by a Fregat-SB upper stage fragmented on 12 February 2018 at approximately 0957GMT ± 2 minutes;"
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_43089",
+          "class": "EarthOrbit",
+          "slots": {
+            "hasOrbitType": "HEO",
+            "hasOrbitalPeriod": 109.32
+          }
+        },
+        {
+          "local_id": "obj_norad_43089",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasObjectID": "2017-086C",
+            "hasObjectName": "FREGAT DEB [TANK]",
+            "hasOrbit": "orbit_norad_43089"
+          },
+          "_linked": {
+            "norad": 43089,
+            "method": "cospar",
+            "satcat_name": "FREGAT DEB [TANK]",
+            "object_type": "DEB",
+            "launch_date": "2017-12-26"
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "GEO"
+          }
+        },
+        {
+          "local_id": "c2_d",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasObjectID": "D",
+            "hasLaunchCountry": "未知",
+            "hasMass": "未知",
+            "hasSize": "未知",
+            "hasOrbit": "orbit_norad_43089"
+          }
+        },
+        {
+          "local_id": "c2_e",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasObjectID": "E",
+            "hasLaunchCountry": "未知",
+            "hasMass": "未知",
+            "hasSize": "未知",
+            "hasOrbit": "orbit_norad_43089"
+          }
+        },
+        {
+          "local_id": "c2_f",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasObjectID": "F",
+            "hasLaunchCountry": "未知",
+            "hasMass": "未知",
+            "hasSize": "未知",
+            "hasOrbit": "orbit_norad_43089"
+          }
+        },
+        {
+          "local_id": "c2_g",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasObjectID": "G",
+            "hasLaunchCountry": "未知",
+            "hasMass": "未知",
+            "hasSize": "未知",
+            "hasOrbit": "orbit_norad_43089"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "text_id": "ssee_00756",
+  "issue": "ODQNv28i4",
+  "page": 3,
+  "split": "test",
+  "tags": [
+    "DetectionEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "The first assumption is very often true of CFRP and GFRP parts on spacecraft, as these parts tend to take the form of things like bipod legs, rectangular structural panels, circuit boards, spherical and cylindrical pressure vessels, or box enclosures. The second assumption precludes several types of spacecraft components such as carbon overwrapped pressure vessels (COPVs) and CFRP face sheet/aluminum honeycomb sandwich panels. Many observed space debris reentries, higher fidelity reentry simulation studies, and wind tunnel tests have shown that the majority of COPVs survive to the ground [2, 3, 4, 5]. Wind tunnel tests have also shown that face sheets on sandwich panels are quickly separated from the core material by the flow, at which point the CFRP component conforms to the simplifying assumptions [6]. The equations used for the stress within the CFRP shell are derived from plate theory in the cases of plates, disks, and boxes, and membrane theory in the cases of spheres, cylinders, and cones [7, 8]. The derivation of the stress equation for each shape starts with a free-body diagram of the forces and moments on a finite element of the surface. Figure 2 shows this diagram of the pressure, pdyn, counteracted by the inertial force per unit area, apt, the normal forces , Nx and Ny, and the shear forces Txy, Tyx, and Tz. The moments acting on the element are the bending moments Mxy and Myx and the torsion moments Mx and My.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 6,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 68,
+        "latency_s": 1.25
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 66,
+        "latency_s": 1.27
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 82,
+        "latency_s": 1.52
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 55,
+        "latency_s": 1.03
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 55,
+        "latency_s": 1.1
+      },
+      {
+        "chunk": 5,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 68,
+        "latency_s": 1.34
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00756",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

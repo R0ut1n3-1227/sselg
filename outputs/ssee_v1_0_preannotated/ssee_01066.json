@@ -1,0 +1,123 @@
+{
+  "text_id": "ssee_01066",
+  "issue": "ODQNv22i1",
+  "page": 6,
+  "split": "train",
+  "tags": [
+    "ResponseMeasure"
+  ],
+  "text": "Results shown are averages over 2014 2034 2054 2074 2094 2114 2134 2154 2174 2194 2214 Year 20 40 60 80 100 120 # of Catastrophic Collisions, cumulative Baseline (Bkgrd PMD 60%) J1 (Bkgrd PMD 60%, CubeSat PMD 60%) J2 (Bkgrd PMD 60%, CubeSat PMD 0%) 2014 2034 2054 2074 2094 2114 2134 2154 2174 2194 2214 Year 20 40 60 80 100 120 # of Catastrophic Collisions, cumulative Baseline (Bkgrd PMD 90%) J1 (Bkgrd PMD 90%, CubeSat PMD 90%) J2 (Bkgrd PMD 90%, CubeSat PMD 0%) 2014 2034 2054 2074 2094 2114 2134 2154 2174 2194 2214 Year 10000 20000 30000 40000 50000 60000 70000 80000 90000 Effective # of Objects, > 10 cm Baseline (Bkgrd PMD 60%) J1 (Bkgrd PMD 60%, CubeSat PMD 60%) J2 (Bkgrd PMD 60%, CubeSat PMD 0%) 2014 2034 2054 2074 2094 2114 2134 2154 2174 2194 2214 Year 10000 20000 30000 40000 50000 60000 70000 80000 90000 Effective # of Objects, > 10 cm Baseline (Bkgrd PMD 90%) J1 (Bkgrd PMD 90%, CubeSat PMD 90%) J2 (Bkgrd PMD 90%, CubeSat PMD 0%) continued on page 7 Figure 1. Effective number of objects in LEO, ≥10 cm, over 200-year projection with (1a, left) PMD success rate of 60%, and (1b, right) PMD success rate of 90%, baseline and scenarios J1 and J2.Note the steeper growth for scenario J2,where only non-CubeSats observe PMD,of both background and CubeSats. Figure 2. Cumulative number of catastrophic collisions in LEO over 200-year projection with (2a, left) PMD success rate of 60%, and (2b, right) PMD success rate of 90%, scenarios J1 and J2 compared to baseline. CubeSat Study Project Review",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 6,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 80,
+        "latency_s": 1.73
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 72,
+        "latency_s": 1.35
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 76,
+        "latency_s": 1.43
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 71,
+        "latency_s": 1.43
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 77,
+        "latency_s": 1.38
+      },
+      {
+        "chunk": 5,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 81,
+        "latency_s": 1.59
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_01066",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

@@ -1,0 +1,252 @@
+{
+  "text_id": "ssee_00373",
+  "issue": "ODQNv28i4",
+  "page": 2,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "TrackingEvent"
+  ],
+  "text": "The Gabbard diagram shows that most of them are concentrated between 500 km and 900 km altitudes. Prior to this breakup, another CZ-6A upper stage, 2022-151B, also experienced a major breakup at 847 km x 813 km in 2022 (ODQN vol. 27, issue 1, March 2023, pp. 1-2). To date, 793 large fragments from the breakup of 2022-151B have been cataloged, making it the fourth worst historical breakup event and the number one worst breakup of an upper stage in history. It is likely that hundreds of thousands of fragments too small to be tracked but large enough to threaten missions were also generated from the breakups of the two CZ-6A upper stages. Due to their relatively high orbits, the CZ-6A fragments will have non-trivial, long-term negative effects to the environment and to spacecraft operating in the vicinity for years to come. ♦",
+  "link_details": [
+    {
+      "mention": "2022-151B",
+      "old_id": "c0_o1",
+      "method": "cospar",
+      "norad": 54236,
+      "cospar": "2022-151B",
+      "class": "SpaceObject→RocketBody",
+      "orbit": "SSO/LowEarthOrbit/T=102.18min",
+      "global_id": "obj_norad_54236"
+    },
+    {
+      "mention": "CZ-6A_upper_stage_debris",
+      "old_id": "c2_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 327,
+        "latency_s": 6.16
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 230,
+        "latency_s": 4.16
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 325,
+        "latency_s": 5.6
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 46,
+        "latency_s": 0.82
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 1,
+      "tok": 170,
+      "latency_s": 3.13
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00373",
+    "b_v1": {
+      "triples": 52,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1,
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:RocketBody": 1,
+        "entity_typed:Orbit": 2,
+        "entity_typed:SpaceDebris": 1,
+        "event_typed:FragmentationEvent": 2,
+        "provenance:ObservationData": 2,
+        "causal_typed:DirectCausalAssertion": 1
+      }
+    },
+    "c_l1": {
+      "triples": 52,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1,
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:RocketBody": 1,
+        "entity_typed:Orbit": 2,
+        "entity_typed:SpaceDebris": 1,
+        "event_typed:FragmentationEvent": 2,
+        "provenance:ObservationData": 2,
+        "causal_typed:DirectCausalAssertion": 1
+      }
+    },
+    "c_full": {
+      "triples": 52,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1,
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:RocketBody": 1,
+        "entity_typed:Orbit": 2,
+        "entity_typed:SpaceDebris": 1,
+        "event_typed:FragmentationEvent": 2,
+        "provenance:ObservationData": 2,
+        "causal_typed:DirectCausalAssertion": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_54236",
+            "hasEndTime": "2022-01-01T00:00:00Z",
+            "hasEventID": "2022-151B",
+            "hasOccurrenceTime": "2022-01-01T00:00:00Z",
+            "hasStartTime": "2022-01-01T00:00:00Z",
+            "involvesObject": "obj_norad_54236",
+            "occursInOrbit": "c0_o2"
+          },
+          "evidence_quote": "another CZ-6A upper stage, 2022-151B, also experienced a major breakup at 847 km x 813 km in 2022"
+        },
+        {
+          "local_id": "c2_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c2_o1",
+            "hasEndTime": "2099-12-31T23:59:59Z",
+            "hasEventID": "fragmentation_of_CZ-6A_upper_stages",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z",
+            "hasStartTime": "2023-01-01T00:00:00Z",
+            "occursInOrbit": "c2_o2"
+          },
+          "evidence_quote": "It is likely that hundreds of thousands of fragments too small to be tracked but large enough to threaten missions were also generated from the breakups of the two CZ-6A upper stages."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_54236",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 102.18
+          }
+        },
+        {
+          "local_id": "obj_norad_54236",
+          "class": "RocketBody",
+          "slots": {
+            "hasObjectID": "2022-151B",
+            "hasOrbit": "orbit_norad_54236",
+            "hasObjectName": "CZ-6A R/B"
+          },
+          "_linked": {
+            "norad": 54236,
+            "method": "cospar",
+            "satcat_name": "CZ-6A R/B",
+            "object_type": "R/B",
+            "launch_date": "2022-11-11"
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c2_o1",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasLaunchCountry": "China",
+            "hasObjectID": "CZ-6A_upper_stage_debris",
+            "hasOrbit": "c2_o2"
+          }
+        },
+        {
+          "local_id": "c2_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO/SSO"
+          }
+        }
+      ],
+      "causal_assertions": [
+        {
+          "local_id": "c1",
+          "class": "DirectCausalAssertion",
+          "cause": "c0_e1",
+          "effect": "c2_e1",
+          "slots": {
+            "hasCausalMechanism": "Due to the major breakup of the CZ-6A upper stage 2022-151B, it is likely that hundreds of thousands of smaller fragments were generated.",
+            "hasCausalConfidence": 0.9
+          },
+          "evidence_quote": "It is likely that hundreds of thousands of fragments too small to be tracked but large enough to threaten missions were also generated from the breakups of the two CZ-6A upper stages."
+        }
+      ]
+    }
+  }
+}

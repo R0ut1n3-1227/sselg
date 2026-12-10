@@ -1,0 +1,159 @@
+{
+  "text_id": "ssee_00670",
+  "issue": "ODQNv24i1",
+  "page": 3,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "TrackingEvent"
+  ],
+  "text": "Cosmos 2491 (International Designator 2013-076E, U.S. Strategic Command [USSTRATCOM] Space Surveillance Network [SSN] catalog number 39497) fragmented in December 2019, the final known breakup event of the year.The event is estimated to have occurred at 1302 GMT on 23 December 2019, after nearly 6 years on-orbit.The spacecraft was in an 82.5° inclined 1517 × 1485 km-altitude orbit.",
+  "link_details": [
+    {
+      "mention": "39497",
+      "old_id": "o1",
+      "method": "norad",
+      "norad": 39497,
+      "cospar": "2013-076E",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=115.8min",
+      "global_id": "obj_norad_39497"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 1,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 368,
+        "latency_s": 6.75
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00670",
+    "b_v1": {
+      "triples": 24,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 24,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 24,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_39497",
+            "hasEndTime": "2019-12-23T13:02:00Z",
+            "hasEventID": "2019-12-23T13:02:00Z Cosmos 2491 fragmentation",
+            "hasOccurrenceTime": "2019-12-23T13:02:00Z",
+            "hasStartTime": "2019-12-23T13:02:00Z",
+            "involvesObject": "obj_norad_39497",
+            "occursInOrbit": "o2"
+          },
+          "evidence_quote": "Cosmos 2491 fragmented in December 2019, the final known breakup event of the year."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_39497",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 115.8
+          }
+        },
+        {
+          "local_id": "obj_norad_39497",
+          "class": "Payload",
+          "slots": {
+            "hasLaunchCountry": "Russia",
+            "hasMass": null,
+            "hasObjectID": "2013-076E",
+            "hasObjectName": "COSMOS 2491 (RS46)",
+            "hasOperatorName": null,
+            "hasOrbit": "orbit_norad_39497",
+            "hasSize": null
+          },
+          "_linked": {
+            "norad": 39497,
+            "method": "norad",
+            "satcat_name": "COSMOS 2491 (RS46)",
+            "object_type": "PAY",
+            "launch_date": "2013-12-25"
+          }
+        },
+        {
+          "local_id": "o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

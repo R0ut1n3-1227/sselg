@@ -1,0 +1,277 @@
+{
+  "text_id": "ssee_00871",
+  "issue": "ODQNv19i4",
+  "page": 1,
+  "split": "test",
+  "tags": [
+    "OrbitManeuverEvent",
+    "TrackingEvent"
+  ],
+  "text": "An update using additional tracking data from the SSN was received within a few minutes of the initiation of the PDAM, which showed that the probability of collision had fallen to acceptable levels. However, at that time the ISS was already under thruster control for attitude which could perturb the trajectory, making the risk unknown. Since there were no major consequences in performing the burn, the maneuver sequence was continued.",
+  "link_details": [
+    {
+      "mention": "ISS",
+      "old_id": "c1_o1",
+      "method": "alias",
+      "norad": 25544,
+      "cospar": "1998-067A",
+      "class": "SpaceObject→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=92.93min",
+      "global_id": "obj_norad_25544"
+    },
+    {
+      "mention": "(清理未引用占位轨道 ×1)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 265,
+        "latency_s": 4.72
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 300,
+        "latency_s": 5.47
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 1,
+      "tok": 331,
+      "latency_s": 6.25
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00871",
+    "b_v1": {
+      "triples": 52,
+      "formal_ran": false,
+      "p_codes": [
+        "P18"
+      ],
+      "formal_error": "Formal RDF input refused: P18: 1 events have primary == secondary",
+      "n_violations": 3,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 2,
+        "CollisionRiskEventSpatialPairShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00871/unknown_object",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        },
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00871/unknown",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        },
+        {
+          "shape": "CollisionRiskEventSpatialPairShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00871/c0_e1",
+          "message": "碰撞风险事件的主要目标与次要目标不能相同",
+          "path": null,
+          "value": "https://w3id.org/tc-sssao/inst/ssee_00871/c0_e1",
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "event_typed:CollisionRiskEvent": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 2,
+        "provenance:AssessmentData": 1,
+        "causal_typed:InhibitingCausalAssertion": 1
+      }
+    },
+    "c_l1": {
+      "triples": 37,
+      "formal_ran": false,
+      "p_codes": [
+        "P16",
+        "P18"
+      ],
+      "formal_error": "Formal RDF input refused: P16-P18: https://w3id.org/tc-sssao/inst/ssee_00871/c0_e1: invalid cardinality for https://w3id.org/tc-sssao#hasPrimaryObject: 0; P16-P18: https://w3id.org/tc-sssao/inst/ssee_00871/c0_e1: invalid cardinality for https://w3id.org/tc-sssao#hasSecondaryObject: 0",
+      "n_violations": 2,
+      "violations_by_shape": {
+        "CollisionRiskEventSpatialPairShape": 2
+      },
+      "violation_details": [
+        {
+          "shape": "CollisionRiskEventSpatialPairShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00871/c0_e1",
+          "message": "碰撞风险事件的主要目标（hasPrimaryObject）必须恰好一个且为 IRI",
+          "path": "hasPrimaryObject",
+          "value": null,
+          "severity": "Violation"
+        },
+        {
+          "shape": "CollisionRiskEventSpatialPairShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00871/c0_e1",
+          "message": "碰撞风险事件的次要目标（hasSecondaryObject）必须恰好一个且为 IRI",
+          "path": "hasSecondaryObject",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "event_typed:CollisionRiskEvent": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 2,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "c_full": {
+      "triples": 21,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 2,
+        "formal_ran": false,
+        "p_codes": [
+          "P16",
+          "P18"
+        ]
+      },
+      {
+        "k": 1,
+        "n_violations": 2,
+        "formal_ran": false,
+        "p_codes": [
+          "P16",
+          "P18"
+        ],
+        "n_instructions": 2
+      },
+      {
+        "k": 2,
+        "n_violations": 2,
+        "formal_ran": false,
+        "p_codes": [
+          "P16",
+          "P18"
+        ],
+        "n_instructions": 2
+      },
+      {
+        "k": 3,
+        "n_violations": 2,
+        "formal_ran": false,
+        "p_codes": [
+          "P16",
+          "P18"
+        ],
+        "n_instructions": 2
+      },
+      {
+        "k": "prune",
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 因果证据无机制词支撑删除: c1 quote='However, at that time the ISS was already under thruster con'",
+      "L1 悬空对象引用删除: c0_e1.hasPrimaryObject ['unknown']",
+      "L1 悬空对象引用删除: c0_e1.hasSecondaryObject ['unknown']",
+      "L1 悬空对象引用删除: c0_e1.occursInOrbit ['unknown_orbit']",
+      "L1 悬空对象引用删除: c0_e1.involvesObject ['unknown_object']",
+      "L1 非法数值移除: c0_e1.hasPredictedMissDistance=None",
+      "L1 非法数值移除: c0_e1.hasCombinedHardBodyRadius=None",
+      "L1 数值无原文出处删除: c0_e1.hasCollisionProbability=0",
+      "L2 轮次: targets=['c0_e1'] finish=stop 3.5s patched=OK",
+      "L1 悬空对象引用删除: c0_e1.hasPrimaryObject ['https://w3id.org/tc-sssao/inst/ssee_00871/c0_e1']",
+      "L2 轮次: targets=['c0_e1'] finish=stop 3.3s patched=OK",
+      "L1 悬空对象引用删除: c0_e1.hasPrimaryObject ['https://w3id.org/tc-sssao/inst/ssee_00871/c0_e1']",
+      "L2 轮次: targets=['c0_e1'] finish=stop 3.3s patched=OK",
+      "L1 悬空对象引用删除: c0_e1.hasPrimaryObject ['https://w3id.org/tc-sssao/inst/ssee_00871/c0_e1']",
+      "确定性裁剪: 删因果 [] 删事件 ['c0_e1']; 事件 2→1, 因果 0→0"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c1_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "obj_norad_25544",
+            "hasManeuverType": "attitude control",
+            "affectsObject": "obj_norad_25544",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z",
+            "hasStartTime": "2023-01-01T00:00:00Z",
+            "hasEndTime": "2023-01-01T00:00:00Z",
+            "occursInOrbit": "obj_norad_25544"
+          },
+          "evidence_quote": "However, at that time the ISS was already under thruster control for attitude which could perturb the trajectory, making the risk unknown."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_25544",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 92.93
+          }
+        },
+        {
+          "local_id": "obj_norad_25544",
+          "class": "Payload",
+          "slots": {
+            "hasObjectName": "ISS (ZARYA)",
+            "hasOrbit": "orbit_norad_25544",
+            "hasObjectID": "1998-067A"
+          },
+          "_linked": {
+            "norad": 25544,
+            "method": "alias",
+            "satcat_name": "ISS (ZARYA)",
+            "object_type": "PAY",
+            "launch_date": "1998-11-20"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

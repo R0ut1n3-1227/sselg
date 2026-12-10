@@ -1,0 +1,546 @@
+{
+  "text_id": "ssee_01099",
+  "issue": "ODQNv29i2",
+  "page": 1,
+  "split": "dev",
+  "tags": [
+    "OrbitManeuverEvent",
+    "FragmentationEvent",
+    "TrackingEvent",
+    "DebrisRiskEvent",
+    "ResponseMeasure"
+  ],
+  "text": "Python Scripting API for the Debris Assessment Software 2 Recovered SpaceX Dragon Trunk Reentry Fragment Study 4 Meeting Reports 6 Conference Abstracts 7 Upcoming Meetings 8 Space Missions and Satellite Box Score 9 Volume 29, Issue 2 May 2025 N A S A O R B ITAL DEBRIS PROGR A M O F F I C E M E A S U R E MENTS MODELING M I T I G A T I O N ISS Maneuvers Twice to Avoid Debris The International Space Station (ISS) conducted two Pre-planned Debris Avoid­ ance Maneuvers (PDAMs) to mitigate high-risk conjunctions with two different fragmentation debris in November 2024. The first PDAM took place at 3:24 GMT on 19 November 2024. The avoided object (International Designator 1995015FU, U.S. Satellite Catalog Number 40680) was a fragment generated from the accidental explosion of a Defense Meteorological Satellite Program (DMSP) 5D-2 F13 spacecraft in 2015 (ODQN, vol. 19, issue 2, April 2015, pp. 1-2). Less than a week later, at 3:30 GMT on 25 November 2024, the ISS conducted another PDAM. The target this time was a different fragment (International Designator 1999-025AEN, U.S. Satellite Catalog Number 30423), which was generated from the Fengyun-1C (FY-1C) antisatellite test conducted by China in 2007 (ODQN, vol. 11, issue 2, April 2007, pp. 2-3). These two PDAMs increased the total number of collision avoidance maneuvers conducted by the ISS to mitigate high-risk conjunctions with objects tracked by the Space Surveillance Network (SSN) to a total of 40 since 1999.",
+  "link_details": [
+    {
+      "mention": "International Space Station (ISS)",
+      "old_id": "c1_o1",
+      "method": "alias",
+      "norad": 25544,
+      "cospar": "1998-067A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=92.93min",
+      "global_id": "obj_norad_25544"
+    },
+    {
+      "mention": "c2_o1",
+      "old_id": "c2_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "c2_o2",
+      "old_id": "c2_o2",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "1995015FU",
+      "old_id": "c3_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "40680",
+      "old_id": "c3_o2",
+      "method": "norad",
+      "norad": 40680,
+      "cospar": "1995-015FU",
+      "class": "SpaceDebris",
+      "orbit": "SSO/LowEarthOrbit/T=92.16min",
+      "global_id": "obj_norad_40680"
+    },
+    {
+      "mention": "1999-025AEN",
+      "old_id": "c4_o2",
+      "method": "cospar",
+      "norad": 30423,
+      "cospar": "1999-025AEN",
+      "class": "SpaceObject→SpaceDebris",
+      "orbit": "SSO/LowEarthOrbit/T=90.42min",
+      "global_id": "obj_norad_30423"
+    },
+    {
+      "mention": "30423",
+      "old_id": "c5_o1",
+      "method": "norad",
+      "norad": 30423,
+      "merged_into": "obj_norad_30423"
+    },
+    {
+      "mention": "c5_o2",
+      "old_id": "c5_o2",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "ISS",
+      "old_id": "c5_o4",
+      "method": "alias",
+      "norad": 25544,
+      "merged_into": "obj_norad_25544"
+    },
+    {
+      "mention": "(清理未引用占位轨道 ×1)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 6,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 62,
+        "latency_s": 1.15
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 430,
+        "latency_s": 7.95
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 463,
+        "latency_s": 8.29
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 388,
+        "latency_s": 7.15
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 313,
+        "latency_s": 5.45
+      },
+      {
+        "chunk": 5,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 757,
+        "latency_s": 13.6
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 2,
+      "tok": 266,
+      "latency_s": 5.28
+    }
+  },
+  "repair": {
+    "text_id": "ssee_01099",
+    "b_v1": {
+      "triples": 169,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 1,
+      "violations_by_shape": {
+        "CauseBeforeEffectShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "CauseBeforeEffectShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_01099/c2_e1",
+          "message": "原因事件的发生时间晚于结果事件",
+          "path": null,
+          "value": "https://w3id.org/tc-sssao/inst/ssee_01099/c2_e1",
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {
+        "precedesEvent": 15,
+        "followsEvent": 15,
+        "overlapsWithEvent": 2,
+        "causesEvent": 2
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 3,
+        "entity_typed:Payload": 1,
+        "entity_typed:SpaceObject": 3,
+        "entity_typed:Satellite": 1,
+        "entity_typed:SpaceDebris": 2,
+        "entity_typed:Orbit": 3,
+        "event_typed:OrbitManeuverEvent": 4,
+        "event_typed:CollisionRiskEvent": 3,
+        "provenance:ObservationData": 7,
+        "provenance:AssessmentData": 3,
+        "causal_typed:InhibitingCausalAssertion": 2
+      }
+    },
+    "c_l1": {
+      "triples": 171,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 1,
+      "violations_by_shape": {
+        "CauseBeforeEffectShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "CauseBeforeEffectShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_01099/c2_e1",
+          "message": "原因事件的发生时间晚于结果事件",
+          "path": null,
+          "value": "https://w3id.org/tc-sssao/inst/ssee_01099/c2_e1",
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {
+        "precedesEvent": 15,
+        "followsEvent": 15,
+        "overlapsWithEvent": 2,
+        "causesEvent": 2
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 3,
+        "entity_typed:Payload": 1,
+        "entity_typed:SpaceObject": 3,
+        "entity_typed:Satellite": 1,
+        "entity_typed:SpaceDebris": 2,
+        "entity_typed:Orbit": 3,
+        "event_typed:OrbitManeuverEvent": 4,
+        "event_typed:CollisionRiskEvent": 3,
+        "provenance:ObservationData": 7,
+        "provenance:AssessmentData": 3,
+        "causal_typed:InhibitingCausalAssertion": 2
+      }
+    },
+    "c_full": {
+      "triples": 161,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 15,
+        "followsEvent": 15,
+        "overlapsWithEvent": 2,
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 3,
+        "entity_typed:Payload": 1,
+        "entity_typed:SpaceObject": 3,
+        "entity_typed:Satellite": 1,
+        "entity_typed:SpaceDebris": 2,
+        "entity_typed:Orbit": 3,
+        "event_typed:OrbitManeuverEvent": 4,
+        "event_typed:CollisionRiskEvent": 3,
+        "provenance:ObservationData": 7,
+        "provenance:AssessmentData": 3,
+        "causal_typed:InhibitingCausalAssertion": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 1,
+        "formal_ran": true,
+        "p_codes": []
+      },
+      {
+        "k": 1,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": [],
+        "n_instructions": 1
+      }
+    ],
+    "repair_log": [
+      "L1 因果证据锚定放宽(端点证据含机制词): c1",
+      "L1 因果证据锚定放宽(端点证据含机制词): c2",
+      "L1 补齐 affectsObject: c2_e1",
+      "L1 补齐 affectsObject: c5_e2",
+      "L1 非法数值移除: c2_e2.hasCollisionProbability=None",
+      "L1 非法数值移除: c2_e2.hasPredictedMissDistance=None",
+      "L1 非法数值移除: c2_e2.hasCombinedHardBodyRadius=None",
+      "L1 非法数值移除: c3_e1.hasCollisionProbability=None",
+      "L1 非法数值移除: c3_e1.hasPredictedMissDistance=None",
+      "L1 非法数值移除: c3_e1.hasCombinedHardBodyRadius=None",
+      "L1 非法数值移除: c5_e1.hasCollisionProbability=None",
+      "L1 非法数值移除: c5_e1.hasPredictedMissDistance=None",
+      "L1 非法数值移除: c5_e1.hasCombinedHardBodyRadius=None",
+      "L2 轮次: targets=['c1'] finish=stop 2.7s patched=OK",
+      "L2 删除不成立因果: c1",
+      "L1 因果证据锚定放宽(端点证据含机制词): c2"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c1_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "obj_norad_25544",
+            "hasManeuverType": "Avoidance",
+            "affectsObject": "obj_norad_25544",
+            "hasOccurrenceTime": "2025-05-02T00:00:00Z",
+            "hasStartTime": "2025-05-02T00:00:00Z",
+            "hasEndTime": "2025-05-02T00:00:00Z",
+            "occursInOrbit": "obj_norad_25544"
+          },
+          "evidence_quote": "The International Space Station (ISS) conducted two Pre-planned Debris Avoidance Maneuvers."
+        },
+        {
+          "local_id": "c2_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "c2_o1",
+            "hasManeuverType": "PDAM",
+            "hasOccurrenceTime": "2024-11-19T03:24:00Z",
+            "hasStartTime": "2024-11-19T03:24:00Z",
+            "hasEndTime": "2024-11-19T03:24:00Z",
+            "involvesObject": "c2_o1",
+            "occursInOrbit": "c2_o1",
+            "affectsObject": "c2_o1"
+          },
+          "evidence_quote": "The first PDAM took place at 3:24 GMT on 19 November 2024."
+        },
+        {
+          "local_id": "c2_e2",
+          "class": "CollisionRiskEvent",
+          "slots": {
+            "hasOccurrenceTime": "2024-11-01T00:00:00Z",
+            "hasPrimaryObject": "c2_o1",
+            "hasSecondaryObject": "c2_o2",
+            "hasSpatialRelationship": "high-risk conjunction",
+            "involvesObject": "c2_o1",
+            "occursInOrbit": "c2_o1"
+          },
+          "evidence_quote": "ance Maneuvers (PDAMs) to mitigate high-risk conjunctions with two different fragmentation debris in November 2024."
+        },
+        {
+          "local_id": "c3_e1",
+          "class": "CollisionRiskEvent",
+          "slots": {
+            "hasEncounterID": "1995015FU",
+            "hasPrimaryObject": "c3_o1",
+            "hasSecondaryObject": "obj_norad_40680",
+            "hasSpatialRelationship": "avoided",
+            "occursInOrbit": "c3_o3"
+          },
+          "evidence_quote": "The avoided object (International Designator 1995015FU, U.S. Satellite Catalog Number 40680) was a fragment generated from the accidental explosion of a Defense Meteorological Satellite Program (DMSP) 5D-2 F13 spacecraft in 2015"
+        },
+        {
+          "local_id": "c4_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "c4_o1",
+            "hasManeuverType": "PDAM",
+            "affectsObject": "obj_norad_30423",
+            "hasEndTime": "2024-11-25T03:30:00Z",
+            "hasOccurrenceTime": "2024-11-25T03:30:00Z",
+            "hasStartTime": "2024-11-25T03:30:00Z",
+            "occursInOrbit": "c4_o1"
+          },
+          "evidence_quote": "Less than a week later, at 3:30 GMT on 25 November 2024, the ISS conducted another PDAM."
+        },
+        {
+          "local_id": "c5_e1",
+          "class": "CollisionRiskEvent",
+          "slots": {
+            "hasOccurrenceTime": "2007-04-01T00:00:00Z",
+            "hasEndTime": "2007-04-01T00:00:00Z",
+            "hasStartTime": "2007-04-01T00:00:00Z",
+            "hasPrimaryObject": "obj_norad_30423",
+            "hasSecondaryObject": "c5_o2",
+            "hasSpatialRelationship": "conjunction",
+            "hasEncounterID": "FY-1C antisatellite test",
+            "occursInOrbit": "c5_o3",
+            "involvesObject": "obj_norad_30423"
+          },
+          "evidence_quote": "Fengyun-1C (FY-1C) antisatellite test conducted by China in 2007"
+        },
+        {
+          "local_id": "c5_e2",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "hasOccurrenceTime": "1999-01-01T00:00:00Z",
+            "hasEndTime": "2023-01-01T00:00:00Z",
+            "hasStartTime": "1999-01-01T00:00:00Z",
+            "changesOrbit": "c5_o3",
+            "hasManeuverType": "collision avoidance",
+            "occursInOrbit": "c5_o3",
+            "involvesObject": "obj_norad_25544",
+            "affectsObject": "obj_norad_25544"
+          },
+          "evidence_quote": "These two PDAMs increased the total number of collision avoidance maneuvers conducted by the ISS to mitigate high-risk conjunctions with objects tracked by the Space Surveillance Network (SSN) to a total of 40 since 1999."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_25544",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 92.93
+          }
+        },
+        {
+          "local_id": "obj_norad_25544",
+          "class": "Payload",
+          "slots": {
+            "hasObjectName": "ISS (ZARYA)",
+            "hasOrbit": "orbit_norad_25544",
+            "hasObjectID": "1998-067A"
+          },
+          "_linked": {
+            "norad": 25544,
+            "method": "alias",
+            "satcat_name": "ISS (ZARYA)",
+            "object_type": "PAY",
+            "launch_date": "1998-11-20"
+          }
+        },
+        {
+          "local_id": "c2_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasOrbit": "c2_o1"
+          }
+        },
+        {
+          "local_id": "c2_o2",
+          "class": "SpaceObject",
+          "slots": {
+            "hasOrbit": "c2_o1"
+          }
+        },
+        {
+          "local_id": "c3_o1",
+          "class": "Satellite",
+          "slots": {
+            "hasObjectID": "1995015FU",
+            "hasObjectName": "Defense Meteorological Satellite Program (DMSP) 5D-2 F13",
+            "hasLaunchCountry": "U.S.",
+            "hasOrbit": "c3_o3"
+          }
+        },
+        {
+          "local_id": "orbit_norad_40680",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 92.16
+          }
+        },
+        {
+          "local_id": "obj_norad_40680",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasObjectID": "1995-015FU",
+            "hasLaunchCountry": "U.S.",
+            "hasObjectName": "DMSP 5D-2 F13 DEB",
+            "hasOrbit": "orbit_norad_40680"
+          },
+          "_linked": {
+            "norad": 40680,
+            "method": "norad",
+            "satcat_name": "DMSP 5D-2 F13 DEB",
+            "object_type": "DEB",
+            "launch_date": "1995-03-24"
+          }
+        },
+        {
+          "local_id": "c3_o3",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c4_o1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "orbit_norad_30423",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 90.42
+          }
+        },
+        {
+          "local_id": "obj_norad_30423",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasObjectID": "1999-025AEN",
+            "hasLaunchCountry": "U.S.",
+            "hasObjectName": "FENGYUN 1C DEB",
+            "hasOrbit": "orbit_norad_30423"
+          },
+          "_linked": {
+            "norad": 30423,
+            "method": "cospar",
+            "satcat_name": "FENGYUN 1C DEB",
+            "object_type": "DEB",
+            "launch_date": "1999-05-10"
+          }
+        },
+        {
+          "local_id": "c5_o2",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": null,
+            "hasObjectName": null,
+            "hasLaunchCountry": null,
+            "hasOrbit": "c5_o3",
+            "hasSize": null,
+            "hasMass": null
+          }
+        },
+        {
+          "local_id": "c5_o3",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": [
+        {
+          "local_id": "c2",
+          "class": "InhibitingCausalAssertion",
+          "cause": "c4_e1",
+          "effect": "c3_e1",
+          "slots": {
+            "hasCausalMechanism": "The second PDAM mitigated the high-risk conjunction with the second fragmentation debris.",
+            "hasCausalConfidence": 0.9
+          },
+          "evidence_quote": "Less than a week later, at 3:30 GMT on 25 November 2024, the ISS conducted another PDAM."
+        }
+      ]
+    }
+  }
+}

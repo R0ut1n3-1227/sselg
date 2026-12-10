@@ -1,0 +1,213 @@
+{
+  "text_id": "ssee_00220",
+  "issue": "ODQNv26i1",
+  "page": 1,
+  "split": "test",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent",
+    "TrackingEvent"
+  ],
+  "text": "The outcome of the ASAT test was a catastrophic destruction of Cosmos 1408. The 18th Space Control Squadron (18 SPCS) of the U.S. Space Force, using the global Space Surveillance Network (SSN), identified more than 1500 pieces of large, trackable fragments associated with the breakup of Cosmos 1408 shortly after the event. As of 7 March 2022, 1604 Cosmos 1408 fragments with unique identifications and orbital element histories have been added to the U.S. Satellite Catalog [1]. More tracked Cosmos 1408 fragments are expected to be added to the catalog in the coming weeks and months.",
+  "link_details": [
+    {
+      "mention": "Cosmos 1408",
+      "old_id": "c0_o1",
+      "method": "name",
+      "norad": 13552,
+      "cospar": "1982-092A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=87.4min",
+      "global_id": "obj_norad_13552"
+    },
+    {
+      "mention": "Cosmos 1408",
+      "old_id": "c1_o1",
+      "method": "name",
+      "norad": 13552,
+      "merged_into": "obj_norad_13552"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 295,
+        "latency_s": 5.19
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 341,
+        "latency_s": 6.22
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 1,
+      "tok": 140,
+      "latency_s": 2.68
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00220",
+    "b_v1": {
+      "triples": 48,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1,
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 2,
+        "event_typed:FragmentationEvent": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 2,
+        "causal_typed:DirectCausalAssertion": 1
+      }
+    },
+    "c_l1": {
+      "triples": 38,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 2,
+        "event_typed:FragmentationEvent": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_full": {
+      "triples": 38,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 2,
+        "event_typed:FragmentationEvent": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 2
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 因果证据无机制词支撑删除: c1 quote='The outcome of the ASAT test was a catastrophic destruction '"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_13552",
+            "hasEndTime": "2022-01-15T00:00:00Z",
+            "hasEventID": "ASAT_test_Cosmos_1408",
+            "hasOccurrenceTime": "2022-01-15T00:00:00Z",
+            "hasStartTime": "2022-01-15T00:00:00Z",
+            "occursInOrbit": "c0_o_orbit"
+          },
+          "evidence_quote": "The outcome of the ASAT test was a catastrophic destruction of Cosmos 1408."
+        },
+        {
+          "local_id": "c1_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "affectsObject": "obj_norad_13552",
+            "hasEndTime": "2022-03-07T00:00:00Z",
+            "hasEventID": "fragment_detection_cosmos_1408",
+            "hasOccurrenceTime": "2022-03-07T00:00:00Z",
+            "hasStartTime": "2022-03-07T00:00:00Z",
+            "involvesObject": "obj_norad_13552",
+            "occursInOrbit": "c1_o1_orbit"
+          },
+          "evidence_quote": "As of 7 March 2022, 1604 Cosmos 1408 fragments with unique identifications and orbital element histories have been added to the U.S. Satellite Catalog [1]"
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_13552",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 87.4
+          }
+        },
+        {
+          "local_id": "obj_norad_13552",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "1982-092A",
+            "hasOrbit": "orbit_norad_13552",
+            "hasObjectName": "COSMOS 1408"
+          },
+          "_linked": {
+            "norad": 13552,
+            "method": "name",
+            "satcat_name": "COSMOS 1408",
+            "object_type": "PAY",
+            "launch_date": "1982-09-16"
+          }
+        },
+        {
+          "local_id": "c0_o_orbit",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c1_o1_orbit",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

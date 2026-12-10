@@ -1,0 +1,240 @@
+{
+  "text_id": "ssee_00574",
+  "issue": "ODQNv25i4",
+  "page": 8,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent",
+    "TrackingEvent",
+    "ApproachEvent",
+    "CollisionRiskEvent"
+  ],
+  "text": "DOD personnel presented the Space Surveillance Telescope (SST) status as it proceeds toward initial operating capability. Located in Australia, the SST is anticipated to become operational in late 2022.An update on the satellite catalog transition process to nine-digit catalog numbers was provided by the USSF. Increases in launch traffic and satellite deployments, particularly large constellations, have necessitated transitioning to a nine-digit catalog sooner as the prior five-digit satellite numbers are being assigned at a higher rate in recent years.The USSF then delivered an overview on radar cross section processing updates within the SSN and its uses in sensor tasking and size estimation for conjunction assessment reporting.The final DOD presentation reviewed the recent collision between YunHai 1-02 (International Designator 2019-063A, Catalog number 44547) and SL-16 debris (International Designator 1996-051Q, Catalog number 48078).A breakup forYunHai 1-02 is covered in this issue on p. 1 and was reported in a previous issue (ODQN, vol. 25, issue 2, June 2021, p. 1).",
+  "link_details": [
+    {
+      "mention": "2019-063A",
+      "old_id": "c2_o1",
+      "method": "cospar",
+      "norad": 44547,
+      "cospar": "2019-063A",
+      "class": "Satellite→Payload",
+      "orbit": "SSO/LowEarthOrbit/T=100.52min",
+      "global_id": "obj_norad_44547"
+    },
+    {
+      "mention": "1996-051Q",
+      "old_id": "c2_o2",
+      "method": "cospar",
+      "norad": 48078,
+      "cospar": "1996-051Q",
+      "class": "SpaceDebris",
+      "orbit": "LEO/LowEarthOrbit/T=101.8min",
+      "global_id": "obj_norad_48078"
+    },
+    {
+      "mention": "(清理未引用占位轨道 ×1)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 261,
+        "latency_s": 4.67
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 70,
+        "latency_s": 1.33
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 502,
+        "latency_s": 9.02
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 99,
+        "latency_s": 1.97
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00574",
+    "b_v1": {
+      "triples": 35,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ObservationSystem": 1,
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:Payload": 1,
+        "unknown_slot:hasCatalogNumber": 2,
+        "entity_typed:SpaceDebris": 1,
+        "event_typed:CollisionRiskEvent": 1,
+        "provenance:ObservationData": 1,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 35,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ObservationSystem": 1,
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:Payload": 1,
+        "unknown_slot:hasCatalogNumber": 2,
+        "entity_typed:SpaceDebris": 1,
+        "event_typed:CollisionRiskEvent": 1,
+        "provenance:ObservationData": 1,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "c_full": {
+      "triples": 35,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ObservationSystem": 1,
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:Payload": 1,
+        "unknown_slot:hasCatalogNumber": 2,
+        "entity_typed:SpaceDebris": 1,
+        "event_typed:CollisionRiskEvent": 1,
+        "provenance:ObservationData": 1,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 非法数值移除: c2_e1.hasCollisionProbability=None",
+      "L1 非法数值移除: c2_e1.hasPredictedMissDistance=None",
+      "L1 非法数值移除: c2_e1.hasCombinedHardBodyRadius=None",
+      "L1 观测系统数据挂载: c0_sst.generatesData→data_c2_e1（原值 ['data1']）"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c2_e1",
+          "class": "CollisionRiskEvent",
+          "slots": {
+            "hasOccurrenceTime": "2020-01-20T00:00:00Z",
+            "hasStartTime": "2020-01-20T00:00:00Z",
+            "hasEndTime": "2020-01-20T00:00:00Z",
+            "hasPrimaryObject": "obj_norad_44547",
+            "hasSecondaryObject": "obj_norad_48078",
+            "hasSpatialRelationship": "collision",
+            "hasEncounterID": "YunHai1-02_SL-16_debris_collision_2020"
+          },
+          "evidence_quote": "The final DOD presentation reviewed the recent collision between YunHai 1-02 (International Designator 2019-063A, Catalog number 44547) and SL-16 debris (International Designator 1996-051Q, Catalog number 48078)"
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_sst",
+          "class": "ObservationSystem",
+          "slots": {
+            "generatesData": "data_c2_e1",
+            "hasLocation": "Australia"
+          }
+        },
+        {
+          "local_id": "orbit_norad_44547",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 100.52
+          }
+        },
+        {
+          "local_id": "obj_norad_44547",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2019-063A",
+            "hasObjectName": "YUNHAI-1 02",
+            "hasCatalogNumber": "44547",
+            "hasOrbit": "orbit_norad_44547"
+          },
+          "_linked": {
+            "norad": 44547,
+            "method": "cospar",
+            "satcat_name": "YUNHAI-1 02",
+            "object_type": "PAY",
+            "launch_date": "2019-09-25"
+          }
+        },
+        {
+          "local_id": "orbit_norad_48078",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 101.8
+          }
+        },
+        {
+          "local_id": "obj_norad_48078",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasObjectID": "1996-051Q",
+            "hasObjectName": "SL-16 DEB",
+            "hasCatalogNumber": "48078",
+            "hasOrbit": "orbit_norad_48078"
+          },
+          "_linked": {
+            "norad": 48078,
+            "method": "cospar",
+            "satcat_name": "SL-16 DEB",
+            "object_type": "DEB",
+            "launch_date": "1996-09-04"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

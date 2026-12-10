@@ -1,0 +1,17 @@
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix tc: <https://w3id.org/tc-sssao#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv27i4_p04/e1> a tc:DetectionEvent ;
+    tc:detectedFromData <https://w3id.org/tc-sssao/inst/ODQNv27i4_p04/data_e1> ;
+    tc:hasOccurrenceTime "2022" ;
+    tc:supportedByData <https://w3id.org/tc-sssao/inst/ODQNv27i4_p04/data_e1> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv27i4_p04/o1> a tc:Satellite ;
+    tc:hasObjectName "HUSIR"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv27i4_p04/data_e1> a tc:ObservationData ;
+    rdfs:comment "Figure 1 shows a plot of orbit altitude versus SEM size for objects detected in CY2022 with curves representing the altitude-dependent completeness sizes – that is, the lower bounds for which we are able to see 90%, 95%, and 99% of objects larger than those cut-off sizes."^^xsd:string ;
+    tc:hasDataID "ODQNv27i4_p04/e1/provenance"^^xsd:string ;
+    tc:hasDataSource "ODQNv27i4_p04"^^xsd:string .
+

@@ -1,0 +1,78 @@
+{
+  "text_id": "ssee_00085",
+  "issue": "ODQNv22i2",
+  "page": 8,
+  "split": "train",
+  "tags": [
+    "TrackingEvent"
+  ],
+  "text": "SATELLITE BOX SCORE (as of 04 April 2018, cataloged by the U.S. SPACE SURVEILLANCE NETWORK) Country/ Organization Payloads* Rocket Bodies & Debris Total CHINA 289 3603 3892 CIS 1519 4995 6514 ESA 81 55 136 FRANCE 64 482 546 INDIA 88 117 205 JAPAN 172 106 278 USA 1670 4685 6355 OTHER 883 113 996 TOTAL 4766 14156 18922 Technical Editor PhillipAnz-Meador, Ph.D.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 1,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 61,
+        "latency_s": 1.22
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00085",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

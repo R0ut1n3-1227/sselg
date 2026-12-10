@@ -1,0 +1,240 @@
+{
+  "text_id": "ssee_00484",
+  "issue": "ODQNv18i3",
+  "page": 2,
+  "split": "test",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent"
+  ],
+  "text": "Finally, on 4 June at approximately 02:38 UT, a provisional breakup of a Titan 3C Transtage rocket body (SSN# 3692, International Designator 1969-013B) occurred more than 45 years after its launch (rocket body is shown in Figure 2). The breakup has reportedly produced about five fragments. The parent body was in a near geosynchronous orbit of 35,970 x 37,130 km and 8.7° inclination. This is the fourth breakup of this class of rocket body. Two of the breakups occurred within a day of their launch, SSN# 1822 (1965-082DM) and SSN# 1863 (1965-108A).",
+  "link_details": [
+    {
+      "mention": "1969-013B",
+      "old_id": "c0_o1",
+      "method": "cospar",
+      "norad": 3692,
+      "cospar": "1969-013B",
+      "class": "RocketBody",
+      "orbit": "MEO/EarthOrbit/T=1476.37min",
+      "global_id": "obj_norad_3692"
+    },
+    {
+      "mention": "1965-082DM",
+      "old_id": "c1_o1",
+      "method": "cospar",
+      "norad": 1822,
+      "cospar": "1965-082DM",
+      "class": "RocketBody",
+      "orbit": "LEO/LowEarthOrbit/T=87.75min",
+      "global_id": "obj_norad_1822"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 386,
+        "latency_s": 6.93
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 319,
+        "latency_s": 5.79
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 0,
+      "tok": 136,
+      "latency_s": 2.66
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00484",
+    "b_v1": {
+      "triples": 48,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:EarthOrbit": 1,
+        "entity_typed:RocketBody": 2,
+        "entity_typed:Orbit": 2,
+        "entity_typed:LowEarthOrbit": 1,
+        "event_typed:FragmentationEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_l1": {
+      "triples": 48,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:EarthOrbit": 1,
+        "entity_typed:RocketBody": 2,
+        "entity_typed:Orbit": 2,
+        "entity_typed:LowEarthOrbit": 1,
+        "event_typed:FragmentationEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_full": {
+      "triples": 48,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:EarthOrbit": 1,
+        "entity_typed:RocketBody": 2,
+        "entity_typed:Orbit": 2,
+        "entity_typed:LowEarthOrbit": 1,
+        "event_typed:FragmentationEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_3692",
+            "hasEndTime": "2023-06-04T02:38:00Z",
+            "hasEventID": "fragmentation_2023_06_04",
+            "hasOccurrenceTime": "2023-06-04T02:38:00Z",
+            "hasStartTime": "2023-06-04T02:38:00Z",
+            "involvesObject": "obj_norad_3692",
+            "occursInOrbit": "c0_o2"
+          },
+          "evidence_quote": "Finally, on 4 June at approximately 02:38 UT, a provisional breakup of a Titan 3C Transtage rocket body (SSN# 3692, International Designator 1969-013B) occurred more than 45 years after its launch (rocket body is shown in Figure 2)."
+        },
+        {
+          "local_id": "c1_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_1822",
+            "hasEndTime": "2023-01-01T00:00:00Z",
+            "hasEventID": "fragmentation_event_1",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z",
+            "hasStartTime": "2023-01-01T00:00:00Z",
+            "occursInOrbit": "c1_o2"
+          },
+          "evidence_quote": "The breakup has reportedly produced about five fragments."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_3692",
+          "class": "EarthOrbit",
+          "slots": {
+            "hasOrbitType": "MEO",
+            "hasOrbitalPeriod": 1476.37
+          }
+        },
+        {
+          "local_id": "obj_norad_3692",
+          "class": "RocketBody",
+          "slots": {
+            "hasLaunchCountry": "USA",
+            "hasObjectID": "1969-013B",
+            "hasObjectName": "TITAN 3C TRANSTAGE R/B",
+            "hasOrbit": "orbit_norad_3692"
+          },
+          "_linked": {
+            "norad": 3692,
+            "method": "cospar",
+            "satcat_name": "TITAN 3C TRANSTAGE R/B",
+            "object_type": "R/B",
+            "launch_date": "1969-02-09"
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "orbit_norad_1822",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 87.75
+          }
+        },
+        {
+          "local_id": "obj_norad_1822",
+          "class": "RocketBody",
+          "slots": {
+            "hasLaunchCountry": "Unknown",
+            "hasMass": null,
+            "hasObjectID": "1965-082DM",
+            "hasObjectName": "TITAN 3C TRANSTAGE R/B",
+            "hasOperatorName": "Unknown",
+            "hasOrbit": "orbit_norad_1822",
+            "hasSize": null
+          },
+          "_linked": {
+            "norad": 1822,
+            "method": "cospar",
+            "satcat_name": "TITAN 3C TRANSTAGE R/B",
+            "object_type": "R/B",
+            "launch_date": "1965-10-15"
+          }
+        },
+        {
+          "local_id": "c1_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "GEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

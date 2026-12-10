@@ -1,0 +1,461 @@
+{
+  "text_id": "ssee_00895",
+  "issue": "ODQNv26i1",
+  "page": 10,
+  "split": "dev",
+  "tags": [
+    "TrackingEvent"
+  ],
+  "text": "97.4 2021-118A STPSAT-6 US 35784 35789 0.0 0 1 1 2021-118B LDPE-1 US 35961 35990 0.1 2021-119A SOYUZ MS-20 CIS 417 423 51.6 0 1 0 2021-120A GLOBAL-17 US 427 436 42.0 0 2 1 2021-120B GLOBAL-16 US 424 436 42.0 2021-121A IXPE US 588 603 0.2 0 0 0 2021-122A SHIJIAN 6 05A (SJ-6 05A) PRC 455 473 97.4 0 1 2 2021-122B SHIJIAN 6 05B (SJ-6 05B) PRC 455 473 97.4 2021-123A OBJECT A CIS EN ROUTETO GEO 0 1 1 2021-123B OBJECT B CIS EN ROUTETO GEO 2021-124A TIANLIAN 2-02 PRC 35776 35796 2.9 0 1 0 2021-125A STARLINK-3317 US 349 351 53.2 51 0 4 2021-126A TURKSAT 5B TURK EN ROUTETO GEO 0 1 0 2021-127A DRAGON CRS-24 US 413 423 51.7 0 0 0 2021-128A INMARSAT 6-F1 IM EN ROUTETO GEO 0 1 0 2021-129A SHIYAN 12 01 (SY-12 01) PRC 35821 35831 0.5 0 1 1 2021-129B SHIYAN 12 02 (SY-12 02) PRC 35821 35831 0.5 2021-130A JWST ESA HELIOCENTRIC 2021-131A ZY-1 02E PRC 773 775 98.6 0 1 1 2021-131B XW-3 (CAS 9) PRC 761 767 98.6 2021-132A ONEWEB-0389 UK 495 523 87.3 35 0 0 2021-133A IPM 3/PERSEY CIS 108 118 63.4 0 0 3 2021-134A OBJECT A PRC 482 500 89.0 0 0 0 2021-134B OBJECT B PRC 482 500 89.0 2021-135A TJS-9 PRC 35773 35801 0.1 0 1 0 (as of 4 February 2022, cataloged by the U.S. SPACE SURVEILLANCE NETWORK)",
+  "link_details": [
+    {
+      "mention": "2021-129B",
+      "old_id": "c3_o1",
+      "method": "cospar",
+      "norad": 50322,
+      "cospar": "2021-129B",
+      "class": "SpaceObject→Payload",
+      "orbit": "GEO/EarthOrbit/T=1438.09min",
+      "global_id": "obj_norad_50322"
+    },
+    {
+      "mention": "2021-130A",
+      "old_id": "c3_o2",
+      "method": "cospar",
+      "norad": 50463,
+      "cospar": "2021-130A",
+      "class": "SpaceObject→Payload",
+      "orbit": "?/Orbit/T=?min",
+      "global_id": "obj_norad_50463"
+    },
+    {
+      "mention": "2021-131A",
+      "old_id": "c3_o3",
+      "method": "cospar",
+      "norad": 50465,
+      "cospar": "2021-131A",
+      "class": "SpaceObject→Payload",
+      "orbit": "SSO/LowEarthOrbit/T=100.32min",
+      "global_id": "obj_norad_50465"
+    },
+    {
+      "mention": "2021-131B",
+      "old_id": "c3_o4",
+      "method": "cospar",
+      "norad": 50466,
+      "cospar": "2021-131B",
+      "class": "SpaceObject→Payload",
+      "orbit": "SSO/LowEarthOrbit/T=99.9min",
+      "global_id": "obj_norad_50466"
+    },
+    {
+      "mention": "2021-132A",
+      "old_id": "c3_o5",
+      "method": "cospar",
+      "norad": 50469,
+      "cospar": "2021-132A",
+      "class": "SpaceObject→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=109.29min",
+      "global_id": "obj_norad_50469"
+    },
+    {
+      "mention": "2021-133A",
+      "old_id": "c3_o6",
+      "method": "cospar",
+      "norad": 50505,
+      "cospar": "2021-133A",
+      "class": "SpaceObject→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=86.74min",
+      "global_id": "obj_norad_50505"
+    },
+    {
+      "mention": "2021-134A",
+      "old_id": "c4_o1",
+      "method": "cospar",
+      "norad": 50572,
+      "cospar": "2021-134A",
+      "class": "SpaceObject→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=93.0min",
+      "global_id": "obj_norad_50572"
+    },
+    {
+      "mention": "2021-134B",
+      "old_id": "c4_o2",
+      "method": "cospar",
+      "norad": 50573,
+      "cospar": "2021-134B",
+      "class": "SpaceObject→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=93.0min",
+      "global_id": "obj_norad_50573"
+    },
+    {
+      "mention": "2021-135A",
+      "old_id": "c4_o3",
+      "method": "cospar",
+      "norad": 50574,
+      "cospar": "2021-135A",
+      "class": "SpaceObject→Payload",
+      "orbit": "GEO/EarthOrbit/T=1436.1min",
+      "global_id": "obj_norad_50574"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 92,
+        "latency_s": 1.71
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 68,
+        "latency_s": 1.45
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 73,
+        "latency_s": 1.4
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 636,
+        "latency_s": 11.64
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 554,
+        "latency_s": 10.0
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00895",
+    "b_v1": {
+      "triples": 81,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:EarthOrbit": 2,
+        "entity_typed:Payload": 9,
+        "entity_typed:Orbit": 1,
+        "entity_typed:LowEarthOrbit": 6
+      }
+    },
+    "c_l1": {
+      "triples": 81,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:EarthOrbit": 2,
+        "entity_typed:Payload": 9,
+        "entity_typed:Orbit": 1,
+        "entity_typed:LowEarthOrbit": 6
+      }
+    },
+    "c_full": {
+      "triples": 81,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:EarthOrbit": 2,
+        "entity_typed:Payload": 9,
+        "entity_typed:Orbit": 1,
+        "entity_typed:LowEarthOrbit": 6
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [
+        {
+          "local_id": "orbit_norad_50322",
+          "class": "EarthOrbit",
+          "slots": {
+            "hasOrbitType": "GEO",
+            "hasOrbitalPeriod": 1438.09
+          }
+        },
+        {
+          "local_id": "obj_norad_50322",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2021-129B",
+            "hasObjectName": "SHIYAN-12 02 (SY-12 02)",
+            "hasLaunchCountry": "PRC",
+            "hasMass": 35821,
+            "hasSize": 35831,
+            "hasOrbit": "orbit_norad_50322"
+          },
+          "_linked": {
+            "norad": 50322,
+            "method": "cospar",
+            "satcat_name": "SHIYAN-12 02 (SY-12 02)",
+            "object_type": "PAY",
+            "launch_date": "2021-12-23"
+          }
+        },
+        {
+          "local_id": "orbit_norad_50463",
+          "class": "Orbit",
+          "slots": {}
+        },
+        {
+          "local_id": "obj_norad_50463",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2021-130A",
+            "hasObjectName": "JWST",
+            "hasLaunchCountry": "ESA",
+            "hasSize": 0,
+            "hasMass": 0,
+            "hasOrbit": "orbit_norad_50463"
+          },
+          "_linked": {
+            "norad": 50463,
+            "method": "cospar",
+            "satcat_name": "JWST",
+            "object_type": "PAY",
+            "launch_date": "2021-12-25"
+          }
+        },
+        {
+          "local_id": "orbit_norad_50465",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 100.32
+          }
+        },
+        {
+          "local_id": "obj_norad_50465",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2021-131A",
+            "hasObjectName": "ZY-1 02E",
+            "hasLaunchCountry": "PRC",
+            "hasMass": 773,
+            "hasSize": 775,
+            "hasOrbit": "orbit_norad_50465"
+          },
+          "_linked": {
+            "norad": 50465,
+            "method": "cospar",
+            "satcat_name": "ZY-1 02E",
+            "object_type": "PAY",
+            "launch_date": "2021-12-26"
+          }
+        },
+        {
+          "local_id": "orbit_norad_50466",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 99.9
+          }
+        },
+        {
+          "local_id": "obj_norad_50466",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2021-131B",
+            "hasObjectName": "XW-3 (CAS-9)",
+            "hasLaunchCountry": "PRC",
+            "hasMass": 761,
+            "hasSize": 767,
+            "hasOrbit": "orbit_norad_50466"
+          },
+          "_linked": {
+            "norad": 50466,
+            "method": "cospar",
+            "satcat_name": "XW-3 (CAS-9)",
+            "object_type": "PAY",
+            "launch_date": "2021-12-26"
+          }
+        },
+        {
+          "local_id": "orbit_norad_50469",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 109.29
+          }
+        },
+        {
+          "local_id": "obj_norad_50469",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2021-132A",
+            "hasObjectName": "ONEWEB-0389",
+            "hasLaunchCountry": "UK",
+            "hasMass": 495,
+            "hasSize": 523,
+            "hasOrbit": "orbit_norad_50469"
+          },
+          "_linked": {
+            "norad": 50469,
+            "method": "cospar",
+            "satcat_name": "ONEWEB-0389",
+            "object_type": "PAY",
+            "launch_date": "2021-12-27"
+          }
+        },
+        {
+          "local_id": "orbit_norad_50505",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 86.74
+          }
+        },
+        {
+          "local_id": "obj_norad_50505",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2021-133A",
+            "hasObjectName": "IPM 3 & PERSEI",
+            "hasLaunchCountry": "",
+            "hasMass": 0,
+            "hasSize": 0,
+            "hasOrbit": "orbit_norad_50505"
+          },
+          "_linked": {
+            "norad": 50505,
+            "method": "cospar",
+            "satcat_name": "IPM 3 & PERSEI",
+            "object_type": "PAY",
+            "launch_date": "2021-12-27"
+          }
+        },
+        {
+          "local_id": "orbit_norad_50572",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 93.0
+          }
+        },
+        {
+          "local_id": "obj_norad_50572",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2021-134A",
+            "hasObjectName": "TIANHUI 4A",
+            "hasLaunchCountry": "PRC",
+            "hasMass": null,
+            "hasSize": null,
+            "hasOrbit": "orbit_norad_50572"
+          },
+          "_linked": {
+            "norad": 50572,
+            "method": "cospar",
+            "satcat_name": "TIANHUI 4A",
+            "object_type": "PAY",
+            "launch_date": "2021-12-29"
+          }
+        },
+        {
+          "local_id": "orbit_norad_50573",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 93.0
+          }
+        },
+        {
+          "local_id": "obj_norad_50573",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2021-134B",
+            "hasObjectName": "TIANHUI 4B",
+            "hasLaunchCountry": "PRC",
+            "hasMass": null,
+            "hasSize": null,
+            "hasOrbit": "orbit_norad_50573"
+          },
+          "_linked": {
+            "norad": 50573,
+            "method": "cospar",
+            "satcat_name": "TIANHUI 4B",
+            "object_type": "PAY",
+            "launch_date": "2021-12-29"
+          }
+        },
+        {
+          "local_id": "orbit_norad_50574",
+          "class": "EarthOrbit",
+          "slots": {
+            "hasOrbitType": "GEO",
+            "hasOrbitalPeriod": 1436.1
+          }
+        },
+        {
+          "local_id": "obj_norad_50574",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2021-135A",
+            "hasObjectName": "TJS-9",
+            "hasLaunchCountry": "PRC",
+            "hasMass": null,
+            "hasSize": null,
+            "hasOrbit": "orbit_norad_50574"
+          },
+          "_linked": {
+            "norad": 50574,
+            "method": "cospar",
+            "satcat_name": "TJS-9",
+            "object_type": "PAY",
+            "launch_date": "2021-12-29"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

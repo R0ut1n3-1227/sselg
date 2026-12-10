@@ -1,0 +1,308 @@
+{
+  "text_id": "ssee_00095",
+  "issue": "ODQNv24i3",
+  "page": 11,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "TrackingEvent"
+  ],
+  "text": "The Cosmos 2535 (International Designator 2019-039A,U.S.Space Command [USSPACECOM] Space Surveillance Network [SSN] catalog number 44421) spacecraft fragmented at approximately 22:00 GMT on 9 January 2020 after a half-year on orbit. In addition to the Cosmos 2535 payload, a total of 17 additional debris (piece tags Q-AG inclusive) is associated with the 9 January event as of 4 July 2020. Nine have decayed from orbit while the parent body and 8 additional debris remain on orbit. These are illustrated in the figure’s Gabbard diagram. Spacecraft configuration, stored energy, and event root cause remain unknown. The Meteor 3-5 rocket body (International Designator 1991056B, SSN# 21656), an SL-14/Tsyklon 3 upper stage and S5M third stage, fragmented at 10:46 GMT on 12 February 2020, after over 28 years on-orbit.As of 5 March 2020,and in addition to the parent body, 61 debris (piece tags C-BQ inclusive) had entered the satellite catalog.As of 4 July, the associated debris had increased to 93 pieces (through piece tag CZ).All remain on-orbit. ♦",
+  "link_details": [
+    {
+      "mention": "2019-039A",
+      "old_id": "c0_o1",
+      "method": "cospar",
+      "norad": 44421,
+      "cospar": "2019-039A",
+      "class": "Satellite→Payload",
+      "orbit": "SSO/LowEarthOrbit/T=96.5min",
+      "global_id": "obj_norad_44421"
+    },
+    {
+      "mention": "Cosmos 2535",
+      "old_id": "c1_o1",
+      "method": "name",
+      "norad": 44421,
+      "merged_into": "obj_norad_44421"
+    },
+    {
+      "mention": "1991056B",
+      "old_id": "c2_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "c3_o1",
+      "old_id": "c3_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 383,
+        "latency_s": 6.88
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 537,
+        "latency_s": 9.46
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 412,
+        "latency_s": 7.67
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 254,
+        "latency_s": 4.46
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 0,
+      "tok": 76,
+      "latency_s": 1.67
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00095",
+    "b_v1": {
+      "triples": 78,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 6,
+        "followsEvent": 6,
+        "overlapsWithEvent": 4
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 4,
+        "entity_typed:RocketBody": 1,
+        "entity_typed:SpaceObject": 1,
+        "event_typed:FragmentationEvent": 4,
+        "provenance:ObservationData": 4
+      }
+    },
+    "c_l1": {
+      "triples": 78,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 6,
+        "followsEvent": 6,
+        "overlapsWithEvent": 4
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 4,
+        "entity_typed:RocketBody": 1,
+        "entity_typed:SpaceObject": 1,
+        "event_typed:FragmentationEvent": 4,
+        "provenance:ObservationData": 4
+      }
+    },
+    "c_full": {
+      "triples": 78,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 6,
+        "followsEvent": 6,
+        "overlapsWithEvent": 4
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 4,
+        "entity_typed:RocketBody": 1,
+        "entity_typed:SpaceObject": 1,
+        "event_typed:FragmentationEvent": 4,
+        "provenance:ObservationData": 4
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_44421",
+            "hasEndTime": "2020-01-09T22:00:00Z",
+            "hasEventID": "fragmentation-of-cosmos-2535",
+            "hasOccurrenceTime": "2020-01-09T22:00:00Z",
+            "hasStartTime": "2020-01-09T22:00:00Z",
+            "involvesObject": "obj_norad_44421",
+            "occursInOrbit": "c0_o2"
+          },
+          "evidence_quote": "The Cosmos 2535 (International Designator 2019-039A,U.S.Space Command [USSPACECOM] Space Surveillance Network [SSN] catalog number 44421) spacecraft fragmented at approximately 22:00 GMT on 9 January 2020 after a half-year on orbit."
+        },
+        {
+          "local_id": "c1_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_44421",
+            "hasEndTime": "2020-07-04T00:00:00Z",
+            "hasEventID": "Cosmos 2535 fragmentation event",
+            "hasOccurrenceTime": "2020-01-09T00:00:00Z",
+            "hasStartTime": "2020-01-09T00:00:00Z",
+            "involvesObject": "obj_norad_44421",
+            "occursInOrbit": "c1_o2"
+          },
+          "evidence_quote": "In addition to the Cosmos 2535 payload, a total of 17 additional debris (piece tags Q-AG inclusive) is associated with the 9 January event as of 4 July 2020."
+        },
+        {
+          "local_id": "c2_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c2_o1",
+            "hasEndTime": "2020-02-12T10:46:00Z",
+            "hasEventID": "Fragmentation of Meteor 3-5 rocket body",
+            "hasOccurrenceTime": "2020-02-12T10:46:00Z",
+            "hasStartTime": "2020-02-12T10:46:00Z",
+            "involvesObject": "c2_o1",
+            "occursInOrbit": "c2_o2"
+          },
+          "evidence_quote": "The Meteor 3-5 rocket body (International Designator 1991056B, SSN# 21656), an SL-14/Tsyklon 3 upper stage and S5M third stage, fragmented at 10:46 GMT on 12 February 2020, after over 28 years on-orbit."
+        },
+        {
+          "local_id": "c3_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c3_o1",
+            "hasEndTime": null,
+            "hasEventID": "fragmentation_event_61_debris",
+            "hasOccurrenceTime": "2023-07-04T00:00:00Z",
+            "hasStartTime": null,
+            "involvesObject": "c3_o1",
+            "occursInOrbit": "c3_o2"
+          },
+          "evidence_quote": "As of 4 July, the associated debris had increased to 93 pieces (through piece tag CZ).All remain on-orbit."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_44421",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 96.5
+          }
+        },
+        {
+          "local_id": "obj_norad_44421",
+          "class": "Payload",
+          "slots": {
+            "hasLaunchCountry": "Russia",
+            "hasObjectID": "2019-039A",
+            "hasObjectName": "COSMOS 2535",
+            "hasOrbit": "orbit_norad_44421"
+          },
+          "_linked": {
+            "norad": 44421,
+            "method": "cospar",
+            "satcat_name": "COSMOS 2535",
+            "object_type": "PAY",
+            "launch_date": "2019-07-10"
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c1_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c2_o1",
+          "class": "RocketBody",
+          "slots": {
+            "hasLaunchCountry": "Unknown",
+            "hasMass": null,
+            "hasObjectID": "1991056B",
+            "hasObjectName": "Meteor 3-5 rocket body",
+            "hasOperatorName": "Unknown",
+            "hasOrbit": "c2_o2",
+            "hasSize": null
+          }
+        },
+        {
+          "local_id": "c2_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c3_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasOrbit": "c3_o2"
+          }
+        },
+        {
+          "local_id": "c3_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

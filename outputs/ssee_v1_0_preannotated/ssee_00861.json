@@ -1,0 +1,403 @@
+{
+  "text_id": "ssee_00861",
+  "issue": "ODQNv19i4",
+  "page": 5,
+  "split": "dev",
+  "tags": [
+    "FragmentationEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "The power-law fit continues in use today as a statistical representation of a collision’s number-size distribution [3]. In comparison against the ASAT test conducted by the People’s Republic of China against the FY-1C spacecraft in January 2007 and the accidental collision in February 2009 of the Iridium 33 and Cosmos 2251 spacecraft, the relationship proved a good fit to the Cosmos 2251 debris cloud. This is most likely due to the similarities in material and construction between the SOCIT’s Transit spacecraft, the P78, and Cosmos 2251. Fits were less successful for the other two spacecraft, as both exhibit high areaSolwind continued from page 4 Figure 4. The orbital evolution of the P78 debris cloud over the time span 1985-2005, referenced to the left vertical axis, and accompanied by the historical solar flux, referenced to the right vertical axis. Clearly visible is the effect of high solar activity on the on-orbit lifetimes of debris cloud members. During this time span, debris cast as high as 1150 km altitude decayed, leaving no debris on-orbit by 2005. When the solar flux is high, the atmosphere is heated, expands, and increases the atmospheric drag on debris at a given altitude. As drag increases, energy is withdrawn from the orbit and it will eventually reenter. continued on page 6 50 70 90 110 130 150 170 190 210 230 250 100 200 300 400 500 600 700 800 900 1000 1100 1200 1985 1987 1989 1991 1993 1995 1997 1999 2001 2003 2005 Solar Activity (10.7 cm Solar flux) [x10 4 Jy] semimajor axis minus Earth radius [km] year [ ‐ ] SOLWIND debris Solar Activity monthly average Solar Activity smoothed monthly averages",
+  "link_details": [
+    {
+      "mention": "Iridium 33",
+      "old_id": "c0_o1",
+      "method": "name",
+      "norad": 24946,
+      "cospar": "1997-051C",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=100.33min",
+      "global_id": "obj_norad_24946"
+    },
+    {
+      "mention": "Cosmos 2251",
+      "old_id": "c0_o2",
+      "method": "name",
+      "norad": 22675,
+      "cospar": "1993-036A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=100.47min",
+      "global_id": "obj_norad_22675"
+    },
+    {
+      "mention": "FY-1C",
+      "old_id": "c0_o4",
+      "method": "alias",
+      "norad": 25730,
+      "cospar": "1999-025A",
+      "class": "Satellite→Payload",
+      "orbit": "SSO/LowEarthOrbit/T=100.88min",
+      "global_id": "obj_norad_25730"
+    },
+    {
+      "mention": "ASAT test payload",
+      "old_id": "c0_o5",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "orbit debris",
+      "old_id": "c3_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 6,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 707,
+        "latency_s": 12.79
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 67,
+        "latency_s": 1.19
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 70,
+        "latency_s": 1.29
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 600,
+        "latency_s": 11.13
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 95,
+        "latency_s": 1.82
+      },
+      {
+        "chunk": 5,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 69,
+        "latency_s": 1.35
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 3,
+      "tok": 685,
+      "latency_s": 12.48
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00861",
+    "b_v1": {
+      "triples": 121,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "causesEvent": 2
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 3,
+        "entity_typed:Payload": 4,
+        "entity_typed:Orbit": 3,
+        "entity_typed:SpaceDebris": 1,
+        "event_typed:CollisionRiskEvent": 2,
+        "coercion_failure": 6,
+        "coercion_failure:hasOccurrenceTime": 2,
+        "coercion_failure:hasStartTime": 2,
+        "coercion_failure:hasEndTime": 2,
+        "event_typed:DebrisRiskEvent": 1,
+        "provenance:ObservationData": 3,
+        "provenance:AssessmentData": 3,
+        "causal_typed:DirectCausalAssertion": 1,
+        "causal_typed:IndirectCausalAssertion": 1,
+        "causal_typed:PromotingCausalAssertion": 1
+      }
+    },
+    "c_l1": {
+      "triples": 101,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 3,
+        "entity_typed:Payload": 4,
+        "entity_typed:Orbit": 3,
+        "entity_typed:SpaceDebris": 1,
+        "event_typed:CollisionRiskEvent": 2,
+        "coercion_failure": 6,
+        "coercion_failure:hasOccurrenceTime": 2,
+        "coercion_failure:hasStartTime": 2,
+        "coercion_failure:hasEndTime": 2,
+        "event_typed:DebrisRiskEvent": 1,
+        "provenance:ObservationData": 3,
+        "provenance:AssessmentData": 3,
+        "causal_typed:PromotingCausalAssertion": 1
+      }
+    },
+    "c_full": {
+      "triples": 101,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 3,
+        "entity_typed:Payload": 4,
+        "entity_typed:Orbit": 3,
+        "entity_typed:SpaceDebris": 1,
+        "event_typed:CollisionRiskEvent": 2,
+        "coercion_failure": 6,
+        "coercion_failure:hasOccurrenceTime": 2,
+        "coercion_failure:hasStartTime": 2,
+        "coercion_failure:hasEndTime": 2,
+        "event_typed:DebrisRiskEvent": 1,
+        "provenance:ObservationData": 3,
+        "provenance:AssessmentData": 3,
+        "causal_typed:PromotingCausalAssertion": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 因果证据无机制词支撑删除: c1 quote='the accidental collision in February 2009 of the Iridium 33 '",
+      "L1 因果证据无机制词支撑删除: c2 quote='In comparison against the ASAT test conducted by the People’'"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "CollisionRiskEvent",
+          "slots": {
+            "hasOccurrenceTime": "2009-02",
+            "hasStartTime": "2009-02",
+            "hasEndTime": "2009-02",
+            "involvesObject": [
+              "obj_norad_24946",
+              "obj_norad_22675"
+            ],
+            "occursInOrbit": "c0_o3",
+            "hasPrimaryObject": "obj_norad_24946",
+            "hasSecondaryObject": "obj_norad_22675",
+            "hasSpatialRelationship": "collision"
+          },
+          "evidence_quote": "the accidental collision in February 2009 of the Iridium 33 and Cosmos 2251 spacecraft"
+        },
+        {
+          "local_id": "c0_e2",
+          "class": "CollisionRiskEvent",
+          "slots": {
+            "hasOccurrenceTime": "2007-01",
+            "hasStartTime": "2007-01",
+            "hasEndTime": "2007-01",
+            "involvesObject": [
+              "obj_norad_25730",
+              "c0_o5"
+            ],
+            "occursInOrbit": "c0_o6",
+            "hasPrimaryObject": "obj_norad_25730",
+            "hasSecondaryObject": "c0_o5",
+            "hasSpatialRelationship": "collision"
+          },
+          "evidence_quote": "the ASAT test conducted by the People’s Republic of China against the FY-1C spacecraft in January 2007"
+        },
+        {
+          "local_id": "c3_e1",
+          "class": "DebrisRiskEvent",
+          "slots": {
+            "affectsObject": "c3_o1",
+            "hasEndTime": "2005-12-31T23:59:59Z",
+            "hasEventID": "debris_decay_2005",
+            "hasOccurrenceTime": "2000-01-01T00:00:00Z",
+            "hasStartTime": "2000-01-01T00:00:00Z",
+            "involvesObject": "c3_o1",
+            "occursInOrbit": "c3_o2"
+          },
+          "evidence_quote": "During this time span, debris cast as high as 1150 km altitude decayed, leaving no debris on-orbit by 2005."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_24946",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 100.33
+          }
+        },
+        {
+          "local_id": "obj_norad_24946",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "1997-051C",
+            "hasOrbit": "orbit_norad_24946",
+            "hasObjectName": "IRIDIUM 33"
+          },
+          "_linked": {
+            "norad": 24946,
+            "method": "name",
+            "satcat_name": "IRIDIUM 33",
+            "object_type": "PAY",
+            "launch_date": "1997-09-14"
+          }
+        },
+        {
+          "local_id": "orbit_norad_22675",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 100.47
+          }
+        },
+        {
+          "local_id": "obj_norad_22675",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "1993-036A",
+            "hasOrbit": "orbit_norad_22675",
+            "hasObjectName": "COSMOS 2251"
+          },
+          "_linked": {
+            "norad": 22675,
+            "method": "name",
+            "satcat_name": "COSMOS 2251",
+            "object_type": "PAY",
+            "launch_date": "1993-06-16"
+          }
+        },
+        {
+          "local_id": "c0_o3",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "orbit_norad_25730",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 100.88
+          }
+        },
+        {
+          "local_id": "obj_norad_25730",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "1999-025A",
+            "hasOrbit": "orbit_norad_25730",
+            "hasObjectName": "FENGYUN 1C"
+          },
+          "_linked": {
+            "norad": 25730,
+            "method": "alias",
+            "satcat_name": "FENGYUN 1C",
+            "object_type": "PAY",
+            "launch_date": "1999-05-10"
+          }
+        },
+        {
+          "local_id": "c0_o5",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "ASAT test payload",
+            "hasOrbit": "c0_o6"
+          }
+        },
+        {
+          "local_id": "c0_o6",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c3_o1",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasLaunchCountry": "",
+            "hasMass": null,
+            "hasObjectID": "",
+            "hasObjectName": "orbit debris",
+            "hasOperatorName": "",
+            "hasOrbit": "c3_o2",
+            "hasSize": null
+          }
+        },
+        {
+          "local_id": "c3_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": [
+        {
+          "local_id": "c3",
+          "class": "PromotingCausalAssertion",
+          "cause": "c0_e1",
+          "effect": "c3_e1",
+          "slots": {
+            "hasCausalMechanism": "high solar activity increased the atmospheric drag on debris, accelerating their decay",
+            "hasCausalConfidence": 0.9
+          },
+          "evidence_quote": "When the solar flux is high, the atmosphere is heated, expands, and increases the atmospheric drag on debris at a given altitude. As drag increases, energy is withdrawn from the orbit and it will eventually reenter"
+        }
+      ]
+    }
+  }
+}

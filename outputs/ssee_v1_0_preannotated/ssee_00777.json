@@ -1,0 +1,142 @@
+{
+  "text_id": "ssee_00777",
+  "issue": "ODQNv23i1",
+  "page": 4,
+  "split": "test",
+  "tags": [],
+  "text": "The classical Laplace plane solution does not include the effects of SRP, which dominate the short-term evolution of typical debris orbits [2, 3, 4].Thus, a modification to the classical Laplace planeisrequired.TheGEOpropagatorusedbythe NASA Orbital Debris Program Office (ODPO) to evolve the orbits of GEO objects and debris was used to simulate the evolution of objects through a set of possible Laplace inclinations (see Fig. 1). The propagator evolves the orbits and includes the effects of oblateness, lunisolar perturbations, and SRP. SRP is a function of the flux density of solar radiation at the distance of the Earth and depends upon the reflectivity and surface area of an object.The amount of radiation pressure caused by the reflectivity of the object, i.e., the photon momentum transfer, varies from 0.0 (completely transparent) and 2.0 (perfect flat mirror).We used a reflection coefficient of 1.1, typical of an absorber.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 75,
+        "latency_s": 1.43
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 300,
+        "latency_s": 5.56
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 80,
+        "latency_s": 1.48
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00777",
+    "b_v1": {
+      "triples": 17,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 1,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00777/c1_o1",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Orbit": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 15,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Orbit": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 15,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Orbit": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 类型错配引用移除: c1_e1.involvesObject c1_o1(Orbit 非 SpaceObject 族)",
+      "L1 类型错配引用移除: c1_e1.affectsObject c1_o1(Orbit 非 SpaceObject 族)"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c1_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "c1_o1",
+            "hasManeuverType": "orbit evolution simulation",
+            "hasEndTime": "2023-01-01T00:00:00Z",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z",
+            "hasStartTime": "2023-01-01T00:00:00Z",
+            "occursInOrbit": "c1_o1"
+          },
+          "evidence_quote": "(ODPO) to evolve the orbits of GEO objects and debris was used to simulate the evolution of objects through a set of possible Laplace inclinations (see Fig. 1). The propagator evolves the orbits and includes the effects of oblateness, lunisolar perturbations, and SRP."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c1_o1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "GEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

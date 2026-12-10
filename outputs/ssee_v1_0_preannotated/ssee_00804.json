@@ -1,0 +1,98 @@
+{
+  "text_id": "ssee_00804",
+  "issue": "ODQNv22i3",
+  "page": 4,
+  "split": "train",
+  "tags": [
+    "OrbitManeuverEvent",
+    "FragmentationEvent",
+    "ResponseMeasure"
+  ],
+  "text": "Each future projection curve is the average of 100 LEGEND Monte Carlo (MC) simulation runs. The top red curve is the result of a non-mitigation scenario where LEO-crossing upper stages and spacecraft are left at mission altitudes at the end of mission operations rather than conducting postmission disposal (PMD) maneuvers to lower their orbits to follow the 25-year decay rule. Upper stages and spacecraft are also assumed to explode in the future with accidental explosion probabilities derived from the historical explosion events.The middle black-dashed curve is the result of a scenario where LEO-crossing upper stages and spacecraft are assumed to follow the 25-year decay rule at the end of their missions with a PMD reliability of 90%.The bottom blue-dotted curve is the result of a scenario where, in addition to the 90% PMD success rate, no explosions occur in the future.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 168,
+        "latency_s": 3.0
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 76,
+        "latency_s": 1.4
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 59,
+        "latency_s": 1.15
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00804",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

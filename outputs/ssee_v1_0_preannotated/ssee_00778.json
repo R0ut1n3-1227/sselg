@@ -1,0 +1,105 @@
+{
+  "text_id": "ssee_00778",
+  "issue": "ODQNv22i3",
+  "page": 5,
+  "split": "train",
+  "tags": [
+    "ResponseMeasure"
+  ],
+  "text": "The cumulative numbers of catastrophic collisions are shown in Fig. 5.The LC PMD 90% scenario leads to a non-linear increase for a total of 260 catastrophic collisions in 200 years. For LC PMD 95%, the total number of catastrophic collisions is 90 in 200 years, equivalent to one catastrophic collision every 2.2 years. Since most of these predicted catastrophic collisions occur between 1000and 1300-km altitudes, the Large Constellation Study continued from page 4 continued on page 6 Figure 3.LEGEND-simulated cumulative numbers of catastrophic collisions over time. 0 10 20 30 40 50 60 70 2015 2035 2055 2075 2095 2115 2135 2155 2175 2195 2215 Cumulative Number of Catastrophic Collisions (>10 cm, LEO) Year No large constellations, averages from 100 Monte Carlo runs each baseline PMD 0%, with explosions baseline PMD 90%, with explosions baseline PMD 90%, no explosions Figure 4. Results from LC scenarios where the LCs maintain full operations with spacecraft replenishment for 20 years.The total number of spacecraft in 3 LCs is 8300.The differences between the top three curves and the black-dashed curve in 2215 are +290% (red),+100% (blue),and +22% (green),respectively.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 64,
+        "latency_s": 1.23
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 51,
+        "latency_s": 0.97
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 82,
+        "latency_s": 1.58
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 78,
+        "latency_s": 1.45
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00778",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "text_id": "ssee_00918",
+  "issue": "ODQNv28i1",
+  "page": 1,
+  "split": "train",
+  "tags": [
+    "TrackingEvent",
+    "ApproachEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "He emphasized the goal of IOC II was to promote orbital debris research activities in the United States, foster collaborations with the international community, and address the orbital debris problem for long-term sustainability of nearEarth space activities. The opening remarks were followed by four invited keynote speakers. Dr. Eric Christiansen (NASA) led the first keynote addressing risks from small, untracked orbital debris. The second keynote speaker, Dr. Tim Flohrer of the European Space Agency (ESA), presented a talk on space debris activities in ESA’s Space Safety Program. The next keynote was provided by Dr. A. K. Anilkumar, Indian Space Research Organization (ISRO), who shared the highlights of recent ISRO orbital debris and space situational awareness activities. Closing the plenary session, Dr. ChristopheBonnal,theCentreNationald’Etudes Spatiales (CNES) and International Academy of Astronautics, gave the final keynote entitled “Orbital Debris: Past, Present, and Future – An International Academy of Astronautics Space Debris Committee Perspective.” After the opening plenary, IOC II was conducted in two parallel oral sessions and two dedicated poster sessions over a four day period. A total of 124 technical papers were presented during the sessions and close to half of the papers were contributions from the international community. The papers covered optical, radar, laboratory, and in situ measurements; environment and risk modeling; reentry; hypervelocity impacts and protection; conjunction assessments;",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 89,
+        "latency_s": 1.59
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 82,
+        "latency_s": 1.46
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 84,
+        "latency_s": 1.5
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 85,
+        "latency_s": 1.62
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 62,
+        "latency_s": 1.16
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00918",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

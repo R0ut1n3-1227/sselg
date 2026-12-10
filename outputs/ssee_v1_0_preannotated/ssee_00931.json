@@ -1,0 +1,149 @@
+{
+  "text_id": "ssee_00931",
+  "issue": "ODQNv24i1",
+  "page": 13,
+  "split": "train",
+  "tags": [
+    "TrackingEvent",
+    "DebrisRiskEvent",
+    "ResponseMeasure"
+  ],
+  "text": "The NASA Orbital Debris Program Office (ODPO) has conducted radar observations of the orbital debris environment since the early 1990’s to provide measurement data that supports orbital debris models and risk mitigation activities in support of NASA mission objectives. Orbital debris radar observations are a unique mode for radar operation, employing a fixed beam configuration to statistically sample the environment.An advantage of conducting operations in this fashion is that it enables observations of smaller classes of orbital debris than would otherwise be available from the same sensor operating in a traditional tracking mode. Orbital debris-mode radar observations are used to fill in the gaps, which exist in the currently available data from the Space Surveillance Network (SSN), on small size orbital debris populations that represent significant risk to NASA programs. These gaps have typically covered orbital debris with characteristic sizes less than approximately 10 cm down to approximately 3 mm in low Earth orbit (LEO) – depending upon the altitude and sensor configuration. The value of orbital debris radar measurements lies in the ability to extract partial orbital element information about orbital debris in the centimeter to several millimeter size regimes in low Earth orbit – which are not available from other measurement sources. This paper will discuss observations of this smaller class of orbital debris observed in recent years from the radars at the MIT Haystack Observatory in Westford, Massachusetts, and the Goldstone Solar System Radar near Barstow, California. The former radar is able to observe orbital debris down to approximately 5 mm, and the latter, orbital debris with characteristic sizes near 3 mm – at altitudes less than 1000 km. The characteristics and inferences about the current LEO orbital debris environment, and the different subpopulations that are identifiable in the observations are highlighted. ♦",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 8,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 170,
+        "latency_s": 3.06
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 217,
+        "latency_s": 3.86
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 75,
+        "latency_s": 1.38
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 73,
+        "latency_s": 1.29
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 71,
+        "latency_s": 1.25
+      },
+      {
+        "chunk": 5,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 38,
+        "latency_s": 0.71
+      },
+      {
+        "chunk": 6,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 255,
+        "latency_s": 4.58
+      },
+      {
+        "chunk": 7,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 68,
+        "latency_s": 1.27
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00931",
+    "b_v1": {
+      "triples": 9,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ObservationSystem": 3
+      }
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 删除无数据观测系统: c1_os1（页面无事件）",
+      "L1 删除无数据观测系统: c6_os1（页面无事件）",
+      "L1 删除无数据观测系统: c6_os2（页面无事件）"
+    ],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

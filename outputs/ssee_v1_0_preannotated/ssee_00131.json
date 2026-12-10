@@ -1,0 +1,114 @@
+{
+  "text_id": "ssee_00131",
+  "issue": "ODQNv22i3",
+  "page": 4,
+  "split": "train",
+  "tags": [
+    "DetectionEvent"
+  ],
+  "text": "Orbital Debris Quarterly News 4 J.-C. LIOU, M. MATNEY,A.VAVRIN, A. MANIS,AND D. GATES In recent years, several commercial companies have proposed telecommunications constellations consisting of hundreds to thousands of 100-to-300-kg class spacecraft in low Earth orbit (LEO, the region below 2000-km altitude). If deployed, such large constellations (LCs) will dramatically change the landscape of satellite operations in LEO. Fig. 1 shows the current mass distribution in LEO. The top blue histogram shows the total and the three curves below show a breakdown by object type (spacecraft, rocket bodies, or other).The mass distribution is dominated by spacecraft and upper stages (i.e., rocket bodies). The yellow bars from 1100 km to 1300 km altitudes show the notional mass distribution from 8000 150 kg LC spacecraft or, equivalently, 4000 300 kg LC spacecraft. From the large amount of mass involved, it is clear that the deployment, operations, and frequent de-orbit and replenishment of the proposed LCs could significantly contribute to the existing orbital debris problem.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 72,
+        "latency_s": 1.33
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 82,
+        "latency_s": 1.45
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 62,
+        "latency_s": 1.13
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 69,
+        "latency_s": 1.25
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 71,
+        "latency_s": 1.28
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00131",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

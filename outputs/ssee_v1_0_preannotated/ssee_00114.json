@@ -1,0 +1,106 @@
+{
+  "text_id": "ssee_00114",
+  "issue": "ODQNv21i1",
+  "page": 2,
+  "split": "train",
+  "tags": [
+    "TrackingEvent",
+    "ResponseMeasure"
+  ],
+  "text": "Orbital Debris Quarterly News 2 Last year marked the 20th anniversary of the NASA Orbital Debris Quarterly News (ODQN), which first published in June 1996 (the first and most recent issues are shown in the figure). Produced by the Orbital Debris Program Office (ODPO), the newsletter was developed “primarily to keep the debris community apprised of the work that is going on as a part of the research effort at NASA Johnson Space Center (JSC)” [1]. The inaugural technical editor was Dr. Robert C. Reynolds and the managing editor was Cindi A. Karpiuk. In 1996 there were 8517 tracked objects in orbit and awareness of the orbital debris problem was increasing within the U.S. government and within NASA. President Clinton’s new National Space Policy included the same orbital debris passage as its precursors under presidents Reagan and Bush stating, “The United States will seek to minimize the creation of space debris” but included a revision instructing NASA and others to develop design guidelines toward this end [2].",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 80,
+        "latency_s": 1.41
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 54,
+        "latency_s": 0.99
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.46
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 72,
+        "latency_s": 1.33
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00114",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

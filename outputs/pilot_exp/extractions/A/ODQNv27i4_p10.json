@@ -1,0 +1,47 @@
+{
+  "text_id": "ODQNv27i4_p10",
+  "group": "A",
+  "extraction": {
+    "events": [],
+    "entities": [
+      {
+        "local_id": "o1",
+        "class": "Orbit",
+        "slots": {
+          "hasObjectName": "Low Earth orbit (LEO)"
+        }
+      },
+      {
+        "local_id": "o2",
+        "class": "Orbit",
+        "slots": {
+          "hasObjectName": "Medium Earth orbit (MEO)"
+        }
+      },
+      {
+        "local_id": "o3",
+        "class": "Orbit",
+        "slots": {
+          "hasObjectName": "Geosynchronous orbit (GEO)"
+        }
+      },
+      {
+        "local_id": "o4",
+        "class": "Orbit",
+        "slots": {
+          "hasObjectName": "Super-GEO"
+        }
+      }
+    ],
+    "causal_assertions": []
+  },
+  "meta": {
+    "json_valid": true,
+    "finish_reason": "stop",
+    "error": null,
+    "latency_s": 4.006,
+    "prompt_tokens": 843,
+    "completion_tokens": 189
+  },
+  "raw_output": "```json\n{\n  \"events\": [],\n  \"entities\": [\n    {\n      \"local_id\": \"o1\",\n      \"class\": \"Orbit\",\n      \"slots\": {\n        \"hasObjectName\": \"Low Earth orbit (LEO)\"\n      }\n    },\n    {\n      \"local_id\": \"o2\",\n      \"class\": \"Orbit\",\n      \"slots\": {\n        \"hasObjectName\": \"Medium Earth orbit (MEO)\"\n      }\n    },\n    {\n      \"local_id\": \"o3\",\n      \"class\": \"Orbit\",\n      \"slots\": {\n        \"hasObjectName\": \"Geosynchronous orbit (GEO)\"\n      }\n    },\n    {\n      \"local_id\": \"o4\",\n      \"class\": \"Orbit\",\n      \"slots\": {\n        \"hasObjectName\": \"Super-GEO\"\n      }\n    }\n  ],\n  \"causal_assertions\": []\n}\n```"
+}

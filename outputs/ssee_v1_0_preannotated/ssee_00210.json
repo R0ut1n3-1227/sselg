@@ -1,0 +1,123 @@
+{
+  "text_id": "ssee_00210",
+  "issue": "ODQNv28i4",
+  "page": 12,
+  "split": "test",
+  "tags": [
+    "TrackingEvent"
+  ],
+  "text": "8A PREFIRE-1 US 518 538 97.5 0 2 0 2024-109A STARLINER CALYPSO 1 US 413 420 51.6 0 0 0 2024-110A OBJECT A PRC 534 553 97.6 2 1 0 2024-111A STARLINK-31978 US 446 448 53.2 21 0 0 2024-112A STARLINK-11129 US 339 341 53.2 19 0 0 2024-113A STARLINK-11181 US 359 361 53.2 19 0 0 2024-114A KINEIS-1B FR 633 640 98.0 4 2 0 2024-115A SES-24 SES 8571 66242 11.4 0 1 0 2024-116A OBJECT A PRC 625 632 29.0 0 1 2024-116B OBJECT B PRC 626 634 29.0 2024-117A STARLINK-31441 US 457 459 53.2 21 0 0 2024-118A STARLINK-11201 US 337 341 53.2 19 0 0 2024-119A GOES-U US 35772 35800 0 0 1 0 2024-120A STARKLINK-32043 US 447 448 53.2 22 0 0 2024-121A USA 375 US 293 356 70.0 20 0 0 2024-122A CHINASAT-3A PRC 35777 35796 0.0 0 1 0 2024-123A ALOS-4 JPN 630 632 97.9 0 0 0 2024-124A STARLINK-11168 US 338 341 53.2 19 0 0 2024-125J CATSAT US 469 543 97.3 7 1 0 2024-126A TIANHUI 5C PRC 604 606 97.8 0 1 1 2024-126B TIANHUI 5D PRC 604 607 97.8 2024-127A TURKSAT 6A TURK 35783 35792 0.1 0 1 0 2024-128B 3CAT-4 SPN 567 585 62.0 7 1 0 2024-129A STARLINK-11214 US 134 140 53.3 1 0 0 2024-130A OBJECT A PRC 250 649 97.5 0 1 0 2024-131A STARLINK-32138 US 382 384 53.2 22 0 0 2024-132A STARLINK-32156 US 389 390 53.2 22 0 0 2024-133A STARLINK-11147 US 340 340 53.2 20 0 0 2024-134A USA 396 US ELEMS. NOT AVAILABLE 2 1 0 (as of 04 September 2024, cataloged by the U.S. SPACE SURVEILLANCE NETWORK) Country/ Organization Spacecraft* Spent Rocket Bodies & Other Cataloged Debris Total CHINA 709 4482 5191 CIS 1563 5403 6966 ESA 97 27 124 FRANCE 96 534 630 INDIA 108 92 200 JAPAN 210 104 314 UK 697 1 698 USA 8342 4975 13317 OTHER 1139 79 1218 Total 12961 15697 28658 continued from page 11",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 6,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 91,
+        "latency_s": 1.71
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 123,
+        "latency_s": 2.37
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 78,
+        "latency_s": 1.57
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 70,
+        "latency_s": 1.35
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 68,
+        "latency_s": 1.35
+      },
+      {
+        "chunk": 5,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 74,
+        "latency_s": 1.42
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00210",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

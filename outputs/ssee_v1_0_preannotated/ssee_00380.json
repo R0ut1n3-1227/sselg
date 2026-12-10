@@ -1,0 +1,222 @@
+{
+  "text_id": "ssee_00380",
+  "issue": "ODQNv19i4",
+  "page": 2,
+  "split": "test",
+  "tags": [
+    "OrbitManeuverEvent",
+    "TrackingEvent"
+  ],
+  "text": "Situated at what was once a geographic blind-spot for ground-based telescopes employed by the U.S. to track debris, MCAT resides at an ideal location for sampling lowinclination, low Earth orbits (LILO). With a fast-tracking, 1.3 m DFM telescope and equally fast-tracking Observadome, MCAT is capable of tracking objects in low, medium, and geosynchronous Earth low eccentricity orbits, as well as elliptical medium Earth and geosynchronous transfer orbits (MEO and GTO, respectively) and Molniya orbits. During the commissioning run, MCAT proved worthy to the tasks given it for tracking objects from LEO to geosynchronous Earth orbit (GEO). Tracking Earth-orbiting satellites was easily achieved during MCAT’s scientific debut with the successful acquisition of two geosynchronous satellites, the Geostationary Operational Environmental Satellites GOES 4 and 8. Later that week, successful acquisition of a suite of eight low Earth orbit (LEO) continued on page 3 Collision Avoidance Maneuvers continued from page 1 First light images from MCAT with the Finger Lakes Instrumention Microline ML1050 camera. On the left, NGC 6302, the Bug Nebula, a southern hemisphere planetary nebula. On the right, Geostationary Operational Environmental Satellite 4 (GOES 4). Images were acquired through non-photometric conditions. 350 370 390 410 430 450 470 490 510 530 550 2015.50 2015.55 2015.60 2015.65 2015.70 2015.75 altitude [km] decimal year [ ‐ ] ISS apogee ISS perigee 29759 apogee 29759 perigee 40241 apogee 40241 perigee DAM 25 Figure 2. A view of the ISS-debris encounter geometry that prompted PDAM-25.",
+  "link_details": [
+    {
+      "mention": "Geostationary Operational Environmental Satellites GOES 4",
+      "old_id": "c3_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "Geostationary Operational Environmental Satellites GOES 8",
+      "old_id": "c3_o3",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "(清理未引用占位轨道 ×5)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 7,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 182,
+        "latency_s": 3.14
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 245,
+        "latency_s": 4.43
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 305,
+        "latency_s": 5.27
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 304,
+        "latency_s": 5.6
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 77,
+        "latency_s": 1.44
+      },
+      {
+        "chunk": 5,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 62,
+        "latency_s": 1.09
+      },
+      {
+        "chunk": 6,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 69,
+        "latency_s": 1.33
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00380",
+    "b_v1": {
+      "triples": 24,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ObservationSystem": 2,
+        "entity_typed:Satellite": 2,
+        "entity_typed:Orbit": 1,
+        "event_typed:TrackingEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 24,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ObservationSystem": 2,
+        "entity_typed:Satellite": 2,
+        "entity_typed:Orbit": 1,
+        "event_typed:TrackingEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 24,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ObservationSystem": 2,
+        "entity_typed:Satellite": 2,
+        "entity_typed:Orbit": 1,
+        "event_typed:TrackingEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 观测系统数据挂载: c0_os1.generatesData→data_c3_e1（原值 ['os1_data']）",
+      "L1 观测系统数据挂载: c1_os1.generatesData→data_c3_e1（原值 ['d1']）"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c3_e1",
+          "class": "TrackingEvent",
+          "slots": {
+            "involvesObject": "c3_o1",
+            "occursInOrbit": "c3_o2",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z"
+          },
+          "evidence_quote": "Tracking Earth-orbiting satellites was easily achieved during MCAT’s scientific debut with the successful acquisition of two geosynchronous satellites, the Geostationary Operational Environmental Satellites GOES 4 and 8."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_os1",
+          "class": "ObservationSystem",
+          "slots": {
+            "generatesData": "data_c3_e1",
+            "hasLocation": "ideal location for sampling low-inclination, low Earth orbits (LILO)"
+          }
+        },
+        {
+          "local_id": "c1_os1",
+          "class": "ObservationSystem",
+          "slots": {
+            "generatesData": "data_c3_e1",
+            "hasLocation": "未指定"
+          }
+        },
+        {
+          "local_id": "c3_o1",
+          "class": "Satellite",
+          "slots": {
+            "hasObjectName": "Geostationary Operational Environmental Satellites GOES 4",
+            "hasOrbit": "c3_o2"
+          }
+        },
+        {
+          "local_id": "c3_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "GEO"
+          }
+        },
+        {
+          "local_id": "c3_o3",
+          "class": "Satellite",
+          "slots": {
+            "hasObjectName": "Geostationary Operational Environmental Satellites GOES 8",
+            "hasOrbit": "c3_o2"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

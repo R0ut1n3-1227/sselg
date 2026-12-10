@@ -1,0 +1,250 @@
+{
+  "text_id": "ssee_01100",
+  "issue": "ODQNv28i1",
+  "page": 3,
+  "split": "train",
+  "tags": [
+    "DetectionEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "Lincoln Laboratory (MIT/LL), to measure the LEO environment. HUSIR can measure debris objects with a size as small as approximately 5 mm at an altitude of 1000 km. For smaller objects, Goldstone can extend the radar coverage to debris as small as approximately 2 mm, making it an important addition to the ODPO’s measurement collection efforts. This project review presents recent Goldstone data from calendar year (CY) 2022. An in-depth report on these recent measurements remains in work. Goldstone is a bistatic radar that operates in a beam park mode in which the transmitter is pointed at a fixed azimuth and elevation while the receiver is pointed to intersect the transmitter beam at a targeted slant range. Objects are detected as they pass through the intersection of the transmitter and receiver beams. In early 2018, the receiver typically used for OD measurements was decommissioned and replaced with a choice between two receivers, both of which result in a greatly increased bistatic baseline from approximately 500 m to approximately 10 km. The baseline increase resulted in a significantly reduced, instantaneous, bistatic beam overlap, requiring altitudes of interest to be targeted. In response, a new pointing plan was developed and implemented in CY2020 (ODQN vol. 27, issue 1, pp. 8-9, 2023) consisting of four pointing geometries labeled A, B, C, and D that focus on altitudes between 700 km and 1000 km. This pointing plan was used throughout CY2022.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 6,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 246,
+        "latency_s": 4.72
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.45
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 377,
+        "latency_s": 6.76
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 82,
+        "latency_s": 1.52
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 69,
+        "latency_s": 1.2
+      },
+      {
+        "chunk": 5,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 268,
+        "latency_s": 4.78
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 1,
+      "tok": 362,
+      "latency_s": 6.6
+    }
+  },
+  "repair": {
+    "text_id": "ssee_01100",
+    "b_v1": {
+      "triples": 47,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 2,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 2
+      },
+      "violation_details": [
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_01100/c2_o1",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        },
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_01100/c5_o1",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:ObservationSystem": 3,
+        "entity_typed:Orbit": 2,
+        "event_typed:DetectionEvent": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "coercion_failure": 3,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "coercion_failure:hasStartTime": 1,
+        "coercion_failure:hasEndTime": 1,
+        "provenance:ObservationData": 2,
+        "causal_typed:IndirectCausalAssertion": 1
+      }
+    },
+    "c_l1": {
+      "triples": 35,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ObservationSystem": 3,
+        "entity_typed:Orbit": 2,
+        "event_typed:DetectionEvent": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "coercion_failure": 3,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "coercion_failure:hasStartTime": 1,
+        "coercion_failure:hasEndTime": 1,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_full": {
+      "triples": 35,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ObservationSystem": 3,
+        "entity_typed:Orbit": 2,
+        "event_typed:DetectionEvent": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "coercion_failure": 3,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "coercion_failure:hasStartTime": 1,
+        "coercion_failure:hasEndTime": 1,
+        "provenance:ObservationData": 2
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 因果证据无机制词支撑删除: c1 quote='In response, a new pointing plan was developed and implement'",
+      "L1 类型错配引用移除: c2_e1.involvesObject c2_o1(ObservationSystem 非 SpaceObject 族)",
+      "L1 类型错配引用移除: c5_e1.affectsObject c5_o1(Orbit 非 SpaceObject 族)",
+      "L1 观测系统数据挂载: c0_o1.generatesData→data_c2_e1（原值 ['d1']）",
+      "L1 观测系统数据挂载: c0_o2.generatesData→data_c2_e1（原值 ['d2']）",
+      "L1 观测系统数据挂载: c2_o1.generatesData→data_c2_e1（原值 ['d1']）"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c2_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "occursInOrbit": "c2_o_orbit",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z"
+          },
+          "evidence_quote": "Objects are detected as they pass through the intersection of the transmitter and receiver beams."
+        },
+        {
+          "local_id": "c5_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "c5_o1",
+            "hasManeuverType": "pointing plan",
+            "hasOccurrenceTime": "2020",
+            "hasStartTime": "2020",
+            "hasEndTime": "2022",
+            "occursInOrbit": "c5_o1"
+          },
+          "evidence_quote": "In response, a new pointing plan was developed and implemented in CY2020 (ODQN vol. 27, issue 1, pp. 8-9, 2023) consisting of four pointing geometries labeled A, B, C, and D that focus on altitudes between 700 km and 1000 km. This pointing plan was used throughout CY2022."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "ObservationSystem",
+          "slots": {
+            "generatesData": "data_c2_e1",
+            "hasLocation": "Lincoln Laboratory (MIT/LL)"
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "ObservationSystem",
+          "slots": {
+            "generatesData": "data_c2_e1",
+            "hasLocation": "Goldstone"
+          }
+        },
+        {
+          "local_id": "c2_o1",
+          "class": "ObservationSystem",
+          "slots": {
+            "generatesData": "data_c2_e1",
+            "hasLocation": "Goldstone"
+          }
+        },
+        {
+          "local_id": "c2_o_orbit",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c5_o1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

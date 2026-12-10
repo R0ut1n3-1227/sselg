@@ -1,0 +1,97 @@
+{
+  "text_id": "ssee_00872",
+  "issue": "ODQNv23i1",
+  "page": 12,
+  "split": "test",
+  "tags": [
+    "DebrisRiskEvent",
+    "ResponseMeasure"
+  ],
+  "text": "Orbital Debris Quarterly News 12 * Intl.= International;PL = Payloads;Alt.= Altitude;KM = kilometers;Incl.= Inclination;DEG = degrees;Addnl. = Additional;R/B = Rocket Bodies;Cat.= Cataloged UPCOMING MEETINGS Continued 9-12 December 2019: The First International Orbital Debris Conference (IOC), Sugar Land,Texas, USA The first of this “once-every-4years” conference series will be initiated 9-12 December 2019 in Sugar Land (greater Houston area),Texas, United States.The goal of the conference is to highlight orbital debris research activities in the United States and to foster collaborations with the international community. The 4-day conference will cover all aspects of micrometeoroid and orbital debris research, mission support, and other activities. Topics to be covered include radar, optical, in situ, and laboratory measurements; engineering, long-term environment, and reentry modeling; hypervelocity impacts and protection; and mitigation, remediation, policy, and environment management.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.72
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.42
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 73,
+        "latency_s": 1.4
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00872",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

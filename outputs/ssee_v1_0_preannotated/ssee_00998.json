@@ -1,0 +1,220 @@
+{
+  "text_id": "ssee_00998",
+  "issue": "ODQNv24i2",
+  "page": 1,
+  "split": "train",
+  "tags": [
+    "OrbitManeuverEvent",
+    "FragmentationEvent",
+    "DetectionEvent"
+  ],
+  "text": "The second recent event was that of the Cosmos 2535 spacecraft (International Designator 2019-039A, SSN# 44421), which fragmented at approximately 22:00 GMT on 9 January 2020 after 1/2-year on orbit. Cosmos 2535 was launched aboard a Soyuz 2.1v rocket with Cosmos 2536-2538; two of these Cosmos spacecraft, including Cosmos 2535, were active and displayed a significant maneuver capability, while two did not maneuver. In addition to the Cosmos 2535 payload, a total of 17 additional debris (piece tags Q-AG inclusive) is associated with New NASA Orbital Debris Engineering Model ORDEM 3.1 2 Composite Material Char Rate and Strength Retention Study at University ofTexas Austin 5 Conference and Meeting Reports 7 Space Missions and Satellite Box Score 12 Orbital Debris Volume 24, Issue 2 April 2020 National Aeronautics and Space Administration A publication of the NASA Orbital Debris Program Office (ODPO) Inside...",
+  "link_details": [
+    {
+      "mention": "2019-039A",
+      "old_id": "c0_o1",
+      "method": "cospar",
+      "norad": 44421,
+      "cospar": "2019-039A",
+      "class": "Satellite→Payload",
+      "orbit": "SSO/LowEarthOrbit/T=96.5min",
+      "global_id": "obj_norad_44421"
+    },
+    {
+      "mention": "(清理未引用占位轨道 ×1)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 419,
+        "latency_s": 7.29
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 296,
+        "latency_s": 5.4
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 174,
+        "latency_s": 3.08
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 49,
+        "latency_s": 1.1
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 0,
+      "tok": 199,
+      "latency_s": 3.76
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00998",
+    "b_v1": {
+      "triples": 36,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_l1": {
+      "triples": 36,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_full": {
+      "triples": 36,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 2
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_44421",
+            "hasEndTime": "2020-01-09T22:00:00Z",
+            "hasEventID": "2020-01-09T22:00:00Z_Cosmos_2535_fragmentation",
+            "hasOccurrenceTime": "2020-01-09T22:00:00Z",
+            "hasStartTime": "2020-01-09T22:00:00Z",
+            "involvesObject": "obj_norad_44421",
+            "occursInOrbit": "c0_o2"
+          },
+          "evidence_quote": "The second recent event was that of the Cosmos 2535 spacecraft (International Designator 2019-039A, SSN# 44421), which fragmented at approximately 22:00 GMT on 9 January 2020 after 1/2-year on orbit."
+        },
+        {
+          "local_id": "c1_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "obj_norad_44421",
+            "hasManeuverType": "significant maneuver capability",
+            "affectsObject": "obj_norad_44421",
+            "occursInOrbit": "obj_norad_44421",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z"
+          },
+          "evidence_quote": "Cosmos 2535 was launched aboard a Soyuz 2.1v rocket with Cosmos 2536-2538; two of these Cosmos spacecraft, including Cosmos 2535, were active and displayed a significant maneuver capability, while two did not maneuver."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_44421",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 96.5
+          }
+        },
+        {
+          "local_id": "obj_norad_44421",
+          "class": "Payload",
+          "slots": {
+            "hasLaunchCountry": "Russia",
+            "hasMass": null,
+            "hasObjectID": "2019-039A",
+            "hasObjectName": "COSMOS 2535",
+            "hasOperatorName": null,
+            "hasOrbit": "orbit_norad_44421",
+            "hasSize": null
+          },
+          "_linked": {
+            "norad": 44421,
+            "method": "cospar",
+            "satcat_name": "COSMOS 2535",
+            "object_type": "PAY",
+            "launch_date": "2019-07-10"
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "text_id": "ssee_00097",
+  "issue": "ODQNv22i2",
+  "page": 1,
+  "split": "train",
+  "tags": [
+    "DebrisRiskEvent"
+  ],
+  "text": "Space Debris Sensor On Orbit Status TheSpaceDebrisSensor(SDS),aClass1Etechnical demonstrator payload, was robotically installed and activated aboard the International Space Station’s (ISS's) Columbus module on 1 January 2018. Between activation and a failure to recover telemetry occurring on 26 January at approximately 0330 GMT, SDS gathered valuable technical data and recorded science data on 1312 acoustically-triggered events.At the current time, the SDS Engineering and Operations teams are actively engaged in troubleshooting the anomaly with support from NASA Johnson Space Center and Marshall Space Flight Center, the goal being to return SDS to service as soon as possible.",
+  "link_details": [
+    {
+      "mention": "SDS",
+      "old_id": "c0_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "SDS",
+      "old_id": "c1_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 330,
+        "latency_s": 5.85
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 418,
+        "latency_s": 7.38
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 96,
+        "latency_s": 1.75
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 0,
+      "tok": 190,
+      "latency_s": 3.7
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00097",
+    "b_v1": {
+      "triples": 32,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 2,
+        "entity_typed:Satellite": 1,
+        "event_typed:DetectionEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_l1": {
+      "triples": 32,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 2,
+        "entity_typed:Satellite": 1,
+        "event_typed:DetectionEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_full": {
+      "triples": 32,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 2,
+        "entity_typed:Satellite": 1,
+        "event_typed:DetectionEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "affectsObject": "c0_o1",
+            "hasOccurrenceTime": "2018-01-01T00:00:00Z"
+          },
+          "evidence_quote": "TheSpaceDebrisSensor(SDS),aClass1Etechnical demonstrator payload, was robotically installed and activated aboard the International Space Station’s (ISS's) Columbus module on 1 January 2018."
+        },
+        {
+          "local_id": "c1_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "occursInOrbit": "c1_o1",
+            "involvesObject": "c1_o1",
+            "hasOccurrenceTime": "2023-01-26T03:30:00Z",
+            "hasEventID": "SDS_data_collection"
+          },
+          "evidence_quote": "Between activation and a failure to recover telemetry occurring on 26 January at approximately 0330 GMT, SDS gathered valuable technical data and recorded science data on 1312 acoustically-triggered events."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "SDS",
+            "hasObjectName": "Space Debris Sensor",
+            "hasOperatorName": "International Space Station",
+            "hasOrbit": "c0_o2"
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c1_o1",
+          "class": "Satellite",
+          "slots": {
+            "hasObjectName": "SDS",
+            "hasOrbit": "c1_o1_orbit"
+          }
+        },
+        {
+          "local_id": "c1_o1_orbit",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "text_id": "ssee_00757",
+  "issue": "ODQNv24i4",
+  "page": 8,
+  "split": "train",
+  "tags": [
+    "ResponseMeasure"
+  ],
+  "text": "As early as 1988, U.S. national space policy established the priority to protect the space environment. Subsequently NASA and the U.S. Department of Defense made first efforts on formal standard practices to control space debris as early as 1993.Their work was expanded with the participation of all involved U.S. agencies in the publication of the first US Orbital Debris Mitigation Standard Practices (ODMSP) document in 2001. That document mandated minimum design and operations practices to best preserve the orbital environment with prudent, low-cost, mandatory steps. Subsequently, global coordination through the Interagency Debris Coordination Committee (IADC) has propagated many of these practices to all space-faring powers with varying levels of success and has elevated orbital debris mitigation to be a global concern. Each U.S. agency implements the standard practices within their own official regulatory/safety documents, such as NASA’s Standard 8719.14 and DOD’s Directive 3100.10, and others. ♦",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 88,
+        "latency_s": 1.61
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 89,
+        "latency_s": 1.72
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 95,
+        "latency_s": 1.73
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 51,
+        "latency_s": 0.98
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00757",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

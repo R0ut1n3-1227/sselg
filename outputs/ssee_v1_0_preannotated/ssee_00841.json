@@ -1,0 +1,278 @@
+{
+  "text_id": "ssee_00841",
+  "issue": "ODQNv21i2",
+  "page": 3,
+  "split": "train",
+  "tags": [
+    "DetectionEvent",
+    "TrackingEvent",
+    "ResponseMeasure"
+  ],
+  "text": "Varieties of PMD options are available to the CubeSat owner/operator community. One option is active or passive drag enhancement. In a previous article, the operational record of CubeSats so equipped was examined (see ODQN, vol. 20, issue 4, October 2016, pp. 8-9). This article examines NASA requirements for debris mitigation by drag enhancement devices; while applicable to any resident space object, we’ll again concentrate on the CubeSat form factor. As a motivation, consider the performance of the Aerospace Corporation’s AeroCube 3 (International Designator 2009028E, U.S. Strategic Command [USSTRATCOM] Space Surveillance Network [SSN] catalog number 35005), a 1U CubeSat deployed from a Minotaur upper stage,with two other 1U CubeSats deployed during the same mission: Cal Poly 6 (CP6, 2009028C, SSN# 35003) and HawkSat 1 (2009-028D, SSN# 35004). Though the AeroCube 3’s inflation of the deployed drag device was unsuccessful, the device’s drag was sufficient to separate it from these two similar payloads, as shown in Figs. 1 and 2.",
+  "link_details": [
+    {
+      "mention": "AeroCube 3",
+      "old_id": "c2_o1",
+      "method": "name",
+      "norad": 35005,
+      "cospar": "2009-028E",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=87.85min",
+      "global_id": "obj_norad_35005"
+    },
+    {
+      "mention": "Cal Poly 6 (CP6)",
+      "old_id": "c2_o2",
+      "method": "name",
+      "norad": 35003,
+      "cospar": "2009-028C",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=87.94min",
+      "global_id": "obj_norad_35003"
+    },
+    {
+      "mention": "HawkSat 1",
+      "old_id": "c2_o3",
+      "method": "name",
+      "norad": 35004,
+      "cospar": "2009-028D",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=87.75min",
+      "global_id": "obj_norad_35004"
+    },
+    {
+      "mention": "similar payloads",
+      "old_id": "c3_o2",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "(清理未引用占位轨道 ×1)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 58,
+        "latency_s": 1.09
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 72,
+        "latency_s": 1.37
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 419,
+        "latency_s": 7.36
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 301,
+        "latency_s": 5.51
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00841",
+    "b_v1": {
+      "triples": 41,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 1,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00841/c3_o2",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 3,
+        "entity_typed:Payload": 4,
+        "event_typed:CollisionRiskEvent": 1,
+        "provenance:ObservationData": 1,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 42,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 3,
+        "entity_typed:Payload": 4,
+        "event_typed:CollisionRiskEvent": 1,
+        "provenance:ObservationData": 1,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "c_full": {
+      "triples": 42,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 3,
+        "entity_typed:Payload": 4,
+        "event_typed:CollisionRiskEvent": 1,
+        "provenance:ObservationData": 1,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 非法数值移除: c3_e1.hasCollisionProbability=None",
+      "L1 非法数值移除: c3_e1.hasPredictedMissDistance=None",
+      "L1 非法数值移除: c3_e1.hasCombinedHardBodyRadius=None",
+      "L1 R16 补轨道链接: c3_o2→orbit_norad_35005"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c3_e1",
+          "class": "CollisionRiskEvent",
+          "slots": {
+            "hasEncounterID": "AC3-Payloads",
+            "hasPrimaryObject": "obj_norad_35005",
+            "hasSecondaryObject": "c3_o2",
+            "hasSpatialRelationship": "separated"
+          },
+          "evidence_quote": "Though the AeroCube 3’s inflation of the deployed drag device was unsuccessful, the device’s drag was sufficient to separate it from these two similar payloads, as shown in Figs. 1 and 2."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_35005",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 87.85
+          }
+        },
+        {
+          "local_id": "obj_norad_35005",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2009-028E",
+            "hasObjectName": "AEROCUBE 3",
+            "hasOperatorName": "Aerospace Corporation",
+            "hasOrbit": "orbit_norad_35005"
+          },
+          "_linked": {
+            "norad": 35005,
+            "method": "name",
+            "satcat_name": "AEROCUBE 3",
+            "object_type": "PAY",
+            "launch_date": "2009-05-19"
+          }
+        },
+        {
+          "local_id": "orbit_norad_35003",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 87.94
+          }
+        },
+        {
+          "local_id": "obj_norad_35003",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2009-028C",
+            "hasObjectName": "CP6",
+            "hasOperatorName": "Cal Poly",
+            "hasOrbit": "orbit_norad_35003"
+          },
+          "_linked": {
+            "norad": 35003,
+            "method": "name",
+            "satcat_name": "CP6",
+            "object_type": "PAY",
+            "launch_date": "2009-05-19"
+          }
+        },
+        {
+          "local_id": "orbit_norad_35004",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 87.75
+          }
+        },
+        {
+          "local_id": "obj_norad_35004",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2009-028D",
+            "hasObjectName": "HAWKSAT 1",
+            "hasOperatorName": "HawkSat",
+            "hasOrbit": "orbit_norad_35004"
+          },
+          "_linked": {
+            "norad": 35004,
+            "method": "name",
+            "satcat_name": "HAWKSAT 1",
+            "object_type": "PAY",
+            "launch_date": "2009-05-19"
+          }
+        },
+        {
+          "local_id": "c3_o2",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "similar payloads",
+            "hasOrbit": "orbit_norad_35005"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "text_id": "ssee_00467",
+  "issue": "ODQNv21i4",
+  "page": 10,
+  "split": "train",
+  "tags": [
+    "DetectionEvent",
+    "TrackingEvent",
+    "DebrisRiskEvent",
+    "ResponseMeasure"
+  ],
+  "text": "AMOS Conference continued from page 9 The 68th International Astronautical Congress (IAC) took place on 25-29 September in Adelaide,Australia, with about 4,500 participants from the global aerospace community. Like the previous IACs, the Space Debris Symposium held during the IAC was organized by the Space Debris Committee of the International Academy of Astronautics (IAA). This year’s Space Debris Symposium consistedof11sessions.Theyincluded debris measurements, modeling, hypervelocity impacts, mitigation, debris removal concepts, debris removal technologies, orbit determination, space situational awareness, one joint session with the Space Security Committee on the policy and legal aspect of debris mitigation and removal, one joint session with the Small Satellite Symposium to focus on debris issues associated with small satellites, and one interactive presentation session. A total of 82 papers were presented during the first 10 sessions and 31 papers were presented at the interactive session. The debris removal concepts session had the best overall attendance record with a total of 120, followed by the debris modeling session with a total of 95. Highlights from the debris removal concepts session included updates on the “RemoveDebris” active debris removal (ADR) technology demonstration mission, which is scheduled for launch to the International Space Station in early 2018, prototyping of the capture system for a proposed “CleanSpace One” mission, and the progress of ESA’s “eDeorbit” mission study, which aims to remove ESA’s 8-ton defunct Envisat around 2024.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 6,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 83,
+        "latency_s": 1.5
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 80,
+        "latency_s": 1.5
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 76,
+        "latency_s": 1.42
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 80,
+        "latency_s": 1.56
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 92,
+        "latency_s": 1.69
+      },
+      {
+        "chunk": 5,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 76,
+        "latency_s": 1.42
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00467",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

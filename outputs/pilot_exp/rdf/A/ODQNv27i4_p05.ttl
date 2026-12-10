@@ -1,0 +1,42 @@
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix tc: <https://w3id.org/tc-sssao#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv27i4_p05/c1> a tc:DirectCausalAssertion ;
+    tc:hasCausalEvidence <https://w3id.org/tc-sssao/inst/ODQNv27i4_p05/data_c1> ;
+    tc:hasCause <https://w3id.org/tc-sssao/inst/ODQNv27i4_p05/e1> ;
+    tc:hasEffect <https://w3id.org/tc-sssao/inst/ODQNv27i4_p05/e2> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv27i4_p05/o1> a tc:SpaceDebris ;
+    tc:hasObjectName "C1408 ASAT test debris"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv27i4_p05/o2> a tc:Satellite ;
+    tc:hasObjectName "C1408"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv27i4_p05/o3> a tc:Orbit .
+
+<https://w3id.org/tc-sssao/inst/ODQNv27i4_p05/data_c1> a tc:AssessmentData ;
+    rdfs:comment "Within a day of the C1408 fragmentation event, the ODPO initiated a 25-day study to monitor the evolution of the resulting debris cloud."^^xsd:string ;
+    tc:hasDataID "ODQNv27i4_p05/c1/evidence"^^xsd:string ;
+    tc:hasDataSource "ODQNv27i4_p05"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv27i4_p05/e1> a tc:FragmentationEvent ;
+    tc:detectedFromData <https://w3id.org/tc-sssao/inst/ODQNv27i4_p05/data_e1> ;
+    tc:hasOccurrenceTime "2021-11-15" ;
+    tc:hasOrbit <https://w3id.org/tc-sssao/inst/ODQNv27i4_p05/Sun-synchronous_orbit> ;
+    tc:supportedByData <https://w3id.org/tc-sssao/inst/ODQNv27i4_p05/data_e1> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv27i4_p05/e2> a tc:DetectionEvent ;
+    tc:detectedFromData <https://w3id.org/tc-sssao/inst/ODQNv27i4_p05/data_e2> ;
+    tc:supportedByData <https://w3id.org/tc-sssao/inst/ODQNv27i4_p05/data_e2> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv27i4_p05/data_e1> a tc:ObservationData ;
+    rdfs:comment "On 15 November 2021, the C1408 ASAT test generated at least 1500 debris fragments trackable by the SSN as well as many smaller debris fragments."^^xsd:string ;
+    tc:hasDataID "ODQNv27i4_p05/e1/provenance"^^xsd:string ;
+    tc:hasDataSource "ODQNv27i4_p05"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv27i4_p05/data_e2> a tc:ObservationData ;
+    rdfs:comment "Within a day of the C1408 fragmentation event, the ODPO initiated a 25-day study to monitor the evolution of the resulting debris cloud."^^xsd:string ;
+    tc:hasDataID "ODQNv27i4_p05/e2/provenance"^^xsd:string ;
+    tc:hasDataSource "ODQNv27i4_p05"^^xsd:string .
+

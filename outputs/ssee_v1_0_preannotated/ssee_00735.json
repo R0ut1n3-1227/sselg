@@ -1,0 +1,108 @@
+{
+  "text_id": "ssee_00735",
+  "issue": "ODQNv21i1",
+  "page": 6,
+  "split": "train",
+  "tags": [
+    "OrbitManeuverEvent",
+    "DetectionEvent",
+    "DebrisRiskEvent",
+    "ResponseMeasure"
+  ],
+  "text": "The Science and Engineering Utilities GUI, shown in Figure 4, provide a number of functions useful for mission planning. The utilities may aid the user in determining why some aspect of their mission failed a RequirementAssessment and help them explore options that will pass assessment. The utilities are separated into six categories: on-orbit collision, postmission disposal (PMD), orbit evolution (propagation), delta-V analysis of PMD maneuver and orbit transfer, and other utilities. The on-orbit collision routines apply the debris and meteoroid models, producing data and plots that allow the user to explore a mission’s susceptibility to on-orbit impacts. Because the collision routines execute ORDEM 3.0 many times over a range of input values, these routines may require overnight run times. Analysis of PMD maneuvers includes a version of the reentry survivability analysis that may be used separately from the routine in the Requirement Assessments section. The routines for orbit evolution and delta-V analysis apply the orbit propagators and standard orbital mechanics to estimate how long an object will stay in orbit and to estimate the velocity change required for disposal.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 76,
+        "latency_s": 1.35
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 46,
+        "latency_s": 0.82
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 53,
+        "latency_s": 1.23
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 63,
+        "latency_s": 1.13
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00735",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

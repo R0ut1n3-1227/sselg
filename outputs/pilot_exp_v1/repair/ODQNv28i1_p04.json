@@ -1,0 +1,91 @@
+{
+  "text_id": "ODQNv28i1_p04",
+  "b_v1": {
+    "triples": 14,
+    "formal_ran": true,
+    "p_codes": [],
+    "formal_error": null,
+    "n_violations": 0,
+    "violations_by_shape": {},
+    "violation_details": [],
+    "rule_tracked": {},
+    "map_stats": {
+      "entity_typed:Orbit": 1,
+      "entity_typed:Satellite": 1,
+      "event_typed:FragmentationEvent": 1,
+      "provenance:ObservationData": 1
+    }
+  },
+  "c_l1": {
+    "triples": 14,
+    "formal_ran": true,
+    "p_codes": [],
+    "formal_error": null,
+    "n_violations": 0,
+    "violations_by_shape": {},
+    "violation_details": [],
+    "rule_tracked": {},
+    "map_stats": {
+      "entity_typed:Orbit": 1,
+      "entity_typed:Satellite": 1,
+      "event_typed:FragmentationEvent": 1,
+      "provenance:ObservationData": 1
+    }
+  },
+  "c_full": {
+    "triples": 14,
+    "formal_ran": true,
+    "p_codes": [],
+    "formal_error": null,
+    "n_violations": 0,
+    "violations_by_shape": {},
+    "violation_details": [],
+    "rule_tracked": {},
+    "map_stats": {
+      "entity_typed:Orbit": 1,
+      "entity_typed:Satellite": 1,
+      "event_typed:FragmentationEvent": 1,
+      "provenance:ObservationData": 1
+    }
+  },
+  "l2_curve": [
+    {
+      "k": 0,
+      "n_violations": 0,
+      "formal_ran": true,
+      "p_codes": []
+    }
+  ],
+  "repair_log": [],
+  "final_extraction": {
+    "events": [
+      {
+        "local_id": "c0_e1",
+        "class": "FragmentationEvent",
+        "slots": {
+          "occursInOrbit": "c0_o1",
+          "involvesObject": "c0_o2"
+        },
+        "evidence_quote": "Several notable on-orbit fragmentation events are highlighted by black circles, including the Fengyun-1C anti-satellite (ASAT) test."
+      }
+    ],
+    "entities": [
+      {
+        "local_id": "c0_o1",
+        "class": "Orbit",
+        "slots": {
+          "hasOrbitType": "LEO"
+        }
+      },
+      {
+        "local_id": "c0_o2",
+        "class": "Satellite",
+        "slots": {
+          "hasObjectName": "Fengyun-1C",
+          "hasOrbit": "c0_o1"
+        }
+      }
+    ],
+    "causal_assertions": []
+  }
+}

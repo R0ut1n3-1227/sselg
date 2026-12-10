@@ -1,0 +1,156 @@
+{
+  "text_id": "ssee_00913",
+  "issue": "ODQNv18i3",
+  "page": 3,
+  "split": "test",
+  "tags": [
+    "DetectionEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "Safety requirements levied by the ISS required that KickSat delay the release of the Sprites for 16 days after being deployed from Dragon. An anomaly, potentially due to radiation exposure, caused the timer to reset and the satellite failed to deploy the Sprites prior to its reentry in the early hours of 14 May. ♦",
+  "link_details": [
+    {
+      "mention": "KickSat",
+      "old_id": "o1",
+      "method": "name",
+      "norad": 39685,
+      "cospar": "2014-022F",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=87.83min",
+      "global_id": "obj_norad_39685"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 1,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 259,
+        "latency_s": 4.76
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00913",
+    "b_v1": {
+      "triples": 21,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 21,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 21,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 悬空对象引用删除: e1.changesOrbit ['reentry']",
+      "L1 补齐 affectsObject: e1"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "hasManeuverType": "reentry",
+            "hasOccurrenceTime": "2014-05-14T00:00:00Z",
+            "involvesObject": "obj_norad_39685",
+            "occursInOrbit": "o2",
+            "affectsObject": "obj_norad_39685"
+          },
+          "evidence_quote": "An anomaly, potentially due to radiation exposure, caused the timer to reset and the satellite failed to deploy the Sprites prior to its reentry in the early hours of 14 May."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_39685",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 87.83
+          }
+        },
+        {
+          "local_id": "obj_norad_39685",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2014-022F",
+            "hasOrbit": "orbit_norad_39685",
+            "hasObjectName": "KICKSAT"
+          },
+          "_linked": {
+            "norad": 39685,
+            "method": "name",
+            "satcat_name": "KICKSAT",
+            "object_type": "PAY",
+            "launch_date": "2014-04-18"
+          }
+        },
+        {
+          "local_id": "o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "reentry"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

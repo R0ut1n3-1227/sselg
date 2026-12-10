@@ -1,0 +1,15 @@
+@prefix tc: <https://w3id.org/tc-sssao#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv28i4_p06/chamber> a tc:Orbit ;
+    tc:hasObjectID "CH"^^xsd:string ;
+    tc:hasObjectName "Test Chamber"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv28i4_p06/dlv> a tc:SpaceDebris ;
+    tc:hasObjectID "DLV"^^xsd:string ;
+    tc:hasObjectName "DebrisLV"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv28i4_p06/ds> a tc:SpaceDebris ;
+    tc:hasObjectID "DS"^^xsd:string ;
+    tc:hasObjectName "DebriSat"^^xsd:string .
+

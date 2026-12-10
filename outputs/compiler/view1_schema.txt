@@ -1,0 +1,24 @@
+# View-1：事件+参与实体+响应 抽取视图
+标记：[RC:Rx/By]=规则推理关键输入(缺失则规则不触发)；[REQ]=必需；IRI 槽位填对应个体的 local_id。
+派生关系 causesEvent/precedesEvent/followsEvent/overlapsWithEvent/leadsToState/indicatesThreat 由规则层或 Stage-2 生成，Stage-1 严禁输出。
+## 事件公共槽位（每个事件都应填写）：
+affectsObject:IRI[RC:R3][REQ]; hasEndTime:dateTime[RC:R2][REQ]; hasEventID:string[REQ]; hasOccurrenceTime:dateTime[RC:R1/R9][REQ]; hasStartTime:dateTime[RC:R2][REQ]; involvesObject:IRI[REQ]; occursInOrbit:IRI[REQ]
+## 各事件类专属槽位：
+■ OrbitManeuverEvent: changesOrbit:IRI[REQ]; hasManeuverType:string[REQ]
+■ FragmentationEvent: （仅公共槽位）
+■ DetectionEvent（首次发现/初次探测/新目标或碎片编目入库：discovered/detected/identified/cataloged/added to catalog）: （仅公共槽位）
+■ TrackingEvent（持续跟踪/轨道监视/多弧段连续观测：tracked/monitored/continuous tracking/regularly observed（与 DetectionEvent 互斥：首次入库用 Detection，持续监视用 Tracking））: （仅公共槽位）
+■ ApproachEvent: hasPrimaryObject:IRI[RC:R4][REQ]; hasSecondaryObject:IRI[RC:R4][REQ]; hasSpatialRelationship:string[REQ]
+■ CollisionRiskEvent: hasCollisionProbability:float[RC:R5/R6/R7/R8][原文有值才填]; hasCombinedHardBodyRadius:float[RC:R5/R6/R7/R8]; hasEncounterID:string[RC:B3][REQ]; hasPredictedMissDistance:float[RC:R5/R6/R7/R8][原文有值才填]; hasPrimaryObject:IRI[RC:B3][REQ]; hasSecondaryObject:IRI[RC:B3][REQ]; hasSpatialRelationship:string[REQ]
+■ DebrisRiskEvent: （仅公共槽位）
+## 参与实体类（仅抽取参与了已识别事件的目标；hasOrbit 指向 Orbit 个体）：
+■ SpaceObject: hasLaunchCountry:string; hasMass:float[REQ]; hasObjectID:string; hasObjectName:string; hasOperatorName:string; hasOrbit:IRI[RC:R16][REQ]; hasSize:float[REQ]
+■ Satellite: hasLaunchCountry:string[REQ]; hasMass:float[REQ]; hasMissionType:string[REQ]; hasObjectID:string; hasObjectName:string; hasOperatorName:string[REQ]; hasOrbit:IRI[RC:R16][REQ]; hasSize:float[REQ]
+■ Payload|RocketBody|RocketDebris|SpaceDebris: hasLaunchCountry:string[REQ]; hasMass:float[REQ]; hasObjectID:string; hasObjectName:string; hasOperatorName:string[REQ]; hasOrbit:IRI[RC:R16][REQ]; hasSize:float[REQ]
+## 轨道类：
+■ Orbit|EarthOrbit|LowEarthOrbit: hasOrbitType:string
+## 观测系统类（一个传感器只能属于一种感知机理类型）：
+■ ObservationSystem|Sensor|GroundBasedSensor|OpticalSensor|RadarSensor|InfraredSensor|GroundStation|SurveillanceSystem|TrackingSystem: generatesData:IRI[RC:R17][REQ]; hasLocation:string
+## 响应措施类（respondsToEvent 指向其响应的事件）：
+■ ResponseMeasure|AvoidanceMeasure|MitigationMeasure|WarningMeasure: hasMeasureType:string; respondsToEvent:IRI[RC:B5/R15][REQ]
+硬约束：primary≠secondary；CollisionRiskEvent 的 hasCollisionProbability(0-1)/hasPredictedMissDistance(≥0)/hasCombinedHardBodyRadius(>0) 仅在原文明确写出数值时填写，无原文出处必须省略（省略优先于 [REQ]，编造数值为严重错误）；环境等级 hasEnvironmentLevel 限 {正常,异常,严重}；OrbitManeuverEvent 的 affectsObject 必须与机动作用目标一致；时间一律 ISO 8601。

@@ -1,0 +1,106 @@
+{
+  "text_id": "ssee_01041",
+  "issue": "ODQNv26i2",
+  "page": 3,
+  "split": "test",
+  "tags": [
+    "FragmentationEvent",
+    "CollisionRiskEvent"
+  ],
+  "text": "ORDEM is intended primarily for risks projected out into the future, on timescales appropriate to spacecraft design and operations, which range from years to decades, so the decision was made not to include the Cosmos 1408 fragments in the last two months of 2021; consequently, ORDEM 3.2 has the same debris populations in 2021 as ORDEM 3.1. Otherwise, averaging in the Cosmos 1408 fragments would have entailed contributing one-eighth (the fraction of the year from November 15 to the end of December) of the cloud to the 2021 average annual flux. However, as the cloud is clearly an important contributor to the flux for 2022 and beyond, ORDEM 3.2 includes the yearly-averaged Cosmos 1408 fragments for 2022, and for later years as well. This includes averaging the ascending node and argument of perigee data of the fragments, as well as averaging the altitude contributions from individual debris as their orbits decay throughout the year.This means that, in general, ORDEM 3.2 will tend to underestimate the flux for the first part of 2022 and overestimate the flux for the latter part of 2022. However, there are exceptions to this general rule, depending on an asset’s actual orbit, and ORDEM 3.2 should give a reasonable, overall estimate of the timeaveraged collision risk increase from this breakup starting in 2022 and continuing into succeeding years.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 80,
+        "latency_s": 1.48
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 146,
+        "latency_s": 2.73
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 108,
+        "latency_s": 1.91
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 96,
+        "latency_s": 1.74
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_01041",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

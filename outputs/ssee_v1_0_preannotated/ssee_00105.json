@@ -1,0 +1,96 @@
+{
+  "text_id": "ssee_00105",
+  "issue": "ODQNv19i2",
+  "page": 4,
+  "split": "test",
+  "tags": [
+    "DebrisRiskEvent"
+  ],
+  "text": "PROJECT REVIEW ORDEM 3.0 and MASTER-2009 Modeled Small Debris Population Comparison Figure 1. ORDEM 3.0 and MASTER-2009 orbital debris fluxes for the ISS in 2014. Arrows highlight the 1-m and 10-cm cumulative fluxes. 10 −6 10 −5 10 −4 10 −3 10 −2 10 −1 10 0 10 1 10 −10 10 −8 10 −6 10 −4 10 −2 10 0 10 2 10 4 10 6 Debris Size (m) Cumulative Flux (#/m 2 /year) MASTER−2009 ORDEM 3.0 Critical Size Range Figure 2. ORDEM 3.0 and MASTER-2009 orbital debris fluxes for the SSO in 2014. Arrows highlight the 1-m and 10-cm cumulative fluxes. 10 −6 10 −5 10 −4 10 −3 10 −2 10 −1 10 0 10 1 10 −10 10 −8 10 −6 10 −4 10 −2 10 0 10 2 10 4 10 6 Debris Size (m) Cumulative Flux (#/m 2 /year) MASTER−2009 ORDEM 3.0 Critical Size Range",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.44
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 67,
+        "latency_s": 1.25
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 83,
+        "latency_s": 1.63
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00105",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

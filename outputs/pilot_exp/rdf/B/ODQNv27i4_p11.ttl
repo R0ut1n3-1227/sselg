@@ -1,0 +1,67 @@
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix tc: <https://w3id.org/tc-sssao#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv27i4_p11/e1> a tc:FragmentationEvent ;
+    tc:affectsObject <https://w3id.org/tc-sssao/inst/ODQNv27i4_p11/o1> ;
+    tc:detectedFromData <https://w3id.org/tc-sssao/inst/ODQNv27i4_p11/data_e1> ;
+    tc:hasEndTime "2007-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    tc:hasEventID "Fengyun-1C antisatellite test"^^xsd:string ;
+    tc:hasOccurrenceTime "2007-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    tc:hasStartTime "2007-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    tc:involvesObject <https://w3id.org/tc-sssao/inst/ODQNv27i4_p11/o1> ;
+    tc:occursInOrbit <https://w3id.org/tc-sssao/inst/ODQNv27i4_p11/o2> ;
+    tc:supportedByData <https://w3id.org/tc-sssao/inst/ODQNv27i4_p11/data_e1> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv27i4_p11/e2> a tc:CollisionRiskEvent ;
+    tc:affectsObject <https://w3id.org/tc-sssao/inst/ODQNv27i4_p11/o3> ;
+    tc:detectedFromData <https://w3id.org/tc-sssao/inst/ODQNv27i4_p11/data_e2> ;
+    tc:hasCollisionProbability "1.0"^^xsd:float ;
+    tc:hasEncounterID "Cosmos 2251 and Iridium 33 collision"^^xsd:string ;
+    tc:hasEndTime "2009-02-10T00:00:00+00:00"^^xsd:dateTime ;
+    tc:hasEventID "Cosmos 2251 and Iridium 33 collision"^^xsd:string ;
+    tc:hasOccurrenceTime "2009-02-10T00:00:00+00:00"^^xsd:dateTime ;
+    tc:hasPredictedMissDistance "0.0"^^xsd:float ;
+    tc:hasPrimaryObject <https://w3id.org/tc-sssao/inst/ODQNv27i4_p11/o3> ;
+    tc:hasSecondaryObject <https://w3id.org/tc-sssao/inst/ODQNv27i4_p11/o4> ;
+    tc:hasSpatialRelationship "collision"^^xsd:string ;
+    tc:hasStartTime "2009-02-10T00:00:00+00:00"^^xsd:dateTime ;
+    tc:involvesObject <https://w3id.org/tc-sssao/inst/ODQNv27i4_p11/o3> ;
+    tc:occursInOrbit <https://w3id.org/tc-sssao/inst/ODQNv27i4_p11/o5> ;
+    tc:supportedByData <https://w3id.org/tc-sssao/inst/ODQNv27i4_p11/data_e2> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv27i4_p11/o2> a tc:Orbit ;
+    tc:hasObjectID "FY-1C orbit"^^xsd:string ;
+    tc:hasObjectName "Fengyun-1C orbit"^^xsd:string ;
+    tc:hasOperatorName "China"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv27i4_p11/o4> a tc:Satellite ;
+    tc:hasObjectID "Iridium 33"^^xsd:string ;
+    tc:hasObjectName "Iridium 33"^^xsd:string ;
+    tc:hasOperatorName "Iridium"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv27i4_p11/o5> a tc:Orbit ;
+    tc:hasObjectID "Cosmos 2251 and Iridium 33 orbit"^^xsd:string ;
+    tc:hasObjectName "Cosmos 2251 and Iridium 33 orbit"^^xsd:string ;
+    tc:hasOperatorName "International"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv27i4_p11/data_e1> a tc:ObservationData ;
+    rdfs:comment "The increase from 2000 to 2010 was dominated by fragments generated from the Fengyun-1C antisatellite test conducted by China in 2007"^^xsd:string ;
+    tc:hasDataID "ODQNv27i4_p11/e1/provenance"^^xsd:string ;
+    tc:hasDataSource "ODQNv27i4_p11"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv27i4_p11/data_e2> a tc:AssessmentData ;
+    rdfs:comment "The increase from 2000 to 2010 was dominated by the accidental collision between Cosmos 2251 and the operational Iridium 33 spacecraft in 2009"^^xsd:string ;
+    tc:hasDataID "ODQNv27i4_p11/e2/provenance"^^xsd:string ;
+    tc:hasDataSource "ODQNv27i4_p11"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv27i4_p11/o1> a tc:Satellite ;
+    tc:hasObjectID "FY-1C"^^xsd:string ;
+    tc:hasObjectName "Fengyun-1C"^^xsd:string ;
+    tc:hasOperatorName "China"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv27i4_p11/o3> a tc:Satellite ;
+    tc:hasObjectID "Cosmos 2251"^^xsd:string ;
+    tc:hasObjectName "Cosmos 2251"^^xsd:string ;
+    tc:hasOperatorName "Russia"^^xsd:string .
+

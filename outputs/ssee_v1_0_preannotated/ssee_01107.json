@@ -1,0 +1,388 @@
+{
+  "text_id": "ssee_01107",
+  "issue": "ODQNv27i4",
+  "page": 12,
+  "split": "train",
+  "tags": [
+    "TrackingEvent"
+  ],
+  "text": "SING 526 530 5.0 6 0 0 2023-110A CYGNUS NG-19 US 412 420 51.6 0 1 0 2023-111A FENGYUN 3F PRC 825 827 98.8 0 1 0 2023-112A GALAXY 37 US EN ROUTE TO GEO 0 1 0 2023-113A STARLINK-30154 US 471 472 43.0 21 0 0 2023-114A COSMOS 2569 (GLONASS) CIS 19151 19175 64.8 0 1 0 2023-115A STARLINK-30259 US 455 458 43.0 14 0 0 2023-116A HJ-2F PRC 484 503 97.4 0 1 3 2023-117A OBJECT A PRC 523 540 97.5 6 0 0 2023-118A LUNA 25 CIS LUNAR SURFACE 0 0 0 2023-119A STARLINK-30166 US 426 430 43.0 21 0 0 2023-120A LUDI TANCE-4 01A PRC EN ROUTE TO GEO 0 1 0 2023-121A HEAD-3A PRC 700 708 45.0 4 1 0 2023-122A STARLINK-30309 US 371 373 43.0 21 0 0 2023-123A GAOFEN 12 04 PRC 626 630 97.9 0 1 0 2023-124A STARLINK-30267 US 509 511 53.1 20 0 0 2023-125A PROGRESS MS-24 CIS 412 420 51.6 0 1 0 2023-126A CAPELLA-11 (ACADIA) US 640 649 53.0 0 2 0 2023-127A JILIN-01 KUANFU 02A PRC 530 547 97.6 0 0 0 2023-128A DRAGON ENDURANCE 3 US 412 420 51.6 0 0 0 2023-129A STARLINK-30288 US 463 465 43.0 21 0 0 2023-130A YAOGAN-39 01A PRC 491 501 35.0 0 1 1 2023-130B YAOGAN-39 01B PRC 489 502 35.0 2023-130E YAOGAN-39 01C PRC 488 506 35.0 (as of 04 September 2023, cataloged by the U.S. SPACE SURVEILLANCE NETWORK) Country/ Organization Spacecraft* Spent Rocket Bodies & Other Cataloged Debris Total CHINA 620 4399 5019 CIS 1570 5673 7243 ESA 97 35 132 FRANCE 88 533 621 INDIA 113 104 217 JAPAN 203 108 311 UK 695 1 696 USA 6734 5096 11830 OTHER 1202 84 1286 Total 11322 16033 27355",
+  "link_details": [
+    {
+      "mention": "CIS 412",
+      "old_id": "c3_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "CAPELLA-11 (ACADIA)",
+      "old_id": "c3_o2",
+      "method": "name",
+      "norad": 57693,
+      "cospar": "2023-126A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=96.53min",
+      "global_id": "obj_norad_57693"
+    },
+    {
+      "mention": "PRC 530",
+      "old_id": "c3_o3",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "US 412",
+      "old_id": "c3_o4",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "STARLINK-30288",
+      "old_id": "c3_o5",
+      "method": "name",
+      "norad": 57698,
+      "cospar": "2023-129A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=94.27min",
+      "global_id": "obj_norad_57698"
+    },
+    {
+      "mention": "2023-130A",
+      "old_id": "c4_o1",
+      "method": "cospar",
+      "norad": 57727,
+      "cospar": "2023-130A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=94.54min",
+      "global_id": "obj_norad_57727"
+    },
+    {
+      "mention": "2023-130B",
+      "old_id": "c4_o2",
+      "method": "cospar",
+      "norad": 57728,
+      "cospar": "2023-130B",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=94.89min",
+      "global_id": "obj_norad_57728"
+    },
+    {
+      "mention": "2023-130E",
+      "old_id": "c4_o3",
+      "method": "cospar",
+      "norad": 57731,
+      "cospar": "2023-130E",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=94.89min",
+      "global_id": "obj_norad_57731"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 6,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 69,
+        "latency_s": 1.32
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 67,
+        "latency_s": 1.28
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 120,
+        "latency_s": 2.16
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 681,
+        "latency_s": 12.52
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 416,
+        "latency_s": 7.45
+      },
+      {
+        "chunk": 5,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 72,
+        "latency_s": 1.31
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_01107",
+    "b_v1": {
+      "triples": 61,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Satellite": 3,
+        "entity_typed:LowEarthOrbit": 5,
+        "entity_typed:Payload": 5
+      }
+    },
+    "c_l1": {
+      "triples": 61,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Satellite": 3,
+        "entity_typed:LowEarthOrbit": 5,
+        "entity_typed:Payload": 5
+      }
+    },
+    "c_full": {
+      "triples": 61,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Satellite": 3,
+        "entity_typed:LowEarthOrbit": 5,
+        "entity_typed:Payload": 5
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 悬空对象引用删除: c3_o1.hasOrbit ['o1_orbit']",
+      "L1 悬空对象引用删除: c3_o3.hasOrbit ['o3_orbit']",
+      "L1 悬空对象引用删除: c3_o4.hasOrbit ['o4_orbit']",
+      "L1 R16 补轨道链接: c3_o1→orbit_norad_57693",
+      "L1 R16 补轨道链接: c3_o3→orbit_norad_57693",
+      "L1 R16 补轨道链接: c3_o4→orbit_norad_57693"
+    ],
+    "final_extraction": {
+      "events": [],
+      "entities": [
+        {
+          "local_id": "c3_o1",
+          "class": "Satellite",
+          "slots": {
+            "hasObjectID": "CIS 412",
+            "hasObjectName": "PROGRESS MS-24",
+            "hasLaunchCountry": "Russia",
+            "hasMass": null,
+            "hasSize": null,
+            "hasOperatorName": null,
+            "hasOrbit": "orbit_norad_57693"
+          }
+        },
+        {
+          "local_id": "orbit_norad_57693",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 96.53
+          }
+        },
+        {
+          "local_id": "obj_norad_57693",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2023-126A",
+            "hasObjectName": "CAPELLA-11 (ACADIA-1)",
+            "hasLaunchCountry": "USA",
+            "hasMass": null,
+            "hasSize": null,
+            "hasOperatorName": null,
+            "hasOrbit": "orbit_norad_57693"
+          },
+          "_linked": {
+            "norad": 57693,
+            "method": "name",
+            "satcat_name": "CAPELLA-11 (ACADIA-1)",
+            "object_type": "PAY",
+            "launch_date": "2023-08-23"
+          }
+        },
+        {
+          "local_id": "c3_o3",
+          "class": "Satellite",
+          "slots": {
+            "hasObjectID": "PRC 530",
+            "hasObjectName": "JILIN-01 KUANFU 02A",
+            "hasLaunchCountry": "China",
+            "hasMass": null,
+            "hasSize": null,
+            "hasOperatorName": null,
+            "hasOrbit": "orbit_norad_57693"
+          }
+        },
+        {
+          "local_id": "c3_o4",
+          "class": "Satellite",
+          "slots": {
+            "hasObjectID": "US 412",
+            "hasObjectName": "DRAGON ENDURANCE 3",
+            "hasLaunchCountry": "USA",
+            "hasMass": null,
+            "hasSize": null,
+            "hasOperatorName": null,
+            "hasOrbit": "orbit_norad_57693"
+          }
+        },
+        {
+          "local_id": "orbit_norad_57698",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 94.27
+          }
+        },
+        {
+          "local_id": "obj_norad_57698",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2023-129A",
+            "hasObjectName": "STARLINK-30288",
+            "hasLaunchCountry": "USA",
+            "hasMass": null,
+            "hasSize": null,
+            "hasOperatorName": null,
+            "hasOrbit": "orbit_norad_57698"
+          },
+          "_linked": {
+            "norad": 57698,
+            "method": "name",
+            "satcat_name": "STARLINK-30288",
+            "object_type": "PAY",
+            "launch_date": "2023-08-27"
+          }
+        },
+        {
+          "local_id": "orbit_norad_57727",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 94.54
+          }
+        },
+        {
+          "local_id": "obj_norad_57727",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2023-130A",
+            "hasObjectName": "YAOGAN-39 01A",
+            "hasLaunchCountry": "PRC",
+            "hasMass": 491,
+            "hasSize": 501,
+            "hasOrbit": "orbit_norad_57727"
+          },
+          "_linked": {
+            "norad": 57727,
+            "method": "cospar",
+            "satcat_name": "YAOGAN-39 01A",
+            "object_type": "PAY",
+            "launch_date": "2023-08-31"
+          }
+        },
+        {
+          "local_id": "orbit_norad_57728",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 94.89
+          }
+        },
+        {
+          "local_id": "obj_norad_57728",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2023-130B",
+            "hasObjectName": "YAOGAN-39 01B",
+            "hasLaunchCountry": "PRC",
+            "hasMass": 489,
+            "hasSize": 502,
+            "hasOrbit": "orbit_norad_57728"
+          },
+          "_linked": {
+            "norad": 57728,
+            "method": "cospar",
+            "satcat_name": "YAOGAN-39 01B",
+            "object_type": "PAY",
+            "launch_date": "2023-08-31"
+          }
+        },
+        {
+          "local_id": "orbit_norad_57731",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 94.89
+          }
+        },
+        {
+          "local_id": "obj_norad_57731",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2023-130E",
+            "hasObjectName": "YAOGAN-39 01C",
+            "hasLaunchCountry": "PRC",
+            "hasMass": 488,
+            "hasSize": 506,
+            "hasOrbit": "orbit_norad_57731"
+          },
+          "_linked": {
+            "norad": 57731,
+            "method": "cospar",
+            "satcat_name": "YAOGAN-39 01C",
+            "object_type": "PAY",
+            "launch_date": "2023-08-31"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

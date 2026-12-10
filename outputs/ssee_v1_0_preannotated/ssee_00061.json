@@ -1,0 +1,188 @@
+{
+  "text_id": "ssee_00061",
+  "issue": "ODQNv24i2",
+  "page": 1,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent",
+    "TrackingEvent"
+  ],
+  "text": "This SOZ unit (International Designator 2009-070F, U.S. Strategic Command [USSTRATCOM] Space Surveillance Network [SSN] catalog number 36116), is associated with the launch of the Cosmos 2456-2458 spacecraft triplet, members of the Russian global positioning navigation system (GLONASS) constellation. The motor was in a highly elliptical 18980 × 512 km-altitude orbit at an inclination of 64.7° at the time of the breakup.",
+  "link_details": [
+    {
+      "mention": "2009-070F",
+      "old_id": "c0_o1",
+      "method": "cospar",
+      "norad": 36116,
+      "cospar": "2009-070F",
+      "class": "SpaceObject→RocketBody",
+      "orbit": "HEO/EarthOrbit/T=330.54min",
+      "global_id": "obj_norad_36116"
+    },
+    {
+      "mention": "未提供",
+      "old_id": "c1_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "(清理未引用占位轨道 ×1)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 303,
+        "latency_s": 5.75
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 489,
+        "latency_s": 9.15
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00061",
+    "b_v1": {
+      "triples": 25,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:EarthOrbit": 1,
+        "entity_typed:RocketBody": 1,
+        "entity_typed:Satellite": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 25,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:EarthOrbit": 1,
+        "entity_typed:RocketBody": 1,
+        "entity_typed:Satellite": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 25,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:EarthOrbit": 1,
+        "entity_typed:RocketBody": 1,
+        "entity_typed:Satellite": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c1_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c1_o1",
+            "hasEndTime": null,
+            "hasOccurrenceTime": null,
+            "hasStartTime": null,
+            "involvesObject": "c1_o1",
+            "occursInOrbit": "c1_o2"
+          },
+          "evidence_quote": "The motor was in a highly elliptical 18980 × 512 km-altitude orbit at an inclination of 64.7° at the time of the breakup."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_36116",
+          "class": "EarthOrbit",
+          "slots": {
+            "hasOrbitType": "HEO",
+            "hasOrbitalPeriod": 330.54
+          }
+        },
+        {
+          "local_id": "obj_norad_36116",
+          "class": "RocketBody",
+          "slots": {
+            "hasObjectID": "2009-070F",
+            "hasOperatorName": "U.S. Strategic Command [USSTRATCOM]",
+            "hasOrbit": "orbit_norad_36116",
+            "hasObjectName": "SL-12 R/B(AUX MOTOR)"
+          },
+          "_linked": {
+            "norad": 36116,
+            "method": "cospar",
+            "satcat_name": "SL-12 R/B(AUX MOTOR)",
+            "object_type": "R/B",
+            "launch_date": "2009-12-14"
+          }
+        },
+        {
+          "local_id": "c1_o1",
+          "class": "Satellite",
+          "slots": {
+            "hasLaunchCountry": "Russia",
+            "hasObjectID": "未提供",
+            "hasOperatorName": "未提供",
+            "hasOrbit": "c1_o2"
+          }
+        },
+        {
+          "local_id": "c1_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "HEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

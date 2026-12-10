@@ -1,0 +1,267 @@
+{
+  "text_id": "ssee_00519",
+  "issue": "ODQNv27i3",
+  "page": 13,
+  "split": "test",
+  "tags": [
+    "FragmentationEvent",
+    "DebrisRiskEvent",
+    "ResponseMeasure"
+  ],
+  "text": "update orbital debris models and mission support tools, such as the Orbital Debris Engineering Model (ORDEM) and Debris Assessment Software (DAS), two of the top-most requested software packages in the NASA Software Catalog. These tools are used by all NASA missions from low Earth orbit to geosynchronous orbit to assess risk from orbital debris and support the implementation of cost-effective protective measures for the safe operation of missions. The tools are also used by hundreds of operators (U.S., industry, international, etc.) from around the world for similar mission support and other applications. The ODPO also leads efforts to develop and improve orbital debris mitigation best practices with the U.S. government, including the establishment of the U.S. Government Orbital Debris Mitigation Standard Practices (ODMSP) in 2001 and the recent update to the ODMSP in 2019. The ODPO also serves as the Agency lead in responding to new on-orbit fragmentation events and assessing risk to protect NASA human spaceflight and robotic missions. For example, following the anti-satellite (ASAT) test on Cosmos 1408 conducted by the Russian Federation in November 2021, the ODPO worked closely with the ISS Program to assess the immediate risk to the ISS and supported the development of mitigation measures to protect the crew. The ODPO also reached out to the Department of Defense, the Massachusetts Institute of Technology Lincoln Laboratory, and the NASA Jet Propulsion Laboratory to collect special and timely radar measurement data on the ASAT fragments. Data from different sources were used to validate the initial risk assessments for the ISS and to support the update to ORDEM 3.2 and DAS 3.2.1 with the new ASAT fragment component. The two models were released to the space community in March 2022 to help the operators to assess and mitigate long-term risk from the ASAT fragments to better protect their missions.",
+  "link_details": [
+    {
+      "mention": "Cosmos 1408",
+      "old_id": "c5_o1",
+      "method": "name",
+      "norad": 13552,
+      "cospar": "1982-092A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=87.4min",
+      "global_id": "obj_norad_13552"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 9,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 71,
+        "latency_s": 1.34
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 89,
+        "latency_s": 1.68
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 72,
+        "latency_s": 1.32
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 82,
+        "latency_s": 1.54
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 75,
+        "latency_s": 1.4
+      },
+      {
+        "chunk": 5,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 410,
+        "latency_s": 7.55
+      },
+      {
+        "chunk": 6,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 88,
+        "latency_s": 1.67
+      },
+      {
+        "chunk": 7,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 69,
+        "latency_s": 1.35
+      },
+      {
+        "chunk": 8,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 81,
+        "latency_s": 1.45
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 1,
+      "tok": 135,
+      "latency_s": 2.65
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00519",
+    "b_v1": {
+      "triples": 43,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "event_typed:ResponseMeasure": 1,
+        "provenance:ObservationData": 2,
+        "causal_typed:InhibitingCausalAssertion": 1
+      }
+    },
+    "c_l1": {
+      "triples": 43,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "event_typed:ResponseMeasure": 1,
+        "provenance:ObservationData": 2,
+        "causal_typed:InhibitingCausalAssertion": 1
+      }
+    },
+    "c_full": {
+      "triples": 43,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "event_typed:ResponseMeasure": 1,
+        "provenance:ObservationData": 2,
+        "causal_typed:InhibitingCausalAssertion": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c5_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "affectsObject": "obj_norad_13552",
+            "hasEndTime": "2021-11-01T00:00:00Z",
+            "hasEventID": "ASAT_test_Cosmos_1408",
+            "hasOccurrenceTime": "2021-11-01T00:00:00Z",
+            "hasStartTime": "2021-11-01T00:00:00Z",
+            "involvesObject": "obj_norad_13552",
+            "occursInOrbit": "c5_o2"
+          },
+          "evidence_quote": "For example, following the anti-satellite (ASAT) test on Cosmos 1408 conducted by the Russian Federation in November 2021"
+        },
+        {
+          "local_id": "c5_e2",
+          "class": "ResponseMeasure",
+          "slots": {
+            "hasMeasureType": "mitigation",
+            "respondsToEvent": "c5_e1"
+          },
+          "evidence_quote": "the ODPO worked closely with the ISS Program to assess the immediate risk to the ISS and supported the development of mitigation measures to p"
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_13552",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 87.4
+          }
+        },
+        {
+          "local_id": "obj_norad_13552",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "1982-092A",
+            "hasOperatorName": "Russian Federation",
+            "hasOrbit": "orbit_norad_13552",
+            "hasObjectName": "COSMOS 1408"
+          },
+          "_linked": {
+            "norad": 13552,
+            "method": "name",
+            "satcat_name": "COSMOS 1408",
+            "object_type": "PAY",
+            "launch_date": "1982-09-16"
+          }
+        },
+        {
+          "local_id": "c5_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": [
+        {
+          "local_id": "c1",
+          "class": "InhibitingCausalAssertion",
+          "cause": "c5_e2",
+          "effect": "c5_e1",
+          "slots": {
+            "hasCausalMechanism": "mitigation measures to protect the crew",
+            "hasCausalConfidence": 0.9
+          },
+          "evidence_quote": "the ODPO worked closely with the ISS Program to assess the immediate risk to the ISS and supported the development of mitigation measures to protect the crew."
+        }
+      ]
+    }
+  }
+}

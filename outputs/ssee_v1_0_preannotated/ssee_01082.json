@@ -1,0 +1,105 @@
+{
+  "text_id": "ssee_01082",
+  "issue": "ODQNv23i3",
+  "page": 11,
+  "split": "train",
+  "tags": [
+    "DebrisRiskEvent"
+  ],
+  "text": "Phase I tests were conducted at the University ofTexas-Austin in the Inductively Coupled Plasma torch Facility. In Phase I tests, a total of 95 samples of materials were tested, including: aluminum, CFRP, Kevlar FRP, GFRP, and G10 (high-pressure fiberglass laminate, composite material). The majority of the samples were cylindrical in shape; with two flat plate samples of G10 and two flat plate samples CFRP/Al honeycomb laminate. The materials were exposed to conditions approximating the reentry environment,using both atmospheric pressure oxidative and non-oxidative environments. Typical heat flux conditions for reentering spacecraft are 30-50 W/cm2 , but due to restrictions of the facility, the cold wall heat flux tested for each gas mixture was 65-85W/cm2 and 30-40 W/cm2 , respectively. The cylindrical CFRP samples were exposed to the plasma at both the end and the midpoint in order to investigate the difference in demisability between parts with exposed edges, like panels, and parts with no edges, like carbon-overwrapped pressure vessels (COPVs).",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.44
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 59,
+        "latency_s": 1.07
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.42
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 76,
+        "latency_s": 1.38
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_01082",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

@@ -1,0 +1,205 @@
+{
+  "text_id": "ssee_00797",
+  "issue": "ODQNv21i2",
+  "page": 7,
+  "split": "dev",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent",
+    "ResponseMeasure"
+  ],
+  "text": "The contribution of satellite fragmentations to the growth of the Earth satellite population is complex and varied. For example, cataloged debris associated with 40% of all fragmentations have completely disappeared. On the other hand, just 10 of more than 5160 space missions flown since 1957 are responsible for 34% of all cataloged artificial Earth satellites presently in orbit (see “Top Ten Satellite Breakups Reevaluated,” ODQN vol. 20, nos. 1-2 combined issue, April 2016, pp. 5-6). Moreover, the sources of 6 of these 10 fragmentations were discarded rocket bodies that had operated as designed, but later broke up. Modern debris mitigation best practices would have prevented these six events. The remaining four fragmentations are diverse in character. The oldest, the fragmentation of Cosmos 1275, is assessed by Russian authorities to have been caused by a battery fragmentation. More recently the intentional fragmentation of the Fengyun 1C meteorological payload (International Designator 1999-025) by an Anti-Satellite (ASAT) weapon and the first accidental collision of large intact spacecraft, Cosmos 2251 (1993-036) and Iridium 33 (1997-051), together account for over 25% of all cataloged RSOs. The breakup fragments associated with these three spacecraft account for almost 14% of all objects cataloged since the launch of Sputnik 1 on 4 October 1957.",
+  "link_details": [
+    {
+      "mention": "1999-025A",
+      "old_id": "c4_o1",
+      "method": "cospar",
+      "norad": 25730,
+      "cospar": "1999-025A",
+      "class": "Satellite→Payload",
+      "orbit": "SSO/LowEarthOrbit/T=100.88min",
+      "global_id": "obj_norad_25730"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 6,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 80,
+        "latency_s": 1.46
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 66,
+        "latency_s": 1.22
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 132,
+        "latency_s": 2.33
+      },
+      {
+        "chunk": 3,
+        "json_valid": false,
+        "finish": "stop",
+        "err": null,
+        "retried": true,
+        "tok": 375,
+        "latency_s": 6.86
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 367,
+        "latency_s": 6.59
+      },
+      {
+        "chunk": 5,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.5
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00797",
+    "b_v1": {
+      "triples": 24,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 24,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 24,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c4_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_25730",
+            "hasEndTime": "1999-01-11T00:00:00Z",
+            "hasEventID": "Fengyun 1C ASAT test",
+            "hasOccurrenceTime": "1999-01-11T00:00:00Z",
+            "hasStartTime": "1999-01-11T00:00:00Z",
+            "involvesObject": "obj_norad_25730",
+            "occursInOrbit": "c4_o2"
+          },
+          "evidence_quote": "the intentional fragmentation of the Fengyun 1C meteorological payload (International Designator 1999-025) by an Anti-Satellite (ASAT) weapon"
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_25730",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 100.88
+          }
+        },
+        {
+          "local_id": "obj_norad_25730",
+          "class": "Payload",
+          "slots": {
+            "hasLaunchCountry": "China",
+            "hasMass": null,
+            "hasObjectID": "1999-025A",
+            "hasObjectName": "FENGYUN 1C",
+            "hasOperatorName": null,
+            "hasOrbit": "orbit_norad_25730",
+            "hasSize": null
+          },
+          "_linked": {
+            "norad": 25730,
+            "method": "cospar",
+            "satcat_name": "FENGYUN 1C",
+            "object_type": "PAY",
+            "launch_date": "1999-05-10"
+          }
+        },
+        {
+          "local_id": "c4_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "text_id": "ssee_00971",
+  "issue": "ODQNv24i2",
+  "page": 3,
+  "split": "train",
+  "tags": [
+    "DebrisRiskEvent"
+  ],
+  "text": "A significant effort was made to validate ORDEM 3.1 using an independent set of data sources (seeTable 1) to ensure the model provides a valid representation of the orbital debris environment.Typically, these observations come from the same sensor that provided data used for building the model, but for later years, to ensure that model predictions remain applicable in an evolving and dynamic orbital debris environment. In other cases, additional data sources provide a unique perspective on the environment that may extend the size of the orbital debris observation or contain more information about a particular orbital regime than was available from the source(s) used for building the model. For LEO, HUSIR 75E data from 2016-2017 was used for validation of the > 5.5 mm populations. In addition, Goldstone radar data from 2016-2017 was used to validate the model populations at sizes smaller than the HUSIR threshold (down to approximately 3 mm for altitudes below 750 km). Sample validation results for cumulative surface area flux as a function of size for the altitude range from 400 km to 1000 km in 2016 are shown in Figure 1 for HUSIR 75E (A) and Goldstone (B).The roll-off in sensitivity for HUSIR at approximately 5.5 mm at 1000 km is seen in the level-off of the data curve at small sizes in Figure 1 (A). Goldstone is more sensitive to the smaller debris particles than HUSIR, and the data is well-matched to the model prediction down to approximately 4 mm at 400 km to 1000 km.The uncertainties on the data are the one-σ uncertainties for counts from a Poisson distribution. The ORDEM 3.0 prediction also is shown for reference.The ORDEM 3.0 results represent a prediction of over a decade into the “future” relative to the years covered by the radar data used for building ORDEM 3.0. Thus ORDEM 3.1, which was built from datasets that are more recent, is expected to agree better with the newer data.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 63,
+        "latency_s": 1.18
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 82,
+        "latency_s": 1.48
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 92,
+        "latency_s": 1.68
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 70,
+        "latency_s": 1.36
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.46
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00971",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

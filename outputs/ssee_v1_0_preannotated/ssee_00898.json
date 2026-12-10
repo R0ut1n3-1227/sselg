@@ -1,0 +1,96 @@
+{
+  "text_id": "ssee_00898",
+  "issue": "ODQNv22i4",
+  "page": 6,
+  "split": "train",
+  "tags": [
+    "DebrisRiskEvent"
+  ],
+  "text": "��� � ����� � ���� � � ��� ‫ܧ‬஼ ൌ ‫ܣܥܦ‬ ‫כ‬ ܲ஽ Ground Population Model continued from page 5 of NASA-STD states that the risk of human casualty due to any uncontrolled reentry shall not exceed 1:10,000; this risk is calculated using the DCA from Eq. 1 and equation 4.7-2 from NASA-STD (Eq. 2), where PD is the inclinationdependent, latitude-averaged population density. Table 1. Percent change in inclination-dependent, latitude-averaged population density from DAS 2.1.1 to DAS 3.0, for 2040 and 2070 reentry example cases. 28.5°-Inclination 51.6°-Inclination 98.14°-Inclination 2040 Reentry 7.4% 4.1% 5.1% 2070 Reentry 7.0% 2.3% 4.6% 0 20 40 140 160 180 60 80 100 120 Orbital Inclination, degrees 6 8 10 12 14 16 18 20 22 Population Density, count per km 2 Figure 5. Comparison of GPWv2 densities on a spherical Earth (dashed line), and GPWv4 densities on an ellipsoidal Earth (solid line) for reentries in 2010,as a function of orbital inclination.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 77,
+        "latency_s": 1.44
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 95,
+        "latency_s": 2.08
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 78,
+        "latency_s": 1.45
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00898",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

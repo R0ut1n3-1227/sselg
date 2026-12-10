@@ -1,0 +1,317 @@
+{
+  "text_id": "ssee_01106",
+  "issue": "ODQNv22i3",
+  "page": 2,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent",
+    "TrackingEvent"
+  ],
+  "text": "This SOZ unit (International Designator 2010-007H, U.S. Strategic Command [USSTRATCOM] Space Surveillance Network [SSN] catalog number 36407) is associated with the launch of the Cosmos 2459-2461 spacecraft, members of the Russian global positioning navigation system (GLONASS) constellation. Its sister unit, International Designator 2010-007G, SSN #36406, had previously fragmented on 9 July 2014 and was reported in the cited ODQN. The motor was in a highly elliptical 18929x 602-km altitude orbit at an inclination of 65.1° at the time of the breakup; the event is estimated to have occurred at an altitude of approximately 13745.8 km at a latitude of 8.6° South and longitude of 90.0° East.The unit fragmented into over 60 pieces, but due to difficulties in tracking objects in deep space elliptical orbits, this event may have produced many more fragmentation debris than have been observed to date.",
+  "link_details": [
+    {
+      "mention": "2010-007H",
+      "old_id": "c0_o1",
+      "method": "cospar",
+      "norad": 36407,
+      "cospar": "2010-007H",
+      "class": "SpaceObject→RocketBody",
+      "orbit": "HEO/EarthOrbit/T=338.39min",
+      "global_id": "obj_norad_36407"
+    },
+    {
+      "mention": "2010-007G",
+      "old_id": "c1_o1",
+      "method": "cospar",
+      "norad": 36406,
+      "cospar": "2010-007G",
+      "class": "SpaceObject→RocketBody",
+      "orbit": "HEO/EarthOrbit/T=340.35min",
+      "global_id": "obj_norad_36406"
+    },
+    {
+      "mention": "unknown_object",
+      "old_id": "c2_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "c3_o1",
+      "old_id": "c3_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "(清理未引用占位轨道 ×1)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 284,
+        "latency_s": 5.29
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 497,
+        "latency_s": 8.72
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 414,
+        "latency_s": 7.93
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 350,
+        "latency_s": 6.32
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 0,
+      "tok": 163,
+      "latency_s": 3.13
+    }
+  },
+  "repair": {
+    "text_id": "ssee_01106",
+    "b_v1": {
+      "triples": 55,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:EarthOrbit": 2,
+        "entity_typed:RocketBody": 2,
+        "entity_typed:Orbit": 3,
+        "entity_typed:SpaceObject": 2,
+        "unknown_slot:minAltitude": 1,
+        "unknown_slot:maxAltitude": 1,
+        "unknown_slot:inclination": 1,
+        "event_typed:FragmentationEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_l1": {
+      "triples": 55,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:EarthOrbit": 2,
+        "entity_typed:RocketBody": 2,
+        "entity_typed:Orbit": 3,
+        "entity_typed:SpaceObject": 2,
+        "unknown_slot:minAltitude": 1,
+        "unknown_slot:maxAltitude": 1,
+        "unknown_slot:inclination": 1,
+        "event_typed:FragmentationEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_full": {
+      "triples": 55,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:EarthOrbit": 2,
+        "entity_typed:RocketBody": 2,
+        "entity_typed:Orbit": 3,
+        "entity_typed:SpaceObject": 2,
+        "unknown_slot:minAltitude": 1,
+        "unknown_slot:maxAltitude": 1,
+        "unknown_slot:inclination": 1,
+        "event_typed:FragmentationEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c1_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_36406",
+            "hasEndTime": "2014-07-09T00:00:00Z",
+            "hasEventID": "Fragmentation of GLONASS constellation sister unit",
+            "hasOccurrenceTime": "2014-07-09T00:00:00Z",
+            "hasStartTime": "2014-07-09T00:00:00Z",
+            "involvesObject": "obj_norad_36406",
+            "occursInOrbit": "c1_o_orbit"
+          },
+          "evidence_quote": "Its sister unit, International Designator 2010-007G, SSN #36406, had previously fragmented on 9 July 2014 and was reported in the cited ODQN."
+        },
+        {
+          "local_id": "c2_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c2_o1",
+            "hasEndTime": "2023-01-01T00:00:00Z",
+            "hasEventID": "fragmentation_event_1",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z",
+            "hasStartTime": "2023-01-01T00:00:00Z",
+            "occursInOrbit": "c2_o1_orbit"
+          },
+          "evidence_quote": "The motor was in a highly elliptical 18929x 602-km altitude orbit at an inclination of 65.1° at the time of the breakup; the event is estimated to have occurred at an altitude of approximately 13745.8 km at a latitude of 8.6° South and"
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_36407",
+          "class": "EarthOrbit",
+          "slots": {
+            "hasOrbitType": "HEO",
+            "hasOrbitalPeriod": 338.39
+          }
+        },
+        {
+          "local_id": "obj_norad_36407",
+          "class": "RocketBody",
+          "slots": {
+            "hasObjectID": "2010-007H",
+            "hasObjectName": "SL-12 R/B(AUX MOTOR)",
+            "hasOperatorName": "U.S. Strategic Command [USSTRATCOM]",
+            "hasOrbit": "orbit_norad_36407"
+          },
+          "_linked": {
+            "norad": 36407,
+            "method": "cospar",
+            "satcat_name": "SL-12 R/B(AUX MOTOR)",
+            "object_type": "R/B",
+            "launch_date": "2010-03-01"
+          }
+        },
+        {
+          "local_id": "orbit_norad_36406",
+          "class": "EarthOrbit",
+          "slots": {
+            "hasOrbitType": "HEO",
+            "hasOrbitalPeriod": 340.35
+          }
+        },
+        {
+          "local_id": "obj_norad_36406",
+          "class": "RocketBody",
+          "slots": {
+            "hasObjectID": "2010-007G",
+            "hasOperatorName": "Russian",
+            "hasOrbit": "orbit_norad_36406",
+            "hasObjectName": "SL-12 R/B(AUX MOTOR)"
+          },
+          "_linked": {
+            "norad": 36406,
+            "method": "cospar",
+            "satcat_name": "SL-12 R/B(AUX MOTOR)",
+            "object_type": "R/B",
+            "launch_date": "2010-03-01"
+          }
+        },
+        {
+          "local_id": "c1_o_orbit",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c2_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasLaunchCountry": "",
+            "hasMass": null,
+            "hasObjectID": "unknown_object",
+            "hasObjectName": "motor",
+            "hasOperatorName": "",
+            "hasOrbit": "c2_o1_orbit",
+            "hasSize": null
+          }
+        },
+        {
+          "local_id": "c2_o1_orbit",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "highly elliptical",
+            "minAltitude": 18929,
+            "maxAltitude": 602,
+            "inclination": 65.1
+          }
+        },
+        {
+          "local_id": "c3_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasLaunchCountry": "",
+            "hasMass": null,
+            "hasObjectID": "",
+            "hasObjectName": "",
+            "hasOperatorName": "",
+            "hasOrbit": "c3_o_orbit",
+            "hasSize": null
+          }
+        },
+        {
+          "local_id": "c3_o_orbit",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "deep space elliptical orbit"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

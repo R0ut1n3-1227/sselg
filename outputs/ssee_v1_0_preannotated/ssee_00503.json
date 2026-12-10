@@ -1,0 +1,370 @@
+{
+  "text_id": "ssee_00503",
+  "issue": "ODQNv18i2",
+  "page": 1,
+  "split": "train",
+  "tags": [
+    "OrbitManeuverEvent",
+    "DetectionEvent",
+    "TrackingEvent",
+    "ApproachEvent"
+  ],
+  "text": "SSN number 11605). Meteor 2-5 was a Soviet meteorological satellite that was launched into an 880 km x 865 km, 81.2° inclination orbit on 31 October 1979. The satellite has experienced multiple debris release events since that time, and 36917 was one of those catalogued by the U.S. Space Surveillance Network. The second maneuver (18th in ISS history) occurred on 3 April at 20:42 GMT. The predicted conjunction was against mission-related debris from an Ariane 5 launch (International Designator 2009-044D, U.S. SSN number 35758). The debris was a SYLDA (SYstème de Lancement Double Ariane) used to launch two satellites on an Ariane 5. This object was in a highly elliptical orbit (25,842 x 295 km) with an inclination of 2.5° and had a drag eight times greater than the ISS. Due to the high eccentricity and drag of the object, unusually large uncertainties were associated with its trajectory prediction. Although the final update prior to the maneuver indicated one was not needed, with the fluctuations in the SYLDA’s orbit, a decision was made to perform the maneuver. ♦",
+  "link_details": [
+    {
+      "mention": "Meteor 2-5",
+      "old_id": "c0_o1",
+      "method": "name",
+      "norad": 11605,
+      "cospar": "1979-095A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=102.31min",
+      "global_id": "obj_norad_11605"
+    },
+    {
+      "mention": "2009-044D",
+      "old_id": "c1_o1",
+      "method": "cospar",
+      "norad": 35758,
+      "cospar": "2009-044D",
+      "class": "SpaceObject→SpaceDebris",
+      "orbit": "LEO/LowEarthOrbit/T=88.23min",
+      "global_id": "obj_norad_35758"
+    },
+    {
+      "mention": "This object",
+      "old_id": "c2_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "SYLDA",
+      "old_id": "c3_o1",
+      "method": "name",
+      "norad": 41594,
+      "cospar": "2016-039D",
+      "class": "SpaceObject→SpaceDebris",
+      "orbit": "HEO/EarthOrbit/T=327.76min",
+      "global_id": "obj_norad_41594"
+    },
+    {
+      "mention": "(清理未引用占位轨道 ×2)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 405,
+        "latency_s": 7.52
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 220,
+        "latency_s": 4.08
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 460,
+        "latency_s": 8.31
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 258,
+        "latency_s": 4.62
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 1,
+      "tok": 350,
+      "latency_s": 6.31
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00503",
+    "b_v1": {
+      "triples": 80,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 2,
+        "followsEvent": 2,
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 2,
+        "entity_typed:SpaceDebris": 2,
+        "entity_typed:SpaceObject": 1,
+        "unknown_slot:hasPerigee": 1,
+        "unknown_slot:hasApogee": 1,
+        "unknown_slot:hasInclination": 1,
+        "entity_typed:EarthOrbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "event_typed:TrackingEvent": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 3,
+        "causal_typed:InhibitingCausalAssertion": 1
+      }
+    },
+    "c_l1": {
+      "triples": 80,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 2,
+        "followsEvent": 2,
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 2,
+        "entity_typed:SpaceDebris": 2,
+        "entity_typed:SpaceObject": 1,
+        "unknown_slot:hasPerigee": 1,
+        "unknown_slot:hasApogee": 1,
+        "unknown_slot:hasInclination": 1,
+        "entity_typed:EarthOrbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "event_typed:TrackingEvent": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 3,
+        "causal_typed:InhibitingCausalAssertion": 1
+      }
+    },
+    "c_full": {
+      "triples": 80,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 2,
+        "followsEvent": 2,
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 2,
+        "entity_typed:SpaceDebris": 2,
+        "entity_typed:SpaceObject": 1,
+        "unknown_slot:hasPerigee": 1,
+        "unknown_slot:hasApogee": 1,
+        "unknown_slot:hasInclination": 1,
+        "entity_typed:EarthOrbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "event_typed:TrackingEvent": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 3,
+        "causal_typed:InhibitingCausalAssertion": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 因果证据锚定放宽(端点证据含机制词): c1"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_11605",
+            "hasEndTime": "1979-10-31T23:59:59Z",
+            "hasEventID": "Meteor 2-5 fragmentation event",
+            "hasOccurrenceTime": "1979-10-31T23:59:59Z",
+            "hasStartTime": "1979-10-31T23:59:59Z",
+            "involvesObject": "obj_norad_11605",
+            "occursInOrbit": "c0_o2"
+          },
+          "evidence_quote": "Meteor 2-5 was a Soviet meteorological satellite that was launched into an 880 km x 865 km, 81.2° inclination orbit on 31 October 1979. The satellite has experienced multiple debris release events since that time, and 36917 was one of those catalogued by the U.S. Space Surveillance Network."
+        },
+        {
+          "local_id": "c2_e1",
+          "class": "TrackingEvent",
+          "slots": {
+            "occursInOrbit": "c2_o1",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z",
+            "involvesObject": "c2_o1",
+            "hasEndTime": "2023-01-01T00:00:00Z",
+            "hasStartTime": "2023-01-01T00:00:00Z"
+          },
+          "evidence_quote": "Due to the high eccentricity and drag of the object, unusually large uncertainties were associated with its trajectory prediction."
+        },
+        {
+          "local_id": "c3_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "obj_norad_41594",
+            "hasManeuverType": "orbit adjustment",
+            "affectsObject": "obj_norad_41594",
+            "occursInOrbit": "obj_norad_41594",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z"
+          },
+          "evidence_quote": "Although the final update prior to the maneuver indicated one was not needed, with the fluctuations in the SYLDA’s orbit, a decision was made to perform the maneuver."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_11605",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 102.31
+          }
+        },
+        {
+          "local_id": "obj_norad_11605",
+          "class": "Payload",
+          "slots": {
+            "hasLaunchCountry": "Soviet Union",
+            "hasMass": null,
+            "hasObjectID": "1979-095A",
+            "hasObjectName": "METEOR 2-5",
+            "hasOperatorName": null,
+            "hasOrbit": "orbit_norad_11605",
+            "hasSize": null
+          },
+          "_linked": {
+            "norad": 11605,
+            "method": "name",
+            "satcat_name": "METEOR 2-5",
+            "object_type": "PAY",
+            "launch_date": "1979-10-31"
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "orbit_norad_35758",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 88.23
+          }
+        },
+        {
+          "local_id": "obj_norad_35758",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasObjectID": "2009-044D",
+            "hasOperatorName": "Ariane 5",
+            "hasOrbit": "orbit_norad_35758",
+            "hasObjectName": "ARIANE 5 DEB [SYLDA]"
+          },
+          "_linked": {
+            "norad": 35758,
+            "method": "cospar",
+            "satcat_name": "ARIANE 5 DEB [SYLDA]",
+            "object_type": "DEB",
+            "launch_date": "2009-08-21"
+          }
+        },
+        {
+          "local_id": "c2_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasOrbit": "c2_o1_orbit",
+            "hasSize": 0,
+            "hasMass": 0,
+            "hasObjectName": "This object",
+            "hasLaunchCountry": ""
+          }
+        },
+        {
+          "local_id": "c2_o1_orbit",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "Highly Elliptical Orbit",
+            "hasPerigee": 25842,
+            "hasApogee": 295,
+            "hasInclination": 2.5
+          }
+        },
+        {
+          "local_id": "orbit_norad_41594",
+          "class": "EarthOrbit",
+          "slots": {
+            "hasOrbitType": "HEO",
+            "hasOrbitalPeriod": 327.76
+          }
+        },
+        {
+          "local_id": "obj_norad_41594",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasObjectName": "ARIANE 5 DEB (SYLDA)",
+            "hasOrbit": "orbit_norad_41594",
+            "hasObjectID": "2016-039D"
+          },
+          "_linked": {
+            "norad": 41594,
+            "method": "name",
+            "satcat_name": "ARIANE 5 DEB (SYLDA)",
+            "object_type": "DEB",
+            "launch_date": "2016-06-18"
+          }
+        }
+      ],
+      "causal_assertions": [
+        {
+          "local_id": "c1",
+          "class": "InhibitingCausalAssertion",
+          "cause": "c3_e1",
+          "effect": "c2_e1",
+          "slots": {
+            "hasCausalMechanism": "The Orbit Maneuver Event performed on 2023-01-01T00:00:00Z reduced the risk associated with the trajectory prediction uncertainties.",
+            "hasCausalConfidence": 0.9
+          },
+          "evidence_quote": "Although the final update prior to the maneuver indicated one was not needed, with the fluctuations in the SYLDA’s orbit, a decision was made to perform the maneuver."
+        }
+      ]
+    }
+  }
+}

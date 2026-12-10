@@ -1,0 +1,79 @@
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix tc: <https://w3id.org/tc-sssao#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv29i2_p01/c1> a tc:DirectCausalAssertion ;
+    tc:hasCausalEvidence <https://w3id.org/tc-sssao/inst/ODQNv29i2_p01/data_c1> ;
+    tc:hasCause <https://w3id.org/tc-sssao/inst/ODQNv29i2_p01/e2> ;
+    tc:hasEffect <https://w3id.org/tc-sssao/inst/ODQNv29i2_p01/e1> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv29i2_p01/c2> a tc:DirectCausalAssertion ;
+    tc:hasCausalEvidence <https://w3id.org/tc-sssao/inst/ODQNv29i2_p01/data_c2> ;
+    tc:hasCause <https://w3id.org/tc-sssao/inst/ODQNv29i2_p01/e4> ;
+    tc:hasEffect <https://w3id.org/tc-sssao/inst/ODQNv29i2_p01/e3> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv29i2_p01/o1> a tc:Satellite ;
+    tc:hasObjectName "ISS"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv29i2_p01/o2> a tc:SpaceDebris ;
+    tc:hasObjectName "1995-015FU"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv29i2_p01/o3> a tc:Satellite ;
+    tc:hasObjectName "DMSP 5D-2 F13"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv29i2_p01/o4> a tc:SpaceDebris ;
+    tc:hasObjectName "1999-025AEN"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv29i2_p01/o5> a tc:Satellite ;
+    tc:hasObjectName "Fengyun-1C (FY-1C)"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv29i2_p01/data_c1> a tc:AssessmentData ;
+    rdfs:comment "The avoided object (International Designator 1995-015FU, U.S. Satellite Catalog Number 40680) was a fragment generated from the accidental explosion of a Defense Meteorological Satellite Program (DMSP) 5D-2 F13 spacecraft in 2015"^^xsd:string ;
+    tc:hasDataID "ODQNv29i2_p01/c1/evidence"^^xsd:string ;
+    tc:hasDataSource "ODQNv29i2_p01"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv29i2_p01/data_c2> a tc:AssessmentData ;
+    rdfs:comment "which was generated from the Fengyun-1C (FY-1C) anti-satellite test conducted by China in 2007"^^xsd:string ;
+    tc:hasDataID "ODQNv29i2_p01/c2/evidence"^^xsd:string ;
+    tc:hasDataSource "ODQNv29i2_p01"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv29i2_p01/e1> a tc:OrbitManeuverEvent ;
+    tc:detectedFromData <https://w3id.org/tc-sssao/inst/ODQNv29i2_p01/data_e1> ;
+    tc:hasOccurrenceTime "2024-11-19T03:24:00+00:00"^^xsd:dateTime ;
+    tc:supportedByData <https://w3id.org/tc-sssao/inst/ODQNv29i2_p01/data_e1> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv29i2_p01/e2> a tc:FragmentationEvent ;
+    tc:detectedFromData <https://w3id.org/tc-sssao/inst/ODQNv29i2_p01/data_e2> ;
+    tc:hasOccurrenceTime "2015" ;
+    tc:supportedByData <https://w3id.org/tc-sssao/inst/ODQNv29i2_p01/data_e2> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv29i2_p01/e3> a tc:OrbitManeuverEvent ;
+    tc:detectedFromData <https://w3id.org/tc-sssao/inst/ODQNv29i2_p01/data_e3> ;
+    tc:hasOccurrenceTime "2024-11-25T03:30:00+00:00"^^xsd:dateTime ;
+    tc:supportedByData <https://w3id.org/tc-sssao/inst/ODQNv29i2_p01/data_e3> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv29i2_p01/e4> a tc:FragmentationEvent ;
+    tc:detectedFromData <https://w3id.org/tc-sssao/inst/ODQNv29i2_p01/data_e4> ;
+    tc:hasOccurrenceTime "2007" ;
+    tc:supportedByData <https://w3id.org/tc-sssao/inst/ODQNv29i2_p01/data_e4> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv29i2_p01/data_e1> a tc:ObservationData ;
+    rdfs:comment "The International Space Station (ISS) conducted two Pre-planned Debris Avoidance Maneuvers (PDAMs) to mitigate high-risk conjunctions with two different fragmentation debris in November 2024. The first PDAM took place at 3:24 GMT on 19 November 2024."^^xsd:string ;
+    tc:hasDataID "ODQNv29i2_p01/e1/provenance"^^xsd:string ;
+    tc:hasDataSource "ODQNv29i2_p01"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv29i2_p01/data_e2> a tc:ObservationData ;
+    rdfs:comment "The avoided object (International Designator 1995-015FU, U.S. Satellite Catalog Number 40680) was a fragment generated from the accidental explosion of a Defense Meteorological Satellite Program (DMSP) 5D-2 F13 spacecraft in 2015"^^xsd:string ;
+    tc:hasDataID "ODQNv29i2_p01/e2/provenance"^^xsd:string ;
+    tc:hasDataSource "ODQNv29i2_p01"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv29i2_p01/data_e3> a tc:ObservationData ;
+    rdfs:comment "Less than a week later, at 3:30 GMT on 25 November 2024, the ISS conducted another PDAM. The target this time was a different fragment (International Designator 1999-025AEN, U.S. Satellite Catalog Number 30423)"^^xsd:string ;
+    tc:hasDataID "ODQNv29i2_p01/e3/provenance"^^xsd:string ;
+    tc:hasDataSource "ODQNv29i2_p01"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv29i2_p01/data_e4> a tc:ObservationData ;
+    rdfs:comment "which was generated from the Fengyun-1C (FY-1C) anti-satellite test conducted by China in 2007"^^xsd:string ;
+    tc:hasDataID "ODQNv29i2_p01/e4/provenance"^^xsd:string ;
+    tc:hasDataSource "ODQNv29i2_p01"^^xsd:string .
+

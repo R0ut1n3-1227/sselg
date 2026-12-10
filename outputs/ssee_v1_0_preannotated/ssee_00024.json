@@ -1,0 +1,103 @@
+{
+  "text_id": "ssee_00024",
+  "issue": "ODQNv27i1",
+  "page": 4,
+  "split": "train",
+  "tags": [],
+  "text": "sampling every detectable GEO object’s orbit within the region of interest (ROI) that has a certain probability of being sampled, or expectation value (EVAL), during the observation campaign. Based on data utilized from previous sensors, an EVAL of 0.3 was selected as the goal to provide statistically complete coverage over the ROI. This ROI is defined using inclination (INC) and right ascension of the ascending node (RAAN) (ODQN vol. 24, issue 2, April 2020, pp. 4) and traces a circular area in Cartesian coordinates (INC∙cos(RAAN), INC∙sin(RAAN)), centered at (7.5°, 0°) with a radius of 15°, as shown by the dashed outer circle in Figure 1. The data for the first GEO survey was taken from 14 April 2020 to 22 February 2022 and will be used in ORDEM 4.0 development.",
+  "link_details": [
+    {
+      "mention": "(清理未引用占位轨道 ×1)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 95,
+        "latency_s": 1.75
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 75,
+        "latency_s": 1.32
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 289,
+        "latency_s": 5.06
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00024",
+    "b_v1": {
+      "triples": 3,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ObservationSystem": 1
+      }
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 删除无数据观测系统: c2_sys1（页面无事件）"
+    ],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

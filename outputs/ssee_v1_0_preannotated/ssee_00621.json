@@ -1,0 +1,105 @@
+{
+  "text_id": "ssee_00621",
+  "issue": "ODQNv29i1",
+  "page": 3,
+  "split": "test",
+  "tags": [
+    "DetectionEvent"
+  ],
+  "text": "Since some simulated objects were too faint to be detected by humans or below the noise floor, only 4231 were available for model training and validation. Figure 1 shows a typical image with simulated objects. The “You Only Look Once” version 9 (YOLOv9) architecture was used to train the ML model with these simulated objects. YOLOv9 [5] is a convolutional neural network (CNN) architecture that has a near state-of-the-art accuracy while also remaining fast to run in both train and inference modes. The original 4096x4096 TIFF images from ES-MCAT are first tiled into 16 1024x1024 PNG tiles. This is necessary because the objects are small relative to the size of the image, so the images could not be significantly resized during training. This also enables tiles to be shuffled during training and allows the dataset to more easily fit into GPU memory. The YOLOv9-C pretrained model was used for initialization. The model was trained with default hyperparameters with a batch size of 64 and image size of 1024. Once trained, the model can be run on new images for inference. With an RTX 5000 Ada laptop GPU, inference only takes 50 ms per tile, or 800 ms per full-size image. A typical detection of the ML model is given in Figure 2.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 77,
+        "latency_s": 1.47
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 52,
+        "latency_s": 0.95
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 70,
+        "latency_s": 1.24
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 56,
+        "latency_s": 1.2
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00621",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

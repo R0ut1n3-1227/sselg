@@ -1,0 +1,240 @@
+{
+  "text_id": "ssee_00849",
+  "issue": "ODQNv24i1",
+  "page": 5,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "ResponseMeasure"
+  ],
+  "text": "The second aspect of Objective 3 is the proper protection of the key satellite components from small micrometeoroid and orbital debris (MMOD) impacts to ensure successful postmission disposal (PMD) operations. For example, when a propellant tank is perforated by a small, millimeter-sized MMOD,the outcome may not be a catastrophic breakup of the spacecraft, but the damage could easily cause the spacecraft to end its mission early or lose its ability to carry out disposal burns.The 2019 update added a new quantitative 0.01 (1 in 100) probability limit to address this risk. It has been demonstrated by many NASA missions that cost-effective protective shields for critical components can be designed and implemented to meet this threshold.",
+  "link_details": [
+    {
+      "mention": "satellite1",
+      "old_id": "c1_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "c2_o1",
+      "old_id": "c2_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "c2_o2",
+      "old_id": "c2_o2",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 69,
+        "latency_s": 1.28
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 347,
+        "latency_s": 6.43
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 465,
+        "latency_s": 8.05
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 1,
+      "tok": 347,
+      "latency_s": 6.52
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00849",
+    "b_v1": {
+      "triples": 52,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:Satellite": 1,
+        "entity_typed:Orbit": 1,
+        "entity_typed:SpaceObject": 2,
+        "event_typed:FragmentationEvent": 1,
+        "event_typed:CollisionRiskEvent": 1,
+        "coercion_failure": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "provenance:ObservationData": 2,
+        "provenance:AssessmentData": 1,
+        "causal_typed:PromotingCausalAssertion": 1
+      }
+    },
+    "c_l1": {
+      "triples": 51,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:Satellite": 1,
+        "entity_typed:Orbit": 1,
+        "entity_typed:SpaceObject": 2,
+        "event_typed:FragmentationEvent": 1,
+        "event_typed:CollisionRiskEvent": 1,
+        "coercion_failure": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "provenance:ObservationData": 2,
+        "provenance:AssessmentData": 1,
+        "causal_typed:PromotingCausalAssertion": 1
+      }
+    },
+    "c_full": {
+      "triples": 51,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:Satellite": 1,
+        "entity_typed:Orbit": 1,
+        "entity_typed:SpaceObject": 2,
+        "event_typed:FragmentationEvent": 1,
+        "event_typed:CollisionRiskEvent": 1,
+        "coercion_failure": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "provenance:ObservationData": 2,
+        "provenance:AssessmentData": 1,
+        "causal_typed:PromotingCausalAssertion": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 悬空对象引用删除: c2_e1.occursInOrbit ['o_orbit']",
+      "L1 悬空对象引用删除: c2_o1.hasOrbit ['o_orbit']",
+      "L1 悬空对象引用删除: c2_o2.hasOrbit ['o_orbit']",
+      "L1 非法数值移除: c2_e1.hasCollisionProbability=None",
+      "L1 非法数值移除: c2_e1.hasPredictedMissDistance=None",
+      "L1 非法数值移除: c2_e1.hasCombinedHardBodyRadius=None",
+      "L1 R16 补轨道链接: c2_o1→c1_orbit1",
+      "L1 R16 补轨道链接: c2_o2→c1_orbit1"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c1_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c1_o1",
+            "hasEndTime": "2023-01-01T00:00:00Z",
+            "hasEventID": "fragmentation_event_1",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z",
+            "hasStartTime": "2023-01-01T00:00:00Z",
+            "involvesObject": "c1_o1",
+            "occursInOrbit": "c1_orbit1"
+          },
+          "evidence_quote": "when a propellant tank is perforated by a small, millimeter-sized MMOD, the outcome may not be a catastrophic breakup of the spacecraft, but the damage could easily cause the spacecraft to end its mission early or lose its ability to carry out disposal"
+        },
+        {
+          "local_id": "c2_e1",
+          "class": "CollisionRiskEvent",
+          "slots": {
+            "hasOccurrenceTime": "2019",
+            "involvesObject": "c2_o1",
+            "hasPrimaryObject": "c2_o1",
+            "hasSecondaryObject": "c2_o2",
+            "hasSpatialRelationship": "near"
+          },
+          "evidence_quote": "The 2019 update added a new quantitative 0.01 (1 in 100) probability limit to address this risk."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c1_o1",
+          "class": "Satellite",
+          "slots": {
+            "hasMass": 1000,
+            "hasObjectID": "satellite1",
+            "hasOperatorName": "operator1",
+            "hasOrbit": "c1_orbit1"
+          }
+        },
+        {
+          "local_id": "c1_orbit1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c2_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasOrbit": "c1_orbit1"
+          }
+        },
+        {
+          "local_id": "c2_o2",
+          "class": "SpaceObject",
+          "slots": {
+            "hasOrbit": "c1_orbit1"
+          }
+        }
+      ],
+      "causal_assertions": [
+        {
+          "local_id": "c1",
+          "class": "PromotingCausalAssertion",
+          "cause": "c1_e1",
+          "effect": "c2_e1",
+          "slots": {
+            "hasCausalMechanism": "small, millimeter-sized MMOD impacts on propellant tanks can increase the risk of collision, as they may lead to early mission termination or loss of disposal capability.",
+            "hasCausalConfidence": 0.8
+          },
+          "evidence_quote": "when a propellant tank is perforated by a small, millimeter-sized MMOD, the outcome may not be a catastrophic breakup of the spacecraft, but the damage could easily cause the spacecraft to end its mission early or lose its ability to carry out disposal burns."
+        }
+      ]
+    }
+  }
+}

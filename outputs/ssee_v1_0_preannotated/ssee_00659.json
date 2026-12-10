@@ -1,0 +1,187 @@
+{
+  "text_id": "ssee_00659",
+  "issue": "ODQNv26i2",
+  "page": 5,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "ApproachEvent"
+  ],
+  "text": "For most conjunctions, SBRAM uses a linear approximation to compute the encounter between a modeled debris object and an asset. This assumes that the path of the high-velocity encounter over the short encounter time can be approximated as linear, which allows for simplification of the mathematics involved and speeding up of the computation time. Note that a similar technique is used to compute conjunction risk for NASA assets based on the collision warnings from the Space Force’s 18th Space Defense Squadron (18 SDS). However, for certain low-velocity conjunction geometries (which typically occur when the orbits of the debris and asset are nearly coplanar), this linear approximation can cause computational problems in finding the close approach, as well as errors in the probability calculation.Therefore, an improved calculation of near-coplanar flux was derived and implemented in previous updates to the model (refer to ODQN 24-3, pg. 7). Undercertainconditions,asexpected,theSSBMcanproduceballistic fragments that re-enter in less than one orbit revolution.Previously,these fragments were ignored for computations, because by the time a breakup notice was provided by the 18 SDS, typically, these debris already would have decayed. However, sometimes for planning purposes, it is useful to have this capability to compute the risk of hypothetical, or even planned breakups (e.g., the USA-193 intercept, see ODQN, vol. 12, issue 2, April 2008, pp. 1-2).",
+  "link_details": [
+    {
+      "mention": "SSBM",
+      "old_id": "c4_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 6,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": false,
+        "finish": "stop",
+        "err": null,
+        "retried": true,
+        "tok": 489,
+        "latency_s": 8.57
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 50,
+        "latency_s": 0.92
+      },
+      {
+        "chunk": 2,
+        "json_valid": false,
+        "finish": "stop",
+        "err": null,
+        "retried": true,
+        "tok": 649,
+        "latency_s": 11.43
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 74,
+        "latency_s": 1.41
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": true,
+        "tok": 386,
+        "latency_s": 7.22
+      },
+      {
+        "chunk": 5,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 74,
+        "latency_s": 1.4
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00659",
+    "b_v1": {
+      "triples": 17,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Satellite": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "coercion_failure": 3,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "coercion_failure:hasStartTime": 1,
+        "coercion_failure:hasEndTime": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 17,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Satellite": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "coercion_failure": 3,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "coercion_failure:hasStartTime": 1,
+        "coercion_failure:hasEndTime": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 17,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Satellite": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "coercion_failure": 3,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "coercion_failure:hasStartTime": 1,
+        "coercion_failure:hasEndTime": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c4_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c4_o1",
+            "hasOccurrenceTime": "unknown",
+            "hasStartTime": "unknown",
+            "hasEndTime": "unknown",
+            "occursInOrbit": "c4_o_orbit"
+          },
+          "evidence_quote": "Under certain conditions, as expected, the SSBM can produce ballistic fragments that re-enter in less than one orbit revolution."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c4_o1",
+          "class": "Satellite",
+          "slots": {
+            "hasObjectName": "SSBM",
+            "hasOrbit": "c4_o_orbit"
+          }
+        },
+        {
+          "local_id": "c4_o_orbit",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

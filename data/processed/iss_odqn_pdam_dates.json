@@ -1,0 +1,116 @@
+{
+  "source": "ODQN 全量预标注中 ISS(25544) OrbitManeuverEvent 人工核对去重",
+  "precision_note": "exact=日级/时刻级；month=仅月级（多为 exact 条目的重复报道，不计入 ±2d 召回真值）",
+  "exact": [
+    {
+      "date": "2018-09-22",
+      "type": "debris avoidance",
+      "src": "ssee_00054",
+      "quote": "ISS conducted a debris avoidance maneuver on September 22"
+    },
+    {
+      "date": "2021-11-10",
+      "type": "avoidance (Progress 79)",
+      "src": "ssee_00122",
+      "quote": "maneuvers in 2021's fourth quarter... 20:15"
+    },
+    {
+      "date": "2021-12-03",
+      "type": "avoidance",
+      "src": "ssee_00122",
+      "quote": "two maneuvers in 2021's fourth quarter"
+    },
+    {
+      "date": "2022-03-17",
+      "type": "collision avoidance",
+      "src": "ssee_00893",
+      "quote": "implemented at 1:30 GMT on 17 March against tracked debris"
+    },
+    {
+      "date": "2022-10-24",
+      "type": "collision avoidance",
+      "src": "ssee_00634",
+      "quote": "second collision avoidance maneuver for the year at 19:25"
+    },
+    {
+      "date": "2022-12-21",
+      "type": "collision avoidance",
+      "src": "ssee_00081",
+      "quote": "took place at 13:42 GMT on 21 December 2022, raised the apogee"
+    },
+    {
+      "date": "2023-04-19",
+      "type": "avoidance",
+      "src": "ssee_00631",
+      "quote": "two maneuvers to avoid potential collisions"
+    },
+    {
+      "date": "2023-07-03",
+      "type": "avoidance",
+      "src": "ssee_00631",
+      "quote": "two maneuvers to avoid potential collisions"
+    },
+    {
+      "date": "2023-07-26",
+      "type": "avoidance (Progress 58P, 0.5 m/s)",
+      "src": "ssee_00999",
+      "quote": "0.5 m/s maneuver executed at 03:48"
+    },
+    {
+      "date": "2023-08-06",
+      "type": "PDAM",
+      "src": "ssee_00466",
+      "quote": "performed a PDAM at 02:03"
+    },
+    {
+      "date": "2024-11-25",
+      "type": "PDAM",
+      "src": "ssee_01099",
+      "quote": "at 3:30 GMT on 25 November 2024"
+    },
+    {
+      "date": "2025-04-30",
+      "type": "PDAM",
+      "src": "ssee_00260",
+      "quote": "PDAM took place at 22:10 GMT on 30 April 2025"
+    },
+    {
+      "date": "2025-05-02",
+      "type": "pre-planned DAM",
+      "src": "ssee_01099",
+      "quote": "two Pre-planned Debris Avoidance Maneuvers（与 2025-04-30 可能同源，±2d 容差内）"
+    }
+  ],
+  "month_precision_excluded": [
+    {
+      "date": "2021-11",
+      "src": "ssee_00069",
+      "note": "Progress 79 两次机动之一，疑与 2021-11-10 重复"
+    },
+    {
+      "date": "2021-12",
+      "src": "ssee_00069",
+      "note": "疑与 2021-12-03 重复"
+    },
+    {
+      "date": "2022-06",
+      "src": "ssee_00634",
+      "note": "previous maneuver occurred in June 2022"
+    },
+    {
+      "date": "2022-03",
+      "src": "ssee_00694",
+      "note": "Maneuvers Twice, 日级缺失"
+    },
+    {
+      "date": "2023-06",
+      "src": "ssee_00680",
+      "note": "PDAM, 日级缺失"
+    },
+    {
+      "date": "2021-11",
+      "src": "ssee_00403",
+      "note": "0.3 m/s posigrade（再抬轨，非 PDAM）"
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "text_id": "ssee_00004",
+  "issue": "ODQNv24i1",
+  "page": 3,
+  "split": "train",
+  "tags": [
+    "DetectionEvent"
+  ],
+  "text": "AsreportedintheOrbitalDebrisQuarterlyNews(ODQN),vol.19, issue 1, January 2015, p. 8, this spacecraft had initially been assumed to be debris associated with the Briz-KM upper stage.The 8April 2014 final launch registration document for Russian late-2013 launches, submitted to the United Nations, identified the object as a spacecraft [1].The Radio Amateur Satellite Corporation,AMSAT, further identified the spacecraft as carrying the payload Radio Sputnik (RS) 46.",
+  "link_details": [
+    {
+      "mention": "未提供",
+      "old_id": "c1_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "未提供",
+      "old_id": "c1_o2",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 42,
+        "latency_s": 0.89
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 299,
+        "latency_s": 5.23
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00004",
+    "b_v1": {
+      "triples": 11,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Satellite": 1,
+        "entity_typed:SpaceObject": 1
+      }
+    },
+    "c_l1": {
+      "triples": 12,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Satellite": 1,
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1
+      }
+    },
+    "c_full": {
+      "triples": 12,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Satellite": 1,
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 悬空对象引用删除: c1_o1.hasOrbit ['未提供']",
+      "L1 悬空对象引用删除: c1_o2.hasOrbit ['未提供']",
+      "L1 R16 造占位轨道: c1_o1→orbit_c1_o1",
+      "L1 R16 补轨道链接: c1_o2→orbit_c1_o1"
+    ],
+    "final_extraction": {
+      "events": [],
+      "entities": [
+        {
+          "local_id": "c1_o1",
+          "class": "Satellite",
+          "slots": {
+            "hasObjectID": "未提供",
+            "hasObjectName": "Radio Sputnik (RS) 46",
+            "hasOperatorName": "AMSAT",
+            "hasLaunchCountry": "Russia",
+            "hasOrbit": "orbit_c1_o1"
+          }
+        },
+        {
+          "local_id": "c1_o2",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "未提供",
+            "hasObjectName": "spacecraft",
+            "hasLaunchCountry": "Russia",
+            "hasOrbit": "orbit_c1_o1"
+          }
+        },
+        {
+          "local_id": "orbit_c1_o1",
+          "class": "Orbit",
+          "slots": {}
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

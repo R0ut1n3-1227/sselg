@@ -1,0 +1,152 @@
+{
+  "text_id": "ssee_00364",
+  "issue": "ODQNv23i1",
+  "page": 8,
+  "split": "test",
+  "tags": [
+    "TrackingEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "Orbital Debris Quarterly News 8 J. MURRAY The Goldstone Orbital Debris Radar has been collecting orbital debris data for the NASA Orbital Debris Program Office since 1990. It is operated in a staring mode designed to statistically sample objects in low Earth orbit (LEO,the region below 2000 km altitude) that are smaller than those typically tracked and cataloged by the U.S. Space Surveillance Network. The Goldstone Orbital Debris Radar is an extremely sensitive sensor capable of detecting a 3 mm metallic sphere at 1000 km [1], which makes it an incredibly useful tool in the characterization of the sub-centimeter-sized debris population. The Goldstone Orbital Debris Radar is located in the Goldstone Deep Space Communications Complex in the Mojave Desert near Barstow, California and is operated by NASA’s Jet Propulsion Laboratory. It is a bistatic radar system, with one dish acting as a transmitter and another acting as a receiver. Historically, the Goldstone Orbital Debris Radar has used the 70-m DSS-14 “Mars” dish as the transmitter and the 34-m DSS-15 “Uranus” dish as the receiver.",
+  "link_details": [
+    {
+      "mention": "(清理未引用占位轨道 ×1)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 217,
+        "latency_s": 3.87
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 223,
+        "latency_s": 3.83
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 235,
+        "latency_s": 4.18
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 292,
+        "latency_s": 5.45
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00364",
+    "b_v1": {
+      "triples": 15,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ObservationSystem": 5,
+        "unknown_slot:hasSensorType": 1,
+        "entity_unknown_class": 2,
+        "unknown_class:GeneratedData": 2
+      }
+    },
+    "c_l1": {
+      "triples": 1,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_unknown_class": 2,
+        "unknown_class:GeneratedData": 2,
+        "entity_typed:Orbit": 1
+      }
+    },
+    "c_full": {
+      "triples": 1,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_unknown_class": 2,
+        "unknown_class:GeneratedData": 2,
+        "entity_typed:Orbit": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 R16 造占位轨道: c1_data1→orbit_c1_data1",
+      "L1 R16 补轨道链接: c2_data1→orbit_c1_data1",
+      "L1 删除无数据观测系统: c0_os1（页面无事件）",
+      "L1 删除无数据观测系统: c1_os1（页面无事件）",
+      "L1 删除无数据观测系统: c2_os1（页面无事件）",
+      "L1 删除无数据观测系统: c3_os1（页面无事件）",
+      "L1 删除无数据观测系统: c3_os2（页面无事件）"
+    ],
+    "final_extraction": {
+      "events": [],
+      "entities": [
+        {
+          "local_id": "c1_data1",
+          "class": "GeneratedData",
+          "slots": {
+            "hasOrbit": "orbit_c1_data1"
+          }
+        },
+        {
+          "local_id": "c2_data1",
+          "class": "GeneratedData",
+          "slots": {
+            "hasOrbit": "orbit_c1_data1"
+          }
+        },
+        {
+          "local_id": "orbit_c1_data1",
+          "class": "Orbit",
+          "slots": {}
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

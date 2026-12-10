@@ -1,0 +1,127 @@
+{
+  "text_id": "ssee_00134",
+  "issue": "ODQNv30i3",
+  "page": 3,
+  "split": "train",
+  "tags": [
+    "DetectionEvent"
+  ],
+  "text": "orbital debris models. Two GEO debris surveys have been completed using ES-MCAT, covering observations in 2020–2022 [1] and 2023–2025 [2]. A survey strategy has been developed to optimize detections of debris in a GEO region of interest, and an automated processing pipeline—supplemented by a manual review process—is used to process images and identify GEO objects [1]. Figure 3 shows a sample image of objects detected from GEO survey observations during 2023. In GEO survey mode, the telescope points at a fixed right ascension (RA) and declination (Dec) and moves with the Earth through a sequence of images. Thus, stars appear as streaks and GEO, or near-GEO, objects are point sources. Non-GEO objects can be differentiated by their different rates. In Figure 3, a rotating GTO object appears as a sequence of point sources due to magnitude variations during rotation and high angular rates relative to GEO rates.",
+  "link_details": [
+    {
+      "mention": "c2_o1",
+      "old_id": "c2_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 101,
+        "latency_s": 1.77
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 99,
+        "latency_s": 1.74
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 212,
+        "latency_s": 3.77
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00134",
+    "b_v1": {
+      "triples": 4,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1
+      }
+    },
+    "c_l1": {
+      "triples": 4,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1
+      }
+    },
+    "c_full": {
+      "triples": 4,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [
+        {
+          "local_id": "c2_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasOrbit": "c2_o2"
+          }
+        },
+        {
+          "local_id": "c2_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "GTO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

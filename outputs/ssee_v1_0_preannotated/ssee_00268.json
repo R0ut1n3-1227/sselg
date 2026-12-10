@@ -1,0 +1,192 @@
+{
+  "text_id": "ssee_00268",
+  "issue": "ODQNv26i1",
+  "page": 4,
+  "split": "test",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "Orbital Debris Quarterly News 4 test, and 11 December 2021. Measurements were made at times corresponding to expected passes of the Cosmos 1408 fragment cloud through the beam of the radar. Both HUSIR and Goldstone were pointed at an elevation angle of 75° and due East (75E).Table 1 summarizes the dates of data collection, number of debris cloud passes, debris counts, and observation hours.As shown inTable 1, 16 passes of the debris cloud were measured in total by the two radars. A single pass of the fragment cloud, as measured by HUSIR on day of year (DOY) 341, is shown in Figure 6. Detections of the Cosmos 1408 fragments may be identified and distinguished from the background debris population by applying cluster analysis across measurements of range, range-rate, and time of detection. Figure 6 shows HUSIR detections, in dark blue, as they appear in range and range-rate (left plot), range and time (middle plot), and range-rate and time (right plot). An SSBM-generated debris cloud, which also includes debris objects with sizes too small to be detected by HUSIR, is shown in sky blue for reference.",
+  "link_details": [
+    {
+      "mention": "Cosmos 1408 fragment cloud",
+      "old_id": "c0_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "Cosmos 1408 fragments",
+      "old_id": "c1_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 435,
+        "latency_s": 7.66
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 395,
+        "latency_s": 7.1
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 95,
+        "latency_s": 1.76
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 0,
+      "tok": 196,
+      "latency_s": 3.69
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00268",
+    "b_v1": {
+      "triples": 30,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:SpaceDebris": 2,
+        "entity_typed:Orbit": 2,
+        "event_typed:TrackingEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_l1": {
+      "triples": 30,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:SpaceDebris": 2,
+        "entity_typed:Orbit": 2,
+        "event_typed:TrackingEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_full": {
+      "triples": 30,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:SpaceDebris": 2,
+        "entity_typed:Orbit": 2,
+        "event_typed:TrackingEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "TrackingEvent",
+          "slots": {
+            "involvesObject": "c0_o1",
+            "occursInOrbit": "c0_o2",
+            "hasOccurrenceTime": "2021-12-11T00:00:00Z"
+          },
+          "evidence_quote": "Measurements were made at times corresponding to expected passes of the Cosmos 1408 fragment cloud through the beam of the radar."
+        },
+        {
+          "local_id": "c1_e1",
+          "class": "TrackingEvent",
+          "slots": {
+            "involvesObject": "c1_o1",
+            "occursInOrbit": "c1_o2",
+            "hasOccurrenceTime": "2022-12-01T00:00:00Z"
+          },
+          "evidence_quote": "Detections of the Cosmos 1408 fragments may be identified and distinguished from the background debris population by applying cluster analysis across measurements of range, range-rate, and time of detection."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasObjectName": "Cosmos 1408 fragment cloud",
+            "hasOrbit": "c0_o2"
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c1_o1",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasObjectName": "Cosmos 1408 fragments",
+            "hasOrbit": "c1_o2"
+          }
+        },
+        {
+          "local_id": "c1_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

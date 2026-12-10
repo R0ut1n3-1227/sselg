@@ -1,0 +1,64 @@
+{
+  "text_id": "ODQNv28i1_p01",
+  "group": "A",
+  "extraction": {
+    "events": [
+      {
+        "local_id": "e1",
+        "class": "OrbitManeuverEvent",
+        "slots": {
+          "hasOccurrenceTime": "2023-11",
+          "hasInvolvedObjects": [
+            "ISS"
+          ],
+          "hasAffectedObjects": [
+            "Orbital Debris"
+          ],
+          "hasInvolvedOrbits": [
+            "Low Earth Orbit"
+          ]
+        },
+        "evidence_quote": "ISS Maneuvers to Avoid Potential November 2023 Collision"
+      }
+    ],
+    "entities": [
+      {
+        "local_id": "o1",
+        "class": "Satellite",
+        "slots": {
+          "hasObjectName": "ISS"
+        }
+      },
+      {
+        "local_id": "o2",
+        "class": "SpaceDebris",
+        "slots": {
+          "hasObjectName": "Orbital Debris"
+        }
+      }
+    ],
+    "causal_assertions": [
+      {
+        "local_id": "c1",
+        "class": "DirectCausalAssertion",
+        "cause": "e1",
+        "effect": "",
+        "slots": {
+          "hasCauseEvent": "e1",
+          "hasEffectEvent": "",
+          "hasMechanism": "maneuver to avoid collision"
+        },
+        "evidence_quote": "ISS Maneuvers to Avoid Potential November 2023 Collision"
+      }
+    ]
+  },
+  "meta": {
+    "json_valid": true,
+    "finish_reason": "stop",
+    "error": null,
+    "latency_s": 6.918,
+    "prompt_tokens": 1250,
+    "completion_tokens": 310
+  },
+  "raw_output": "```json\n{\n  \"events\": [\n    {\n      \"local_id\": \"e1\",\n      \"class\": \"OrbitManeuverEvent\",\n      \"slots\": {\n        \"hasOccurrenceTime\": \"2023-11\",\n        \"hasInvolvedObjects\": [\"ISS\"],\n        \"hasAffectedObjects\": [\"Orbital Debris\"],\n        \"hasInvolvedOrbits\": [\"Low Earth Orbit\"]\n      },\n      \"evidence_quote\": \"ISS Maneuvers to Avoid Potential November 2023 Collision\"\n    }\n  ],\n  \"entities\": [\n    {\n      \"local_id\": \"o1\",\n      \"class\": \"Satellite\",\n      \"slots\": {\n        \"hasObjectName\": \"ISS\"\n      }\n    },\n    {\n      \"local_id\": \"o2\",\n      \"class\": \"SpaceDebris\",\n      \"slots\": {\n        \"hasObjectName\": \"Orbital Debris\"\n      }\n    }\n  ],\n  \"causal_assertions\": [\n    {\n      \"local_id\": \"c1\",\n      \"class\": \"DirectCausalAssertion\",\n      \"cause\": \"e1\",\n      \"effect\": \"\",\n      \"slots\": {\n        \"hasCauseEvent\": \"e1\",\n        \"hasEffectEvent\": \"\",\n        \"hasMechanism\": \"maneuver to avoid collision\"\n      },\n      \"evidence_quote\": \"ISS Maneuvers to Avoid Potential November 2023 Collision\"\n    }\n  ]\n}\n```"
+}

@@ -1,0 +1,237 @@
+{
+  "text_id": "ssee_00839",
+  "issue": "ODQNv18i4",
+  "page": 5,
+  "split": "train",
+  "tags": [
+    "DebrisRiskEvent"
+  ],
+  "text": "Although the risk to spacecraft is now projected to be quite low, the Mars program office has opted to further reduce the risk to Odyssey, MRO, and MAVEN by phasing their orbits to use Mars as a shield. This strategy takes advantage of the risk window’s short duration (30 minutes) compared to the spacecraft’s orbital periods. High voltage components may also be shut down during the encounter in order to reduce the possibility of electric anomalies from high velocity dust particles, which have been hypothesized to cause problems for the Earth-orbiting satellites OLYMPUS and Landsat 5 [10], [11].",
+  "link_details": [
+    {
+      "mention": "Odyssey",
+      "old_id": "c0_s1",
+      "method": "name",
+      "norad": 48844,
+      "cospar": "2021-051A",
+      "class": "Satellite→Payload",
+      "orbit": "SSO/LowEarthOrbit/T=87.24min",
+      "global_id": "obj_norad_48844"
+    },
+    {
+      "mention": "MRO",
+      "old_id": "c0_s2",
+      "method": "name",
+      "norad": 28788,
+      "cospar": "2005-029A",
+      "class": "Satellite→Payload",
+      "orbit": "?/Orbit/T=?min",
+      "global_id": "obj_norad_28788"
+    },
+    {
+      "mention": "MAVEN",
+      "old_id": "c0_s3",
+      "method": "name",
+      "norad": 39378,
+      "cospar": "2013-063A",
+      "class": "Satellite→Payload",
+      "orbit": "?/Orbit/T=?min",
+      "global_id": "obj_norad_39378"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 470,
+        "latency_s": 8.52
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 139,
+        "latency_s": 2.56
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00839",
+    "b_v1": {
+      "triples": 33,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 1,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00839/c0_o1",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Orbit": 3,
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 3,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 32,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Orbit": 3,
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 3,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 32,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Orbit": 3,
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 3,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 类型错配引用移除: c0_e1.affectsObject c0_o1(Orbit 非 SpaceObject 族)"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "c0_o1",
+            "hasManeuverType": "phasing",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z",
+            "hasStartTime": "2023-01-01T00:00:00Z",
+            "hasEndTime": "2023-01-01T00:00:00Z",
+            "occursInOrbit": "c0_o1"
+          },
+          "evidence_quote": "the Mars program office has opted to further reduce the risk to Odyssey, MRO, and MAVEN by phasing their orbits to use Mars as a shield."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "orbit_norad_48844",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 87.24
+          }
+        },
+        {
+          "local_id": "obj_norad_48844",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2021-051A",
+            "hasOrbit": "orbit_norad_48844",
+            "hasObjectName": "ODYSSEY"
+          },
+          "_linked": {
+            "norad": 48844,
+            "method": "name",
+            "satcat_name": "ODYSSEY",
+            "object_type": "PAY",
+            "launch_date": "2021-06-13"
+          }
+        },
+        {
+          "local_id": "orbit_norad_28788",
+          "class": "Orbit",
+          "slots": {}
+        },
+        {
+          "local_id": "obj_norad_28788",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2005-029A",
+            "hasOrbit": "orbit_norad_28788",
+            "hasObjectName": "MRO"
+          },
+          "_linked": {
+            "norad": 28788,
+            "method": "name",
+            "satcat_name": "MRO",
+            "object_type": "PAY",
+            "launch_date": "2005-08-12"
+          }
+        },
+        {
+          "local_id": "orbit_norad_39378",
+          "class": "Orbit",
+          "slots": {}
+        },
+        {
+          "local_id": "obj_norad_39378",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2013-063A",
+            "hasOrbit": "orbit_norad_39378",
+            "hasObjectName": "MAVEN"
+          },
+          "_linked": {
+            "norad": 39378,
+            "method": "name",
+            "satcat_name": "MAVEN",
+            "object_type": "PAY",
+            "launch_date": "2013-11-18"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

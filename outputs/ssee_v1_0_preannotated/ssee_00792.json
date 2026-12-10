@@ -1,0 +1,368 @@
+{
+  "text_id": "ssee_00792",
+  "issue": "ODQNv19i1",
+  "page": 10,
+  "split": "train",
+  "tags": [
+    "TrackingEvent"
+  ],
+  "text": "YUZ-TMA 15M RUSSIA 403 413 51.6 1 0 1998-067FL SPINSAT USA 402 412 51.6 0 0 2014-075A COSMOS 2501 (GLONASS) RUSSIA 19083 19176 64.8 1 0 2014-076A HAYABUSA 2 JAPAN HELIOCENTRIC 1 0 2014-076B SHIN'EN 2 JAPAN HELIOCENTRIC 2014-076C DESPATCH (ARTSAT 2) JAPAN HELIOCENTRIC 2014-076D PROCYON JAPAN HELIOCENTRIC 2014-077A ORION EFT-1 USA 0 5795 28.8 1 1 2014-078A GSAT 16 INDIA 35779 35792 0.1 1 1 2014-078B DIRECTV 14 USA 35783 35791 0.0 2014-079A CBERS-4 CHINA 773 774 98.6 1 0 2014-080A YAOGAN 25A CHINA 1079 1089 63.4 1 2 2014-080B YAOGAN 25B CHINA 1078 1091 63.4 2014-080C YAOGAN 25C CHINA 1108 1118 63.4 2014-081A USA 259 USA NO ELEMS. AVAILABLE 0 0 2014-082A YAMAL 401 RUSSIA 412 35524 47.7 0 0 2014-083A O3B FM10 O3B 7838 7843 0.0 1 0 2014-083B O3B FM11 O3B 7830 7838 0.0 2014-083C O3B FM12 O3B 7814 7836 0.0 2014-083D O3B FM9 O3B 7825 7839 0.0 2014-084A KONDOR E SOUTH AFRICA 498 500 74.8 1 0 2014-085A DUMMY SAT 2/BREEZE-M RUSSIA 36155 39091 0.3 1 0 2014-086A COSMOS 2502 RUSSIA 900 911 67.2 1 0 2014-087A RESURS P2 RUSSIA 461 472 97.3 1 0 2014-088A YAOGAN 26 CHINA 487 491 97.4 1 0 2014-089A ASTRA 2G LUXEMBOURG EN ROUTE TO GEO 1 1 2014-090A FENGYUN 2G CHINA EN ROUTE TO GEO 1 0 Country/ Organization Payloads Rocket Bodies & Debris Total CHINA 176 3580 3756 CIS 1455 4896 6351 ESA 50 46 96 FRANCE 60 447 507 INDIA 57 111 168 JAPAN 134 73 207 USA 1286 3752 5038 OTHER 663 120 783 TOTAL 3881 13025 16906 INTERNATIONAL SPACE MISSIONS 1 October 2014 – 31 December 2014 SATELLITE BOX SCORE (as of 31 December 2014, cataloged by the U.S. SPACE SURVEILLANCE NETWORK) Technical Editor Phillip Anz-Meador Managing Editor Debi Shoots Correspondence concerning the ODQN can be sent to:",
+  "link_details": [
+    {
+      "mention": "2014-082A",
+      "old_id": "c2_o1",
+      "method": "cospar",
+      "norad": 40345,
+      "cospar": "2014-082A",
+      "class": "Satellite→Payload",
+      "orbit": "GEO/EarthOrbit/T=1436.85min",
+      "global_id": "obj_norad_40345"
+    },
+    {
+      "mention": "2014-083A",
+      "old_id": "c2_o2",
+      "method": "cospar",
+      "norad": 40348,
+      "cospar": "2014-083A",
+      "class": "Satellite→Payload",
+      "orbit": "MEO/EarthOrbit/T=287.93min",
+      "global_id": "obj_norad_40348"
+    },
+    {
+      "mention": "2014-083B",
+      "old_id": "c2_o3",
+      "method": "cospar",
+      "norad": 40349,
+      "cospar": "2014-083B",
+      "class": "Satellite→Payload",
+      "orbit": "MEO/EarthOrbit/T=287.93min",
+      "global_id": "obj_norad_40349"
+    },
+    {
+      "mention": "2014-083C",
+      "old_id": "c2_o4",
+      "method": "cospar",
+      "norad": 40350,
+      "cospar": "2014-083C",
+      "class": "Satellite→Payload",
+      "orbit": "MEO/EarthOrbit/T=287.93min",
+      "global_id": "obj_norad_40350"
+    },
+    {
+      "mention": "2014-083D",
+      "old_id": "c2_o5",
+      "method": "cospar",
+      "norad": 40351,
+      "cospar": "2014-083D",
+      "class": "Satellite→Payload",
+      "orbit": "MEO/EarthOrbit/T=287.93min",
+      "global_id": "obj_norad_40351"
+    },
+    {
+      "mention": "2014-084A",
+      "old_id": "c2_o6",
+      "method": "cospar",
+      "norad": 40353,
+      "cospar": "2014-084A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=87.54min",
+      "global_id": "obj_norad_40353"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 7,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 64,
+        "latency_s": 1.33
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 70,
+        "latency_s": 1.43
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 682,
+        "latency_s": 12.22
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 70,
+        "latency_s": 1.33
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 70,
+        "latency_s": 1.35
+      },
+      {
+        "chunk": 5,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 58,
+        "latency_s": 1.09
+      },
+      {
+        "chunk": 6,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 38,
+        "latency_s": 0.73
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00792",
+    "b_v1": {
+      "triples": 57,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:EarthOrbit": 5,
+        "entity_typed:Payload": 6,
+        "entity_typed:LowEarthOrbit": 1
+      }
+    },
+    "c_l1": {
+      "triples": 57,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:EarthOrbit": 5,
+        "entity_typed:Payload": 6,
+        "entity_typed:LowEarthOrbit": 1
+      }
+    },
+    "c_full": {
+      "triples": 57,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:EarthOrbit": 5,
+        "entity_typed:Payload": 6,
+        "entity_typed:LowEarthOrbit": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [
+        {
+          "local_id": "orbit_norad_40345",
+          "class": "EarthOrbit",
+          "slots": {
+            "hasOrbitType": "GEO",
+            "hasOrbitalPeriod": 1436.85
+          }
+        },
+        {
+          "local_id": "obj_norad_40345",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2014-082A",
+            "hasObjectName": "YAMAL 401",
+            "hasLaunchCountry": "RUSSIA",
+            "hasMass": 412,
+            "hasSize": 35524,
+            "hasOrbit": "orbit_norad_40345"
+          },
+          "_linked": {
+            "norad": 40345,
+            "method": "cospar",
+            "satcat_name": "YAMAL 401",
+            "object_type": "PAY",
+            "launch_date": "2014-12-15"
+          }
+        },
+        {
+          "local_id": "orbit_norad_40348",
+          "class": "EarthOrbit",
+          "slots": {
+            "hasOrbitType": "MEO",
+            "hasOrbitalPeriod": 287.93
+          }
+        },
+        {
+          "local_id": "obj_norad_40348",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2014-083A",
+            "hasObjectName": "O3B FM10",
+            "hasLaunchCountry": "O3B",
+            "hasMass": 7838,
+            "hasSize": 7843,
+            "hasOrbit": "orbit_norad_40348"
+          },
+          "_linked": {
+            "norad": 40348,
+            "method": "cospar",
+            "satcat_name": "O3B FM10",
+            "object_type": "PAY",
+            "launch_date": "2014-12-18"
+          }
+        },
+        {
+          "local_id": "orbit_norad_40349",
+          "class": "EarthOrbit",
+          "slots": {
+            "hasOrbitType": "MEO",
+            "hasOrbitalPeriod": 287.93
+          }
+        },
+        {
+          "local_id": "obj_norad_40349",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2014-083B",
+            "hasObjectName": "O3B FM11",
+            "hasLaunchCountry": "O3B",
+            "hasMass": 7830,
+            "hasSize": 7838,
+            "hasOrbit": "orbit_norad_40349"
+          },
+          "_linked": {
+            "norad": 40349,
+            "method": "cospar",
+            "satcat_name": "O3B FM11",
+            "object_type": "PAY",
+            "launch_date": "2014-12-18"
+          }
+        },
+        {
+          "local_id": "orbit_norad_40350",
+          "class": "EarthOrbit",
+          "slots": {
+            "hasOrbitType": "MEO",
+            "hasOrbitalPeriod": 287.93
+          }
+        },
+        {
+          "local_id": "obj_norad_40350",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2014-083C",
+            "hasObjectName": "O3B FM12",
+            "hasLaunchCountry": "O3B",
+            "hasMass": 7814,
+            "hasSize": 7836,
+            "hasOrbit": "orbit_norad_40350"
+          },
+          "_linked": {
+            "norad": 40350,
+            "method": "cospar",
+            "satcat_name": "O3B FM12",
+            "object_type": "PAY",
+            "launch_date": "2014-12-18"
+          }
+        },
+        {
+          "local_id": "orbit_norad_40351",
+          "class": "EarthOrbit",
+          "slots": {
+            "hasOrbitType": "MEO",
+            "hasOrbitalPeriod": 287.93
+          }
+        },
+        {
+          "local_id": "obj_norad_40351",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2014-083D",
+            "hasObjectName": "O3B FM9",
+            "hasLaunchCountry": "O3B",
+            "hasMass": 7825,
+            "hasSize": 7839,
+            "hasOrbit": "orbit_norad_40351"
+          },
+          "_linked": {
+            "norad": 40351,
+            "method": "cospar",
+            "satcat_name": "O3B FM9",
+            "object_type": "PAY",
+            "launch_date": "2014-12-18"
+          }
+        },
+        {
+          "local_id": "orbit_norad_40353",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 87.54
+          }
+        },
+        {
+          "local_id": "obj_norad_40353",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2014-084A",
+            "hasObjectName": "KONDOR-E",
+            "hasLaunchCountry": "",
+            "hasMass": "",
+            "hasSize": "",
+            "hasOrbit": "orbit_norad_40353"
+          },
+          "_linked": {
+            "norad": 40353,
+            "method": "cospar",
+            "satcat_name": "KONDOR-E",
+            "object_type": "PAY",
+            "launch_date": "2014-12-19"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

@@ -1,0 +1,251 @@
+{
+  "text_id": "ssee_01054",
+  "issue": "ODQNv23i3",
+  "page": 1,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent",
+    "TrackingEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "However, over 400 fragments were initially tracked by SSN sensors and cataloging is complicated by the low altitude of the event and the concomitant rapid orbital decay. A Gabbard plot of this debris cloud is presented in the figure on page 2. A Centaur V Single-Engine Centaur (SEC) rocket variant (International Designator 2018-079B, SSN number 43652) fragmented in early April 2019.At the time of the event the stage was in an approximately 35,092 x 8526 km altitude, 12.2° orbit. This Centaur V upper stage is associated with the launch of the USA 288, or Advanced Extremely High Frequency 4 (AEHF 4), spacecraft from the (U.S.) Air Force Eastern Test Range on 17 October 2018.The cause of the event is unknown. No debris have entered the catalog at this time, but the ODQN will provide updates should they become publicly available. ♦",
+  "link_details": [
+    {
+      "mention": "c0_o1",
+      "old_id": "c0_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "2018-079B",
+      "old_id": "c1_o1",
+      "method": "cospar",
+      "norad": 43652,
+      "cospar": "2018-079B",
+      "class": "RocketBody",
+      "orbit": "MEO/EarthOrbit/T=782.27min",
+      "global_id": "obj_norad_43652"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 299,
+        "latency_s": 5.26
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 358,
+        "latency_s": 6.34
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 121,
+        "latency_s": 2.21
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 46,
+        "latency_s": 0.83
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 1,
+      "tok": 440,
+      "latency_s": 8.06
+    }
+  },
+  "repair": {
+    "text_id": "ssee_01054",
+    "b_v1": {
+      "triples": 54,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1,
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 2,
+        "entity_typed:EarthOrbit": 1,
+        "entity_typed:RocketBody": 1,
+        "coercion_failure": 2,
+        "coercion_failure:hasSize": 1,
+        "coercion_failure:hasMass": 1,
+        "event_typed:FragmentationEvent": 2,
+        "provenance:ObservationData": 2,
+        "causal_typed:DirectCausalAssertion": 1
+      }
+    },
+    "c_l1": {
+      "triples": 44,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 2,
+        "entity_typed:EarthOrbit": 1,
+        "entity_typed:RocketBody": 1,
+        "coercion_failure": 2,
+        "coercion_failure:hasSize": 1,
+        "coercion_failure:hasMass": 1,
+        "event_typed:FragmentationEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_full": {
+      "triples": 44,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 2,
+        "entity_typed:EarthOrbit": 1,
+        "entity_typed:RocketBody": 1,
+        "coercion_failure": 2,
+        "coercion_failure:hasSize": 1,
+        "coercion_failure:hasMass": 1,
+        "event_typed:FragmentationEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 因果证据无机制词支撑删除: c1 quote='A Centaur V Single-Engine Centaur (SEC) rocket variant (Inte'"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c0_o1",
+            "hasEndTime": "2023-01-01T00:00:00Z",
+            "hasEventID": "fragmentation_event_1",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z",
+            "hasStartTime": "2023-01-01T00:00:00Z",
+            "involvesObject": "c0_o1",
+            "occursInOrbit": "c0_orbit1"
+          },
+          "evidence_quote": "However, over 400 fragments were initially tracked by SSN sensors and cataloging is complicated by the low altitude of the event and the concomitant rapid orbital decay."
+        },
+        {
+          "local_id": "c1_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_43652",
+            "hasEndTime": "2019-04-01T00:00:00Z",
+            "hasEventID": "2018-079B",
+            "hasOccurrenceTime": "2019-04-01T00:00:00Z",
+            "hasStartTime": "2019-04-01T00:00:00Z",
+            "occursInOrbit": "c1_o2"
+          },
+          "evidence_quote": "A Centaur V Single-Engine Centaur (SEC) rocket variant (International Designator bk 2018-079B, SSN number 43652) fragmented in early April 2019."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasOrbit": "c0_orbit1"
+          }
+        },
+        {
+          "local_id": "c0_orbit1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "orbit_norad_43652",
+          "class": "EarthOrbit",
+          "slots": {
+            "hasOrbitType": "MEO",
+            "hasOrbitalPeriod": 782.27
+          }
+        },
+        {
+          "local_id": "obj_norad_43652",
+          "class": "RocketBody",
+          "slots": {
+            "hasLaunchCountry": "USA",
+            "hasObjectID": "2018-079B",
+            "hasOperatorName": "unknown",
+            "hasOrbit": "orbit_norad_43652",
+            "hasSize": "unknown",
+            "hasMass": "unknown",
+            "hasObjectName": "ATLAS 5 CENTAUR R/B"
+          },
+          "_linked": {
+            "norad": 43652,
+            "method": "cospar",
+            "satcat_name": "ATLAS 5 CENTAUR R/B",
+            "object_type": "R/B",
+            "launch_date": "2018-10-17"
+          }
+        },
+        {
+          "local_id": "c1_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

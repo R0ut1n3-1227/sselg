@@ -1,0 +1,1816 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d10" for="edge" attr.name="prob" attr.type="double" />
+  <key id="d9" for="edge" attr.name="derived_by_rule" attr.type="string" />
+  <key id="d8" for="edge" attr.name="source_channel" attr.type="string" />
+  <key id="d7" for="edge" attr.name="source_doc_ids" attr.type="string" />
+  <key id="d6" for="edge" attr.name="n_source_docs" attr.type="long" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="long" />
+  <key id="d4" for="edge" attr.name="type" attr.type="string" />
+  <key id="d3" for="node" attr.name="n_documents" attr.type="long" />
+  <key id="d2" for="node" attr.name="n_instances" attr.type="long" />
+  <key id="d1" for="node" attr.name="leaf_class" attr.type="string" />
+  <key id="d0" for="node" attr.name="layer" attr.type="string" />
+  <graph edgedefault="directed">
+    <node id="FragmentationEvent⟨Payload⟩">
+      <data key="d0">event_schema</data>
+      <data key="d1">FragmentationEvent</data>
+      <data key="d2">48</data>
+      <data key="d3">38</data>
+    </node>
+    <node id="OrbitManeuverEvent⟨Payload⟩[Avoidance]">
+      <data key="d0">event_schema</data>
+      <data key="d1">OrbitManeuverEvent</data>
+      <data key="d2">29</data>
+      <data key="d3">21</data>
+    </node>
+    <node id="CollisionRiskEvent⟨Payload⟩[Warning]">
+      <data key="d0">event_schema</data>
+      <data key="d1">CollisionRiskEvent</data>
+      <data key="d2">14</data>
+      <data key="d3">12</data>
+    </node>
+    <node id="OrbitManeuverEvent⟨Payload⟩">
+      <data key="d0">event_schema</data>
+      <data key="d1">OrbitManeuverEvent</data>
+      <data key="d2">22</data>
+      <data key="d3">18</data>
+    </node>
+    <node id="OrbitManeuverEvent⟨SpaceObject⟩">
+      <data key="d0">event_schema</data>
+      <data key="d1">OrbitManeuverEvent</data>
+      <data key="d2">34</data>
+      <data key="d3">31</data>
+    </node>
+    <node id="DetectionEvent⟨SpaceObject⟩">
+      <data key="d0">event_schema</data>
+      <data key="d1">DetectionEvent</data>
+      <data key="d2">64</data>
+      <data key="d3">60</data>
+    </node>
+    <node id="CollisionRiskEvent⟨SpaceObject⟩[Warning]">
+      <data key="d0">event_schema</data>
+      <data key="d1">CollisionRiskEvent</data>
+      <data key="d2">4</data>
+      <data key="d3">4</data>
+    </node>
+    <node id="FragmentationEvent⟨RocketBody⟩">
+      <data key="d0">event_schema</data>
+      <data key="d1">FragmentationEvent</data>
+      <data key="d2">31</data>
+      <data key="d3">24</data>
+    </node>
+    <node id="DetectionEvent⟨SpaceDebris⟩">
+      <data key="d0">event_schema</data>
+      <data key="d1">DetectionEvent</data>
+      <data key="d2">22</data>
+      <data key="d3">21</data>
+    </node>
+    <node id="DebrisRiskEvent⟨SpaceObject⟩">
+      <data key="d0">event_schema</data>
+      <data key="d1">DebrisRiskEvent</data>
+      <data key="d2">15</data>
+      <data key="d3">15</data>
+    </node>
+    <node id="CollisionRiskEvent⟨Payload×SpaceObject⟩[Warning]">
+      <data key="d0">event_schema</data>
+      <data key="d1">CollisionRiskEvent</data>
+      <data key="d2">11</data>
+      <data key="d3">11</data>
+    </node>
+    <node id="OrbitManeuverEvent⟨SpaceObject⟩[Avoidance]">
+      <data key="d0">event_schema</data>
+      <data key="d1">OrbitManeuverEvent</data>
+      <data key="d2">5</data>
+      <data key="d3">5</data>
+    </node>
+    <node id="OrbitManeuverEvent⟨Satellite⟩">
+      <data key="d0">event_schema</data>
+      <data key="d1">OrbitManeuverEvent</data>
+      <data key="d2">11</data>
+      <data key="d3">11</data>
+    </node>
+    <node id="FragmentationEvent⟨SpaceObject⟩">
+      <data key="d0">event_schema</data>
+      <data key="d1">FragmentationEvent</data>
+      <data key="d2">66</data>
+      <data key="d3">53</data>
+    </node>
+    <node id="FragmentationEvent⟨SpaceDebris⟩">
+      <data key="d0">event_schema</data>
+      <data key="d1">FragmentationEvent</data>
+      <data key="d2">18</data>
+      <data key="d3">16</data>
+    </node>
+    <node id="CollisionRiskEvent⟨Payload×SpaceDebris⟩[Warning]">
+      <data key="d0">event_schema</data>
+      <data key="d1">CollisionRiskEvent</data>
+      <data key="d2">12</data>
+      <data key="d3">11</data>
+    </node>
+    <node id="FragmentationEvent⟨Satellite⟩">
+      <data key="d0">event_schema</data>
+      <data key="d1">FragmentationEvent</data>
+      <data key="d2">25</data>
+      <data key="d3">22</data>
+    </node>
+    <node id="OrbitManeuverEvent⟨Satellite⟩[Reboost]">
+      <data key="d0">event_schema</data>
+      <data key="d1">OrbitManeuverEvent</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+    </node>
+    <node id="CollisionRiskEvent⟨Satellite×SpaceObject⟩[Warning]">
+      <data key="d0">event_schema</data>
+      <data key="d1">CollisionRiskEvent</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+    </node>
+    <node id="CollisionRiskEvent⟨RocketBody×SpaceObject⟩[Warning]">
+      <data key="d0">event_schema</data>
+      <data key="d1">CollisionRiskEvent</data>
+      <data key="d2">2</data>
+      <data key="d3">1</data>
+    </node>
+    <node id="DebrisRiskEvent⟨Satellite⟩">
+      <data key="d0">event_schema</data>
+      <data key="d1">DebrisRiskEvent</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+    </node>
+    <node id="DebrisRiskEvent⟨SpaceDebris⟩">
+      <data key="d0">event_schema</data>
+      <data key="d1">DebrisRiskEvent</data>
+      <data key="d2">3</data>
+      <data key="d3">3</data>
+    </node>
+    <node id="FragmentationEvent⟨Orbit⟩">
+      <data key="d0">event_schema</data>
+      <data key="d1">FragmentationEvent</data>
+      <data key="d2">15</data>
+      <data key="d3">14</data>
+    </node>
+    <node id="DetectionEvent⟨Satellite⟩">
+      <data key="d0">event_schema</data>
+      <data key="d1">DetectionEvent</data>
+      <data key="d2">7</data>
+      <data key="d3">6</data>
+    </node>
+    <node id="CollisionRiskEvent⟨Orbit×SpaceObject⟩[Warning]">
+      <data key="d0">event_schema</data>
+      <data key="d1">CollisionRiskEvent</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+    </node>
+    <node id="DebrisRiskEvent⟨Payload⟩">
+      <data key="d0">event_schema</data>
+      <data key="d1">DebrisRiskEvent</data>
+      <data key="d2">7</data>
+      <data key="d3">7</data>
+    </node>
+    <node id="TrackingEvent⟨SpaceObject⟩">
+      <data key="d0">event_schema</data>
+      <data key="d1">TrackingEvent</data>
+      <data key="d2">12</data>
+      <data key="d3">11</data>
+    </node>
+    <node id="DetectionEvent⟨Payload⟩">
+      <data key="d0">event_schema</data>
+      <data key="d1">DetectionEvent</data>
+      <data key="d2">13</data>
+      <data key="d3">12</data>
+    </node>
+    <node id="TrackingEvent⟨Payload⟩">
+      <data key="d0">event_schema</data>
+      <data key="d1">TrackingEvent</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+    </node>
+    <node id="OrbitManeuverEvent⟨SpaceDebris⟩">
+      <data key="d0">event_schema</data>
+      <data key="d1">OrbitManeuverEvent</data>
+      <data key="d2">4</data>
+      <data key="d3">4</data>
+    </node>
+    <node id="DebrisRiskEvent⟨Orbit⟩">
+      <data key="d0">event_schema</data>
+      <data key="d1">DebrisRiskEvent</data>
+      <data key="d2">3</data>
+      <data key="d3">3</data>
+    </node>
+    <node id="DetectionEvent⟨Payload×SpaceDebris⟩">
+      <data key="d0">event_schema</data>
+      <data key="d1">DetectionEvent</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+    </node>
+    <node id="DetectionEvent⟨Orbit⟩">
+      <data key="d0">event_schema</data>
+      <data key="d1">DetectionEvent</data>
+      <data key="d2">15</data>
+      <data key="d3">14</data>
+    </node>
+    <node id="TrackingEvent⟨Orbit⟩">
+      <data key="d0">event_schema</data>
+      <data key="d1">TrackingEvent</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+    </node>
+    <node id="DetectionEvent⟨RocketBody⟩">
+      <data key="d0">event_schema</data>
+      <data key="d1">DetectionEvent</data>
+      <data key="d2">3</data>
+      <data key="d3">3</data>
+    </node>
+    <node id="TrackingEvent⟨SpaceDebris⟩">
+      <data key="d0">event_schema</data>
+      <data key="d1">TrackingEvent</data>
+      <data key="d2">4</data>
+      <data key="d3">3</data>
+    </node>
+    <node id="CollisionRiskEvent⟨Orbit⟩[Warning]">
+      <data key="d0">event_schema</data>
+      <data key="d1">CollisionRiskEvent</data>
+      <data key="d2">3</data>
+      <data key="d3">3</data>
+    </node>
+    <node id="OrbitManeuverEvent⟨Orbit⟩">
+      <data key="d0">event_schema</data>
+      <data key="d1">OrbitManeuverEvent</data>
+      <data key="d2">6</data>
+      <data key="d3">6</data>
+    </node>
+    <node id="TrackingEvent⟨Satellite⟩">
+      <data key="d0">event_schema</data>
+      <data key="d1">TrackingEvent</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+    </node>
+    <node id="CollisionRiskEvent⟨Satellite⟩[Warning]">
+      <data key="d0">event_schema</data>
+      <data key="d1">CollisionRiskEvent</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+    </node>
+    <node id="CollisionRiskEvent⟨SpaceDebris⟩[Warning]">
+      <data key="d0">event_schema</data>
+      <data key="d1">CollisionRiskEvent</data>
+      <data key="d2">3</data>
+      <data key="d3">3</data>
+    </node>
+    <node id="CollisionRiskEvent⟨Orbit×SpaceDebris⟩[Warning]">
+      <data key="d0">event_schema</data>
+      <data key="d1">CollisionRiskEvent</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+    </node>
+    <node id="OrbitManeuverEvent⟨Payload×SpaceObject⟩">
+      <data key="d0">event_schema</data>
+      <data key="d1">OrbitManeuverEvent</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+    </node>
+    <node id="OrbitManeuverEvent⟨SpaceObject⟩[Deorbit]">
+      <data key="d0">event_schema</data>
+      <data key="d1">OrbitManeuverEvent</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+    </node>
+    <node id="OrbitManeuverEvent⟨Orbit⟩[Avoidance]">
+      <data key="d0">event_schema</data>
+      <data key="d1">OrbitManeuverEvent</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+    </node>
+    <node id="CollisionRiskEvent⟨Orbit×Payload⟩[Warning]">
+      <data key="d0">event_schema</data>
+      <data key="d1">CollisionRiskEvent</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+    </node>
+    <node id="TestEvent⟨SpaceObject⟩">
+      <data key="d0">event_schema</data>
+      <data key="d1">TestEvent</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+    </node>
+    <node id="DebrisRiskEvent⟨Payload×SpaceDebris⟩">
+      <data key="d0">event_schema</data>
+      <data key="d1">DebrisRiskEvent</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+    </node>
+    <node id="OrbitManeuverEvent⟨SpaceDebris⟩[Avoidance]">
+      <data key="d0">event_schema</data>
+      <data key="d1">OrbitManeuverEvent</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+    </node>
+    <node id="DebrisRiskEvent⟨RocketBody⟩">
+      <data key="d0">event_schema</data>
+      <data key="d1">DebrisRiskEvent</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+    </node>
+    <node id="OrbitManeuverEvent⟨RocketBody⟩">
+      <data key="d0">event_schema</data>
+      <data key="d1">OrbitManeuverEvent</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+    </node>
+    <node id="SpaceEvent⟨SpaceObject⟩">
+      <data key="d0">event_schema</data>
+      <data key="d1">SpaceEvent</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+    </node>
+    <node id="SpaceEvent⟨Orbit⟩">
+      <data key="d0">event_schema</data>
+      <data key="d1">SpaceEvent</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+    </node>
+    <node id="CollisionRiskEvent⟨Satellite×SpaceDebris⟩[Warning]">
+      <data key="d0">event_schema</data>
+      <data key="d1">CollisionRiskEvent</data>
+      <data key="d2">2</data>
+      <data key="d3">2</data>
+    </node>
+    <node id="CollisionRiskEvent⟨Payload×Satellite⟩[Warning]">
+      <data key="d0">event_schema</data>
+      <data key="d1">CollisionRiskEvent</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+    </node>
+    <node id="OrbitManeuverEvent⟨Satellite⟩[Avoidance]">
+      <data key="d0">event_schema</data>
+      <data key="d1">OrbitManeuverEvent</data>
+      <data key="d2">1</data>
+      <data key="d3">1</data>
+    </node>
+    <node id="OrbitManeuverEvent⟨Payload⟩[Reboost]">
+      <data key="d0">event_schema</data>
+      <data key="d1">OrbitManeuverEvent</data>
+      <data key="d2">111</data>
+      <data key="d3">10</data>
+    </node>
+    <node id="OrbitManeuverEvent⟨SpaceObject⟩[Reboost]">
+      <data key="d0">event_schema</data>
+      <data key="d1">OrbitManeuverEvent</data>
+      <data key="d2">84</data>
+      <data key="d3">1</data>
+    </node>
+    <node id="ApproachEvent⟨Payload×SpaceDebris⟩">
+      <data key="d0">event_schema</data>
+      <data key="d1">ApproachEvent</data>
+      <data key="d2">4</data>
+      <data key="d3">4</data>
+    </node>
+    <node id="CollisionRiskEvent⟨Payload×SpaceDebris×SpaceObject⟩[Warning]">
+      <data key="d0">event_schema</data>
+      <data key="d1">CollisionRiskEvent</data>
+      <data key="d2">1</data>
+      <data key="d3">2</data>
+    </node>
+    <node id="ApproachEvent⟨Payload×SpaceObject⟩">
+      <data key="d0">event_schema</data>
+      <data key="d1">ApproachEvent</data>
+      <data key="d2">5</data>
+      <data key="d3">6</data>
+    </node>
+    <node id="ResponseMeasure⟨ResponseMeasure⟩">
+      <data key="d0">event_schema</data>
+      <data key="d1">ResponseMeasure</data>
+      <data key="d2">5</data>
+      <data key="d3">5</data>
+    </node>
+    <node id="AvoidanceMeasure⟨ResponseMeasure⟩">
+      <data key="d0">event_schema</data>
+      <data key="d1">AvoidanceMeasure</data>
+      <data key="d2">3</data>
+      <data key="d3">3</data>
+    </node>
+    <node id="State:Normal">
+      <data key="d0">situation_state</data>
+      <data key="d2">0</data>
+    </node>
+    <node id="State:Attention">
+      <data key="d0">situation_state</data>
+      <data key="d2">0</data>
+    </node>
+    <node id="State:Warning">
+      <data key="d0">situation_state</data>
+      <data key="d2">0</data>
+    </node>
+    <node id="State:Dangerous">
+      <data key="d0">situation_state</data>
+      <data key="d2">0</data>
+    </node>
+    <edge source="FragmentationEvent⟨Payload⟩" target="CollisionRiskEvent⟨Payload⟩[Warning]" id="E_pos">
+      <data key="d4">E_pos</data>
+      <data key="d5">2</data>
+      <data key="d6">2</data>
+      <data key="d7">ssee_00081,ssee_00645</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">direct_extraction</data>
+    </edge>
+    <edge source="FragmentationEvent⟨Payload⟩" target="CollisionRiskEvent⟨Payload⟩[Warning]" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">2</data>
+      <data key="d6">2</data>
+      <data key="d7">ssee_00645,ssee_00912</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="FragmentationEvent⟨Payload⟩" target="DetectionEvent⟨Payload×SpaceDebris⟩" id="E_pos">
+      <data key="d4">E_pos</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00216</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">direct_extraction</data>
+    </edge>
+    <edge source="FragmentationEvent⟨Payload⟩" target="DetectionEvent⟨Payload×SpaceDebris⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00216</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="FragmentationEvent⟨Payload⟩" target="FragmentationEvent⟨Orbit⟩" id="E_pos">
+      <data key="d4">E_pos</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00256</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">direct_extraction</data>
+    </edge>
+    <edge source="FragmentationEvent⟨Payload⟩" target="FragmentationEvent⟨SpaceObject⟩" id="E_pos">
+      <data key="d4">E_pos</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00415</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">direct_extraction</data>
+    </edge>
+    <edge source="FragmentationEvent⟨Payload⟩" target="FragmentationEvent⟨SpaceObject⟩" id="E_inh">
+      <data key="d4">E_inh</data>
+      <data key="d5">3</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00645</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">direct_extraction</data>
+    </edge>
+    <edge source="FragmentationEvent⟨Payload⟩" target="FragmentationEvent⟨SpaceObject⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">4</data>
+      <data key="d6">4</data>
+      <data key="d7">ssee_00174,ssee_00645,ssee_01084,ssee_01094</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="FragmentationEvent⟨Payload⟩" target="FragmentationEvent⟨SpaceDebris⟩" id="E_pos">
+      <data key="d4">E_pos</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_01084</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">direct_extraction</data>
+    </edge>
+    <edge source="FragmentationEvent⟨Payload⟩" target="OrbitManeuverEvent⟨SpaceObject⟩[Avoidance]" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00054</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="FragmentationEvent⟨Payload⟩" target="FragmentationEvent⟨RocketBody⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">4</data>
+      <data key="d6">3</data>
+      <data key="d7">ssee_00081,ssee_00095,ssee_00235</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="FragmentationEvent⟨Payload⟩" target="OrbitManeuverEvent⟨Payload⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00998</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="FragmentationEvent⟨Payload⟩" target="DetectionEvent⟨SpaceObject⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00159</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="FragmentationEvent⟨Payload⟩" target="FragmentationEvent⟨Satellite⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">2</data>
+      <data key="d6">2</data>
+      <data key="d7">ssee_00192,ssee_00459</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="FragmentationEvent⟨Payload⟩" target="DetectionEvent⟨Payload⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">2</data>
+      <data key="d6">2</data>
+      <data key="d7">ssee_00220,ssee_00446</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="FragmentationEvent⟨Payload⟩" target="DetectionEvent⟨Satellite⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00387</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="FragmentationEvent⟨Payload⟩" target="TrackingEvent⟨SpaceObject⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00503</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="FragmentationEvent⟨Payload⟩" target="DetectionEvent⟨SpaceDebris⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00583</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="OrbitManeuverEvent⟨Payload⟩[Avoidance]" target="CollisionRiskEvent⟨Payload×SpaceDebris⟩[Warning]" id="E_inh">
+      <data key="d4">E_inh</data>
+      <data key="d5">2</data>
+      <data key="d6">2</data>
+      <data key="d7">ssee_00054,ssee_01103</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">direct_extraction</data>
+    </edge>
+    <edge source="OrbitManeuverEvent⟨Payload⟩[Avoidance]" target="CollisionRiskEvent⟨Payload×SpaceDebris⟩[Warning]" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_01103</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="OrbitManeuverEvent⟨Payload⟩[Avoidance]" target="CollisionRiskEvent⟨Satellite×SpaceObject⟩[Warning]" id="E_pos">
+      <data key="d4">E_pos</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00069</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">direct_extraction</data>
+    </edge>
+    <edge source="OrbitManeuverEvent⟨Payload⟩[Avoidance]" target="CollisionRiskEvent⟨Payload×SpaceObject⟩[Warning]" id="E_inh">
+      <data key="d4">E_inh</data>
+      <data key="d5">2</data>
+      <data key="d6">2</data>
+      <data key="d7">ssee_00081,ssee_00132</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">direct_extraction</data>
+    </edge>
+    <edge source="OrbitManeuverEvent⟨Payload⟩[Avoidance]" target="CollisionRiskEvent⟨Payload×SpaceObject⟩[Warning]" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00132</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="OrbitManeuverEvent⟨Payload⟩[Avoidance]" target="OrbitManeuverEvent⟨Payload⟩" id="E_inh">
+      <data key="d4">E_inh</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00260</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">direct_extraction</data>
+    </edge>
+    <edge source="OrbitManeuverEvent⟨Payload⟩[Avoidance]" target="OrbitManeuverEvent⟨Payload⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00260</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="OrbitManeuverEvent⟨Payload⟩[Avoidance]" target="FragmentationEvent⟨SpaceDebris⟩" id="E_inh">
+      <data key="d4">E_inh</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00634</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">direct_extraction</data>
+    </edge>
+    <edge source="OrbitManeuverEvent⟨Payload⟩[Avoidance]" target="CollisionRiskEvent⟨Payload⟩[Warning]" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00006</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="OrbitManeuverEvent⟨Payload⟩[Avoidance]" target="OrbitManeuverEvent⟨Satellite⟩[Avoidance]" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_01147</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="OrbitManeuverEvent⟨Payload⟩[Avoidance]" target="FragmentationEvent⟨Payload⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00054</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="OrbitManeuverEvent⟨Payload⟩[Avoidance]" target="OrbitManeuverEvent⟨Satellite⟩[Reboost]" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00069</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="OrbitManeuverEvent⟨Payload⟩[Avoidance]" target="CollisionRiskEvent⟨Orbit×SpaceDebris⟩[Warning]" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_01099</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="CollisionRiskEvent⟨Payload⟩[Warning]" target="OrbitManeuverEvent⟨SpaceDebris⟩" id="E_pos">
+      <data key="d4">E_pos</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00175</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">direct_extraction</data>
+    </edge>
+    <edge source="CollisionRiskEvent⟨Payload⟩[Warning]" target="DebrisRiskEvent⟨SpaceDebris⟩" id="E_pos">
+      <data key="d4">E_pos</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00861</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">direct_extraction</data>
+    </edge>
+    <edge source="CollisionRiskEvent⟨Payload⟩[Warning]" target="CollisionRiskEvent⟨Payload×SpaceObject⟩[Warning]" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00081</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="CollisionRiskEvent⟨Payload⟩[Warning]" target="FragmentationEvent⟨SpaceObject⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00378</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="CollisionRiskEvent⟨Payload⟩[Warning]" target="FragmentationEvent⟨Payload⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">2</data>
+      <data key="d6">2</data>
+      <data key="d7">ssee_00645,ssee_00912</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="OrbitManeuverEvent⟨Payload⟩" target="CollisionRiskEvent⟨Payload×SpaceObject⟩[Warning]" id="E_inh">
+      <data key="d4">E_inh</data>
+      <data key="d5">2</data>
+      <data key="d6">2</data>
+      <data key="d7">ssee_00037,ssee_00132</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">direct_extraction</data>
+    </edge>
+    <edge source="OrbitManeuverEvent⟨Payload⟩" target="CollisionRiskEvent⟨Payload×SpaceObject⟩[Warning]" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00037</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="OrbitManeuverEvent⟨Payload⟩" target="DebrisRiskEvent⟨SpaceObject⟩" id="E_inh">
+      <data key="d4">E_inh</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00037</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">direct_extraction</data>
+    </edge>
+    <edge source="OrbitManeuverEvent⟨Payload⟩" target="OrbitManeuverEvent⟨SpaceObject⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00011</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="OrbitManeuverEvent⟨Payload⟩" target="OrbitManeuverEvent⟨Payload⟩[Avoidance]" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">2</data>
+      <data key="d6">2</data>
+      <data key="d7">ssee_00132,ssee_01145</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="OrbitManeuverEvent⟨Payload⟩" target="DetectionEvent⟨Orbit⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00752</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="OrbitManeuverEvent⟨Payload⟩" target="DetectionEvent⟨Payload⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_01085</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="OrbitManeuverEvent⟨SpaceObject⟩" target="FragmentationEvent⟨RocketBody⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00160</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="OrbitManeuverEvent⟨SpaceObject⟩" target="DetectionEvent⟨SpaceObject⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">2</data>
+      <data key="d6">2</data>
+      <data key="d7">ssee_00386,ssee_00897</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="OrbitManeuverEvent⟨SpaceObject⟩" target="OrbitManeuverEvent⟨Payload⟩[Avoidance]" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00466</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="OrbitManeuverEvent⟨SpaceObject⟩" target="DetectionEvent⟨Payload⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00557</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="OrbitManeuverEvent⟨SpaceObject⟩" target="OrbitManeuverEvent⟨Payload⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">2</data>
+      <data key="d6">2</data>
+      <data key="d7">ssee_00680,ssee_00726</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="OrbitManeuverEvent⟨SpaceObject⟩" target="OrbitManeuverEvent⟨SpaceDebris⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_01061</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="OrbitManeuverEvent⟨SpaceObject⟩" target="DebrisRiskEvent⟨SpaceObject⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_01073</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="DetectionEvent⟨SpaceObject⟩" target="DetectionEvent⟨Satellite⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00097</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="DetectionEvent⟨SpaceObject⟩" target="DetectionEvent⟨RocketBody⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00241</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="DetectionEvent⟨SpaceObject⟩" target="TrackingEvent⟨SpaceObject⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00273</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="DetectionEvent⟨SpaceObject⟩" target="FragmentationEvent⟨Satellite⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00832</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="DetectionEvent⟨SpaceObject⟩" target="DetectionEvent⟨SpaceDebris⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00833</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="DetectionEvent⟨SpaceObject⟩" target="DetectionEvent⟨Orbit⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00873</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="CollisionRiskEvent⟨SpaceObject⟩[Warning]" target="OrbitManeuverEvent⟨SpaceObject⟩[Avoidance]" id="E_inh">
+      <data key="d4">E_inh</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00999</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">direct_extraction</data>
+    </edge>
+    <edge source="CollisionRiskEvent⟨SpaceObject⟩[Warning]" target="OrbitManeuverEvent⟨SpaceObject⟩[Avoidance]" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00999</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="FragmentationEvent⟨RocketBody⟩" target="DetectionEvent⟨SpaceDebris⟩" id="E_pos">
+      <data key="d4">E_pos</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00021</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">direct_extraction</data>
+    </edge>
+    <edge source="FragmentationEvent⟨RocketBody⟩" target="DetectionEvent⟨SpaceDebris⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">4</data>
+      <data key="d6">4</data>
+      <data key="d7">ssee_00021,ssee_00111,ssee_00160,ssee_00322</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="FragmentationEvent⟨RocketBody⟩" target="FragmentationEvent⟨SpaceDebris⟩" id="E_pos">
+      <data key="d4">E_pos</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00373</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">direct_extraction</data>
+    </edge>
+    <edge source="FragmentationEvent⟨RocketBody⟩" target="FragmentationEvent⟨SpaceDebris⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00373</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="FragmentationEvent⟨RocketBody⟩" target="FragmentationEvent⟨SpaceObject⟩" id="E_pos">
+      <data key="d4">E_pos</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_01084</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">direct_extraction</data>
+    </edge>
+    <edge source="FragmentationEvent⟨RocketBody⟩" target="FragmentationEvent⟨SpaceObject⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">3</data>
+      <data key="d6">3</data>
+      <data key="d7">ssee_00140,ssee_00734,ssee_01106</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="FragmentationEvent⟨RocketBody⟩" target="OrbitManeuverEvent⟨Payload⟩[Avoidance]" id="E_pos">
+      <data key="d4">E_pos</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_01103</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">direct_extraction</data>
+    </edge>
+    <edge source="FragmentationEvent⟨RocketBody⟩" target="OrbitManeuverEvent⟨Payload⟩[Avoidance]" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_01103</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="FragmentationEvent⟨RocketBody⟩" target="FragmentationEvent⟨Payload⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">3</data>
+      <data key="d6">2</data>
+      <data key="d7">ssee_00081,ssee_01084</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="FragmentationEvent⟨RocketBody⟩" target="CollisionRiskEvent⟨Payload⟩[Warning]" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00081</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="FragmentationEvent⟨RocketBody⟩" target="FragmentationEvent⟨Orbit⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">3</data>
+      <data key="d6">3</data>
+      <data key="d7">ssee_00095,ssee_00972,ssee_01054</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="FragmentationEvent⟨RocketBody⟩" target="DetectionEvent⟨RocketBody⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00492</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="FragmentationEvent⟨RocketBody⟩" target="FragmentationEvent⟨Satellite⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_01016</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="DetectionEvent⟨SpaceDebris⟩" target="DetectionEvent⟨SpaceObject⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">2</data>
+      <data key="d6">2</data>
+      <data key="d7">ssee_00025,ssee_01065</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="DetectionEvent⟨SpaceDebris⟩" target="DebrisRiskEvent⟨SpaceDebris⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00111</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="DetectionEvent⟨SpaceDebris⟩" target="FragmentationEvent⟨Payload⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00192</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="DetectionEvent⟨SpaceDebris⟩" target="FragmentationEvent⟨SpaceDebris⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">2</data>
+      <data key="d6">2</data>
+      <data key="d7">ssee_00392,ssee_00738</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="DetectionEvent⟨SpaceDebris⟩" target="SpaceEvent⟨SpaceObject⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00729</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="DebrisRiskEvent⟨SpaceObject⟩" target="DetectionEvent⟨SpaceObject⟩" id="E_pos">
+      <data key="d4">E_pos</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00188</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">direct_extraction</data>
+    </edge>
+    <edge source="DebrisRiskEvent⟨SpaceObject⟩" target="DetectionEvent⟨SpaceObject⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00188</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="CollisionRiskEvent⟨Payload×SpaceObject⟩[Warning]" target="DebrisRiskEvent⟨SpaceObject⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00037</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="CollisionRiskEvent⟨Payload×SpaceObject⟩[Warning]" target="OrbitManeuverEvent⟨Payload⟩[Avoidance]" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00081</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="CollisionRiskEvent⟨Payload×SpaceObject⟩[Warning]" target="OrbitManeuverEvent⟨SpaceObject⟩[Avoidance]" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00391</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="CollisionRiskEvent⟨Payload×SpaceObject⟩[Warning]" target="OrbitManeuverEvent⟨Payload⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_01145</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="CollisionRiskEvent⟨Payload×SpaceObject⟩[Warning]" target="OrbitManeuverEvent⟨Payload⟩[Reboost]" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ms_52960_2023-07-03</data>
+      <data key="d8">ODQN_text|TLE_maneuver</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="OrbitManeuverEvent⟨SpaceObject⟩[Avoidance]" target="OrbitManeuverEvent⟨SpaceObject⟩" id="E_inh">
+      <data key="d4">E_inh</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00249</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">direct_extraction</data>
+    </edge>
+    <edge source="OrbitManeuverEvent⟨SpaceObject⟩[Avoidance]" target="OrbitManeuverEvent⟨SpaceObject⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00249</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="OrbitManeuverEvent⟨Satellite⟩" target="OrbitManeuverEvent⟨SpaceObject⟩" id="E_inh">
+      <data key="d4">E_inh</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00051</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">direct_extraction</data>
+    </edge>
+    <edge source="OrbitManeuverEvent⟨Satellite⟩" target="OrbitManeuverEvent⟨SpaceObject⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">2</data>
+      <data key="d6">2</data>
+      <data key="d7">ssee_00051,ssee_00194</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="OrbitManeuverEvent⟨Satellite⟩" target="FragmentationEvent⟨SpaceObject⟩" id="E_pos">
+      <data key="d4">E_pos</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_01058</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">direct_extraction</data>
+    </edge>
+    <edge source="OrbitManeuverEvent⟨Satellite⟩" target="DebrisRiskEvent⟨Satellite⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00082</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="FragmentationEvent⟨SpaceObject⟩" target="FragmentationEvent⟨Payload⟩" id="E_pos">
+      <data key="d4">E_pos</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00112</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">direct_extraction</data>
+    </edge>
+    <edge source="FragmentationEvent⟨SpaceObject⟩" target="FragmentationEvent⟨Payload⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">2</data>
+      <data key="d6">2</data>
+      <data key="d7">ssee_00112,ssee_00623</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="FragmentationEvent⟨SpaceObject⟩" target="FragmentationEvent⟨RocketBody⟩" id="E_inh">
+      <data key="d4">E_inh</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00160</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">direct_extraction</data>
+    </edge>
+    <edge source="FragmentationEvent⟨SpaceObject⟩" target="FragmentationEvent⟨RocketBody⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">2</data>
+      <data key="d6">2</data>
+      <data key="d7">ssee_00692,ssee_00972</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="FragmentationEvent⟨SpaceObject⟩" target="DetectionEvent⟨SpaceObject⟩" id="E_pos">
+      <data key="d4">E_pos</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_01020</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">direct_extraction</data>
+    </edge>
+    <edge source="FragmentationEvent⟨SpaceObject⟩" target="DetectionEvent⟨SpaceObject⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">2</data>
+      <data key="d6">2</data>
+      <data key="d7">ssee_00107,ssee_01020</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="FragmentationEvent⟨SpaceObject⟩" target="OrbitManeuverEvent⟨Satellite⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">2</data>
+      <data key="d6">2</data>
+      <data key="d7">ssee_00917,ssee_01058</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="FragmentationEvent⟨SpaceObject⟩" target="CollisionRiskEvent⟨Payload⟩[Warning]" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00771</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="FragmentationEvent⟨SpaceObject⟩" target="FragmentationEvent⟨Orbit⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00968</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="FragmentationEvent⟨SpaceObject⟩" target="FragmentationEvent⟨SpaceDebris⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_01084</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="FragmentationEvent⟨SpaceDebris⟩" target="CollisionRiskEvent⟨Payload×SpaceDebris⟩[Warning]" id="E_pos">
+      <data key="d4">E_pos</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00054</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">direct_extraction</data>
+    </edge>
+    <edge source="FragmentationEvent⟨SpaceDebris⟩" target="CollisionRiskEvent⟨Payload×SpaceDebris⟩[Warning]" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00054</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="FragmentationEvent⟨SpaceDebris⟩" target="CollisionRiskEvent⟨Satellite×SpaceObject⟩[Warning]" id="E_pos">
+      <data key="d4">E_pos</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00069</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">direct_extraction</data>
+    </edge>
+    <edge source="FragmentationEvent⟨SpaceDebris⟩" target="OrbitManeuverEvent⟨Payload⟩[Avoidance]" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00069</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="FragmentationEvent⟨SpaceDebris⟩" target="DetectionEvent⟨SpaceObject⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00392</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="FragmentationEvent⟨SpaceDebris⟩" target="OrbitManeuverEvent⟨SpaceDebris⟩[Avoidance]" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00634</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="FragmentationEvent⟨SpaceDebris⟩" target="DetectionEvent⟨SpaceDebris⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00671</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="FragmentationEvent⟨SpaceDebris⟩" target="FragmentationEvent⟨SpaceObject⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00968</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="CollisionRiskEvent⟨Payload×SpaceDebris⟩[Warning]" target="OrbitManeuverEvent⟨Payload⟩[Avoidance]" id="E_pos">
+      <data key="d4">E_pos</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_01103</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">direct_extraction</data>
+    </edge>
+    <edge source="CollisionRiskEvent⟨Payload×SpaceDebris⟩[Warning]" target="OrbitManeuverEvent⟨Payload⟩[Avoidance]" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00054</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="CollisionRiskEvent⟨Payload×SpaceDebris⟩[Warning]" target="CollisionRiskEvent⟨Payload⟩[Warning]" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00602</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="CollisionRiskEvent⟨Payload×SpaceDebris⟩[Warning]" target="FragmentationEvent⟨SpaceObject⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_01103</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="CollisionRiskEvent⟨Payload×SpaceDebris⟩[Warning]" target="OrbitManeuverEvent⟨Payload⟩[Reboost]" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ms_35114_2021-12-03</data>
+      <data key="d8">ODQN_text|TLE_maneuver</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="CollisionRiskEvent⟨Payload×SpaceDebris⟩[Warning]" target="ApproachEvent⟨Payload×SpaceDebris⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ms_35114_2022-03-17</data>
+      <data key="d8">ODQN_text|SGP4_approach</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="FragmentationEvent⟨Satellite⟩" target="DetectionEvent⟨Payload⟩" id="E_pos">
+      <data key="d4">E_pos</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00446</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">direct_extraction</data>
+    </edge>
+    <edge source="FragmentationEvent⟨Satellite⟩" target="CollisionRiskEvent⟨Orbit⟩[Warning]" id="E_pos">
+      <data key="d4">E_pos</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00849</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">direct_extraction</data>
+    </edge>
+    <edge source="FragmentationEvent⟨Satellite⟩" target="FragmentationEvent⟨SpaceObject⟩" id="E_pos">
+      <data key="d4">E_pos</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00911</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">direct_extraction</data>
+    </edge>
+    <edge source="FragmentationEvent⟨Satellite⟩" target="FragmentationEvent⟨SpaceObject⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00911</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="FragmentationEvent⟨Satellite⟩" target="DetectionEvent⟨SpaceDebris⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">2</data>
+      <data key="d6">2</data>
+      <data key="d7">ssee_00192,ssee_00392</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="OrbitManeuverEvent⟨Satellite⟩[Reboost]" target="CollisionRiskEvent⟨Satellite×SpaceObject⟩[Warning]" id="E_inh">
+      <data key="d4">E_inh</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00069</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">direct_extraction</data>
+    </edge>
+    <edge source="OrbitManeuverEvent⟨Satellite⟩[Reboost]" target="CollisionRiskEvent⟨Satellite×SpaceObject⟩[Warning]" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00069</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="DebrisRiskEvent⟨Satellite⟩" target="DebrisRiskEvent⟨SpaceObject⟩" id="E_pos">
+      <data key="d4">E_pos</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00082</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">direct_extraction</data>
+    </edge>
+    <edge source="DebrisRiskEvent⟨SpaceDebris⟩" target="FragmentationEvent⟨RocketBody⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00111</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="FragmentationEvent⟨Orbit⟩" target="CollisionRiskEvent⟨Orbit×Payload⟩[Warning]" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00567</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="DetectionEvent⟨Satellite⟩" target="DetectionEvent⟨Orbit⟩" id="E_pos">
+      <data key="d4">E_pos</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00752</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">direct_extraction</data>
+    </edge>
+    <edge source="DetectionEvent⟨Satellite⟩" target="OrbitManeuverEvent⟨Payload⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00752</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="CollisionRiskEvent⟨Orbit×SpaceObject⟩[Warning]" target="CollisionRiskEvent⟨SpaceObject⟩[Warning]" id="E_pos">
+      <data key="d4">E_pos</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00106</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">direct_extraction</data>
+    </edge>
+    <edge source="DebrisRiskEvent⟨Payload⟩" target="TrackingEvent⟨SpaceObject⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00975</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="DebrisRiskEvent⟨Payload⟩" target="FragmentationEvent⟨Satellite⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_01128</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="TrackingEvent⟨SpaceObject⟩" target="OrbitManeuverEvent⟨SpaceDebris⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00503</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="DetectionEvent⟨Payload⟩" target="TrackingEvent⟨Payload⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00133</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="DetectionEvent⟨Payload⟩" target="FragmentationEvent⟨Payload⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00256</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="DetectionEvent⟨Payload⟩" target="FragmentationEvent⟨Satellite⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00446</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="OrbitManeuverEvent⟨SpaceDebris⟩" target="TrackingEvent⟨SpaceObject⟩" id="E_inh">
+      <data key="d4">E_inh</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00503</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">direct_extraction</data>
+    </edge>
+    <edge source="OrbitManeuverEvent⟨SpaceDebris⟩" target="CollisionRiskEvent⟨Satellite×SpaceDebris⟩[Warning]" id="E_inh">
+      <data key="d4">E_inh</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_01099</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">direct_extraction</data>
+    </edge>
+    <edge source="OrbitManeuverEvent⟨SpaceDebris⟩" target="OrbitManeuverEvent⟨Payload⟩[Avoidance]" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_01099</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="OrbitManeuverEvent⟨SpaceDebris⟩" target="CollisionRiskEvent⟨SpaceDebris⟩[Warning]" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_01061</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="DetectionEvent⟨Orbit⟩" target="DetectionEvent⟨SpaceObject⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">2</data>
+      <data key="d6">2</data>
+      <data key="d7">ssee_00357,ssee_00838</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="DetectionEvent⟨Orbit⟩" target="OrbitManeuverEvent⟨Payload⟩[Avoidance]" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00893</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="DetectionEvent⟨RocketBody⟩" target="FragmentationEvent⟨SpaceObject⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00241</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="DetectionEvent⟨RocketBody⟩" target="FragmentationEvent⟨RocketBody⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00492</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="CollisionRiskEvent⟨Orbit⟩[Warning]" target="OrbitManeuverEvent⟨Orbit⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_01099</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="OrbitManeuverEvent⟨Orbit⟩" target="OrbitManeuverEvent⟨SpaceDebris⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_01099</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="CollisionRiskEvent⟨Satellite⟩[Warning]" target="FragmentationEvent⟨RocketBody⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00381</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="CollisionRiskEvent⟨Satellite⟩[Warning]" target="CollisionRiskEvent⟨Payload×SpaceDebris⟩[Warning]" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_01071</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="CollisionRiskEvent⟨Orbit×SpaceDebris⟩[Warning]" target="CollisionRiskEvent⟨Orbit⟩[Warning]" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_01099</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="OrbitManeuverEvent⟨SpaceDebris⟩[Avoidance]" target="CollisionRiskEvent⟨Payload×Satellite⟩[Warning]" id="E_inh">
+      <data key="d4">E_inh</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_01147</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">direct_extraction</data>
+    </edge>
+    <edge source="OrbitManeuverEvent⟨SpaceDebris⟩[Avoidance]" target="OrbitManeuverEvent⟨Payload⟩[Avoidance]" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00634</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="OrbitManeuverEvent⟨Satellite⟩[Avoidance]" target="CollisionRiskEvent⟨Payload×Satellite⟩[Warning]" id="E_inh">
+      <data key="d4">E_inh</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_01147</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">direct_extraction</data>
+    </edge>
+    <edge source="OrbitManeuverEvent⟨Satellite⟩[Avoidance]" target="OrbitManeuverEvent⟨SpaceDebris⟩[Avoidance]" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_01147</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="OrbitManeuverEvent⟨Payload⟩[Reboost]" target="ApproachEvent⟨Payload×SpaceDebris⟩" id="E_pos">
+      <data key="d4">E_pos</data>
+      <data key="d5">4</data>
+      <data key="d6">4</data>
+      <data key="d7">ms_35114_2021-11-10,ms_35114_2021-12-03,ms_35114_2022-03-17,ms_35114_2022-10-24</data>
+      <data key="d8">SGP4_approach|TLE_maneuver</data>
+      <data key="d9">R3</data>
+    </edge>
+    <edge source="OrbitManeuverEvent⟨Payload⟩[Reboost]" target="ApproachEvent⟨Payload×SpaceDebris⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">3</data>
+      <data key="d6">3</data>
+      <data key="d7">ms_35114_2021-11-10,ms_35114_2021-12-03,ms_35114_2022-10-24</data>
+      <data key="d8">SGP4_approach|TLE_maneuver</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="OrbitManeuverEvent⟨Payload⟩[Reboost]" target="ApproachEvent⟨Payload×SpaceObject⟩" id="E_pos">
+      <data key="d4">E_pos</data>
+      <data key="d5">5</data>
+      <data key="d6">5</data>
+      <data key="d7">ms_52960_2022-10-24,ms_52960_2022-12-21,ms_52960_2023-04-19,ms_52960_2023-07-03,ms_52960_2023-07-26</data>
+      <data key="d8">SGP4_approach|TLE_maneuver</data>
+      <data key="d9">R3</data>
+    </edge>
+    <edge source="OrbitManeuverEvent⟨Payload⟩[Reboost]" target="ApproachEvent⟨Payload×SpaceObject⟩" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">5</data>
+      <data key="d6">5</data>
+      <data key="d7">ms_52960_2022-10-24,ms_52960_2022-12-21,ms_52960_2023-04-19,ms_52960_2023-07-03,ms_52960_2023-07-26</data>
+      <data key="d8">SGP4_approach|TLE_maneuver</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="OrbitManeuverEvent⟨Payload⟩[Reboost]" target="CollisionRiskEvent⟨Payload×SpaceDebris⟩[Warning]" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ms_35114_2022-03-17</data>
+      <data key="d8">ODQN_text|TLE_maneuver</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="ApproachEvent⟨Payload×SpaceDebris⟩" target="CollisionRiskEvent⟨Payload×SpaceDebris⟩[Warning]" id="E_pos">
+      <data key="d4">E_pos</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ms_35114_2021-11-10</data>
+      <data key="d8">ODQN_text|SGP4_approach</data>
+      <data key="d9">R4</data>
+    </edge>
+    <edge source="ApproachEvent⟨Payload×SpaceDebris⟩" target="CollisionRiskEvent⟨Payload×SpaceDebris⟩[Warning]" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ms_35114_2021-11-10</data>
+      <data key="d8">ODQN_text|SGP4_approach</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="ApproachEvent⟨Payload×SpaceDebris⟩" target="CollisionRiskEvent⟨Payload×SpaceDebris×SpaceObject⟩[Warning]" id="E_pos">
+      <data key="d4">E_pos</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ms_35114_2022-10-24</data>
+      <data key="d8">ODQN_text|SGP4_approach</data>
+      <data key="d9">R4</data>
+    </edge>
+    <edge source="ApproachEvent⟨Payload×SpaceDebris⟩" target="CollisionRiskEvent⟨Payload×SpaceDebris×SpaceObject⟩[Warning]" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ms_35114_2022-10-24</data>
+      <data key="d8">ODQN_text|SGP4_approach</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="ApproachEvent⟨Payload×SpaceObject⟩" target="CollisionRiskEvent⟨Payload×SpaceDebris×SpaceObject⟩[Warning]" id="E_pos">
+      <data key="d4">E_pos</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ms_52960_2022-10-24</data>
+      <data key="d8">ODQN_text|SGP4_approach</data>
+      <data key="d9">R4</data>
+    </edge>
+    <edge source="ApproachEvent⟨Payload×SpaceObject⟩" target="CollisionRiskEvent⟨Payload×SpaceDebris×SpaceObject⟩[Warning]" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ms_52960_2022-10-24</data>
+      <data key="d8">ODQN_text|SGP4_approach</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="ApproachEvent⟨Payload×SpaceObject⟩" target="CollisionRiskEvent⟨Payload×SpaceObject⟩[Warning]" id="E_pos">
+      <data key="d4">E_pos</data>
+      <data key="d5">4</data>
+      <data key="d6">4</data>
+      <data key="d7">ms_52960_2022-12-21,ms_52960_2023-04-19,ms_52960_2023-07-26,ms_52960_2023-08-06</data>
+      <data key="d8">ODQN_text|SGP4_approach</data>
+      <data key="d9">R4</data>
+    </edge>
+    <edge source="ApproachEvent⟨Payload×SpaceObject⟩" target="CollisionRiskEvent⟨Payload×SpaceObject⟩[Warning]" id="E_seq">
+      <data key="d4">E_seq</data>
+      <data key="d5">4</data>
+      <data key="d6">4</data>
+      <data key="d7">ms_52960_2022-12-21,ms_52960_2023-04-19,ms_52960_2023-07-26,ms_52960_2023-08-06</data>
+      <data key="d8">ODQN_text|SGP4_approach</data>
+      <data key="d9">R1/R2</data>
+    </edge>
+    <edge source="ResponseMeasure⟨ResponseMeasure⟩" target="DebrisRiskEvent⟨SpaceObject⟩" id="E_inh">
+      <data key="d4">E_inh</data>
+      <data key="d5">2</data>
+      <data key="d6">2</data>
+      <data key="d7">ssee_00033,ssee_00327</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">direct_extraction</data>
+    </edge>
+    <edge source="ResponseMeasure⟨ResponseMeasure⟩" target="FragmentationEvent⟨SpaceObject⟩" id="E_inh">
+      <data key="d4">E_inh</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00107</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">direct_extraction</data>
+    </edge>
+    <edge source="ResponseMeasure⟨ResponseMeasure⟩" target="DetectionEvent⟨Payload⟩" id="E_inh">
+      <data key="d4">E_inh</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00519</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">direct_extraction</data>
+    </edge>
+    <edge source="ResponseMeasure⟨ResponseMeasure⟩" target="CollisionRiskEvent⟨Payload×SpaceDebris⟩[Warning]" id="E_inh">
+      <data key="d4">E_inh</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_01103</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">direct_extraction</data>
+    </edge>
+    <edge source="AvoidanceMeasure⟨ResponseMeasure⟩" target="CollisionRiskEvent⟨Payload⟩[Warning]" id="E_inh">
+      <data key="d4">E_inh</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00081</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">direct_extraction</data>
+    </edge>
+    <edge source="AvoidanceMeasure⟨ResponseMeasure⟩" target="CollisionRiskEvent⟨Orbit×SpaceDebris⟩[Warning]" id="E_inh">
+      <data key="d4">E_inh</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00403</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">direct_extraction</data>
+    </edge>
+    <edge source="AvoidanceMeasure⟨ResponseMeasure⟩" target="DetectionEvent⟨Orbit⟩" id="E_inh">
+      <data key="d4">E_inh</data>
+      <data key="d5">1</data>
+      <data key="d6">1</data>
+      <data key="d7">ssee_00893</data>
+      <data key="d8">ODQN_text</data>
+      <data key="d9">direct_extraction</data>
+    </edge>
+    <edge source="State:Normal" target="State:Attention" id="E_state">
+      <data key="d4">E_state</data>
+      <data key="d5">1486</data>
+      <data key="d10">0.0115</data>
+      <data key="d6">1</data>
+      <data key="d7">kelvins_full_13154</data>
+      <data key="d8">Kelvins_CDM</data>
+      <data key="d9">B3</data>
+    </edge>
+    <edge source="State:Normal" target="State:Warning" id="E_state">
+      <data key="d4">E_state</data>
+      <data key="d5">15</data>
+      <data key="d10">0.0001</data>
+      <data key="d6">1</data>
+      <data key="d7">kelvins_full_13154</data>
+      <data key="d8">Kelvins_CDM</data>
+      <data key="d9">B3</data>
+    </edge>
+    <edge source="State:Attention" target="State:Normal" id="E_state">
+      <data key="d4">E_state</data>
+      <data key="d5">3391</data>
+      <data key="d10">0.1739</data>
+      <data key="d6">1</data>
+      <data key="d7">kelvins_full_13154</data>
+      <data key="d8">Kelvins_CDM</data>
+      <data key="d9">B3</data>
+    </edge>
+    <edge source="State:Attention" target="State:Warning" id="E_state">
+      <data key="d4">E_state</data>
+      <data key="d5">104</data>
+      <data key="d10">0.0053</data>
+      <data key="d6">1</data>
+      <data key="d7">kelvins_full_13154</data>
+      <data key="d8">Kelvins_CDM</data>
+      <data key="d9">B3</data>
+    </edge>
+    <edge source="State:Warning" target="State:Normal" id="E_state">
+      <data key="d4">E_state</data>
+      <data key="d5">50</data>
+      <data key="d10">0.0711</data>
+      <data key="d6">1</data>
+      <data key="d7">kelvins_full_13154</data>
+      <data key="d8">Kelvins_CDM</data>
+      <data key="d9">B3</data>
+    </edge>
+    <edge source="State:Warning" target="State:Attention" id="E_state">
+      <data key="d4">E_state</data>
+      <data key="d5">133</data>
+      <data key="d10">0.1892</data>
+      <data key="d6">1</data>
+      <data key="d7">kelvins_full_13154</data>
+      <data key="d8">Kelvins_CDM</data>
+      <data key="d9">B3</data>
+    </edge>
+  </graph>
+</graphml>

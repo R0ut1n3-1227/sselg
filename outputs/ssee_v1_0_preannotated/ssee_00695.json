@@ -1,0 +1,105 @@
+{
+  "text_id": "ssee_00695",
+  "issue": "ODQNv18i2",
+  "page": 4,
+  "split": "train",
+  "tags": [
+    "DetectionEvent"
+  ],
+  "text": "Ascension Island offers numerous additional advantages. As a British overseas territory with a U.S. Air Force base presence, the necessary infrastructure and support already exists. The MCAT will be deployed at the stateof-the-art secure Consolidated Instrumentation Facility (CIF) at an elevation of ~350’ above sea level and roughly one mile from the ocean, eliminating direct exposure to sea-salt spray. Constant trade winds from the SSE, originating from Africa, give promise to a steady laminar airflow over an island, a trait sought after to create stable atmospheric and good PROJECT REVIEW The NASA Meter Class Autonomous Telescope's New Destination is Ascension Island continued on page 5 Figure 2. An estimate of the percentage of clear nights available as a function of time-of-year derived from Northrop Grumman Corporation’s Meteosat Second Generation (MSG) over 8 years. Data are defined through a CFLOS analysis where clear is defined as an optical depth < 0.1 (the limit of the sensors). Red dots indicate the average for the indicated month for 1 year and the blue Xs indicate the average of 8 years (2005 – 2012) for that month.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 86,
+        "latency_s": 1.57
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 56,
+        "latency_s": 1.0
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 77,
+        "latency_s": 1.37
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 80,
+        "latency_s": 1.56
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00695",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

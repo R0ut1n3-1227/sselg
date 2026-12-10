@@ -1,0 +1,131 @@
+{
+  "text_id": "ssee_00630",
+  "issue": "ODQNv27i1",
+  "page": 3,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "Robert C. ‘Bob’ Reynolds Passes Away Robert C. Reynolds, the inaugural editor of the NASA Orbital Debris Quarterly News, passed away on 18 June 2022. He received his doctor of philosophy in astronomy from The Ohio State University in 1979, Evolution of Supermassive Object Accreting Mass, and was a pioneer in the field of orbital debris. Dr. Reynolds was an early entrant in this field of study, supporting the NASA Orbital Debris Program Office at NASA’s Johnson Space Center throughout the 1980s and 1990s. During this time, he made fundamental and significant contributions to measuring, modeling, and mitigating the effects of orbital debris. He worked extensively with radars for general characterization of the environment as well as on specific campaigns, such as observing large rocket bodies upon reentry. In the realm of modeling, he performed significant work characterizing breakup fragmentation events and associated phenomena.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 66,
+        "latency_s": 1.23
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 82,
+        "latency_s": 1.45
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.43
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 217,
+        "latency_s": 3.68
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00630",
+    "b_v1": {
+      "triples": 8,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 8,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 8,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 悬空对象引用删除: c3_e1.affectsObject ['']",
+      "L1 悬空对象引用删除: c3_e1.involvesObject ['']",
+      "L1 悬空对象引用删除: c3_e1.occursInOrbit ['']"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c3_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "hasEndTime": "",
+            "hasEventID": "fragmentation_event",
+            "hasOccurrenceTime": "",
+            "hasStartTime": ""
+          },
+          "evidence_quote": "he performed significant work characterizing breakup fragmentation events and associated phenomena"
+        }
+      ],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "text_id": "ODQNv29i1_p01",
+  "group": "B",
+  "extraction": {
+    "events": [
+      {
+        "local_id": "e1",
+        "class": "FragmentationEvent",
+        "slots": {
+          "affectsObject": "sat1",
+          "causesEvent": "",
+          "hasEndTime": "2024-09-06T00:00:00Z",
+          "hasEventID": "2018-022B",
+          "hasOccurrenceTime": "2024-09-06T00:00:00Z",
+          "hasStartTime": "2024-09-06T00:00:00Z",
+          "involvesObject": "sat1",
+          "occursInOrbit": "orbit1"
+        },
+        "evidence_quote": "The first breakup was an Atlas V Centaur (International Designator 2018-022B, U.S. Satellite Catalog Number 43227) on 6 September 2024."
+      },
+      {
+        "local_id": "e2",
+        "class": "OrbitManeuverEvent",
+        "slots": {
+          "affectsObject": "sat1",
+          "causesEvent": "e1",
+          "changesOrbit": "orbit2",
+          "hasEndTime": "2024-09-06T00:00:00Z",
+          "hasEventID": "maneuver1",
+          "hasOccurrenceTime": "2024-09-06T00:00:00Z",
+          "hasStartTime": "2024-09-06T00:00:00Z",
+          "involvesObject": "sat1",
+          "occursInOrbit": "orbit1",
+          "precedesEvent": "e1"
+        },
+        "evidence_quote": "After releasing the GOES-17 spacecraft, the Centaur successfully maneuvered to a medium Earth orbit (MEO) disposal orbit."
+      },
+      {
+        "local_id": "e3",
+        "class": "FragmentationEvent",
+        "slots": {
+          "affectsObject": "sat2",
+          "causesEvent": "",
+          "hasEndTime": "2024-10-19T04:30:00Z",
+          "hasEventID": "2016-053B",
+          "hasOccurrenceTime": "2024-10-19T04:30:00Z",
+          "hasStartTime": "2024-10-19T04:30:00Z",
+          "involvesObject": "sat2",
+          "occursInOrbit": "orbit3"
+        },
+        "evidence_quote": "The second breakup was associated with Intelsat 33E (International Designator 2016-053B, U.S. Satellite Catalog Number 41748) in geosynchronous orbit (GEO) at approximately 04:30 UTC on 19 October 2024."
+      }
+    ],
+    "entities": [
+      {
+        "local_id": "sat1",
+        "class": "Satellite",
+        "slots": {
+          "hasObjectName": "Atlas V Centaur",
+          "hasObjectID": "2018-022B",
+          "hasOperatorName": "NOAA"
+        }
+      },
+      {
+        "local_id": "sat2",
+        "class": "Satellite",
+        "slots": {
+          "hasObjectName": "Intelsat 33E",
+          "hasObjectID": "2016-053B",
+          "hasOperatorName": "Intelsat"
+        }
+      },
+      {
+        "local_id": "orbit1",
+        "class": "Orbit",
+        "slots": {
+          "hasObjectName": "Atlas V Centaur",
+          "hasObjectID": "2018-022B",
+          "hasOperatorName": "NOAA"
+        }
+      },
+      {
+        "local_id": "orbit2",
+        "class": "Orbit",
+        "slots": {
+          "hasObjectName": "Atlas V Centaur",
+          "hasObjectID": "2018-022B",
+          "hasOperatorName": "NOAA"
+        }
+      },
+      {
+        "local_id": "orbit3",
+        "class": "Orbit",
+        "slots": {
+          "hasObjectName": "Intelsat 33E",
+          "hasObjectID": "2016-053B",
+          "hasOperatorName": "Intelsat"
+        }
+      }
+    ],
+    "causal_assertions": []
+  },
+  "meta": {
+    "json_valid": true,
+    "finish_reason": "stop",
+    "error": null,
+    "latency_s": 23.721,
+    "prompt_tokens": 2240,
+    "completion_tokens": 1061
+  },
+  "raw_output": "```json\n{\n  \"events\": [\n    {\n      \"local_id\": \"e1\",\n      \"class\": \"FragmentationEvent\",\n      \"slots\": {\n        \"affectsObject\": \"sat1\",\n        \"causesEvent\": \"\",\n        \"hasEndTime\": \"2024-09-06T00:00:00Z\",\n        \"hasEventID\": \"2018-022B\",\n        \"hasOccurrenceTime\": \"2024-09-06T00:00:00Z\",\n        \"hasStartTime\": \"2024-09-06T00:00:00Z\",\n        \"involvesObject\": \"sat1\",\n        \"occursInOrbit\": \"orbit1\"\n      },\n      \"evidence_quote\": \"The first breakup was an Atlas V Centaur (International Designator 2018-022B, U.S. Satellite Catalog Number 43227) on 6 September 2024.\"\n    },\n    {\n      \"local_id\": \"e2\",\n      \"class\": \"OrbitManeuverEvent\",\n      \"slots\": {\n        \"affectsObject\": \"sat1\",\n        \"causesEvent\": \"e1\",\n        \"changesOrbit\": \"orbit2\",\n        \"hasEndTime\": \"2024-09-06T00:00:00Z\",\n        \"hasEventID\": \"maneuver1\",\n        \"hasOccurrenceTime\": \"2024-09-06T00:00:00Z\",\n        \"hasStartTime\": \"2024-09-06T00:00:00Z\",\n        \"involvesObject\": \"sat1\",\n        \"occursInOrbit\": \"orbit1\",\n        \"precedesEvent\": \"e1\"\n      },\n      \"evidence_quote\": \"After releasing the GOES-17 spacecraft, the Centaur successfully maneuvered to a medium Earth orbit (MEO) disposal orbit.\"\n    },\n    {\n      \"local_id\": \"e3\",\n      \"class\": \"FragmentationEvent\",\n      \"slots\": {\n        \"affectsObject\": \"sat2\",\n        \"causesEvent\": \"\",\n        \"hasEndTime\": \"2024-10-19T04:30:00Z\",\n        \"hasEventID\": \"2016-053B\",\n        \"hasOccurrenceTime\": \"2024-10-19T04:30:00Z\",\n        \"hasStartTime\": \"2024-10-19T04:30:00Z\",\n        \"involvesObject\": \"sat2\",\n        \"occursInOrbit\": \"orbit3\"\n      },\n      \"evidence_quote\": \"The second breakup was associated with Intelsat 33E (International Designator 2016-053B, U.S. Satellite Catalog Number 41748) in geosynchronous orbit (GEO) at approximately 04:30 UTC on 19 October 2024.\"\n    }\n  ],\n  \"entities\": [\n    {\n      \"local_id\": \"sat1\",\n      \"class\": \"Satellite\",\n      \"slots\": {\n        \"hasObjectName\": \"Atlas V Centaur\",\n        \"hasObjectID\": \"2018-022B\",\n        \"hasOperatorName\": \"NOAA\"\n      }\n    },\n    {\n      \"local_id\": \"sat2\",\n      \"class\": \"Satellite\",\n      \"slots\": {\n        \"hasObjectName\": \"Intelsat 33E\",\n        \"hasObjectID\": \"2016-053B\",\n        \"hasOperatorName\": \"Intelsat\"\n      }\n    },\n    {\n      \"local_id\": \"orbit1\",\n      \"class\": \"Orbit\",\n      \"slots\": {\n        \"hasObjectName\": \"Atlas V Centaur\",\n        \"hasObjectID\": \"2018-022B\",\n        \"hasOperatorName\": \"NOAA\"\n      }\n    },\n    {\n      \"local_id\": \"orbit2\",\n      \"class\": \"Orbit\",\n      \"slots\": {\n        \"hasObjectName\": \"Atlas V Centaur\",\n        \"hasObjectID\": \"2018-022B\",\n        \"hasOperatorName\": \"NOAA\"\n      }\n    },\n    {\n      \"local_id\": \"orbit3\",\n      \"class\": \"Orbit\",\n      \"slots\": {\n        \"hasObjectName\": \"Intelsat 33E\",\n        \"hasObjectID\": \"2016-053B\",\n        \"hasOperatorName\": \"Intelsat\"\n      }\n    }\n  ],\n  \"causal_assertions\": []\n}\n```"
+}

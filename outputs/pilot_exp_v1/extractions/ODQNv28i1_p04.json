@@ -1,0 +1,58 @@
+{
+  "text_id": "ODQNv28i1_p04",
+  "extraction": {
+    "events": [
+      {
+        "local_id": "c0_e1",
+        "class": "FragmentationEvent",
+        "slots": {
+          "occursInOrbit": "c0_o1",
+          "involvesObject": "c0_o2"
+        },
+        "evidence_quote": "Several notable on-orbit fragmentation events are highlighted by black circles, including the Fengyun-1C anti-satellite (ASAT) test."
+      }
+    ],
+    "entities": [
+      {
+        "local_id": "c0_o1",
+        "class": "Orbit",
+        "slots": {
+          "hasOrbitType": "LEO"
+        }
+      },
+      {
+        "local_id": "c0_o2",
+        "class": "Satellite",
+        "slots": {
+          "hasObjectName": "Fengyun-1C",
+          "hasOrbit": "c0_o1"
+        }
+      }
+    ],
+    "causal_assertions": []
+  },
+  "meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "tok": 375,
+        "latency_s": 8.26
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "tok": 48,
+        "latency_s": 1.16
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  }
+}

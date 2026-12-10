@@ -1,0 +1,186 @@
+{
+  "text_id": "ssee_01132",
+  "issue": "ODQNv24i3",
+  "page": 8,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "ApproachEvent",
+    "CollisionRiskEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "SBRAM simulates a discrete cloud of debris using the NASA Standard Satellite Breakup Model (SSBM) [7] and propagates the debris particles deterministically under perturbations from solar radiation pressure, atmospheric drag, Earth gravitational harmonics, and lunar and solar gravity. The risk to an asset object is computed by determining close approaches between each randomly-created debris piece from the SSBM and the asset object.The actual collision probability is computed using a generic, modeled probability distribution centered on each of the bodies within their respective orbits and comparing details of their close-approach geometry. In addition to computing the probability of collision, the software preserves information on the size of the debris, the estimated time and location within the asset’s orbit of the close approach, and from what directions the debris threatens the asset. In general, the collision risk is sensitive to the initial distributions in the discrete breakup debris cloud, so the model is set up to run multiple, random cloud cases to compute reasonable average collision rates. This consists of using the breakup model to create a cloud of particles and then assigning them delta-velocity magnitudes (based on the SSBM distributions) and random directions.These velocities are then added to the parent object’s velocity to produce the final, post-event, velocity vector. Each fragment is also assigned an area-to-mass ratio based on the SSBM.",
+  "link_details": [
+    {
+      "mention": "cloud_of_debris",
+      "old_id": "c0_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 478,
+        "latency_s": 8.52
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 90,
+        "latency_s": 1.78
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 76,
+        "latency_s": 1.41
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 94,
+        "latency_s": 1.72
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 119,
+        "latency_s": 2.1
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_01132",
+    "b_v1": {
+      "triples": 15,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 1,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_01132/c0_o1",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 17,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 17,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 悬空对象引用删除: c0_e1.occursInOrbit ['']",
+      "L1 悬空对象引用删除: c0_o1.hasOrbit ['']",
+      "L1 R16 造占位轨道: c0_o1→orbit_c0_o1"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "affectsObject": "c0_o1",
+            "hasEndTime": "",
+            "hasEventID": "debris_simulation",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z",
+            "hasStartTime": "2023-01-01T00:00:00Z",
+            "involvesObject": "c0_o1"
+          },
+          "evidence_quote": "SBRAM simulates a discrete cloud of debris using the NASA Standard Satellite Breakup Model (SSBM) [7] and propagates the debris particles deterministically under perturbations from solar radiation pressure, atmospheric drag, Earth gravitational harmonics, and lunar and solar gravity."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasLaunchCountry": "",
+            "hasMass": "",
+            "hasObjectID": "cloud_of_debris",
+            "hasObjectName": "cloud of debris",
+            "hasOperatorName": "",
+            "hasSize": "",
+            "hasOrbit": "orbit_c0_o1"
+          }
+        },
+        {
+          "local_id": "orbit_c0_o1",
+          "class": "Orbit",
+          "slots": {}
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

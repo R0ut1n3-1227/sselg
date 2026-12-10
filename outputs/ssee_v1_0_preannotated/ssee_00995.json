@@ -1,0 +1,96 @@
+{
+  "text_id": "ssee_00995",
+  "issue": "ODQNv28i1",
+  "page": 12,
+  "split": "train",
+  "tags": [
+    "DebrisRiskEvent"
+  ],
+  "text": "Highlights of NASA’s Orbital Debris Program Office In Situ and Laboratory Measurements This paper highlights the state-of-the-art facilities hosted at NASA Johnson Space Center that directly support NASA’s Orbital Debris Program Office and laboratory measurements focused on ground-based impact experiments and returned surfaces. [6101] C. CRUZ, B. BUCKALEW, J. ARNOLD, A. MANIS, AND H. COWARDIN The Completion of a Geosynchronous Earth Orbit Survey with the Eugene Stansbery-Meter Class Autonomous Telescope This paper presents GEO observational data collected by the Eugene Stansbery-Meter Class Autonomous Telescope (ES-MCAT), commencing its first GEO survey and ongoing data collections and updates. [6153] B. GREENE, C. OSTROM, J. MARICHALAR, AND P. MENDOZA Recent Updates to the Object Reentry Survival Analysis Tool (ORSAT) Version 7.1 Several additions and improvements have been included in the ORSAT 7.0 and 7.1 updates, including a new thermal demise model, a pyrolysis model for fiber-reinforced plastics, and an aerodynamic demise model. This paper will describe the updates. [6138] P. HICKSON, B. BUCKALEW, AND C.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 73,
+        "latency_s": 1.36
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 76,
+        "latency_s": 1.38
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 69,
+        "latency_s": 1.3
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00995",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

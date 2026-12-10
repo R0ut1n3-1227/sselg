@@ -1,0 +1,88 @@
+{
+  "text_id": "ssee_00276",
+  "issue": "ODQNv22i1",
+  "page": 6,
+  "split": "train",
+  "tags": [
+    "DetectionEvent",
+    "ResponseMeasure"
+  ],
+  "text": "Orbital Debris Quarterly News 6 D.VAVRIN AND A. MANIS The NASA Orbital Debris Program Office has conducted a series of low Earth orbit (LEO) to geosynchronous orbit (GEO) Environment Debris (LEGEND) model computations to investigate the long-term effects of adding CubeSats to the environment. These results are compared to a baseline “business-as-usual” scenario where launches are assumed to continue as in the past without major CubeSat deployments. Using these results, we make observations about the continued use of the 25-year rule and the importance of the universal application of post-mission disposal (PMD).",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 85,
+        "latency_s": 1.55
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 85,
+        "latency_s": 1.68
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00276",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

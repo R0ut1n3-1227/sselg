@@ -1,0 +1,134 @@
+{
+  "text_id": "ssee_01060",
+  "issue": "ODQNv20i3",
+  "page": 7,
+  "split": "test",
+  "tags": [
+    "OrbitManeuverEvent",
+    "FragmentationEvent",
+    "ResponseMeasure"
+  ],
+  "text": "It is interesting to discuss this ultimately destructive engineering test against current U.S. Government (USG) Orbital Debris Mitigation Standard Practices and those of the Inter-Agency Space Debris Coordination Committee (IADC) Space Debris Mitigation Guidelines. Given that the stage was operational with three-axis attitude control and stored energy aboard, the USG standard practice “Objective 1” applies: Control of debris released during normal operations. In this case, debris created exceeded the 5 mm lower size threshold of the Objective, but the altitude at which the event occurred ensured that any debris produced would be very short-lived. In this sense, the AS-203 mission met the current Objective. The mission could also be justified on the basis of cost effectiveness and Saturn programmatic requirements. The IADC guideline 5.1 “Limit Debris Released during Normal Operations”states “… any release of debris should be minimized in number, area and orbital lifetime.” The minimal lifetime of the AS-203 met this guideline with minimal risk to other resident space objects. The low altitude at which the mission was conducted also ensured compliance with guideline 5.2.3 “Avoidance of intentional destruction and other harmful activities.” Specifically, “… intentional break-ups should be conducted at sufficiently low altitudes so that orbital fragments are short lived.” Thus, the AS-203 mission would be deemed compliant with today’s USG and international standard debris mitigation best practices. If done today,a test of this type would require considerable programmatic justification and preflight analysis. ♦",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 7,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 81,
+        "latency_s": 1.55
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 87,
+        "latency_s": 1.62
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 77,
+        "latency_s": 1.42
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 85,
+        "latency_s": 1.51
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 97,
+        "latency_s": 1.74
+      },
+      {
+        "chunk": 5,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.49
+      },
+      {
+        "chunk": 6,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 46,
+        "latency_s": 0.83
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_01060",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

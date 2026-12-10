@@ -1,0 +1,173 @@
+{
+  "text_id": "ssee_00071",
+  "issue": "ODQNv22i3",
+  "page": 2,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "TrackingEvent"
+  ],
+  "text": "This event represents the third SOZ unit fragmentationpredictedbyanalystsoftheAirForce Space Command 18th Space Control Squadron [1]. Their analysis indicates that SOZ units experience outgassing prior to the fragmentation event; the main body of the SOZ can then exhibit the effects of outgassing for several days after the event.This new analytical technique is useful in prompting additional surveillance of a SOZ unit prior to and post-fragmentation and assessing event time for modeling and risk assessment purposes.",
+  "link_details": [
+    {
+      "mention": "SOZ unit",
+      "old_id": "c0_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 210,
+        "latency_s": 3.9
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 386,
+        "latency_s": 6.64
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 1,
+      "tok": 132,
+      "latency_s": 2.43
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00071",
+    "b_v1": {
+      "triples": 33,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 1,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00071/c0_o1",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 2,
+        "provenance:ObservationData": 2,
+        "causal_typed:DirectCausalAssertion": 1
+      }
+    },
+    "c_l1": {
+      "triples": 24,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_full": {
+      "triples": 24,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 因果证据无机制词支撑删除: c1 quote='Their analysis indicates that SOZ units experience outgassin'",
+      "L1 悬空对象引用删除: c0_e1.occursInOrbit [None]",
+      "L1 悬空对象引用删除: c0_o1.hasOrbit [None]",
+      "L1 R16 补轨道链接: c0_o1→c1_orbit"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c0_o1",
+            "hasEndTime": null,
+            "hasEventID": "fragmentation-of-soz-unit-18th-space-control-squadron-prediction",
+            "hasOccurrenceTime": null,
+            "hasStartTime": null,
+            "involvesObject": "c0_o1"
+          },
+          "evidence_quote": "This event represents the third SOZ unit fragmentation predicted by analysts of the Air Force Space Command 18th Space Control Squadron"
+        },
+        {
+          "local_id": "c1_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "involvesObject": "c0_o1",
+            "occursInOrbit": "c1_orbit"
+          },
+          "evidence_quote": "Their analysis indicates that SOZ units experience outgassing prior to the fragmentation event; the main body of the SOZ can then exhibit the effects of outgassing for several days after the event."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "SOZ unit",
+            "hasOrbit": "c1_orbit"
+          }
+        },
+        {
+          "local_id": "c1_orbit",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "unknown"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "text_id": "ssee_00854",
+  "issue": "ODQNv22i2",
+  "page": 3,
+  "split": "train",
+  "tags": [
+    "DebrisRiskEvent"
+  ],
+  "text": "0 500 1000 1500 2000 2500 3000 3500 4000 4500 2017.92 2018.00 2018.08 2018.17 2018.25 Apogee & Perigee Altitudes [km] Time [YYYY.YY] 2017‐086C Debris Cloud apolgee altitude [km] perigee altitude [km] SSN43089, C SSN43222, M SSN43220, K SSN43219, J SSN43221, L C, J, K, M Figure 2. Orbital evolution of the cataloged SBB parent body (43089, C) and associated debris. The horizontal axis major divisions correspond to approximate calendar months of 1/12th year duration,and the event occurred at approximately 2018.116. The rate of orbital decay is indicative of a high area-to-mass (A/m) ratio object and suggestive of relatively “lightweight”debris objects,such as multi-layer insulation blankets. High A/m objects are subject to discernable radiation pressure forces in addition to atmospheric drag.",
+  "link_details": [
+    {
+      "mention": "unknown",
+      "old_id": "c2_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 77,
+        "latency_s": 1.54
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 104,
+        "latency_s": 1.87
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 475,
+        "latency_s": 8.37
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 51,
+        "latency_s": 0.91
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00854",
+    "b_v1": {
+      "triples": 18,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceDebris": 1,
+        "coercion_failure": 2,
+        "coercion_failure:hasSize": 1,
+        "coercion_failure:hasMass": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 18,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceDebris": 1,
+        "coercion_failure": 2,
+        "coercion_failure:hasSize": 1,
+        "coercion_failure:hasMass": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 18,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceDebris": 1,
+        "coercion_failure": 2,
+        "coercion_failure:hasSize": 1,
+        "coercion_failure:hasMass": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c2_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "affectsObject": "c2_o1",
+            "hasOccurrenceTime": "2018-11-16T00:00:00Z",
+            "occursInOrbit": "c2_o2"
+          },
+          "evidence_quote": "The rate of orbital decay is indicative of a high area-to-mass (A/m) ratio object and suggestive of relatively “lightweight” debris objects, such as multi-layer insulation blankets."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c2_o1",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasObjectID": "unknown",
+            "hasObjectName": "multi-layer insulation blanket",
+            "hasOrbit": "c2_o2",
+            "hasSize": "unknown",
+            "hasMass": "unknown"
+          }
+        },
+        {
+          "local_id": "c2_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

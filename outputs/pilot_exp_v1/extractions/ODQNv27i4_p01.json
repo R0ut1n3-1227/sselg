@@ -1,0 +1,177 @@
+{
+  "text_id": "ODQNv27i4_p01",
+  "extraction": {
+    "events": [
+      {
+        "local_id": "c0_e1",
+        "class": "FragmentationEvent",
+        "slots": {
+          "affectsObject": "c1_o1",
+          "causesEvent": "e2",
+          "hasEndTime": "2023-06-29T06:49:00Z",
+          "hasEventID": "cosmos_2143_breakup",
+          "hasOccurrenceTime": "2023-06-29T06:49:00Z",
+          "hasStartTime": "2023-06-29T06:49:00Z",
+          "involvesObject": "c1_o1",
+          "occursInOrbit": "c0_orbit1"
+        },
+        "evidence_quote": "the spacecraft experienced a breakup at 06:49 GMT on 29 June 2023."
+      },
+      {
+        "local_id": "c0_e2",
+        "class": "OrbitManeuverEvent",
+        "slots": {
+          "affectsObject": "c0_iss",
+          "changesOrbit": "c0_orbit1",
+          "hasManeuverType": "Predetermined Debris Avoidance Maneuver (PDAM)",
+          "hasOccurrenceTime": "2023-08-06T02:03:00Z",
+          "hasStartTime": "2023-08-06T02:03:00Z",
+          "hasEndTime": "2023-08-06T02:03:00Z",
+          "involvesObject": "c0_iss",
+          "occursInOrbit": "c0_orbit1",
+          "precedesEvent": "e3"
+        },
+        "evidence_quote": "The International Space Station (ISS) performed a Predetermined Debris Avoidance Maneuver (PDAM) on 06 August 2023 at 02:03 GMT to mitigate a projected high-risk conjunction with Cosmos 1408 debris."
+      },
+      {
+        "local_id": "c0_e3",
+        "class": "OrbitManeuverEvent",
+        "slots": {
+          "affectsObject": "c0_iss",
+          "changesOrbit": "c0_orbit1",
+          "hasManeuverType": "Predetermined Debris Avoidance Maneuver (PDAM)",
+          "hasOccurrenceTime": "2023-08-24T15:00:00Z",
+          "hasStartTime": "2023-08-24T15:00:00Z",
+          "hasEndTime": "2023-08-24T15:00:00Z",
+          "involvesObject": "c0_iss",
+          "occursInOrbit": "c0_orbit1",
+          "precedesEvent": "null"
+        },
+        "evidence_quote": "A second PDAM was conducted on 24 August 2023 at 15:00 GMT to avoid a high-risk conjunction with Fengyun-1C (FY-1C) debris."
+      },
+      {
+        "local_id": "c1_e1",
+        "class": "OrbitManeuverEvent",
+        "slots": {
+          "changesOrbit": "c1_o1",
+          "hasManeuverType": "PDAM",
+          "occursInOrbit": "c1_o1",
+          "involvesObject": "c1_o1",
+          "hasStartTime": "2023-06-01T00:00:00Z",
+          "hasEndTime": "2023-06-01T00:00:00Z",
+          "causesEvent": "c0_e2",
+          "affectsObject": "c1_o1"
+        },
+        "evidence_quote": "The Zvezda Service Module’s main engines were used to perform a standard -0.3 m/s (retrograde) maneuver."
+      },
+      {
+        "local_id": "c1_e2",
+        "class": "FragmentationEvent",
+        "slots": {
+          "occursInOrbit": "c1_o1",
+          "involvesObject": "c1_o1",
+          "hasStartTime": "2023-06-01T00:00:00Z",
+          "hasEndTime": "2023-06-01T00:00:00Z"
+        },
+        "evidence_quote": "Derelict Cosmos Communications Spacecraft Breaks Up in June 2023"
+      }
+    ],
+    "entities": [
+      {
+        "local_id": "c0_o1",
+        "class": "Satellite",
+        "slots": {
+          "hasLaunchCountry": "Soviet Union",
+          "hasMass": 225,
+          "hasObjectID": "1991-033A",
+          "hasObjectName": "Cosmos 2143",
+          "hasOperatorName": "U.S. Space Force",
+          "hasOrbit": "c0_orbit1",
+          "hasSize": null
+        }
+      },
+      {
+        "local_id": "c0_iss",
+        "class": "Satellite",
+        "slots": {
+          "hasLaunchCountry": "United States",
+          "hasMass": null,
+          "hasObjectID": "ISS",
+          "hasObjectName": "International Space Station (ISS)",
+          "hasOperatorName": "NASA",
+          "hasOrbit": "c0_orbit1",
+          "hasSize": null
+        }
+      },
+      {
+        "local_id": "c0_orbit1",
+        "class": "Orbit",
+        "slots": {
+          "hasOrbitType": "LEO"
+        }
+      },
+      {
+        "local_id": "c1_o1",
+        "class": "SpaceObject",
+        "slots": {
+          "hasObjectName": "Cosmos Communications Spacecraft",
+          "hasOrbit": "c1_o1",
+          "hasOrbitType": "LEO"
+        }
+      }
+    ],
+    "causal_assertions": [
+      {
+        "local_id": "c1",
+        "class": "DirectCausalAssertion",
+        "cause": "c1_e2",
+        "effect": "c0_e2",
+        "slots": {
+          "hasCausalMechanism": "The breakup of the Cosmos 2143 spacecraft created debris that posed a risk to other satellites, leading to collision avoidance maneuvers.",
+          "hasCausalConfidence": 0.9
+        },
+        "evidence_quote": "The International Space Station (ISS) performed a Predetermined Debris Avoidance Maneuver (PDAM) on 06 August 2023 at 02:03 GMT to mitigate a projected high-risk conjunction with Cosmos 1408 debris."
+      },
+      {
+        "local_id": "c2",
+        "class": "DirectCausalAssertion",
+        "cause": "c1_e2",
+        "effect": "c0_e3",
+        "slots": {
+          "hasCausalMechanism": "The breakup of the Cosmos 2143 spacecraft created debris that posed a risk to other satellites, leading to collision avoidance maneuvers.",
+          "hasCausalConfidence": 0.9
+        },
+        "evidence_quote": "A second PDAM was conducted on 24 August 2023 at 15:00 GMT to avoid a high-risk conjunction with Fengyun-1C (FY-1C) debris."
+      }
+    ]
+  },
+  "meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "tok": 1032,
+        "latency_s": 25.16
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "tok": 438,
+        "latency_s": 9.6
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 2,
+      "tok": 329,
+      "latency_s": 9.12
+    }
+  }
+}

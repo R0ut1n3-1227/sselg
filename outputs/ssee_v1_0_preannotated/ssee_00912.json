@@ -1,0 +1,389 @@
+{
+  "text_id": "ssee_00912",
+  "issue": "ODQNv24i2",
+  "page": 2,
+  "split": "dev",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent",
+    "TrackingEvent"
+  ],
+  "text": "modeling efforts is the ODPO-maintained space traffic database, which is largely based upon the Space Surveillance Network (SSN) catalog.The yearly space traffic is propagated forward in time using the NASA LEOto-GEO Environment Debris (LEGEND) model.The historical LEGEND component for ORDEM 3.1 covered launches from 1957 to 2015; the future projection covered years 2016 to 2050 and assumed a repeat of the previous8-yearlaunchtrafficcyclewithapost-missiondisposalsuccessrate of 90% for future rocket bodies and spacecraft. Fragments down to 1 mm in size from confirmed historical fragmentation events and statisticallymodeled future collisions and explosions were created using a special version of the NASA Standard Satellite Breakup Model (SSBM), which extends the standard model to incorporate material density assignments (high, medium, and low) for fragments less than 10 cm.The initial LEO millimeterto centimeter-sized populations modeled by LEGEND were scaled using data from the Haystack Ultrawideband Satellite Imaging Radar (HUSIR) collected with staring directions of 75° elevation,due East (referred to as “75E”) and 20° elevation, due South (referred to as “20S”). Several special populations in LEO were modeled and scaled independently based on comparisons to the HUSIR data. These special populations include 10 breakup events with empirically customized fragment clouds; the major breakup fragment clouds from the 2007 Fengyun-1C (FY-1C) antisatellite test and the 2009 Iridium 33/Cosmos 2251 accidental collision; debris from shedding events by the SNAPSHOT vehicle andTransit-class spacecraft; and NaK reactor coolant droplets.The major breakups of FY-1C, Iridium 33, and Cosmos 2251 were reanalyzed for ORDEM 3.1 and the model results were compared to Haystack data from special observation campaigns around the time of each event to determine the initial state of these breakup fragment clouds. These comparisons indicated the need for an overall scaling of the number of fragments as well as incorporating the observed momentum transfer effects in the modeling of these major fragment clouds. In addition, comparisons were made to the HUSIR calendar year (CY) 2013-2015 data, which represent the state of the fragment clouds after nearly a full solar cycle.This analysis showed that the fragments for these clouds, in particular Iridium 33, appeared to be decaying at a faster rate than predicted by the models, and enhancements were made to the area-to-mass ratios of debris in these clouds to capture this behavior. The NaK model was revised for ORDEM 3.1 to be in steady state.This was based on analysis of the most recent HUSIR data, along with a new screening method for NaK droplets, which suggested there is still a significant contribution of small (< 1 cm) droplets at the highest altitudes, where atmospheric drag should have removed them by now. Data for debris smaller than 1 mm in LEO is provided by the database of impact features on the U.S. SpaceTransportation System (STS) orbiter continued on page 3",
+  "link_details": [
+    {
+      "mention": "FY-1C",
+      "old_id": "c4_o1",
+      "method": "alias",
+      "norad": 25730,
+      "cospar": "1999-025A",
+      "class": "Satellite→Payload",
+      "orbit": "SSO/LowEarthOrbit/T=100.88min",
+      "global_id": "obj_norad_25730"
+    },
+    {
+      "mention": "Iridium 33",
+      "old_id": "c4_o3",
+      "method": "name",
+      "norad": 24946,
+      "cospar": "1997-051C",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=100.33min",
+      "global_id": "obj_norad_24946"
+    },
+    {
+      "mention": "Cosmos 2251",
+      "old_id": "c4_o4",
+      "method": "name",
+      "norad": 22675,
+      "cospar": "1993-036A",
+      "class": "SpaceObject→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=100.47min",
+      "global_id": "obj_norad_22675"
+    },
+    {
+      "mention": "Iridium 33",
+      "old_id": "c7_o1",
+      "method": "name",
+      "norad": 24946,
+      "merged_into": "obj_norad_24946"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 11,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 134,
+        "latency_s": 2.44
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 82,
+        "latency_s": 1.53
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 90,
+        "latency_s": 1.64
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 73,
+        "latency_s": 1.38
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 618,
+        "latency_s": 11.13
+      },
+      {
+        "chunk": 5,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 70,
+        "latency_s": 1.3
+      },
+      {
+        "chunk": 6,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 72,
+        "latency_s": 1.32
+      },
+      {
+        "chunk": 7,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 481,
+        "latency_s": 8.7
+      },
+      {
+        "chunk": 8,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 78,
+        "latency_s": 1.55
+      },
+      {
+        "chunk": 9,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 68,
+        "latency_s": 1.27
+      },
+      {
+        "chunk": 10,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 78,
+        "latency_s": 1.47
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 2,
+      "tok": 339,
+      "latency_s": 6.68
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00912",
+    "b_v1": {
+      "triples": 92,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 3,
+        "followsEvent": 3,
+        "causesEvent": 2
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 3,
+        "entity_typed:Payload": 3,
+        "entity_typed:Orbit": 2,
+        "event_typed:FragmentationEvent": 2,
+        "event_typed:CollisionRiskEvent": 1,
+        "provenance:ObservationData": 3,
+        "provenance:AssessmentData": 1,
+        "causal_typed:DirectCausalAssertion": 2
+      }
+    },
+    "c_l1": {
+      "triples": 72,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 3,
+        "followsEvent": 3
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 3,
+        "entity_typed:Payload": 3,
+        "entity_typed:Orbit": 2,
+        "event_typed:FragmentationEvent": 2,
+        "event_typed:CollisionRiskEvent": 1,
+        "provenance:ObservationData": 3,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "c_full": {
+      "triples": 72,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 3,
+        "followsEvent": 3
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 3,
+        "entity_typed:Payload": 3,
+        "entity_typed:Orbit": 2,
+        "event_typed:FragmentationEvent": 2,
+        "event_typed:CollisionRiskEvent": 1,
+        "provenance:ObservationData": 3,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 因果证据无机制词支撑删除: c1 quote='These comparisons indicated the need for an overall scaling '",
+      "L1 因果证据无机制词支撑删除: c2 quote='This analysis showed that the fragments for these clouds, in'",
+      "L1 非法数值移除: c4_e2.hasCollisionProbability=None",
+      "L1 非法数值移除: c4_e2.hasPredictedMissDistance=None",
+      "L1 非法数值移除: c4_e2.hasCombinedHardBodyRadius=None"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c4_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_25730",
+            "hasEndTime": "2007-01-11T00:00:00Z",
+            "hasEventID": "FY-1C breakup",
+            "hasOccurrenceTime": "2007-01-11T00:00:00Z",
+            "hasStartTime": "2007-01-11T00:00:00Z",
+            "involvesObject": "obj_norad_25730",
+            "occursInOrbit": "c4_o2"
+          },
+          "evidence_quote": "the major breakup fragment clouds from the 2007 Fengyun-1C (FY-1C) antisatellite test"
+        },
+        {
+          "local_id": "c4_e2",
+          "class": "CollisionRiskEvent",
+          "slots": {
+            "affectsObject": [
+              "obj_norad_24946",
+              "obj_norad_22675"
+            ],
+            "hasEncounterID": "Iridium 33/Cosmos 2251 collision",
+            "hasPrimaryObject": "obj_norad_24946",
+            "hasSecondaryObject": "obj_norad_22675",
+            "hasSpatialRelationship": "collision",
+            "hasOccurrenceTime": "2009-02-10T00:00:00Z",
+            "involvesObject": [
+              "obj_norad_24946",
+              "obj_norad_22675"
+            ],
+            "occursInOrbit": "c4_o2"
+          },
+          "evidence_quote": "the 2009 Iridium 33/Cosmos 2251 accidental collision"
+        },
+        {
+          "local_id": "c7_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_24946",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z",
+            "hasStartTime": "2023-01-01T00:00:00Z",
+            "hasEndTime": "2023-01-01T00:00:00Z",
+            "occursInOrbit": "c7_o1_orbit"
+          },
+          "evidence_quote": "e clouds, in particular Iridium 33, appeared to be decaying at a faster rate than predicted by the models, and enhancements were made to the area-to-mass ratios of debris in these clouds to capture this behavior."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_25730",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 100.88
+          }
+        },
+        {
+          "local_id": "obj_norad_25730",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "1999-025A",
+            "hasOrbit": "orbit_norad_25730",
+            "hasObjectName": "FENGYUN 1C"
+          },
+          "_linked": {
+            "norad": 25730,
+            "method": "alias",
+            "satcat_name": "FENGYUN 1C",
+            "object_type": "PAY",
+            "launch_date": "1999-05-10"
+          }
+        },
+        {
+          "local_id": "c4_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "orbit_norad_24946",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 100.33
+          }
+        },
+        {
+          "local_id": "obj_norad_24946",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "1997-051C",
+            "hasOrbit": "orbit_norad_24946",
+            "hasObjectName": "IRIDIUM 33"
+          },
+          "_linked": {
+            "norad": 24946,
+            "method": "name",
+            "satcat_name": "IRIDIUM 33",
+            "object_type": "PAY",
+            "launch_date": "1997-09-14"
+          }
+        },
+        {
+          "local_id": "orbit_norad_22675",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 100.47
+          }
+        },
+        {
+          "local_id": "obj_norad_22675",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "1993-036A",
+            "hasOrbit": "orbit_norad_22675",
+            "hasObjectName": "COSMOS 2251"
+          },
+          "_linked": {
+            "norad": 22675,
+            "method": "name",
+            "satcat_name": "COSMOS 2251",
+            "object_type": "PAY",
+            "launch_date": "1993-06-16"
+          }
+        },
+        {
+          "local_id": "c7_o1_orbit",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "text_id": "ssee_00122",
+  "issue": "ODQNv26i1",
+  "page": 6,
+  "split": "dev",
+  "tags": [
+    "OrbitManeuverEvent",
+    "TrackingEvent"
+  ],
+  "text": "The International Space Station (ISS) conducted two maneuvers in 2021’s fourth quarter to avoid potential collisions with large debris tracked by the U.S. Space Command (USSPACECOM) Space Surveillance Network (SSN) on 10 November and 3 December;these were the sole ISS debris avoidance maneuvers of calendar year 2021. The 20:15 GMT 10 November maneuver was triggered by a",
+  "link_details": [
+    {
+      "mention": "International Space Station (ISS)",
+      "old_id": "o1",
+      "method": "alias",
+      "norad": 25544,
+      "cospar": "1998-067A",
+      "class": "SpaceObject→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=92.93min",
+      "global_id": "obj_norad_25544"
+    },
+    {
+      "mention": "(清理未引用占位轨道 ×1)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 1,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 626,
+        "latency_s": 11.21
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 1,
+      "tok": 301,
+      "latency_s": 5.53
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00122",
+    "b_v1": {
+      "triples": 45,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1,
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "event_typed:OrbitManeuverEvent": 2,
+        "provenance:ObservationData": 2,
+        "causal_typed:InhibitingCausalAssertion": 1
+      }
+    },
+    "c_l1": {
+      "triples": 45,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1,
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "event_typed:OrbitManeuverEvent": 2,
+        "provenance:ObservationData": 2,
+        "causal_typed:InhibitingCausalAssertion": 1
+      }
+    },
+    "c_full": {
+      "triples": 45,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1,
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "event_typed:OrbitManeuverEvent": 2,
+        "provenance:ObservationData": 2,
+        "causal_typed:InhibitingCausalAssertion": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "obj_norad_25544",
+            "hasManeuverType": "avoidance",
+            "affectsObject": "obj_norad_25544",
+            "hasOccurrenceTime": "2021-11-10T20:15:00Z",
+            "hasStartTime": "2021-11-10T20:15:00Z",
+            "hasEndTime": "2021-11-10T20:15:00Z",
+            "occursInOrbit": "obj_norad_25544"
+          },
+          "evidence_quote": "The International Space Station (ISS) conducted two maneuvers in 2021’s fourth quarter to avoid potential collisions with large debris tracked by the U.S. Space Command (USSPACECOM) Space Surveillance Network (SSN) on 10 November and 3 December; these were the sole ISS debris avoidance maneuvers of calendar year 2021. The 20:15 GMT 10 November maneuver was triggered by a"
+        },
+        {
+          "local_id": "e2",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "obj_norad_25544",
+            "hasManeuverType": "avoidance",
+            "affectsObject": "obj_norad_25544",
+            "hasOccurrenceTime": "2021-12-03T00:00:00Z",
+            "hasStartTime": "2021-12-03T00:00:00Z",
+            "hasEndTime": "2021-12-03T00:00:00Z",
+            "occursInOrbit": "obj_norad_25544"
+          },
+          "evidence_quote": "The International Space Station (ISS) conducted two maneuvers in 2021’s fourth quarter to avoid potential collisions with large debris tracked by the U.S. Space Command (USSPACECOM) Space Surveillance Network (SSN) on 10 November and 3 December; these were the sole ISS debris avoidance maneuvers of calendar year 2021. The 20:15 GMT 10 November maneuver was triggered by a"
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_25544",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 92.93
+          }
+        },
+        {
+          "local_id": "obj_norad_25544",
+          "class": "Payload",
+          "slots": {
+            "hasObjectName": "ISS (ZARYA)",
+            "hasOrbit": "orbit_norad_25544",
+            "hasObjectID": "1998-067A"
+          },
+          "_linked": {
+            "norad": 25544,
+            "method": "alias",
+            "satcat_name": "ISS (ZARYA)",
+            "object_type": "PAY",
+            "launch_date": "1998-11-20"
+          }
+        }
+      ],
+      "causal_assertions": [
+        {
+          "local_id": "c1",
+          "class": "InhibitingCausalAssertion",
+          "cause": "e1",
+          "effect": "e2",
+          "slots": {
+            "hasCausalMechanism": "The first maneuver conducted on 10 November triggered the need for a second maneuver on 3 December to further avoid potential collisions with large debris.",
+            "hasCausalConfidence": 0.9
+          },
+          "evidence_quote": "The International Space Station (ISS) conducted two maneuvers in 2021’s fourth quarter to avoid potential collisions with large debris tracked by the U.S. Space Command (USSPACECOM) Space Surveillance Network (SSN)"
+        }
+      ]
+    }
+  }
+}

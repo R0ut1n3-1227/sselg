@@ -1,0 +1,116 @@
+{
+  "text_id": "ssee_00186",
+  "issue": "ODQNv22i3",
+  "page": 6,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "DebrisRiskEvent",
+    "ResponseMeasure"
+  ],
+  "text": "The LEO Environment with Large Constellations – Accidental Explosion Probability The third set of scenarios assesses the effects of accidental explosion probabilities of the LCspacecrafttotheenvironment.Thetotalnumber of spacecraft in the 3 LCs is 6700, the operations and routine spacecraft replenishment of the three LCs are assumed to continue for 50 years, and the LC PMD success rate is set to 90%.The accidental explosion probabilities (Pexp) of LC spacecraft are set to 0.01, 0.001, 0.0001, and 0, respectively, over the 5-year mission lifetime for the four scenarios. The projected population increase in 200 years is shown in Fig. 8. For comparison, the no-large-constellations projection (i.e., the blackdashed curve from Fig. 1) is included also. The combination of 90% PMD success rates and accidental explosion probabilities of 0.01 for LC spacecraft leads to a more than tenfold increase of the debris population in 200 years (top red curve). When the accidental explosion probabilities of the LC spacecraft are reduced to 0.001, the population growth is approximately cut in half.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.44
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 73,
+        "latency_s": 1.32
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.61
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 107,
+        "latency_s": 1.91
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 72,
+        "latency_s": 1.28
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00186",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

@@ -1,0 +1,295 @@
+{
+  "text_id": "ssee_00917",
+  "issue": "ODQNv20i3",
+  "page": 1,
+  "split": "test",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent",
+    "TrackingEvent"
+  ],
+  "text": "TitanTranstage Arrives at JSC to be Studied by Orbital Debris Scientists 3 OD Advocate Dr. Dietrich Rex Passes Away 4 MMOD Impacts Found on a Returned ISS Cover 5 Fiftieth Anniversary of Apollo Program Fragmentation 6 Space Missions & Satellite Box Score 8 Two Additional Russian Breakups in 2016 Orbital Debris Quarterly News Volume 20, Issue 3 July 2016 National Aeronautics and Space Administration A publication of the NASA Orbital Debris Program Office Inside... ASOZ(SistemaObespecheniyaZapuska)ullagemotor, or SL-12 auxiliary motor, from a Proton Block DM fourth stage has been identified as a possible breakup. These motors have a long history of fragmentations. This event is the 45th breakup of this class of object over its history and is the sister of the SOZ unit whose 27 March 2016 breakup was reported in the previous Orbital Debris Quarterly News (ODQN, vol. 20, combined issue 1/2,April 2016, p. 4). Ullage motors, used to provide three-axis control to the Block DM during coast and to settle propellants prior to an engine restart, are routinely ejected after the Block DM stage ignites for the final time. This SOZ unit (International Designator 2008-067H, U.S. Strategic Command [USSTRATCOM] Space Surveillance Network [SSN] catalog number 33473) is associated with the launch of the Cosmos 2447-2449, members of the Russian global positioning navigation system (GLONASS) constellation.",
+  "link_details": [
+    {
+      "mention": "Proton Block DM fourth stage ullage motor or SL-12 auxiliary motor",
+      "old_id": "c2_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "SOZ",
+      "old_id": "c3_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "Block DM",
+      "old_id": "c4_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "2008-067H",
+      "old_id": "c5_o1",
+      "method": "cospar",
+      "norad": 33473,
+      "cospar": "2008-067H",
+      "class": "Satellite→RocketBody",
+      "orbit": "HEO/EarthOrbit/T=337.85min",
+      "global_id": "obj_norad_33473"
+    },
+    {
+      "mention": "(清理未引用占位轨道 ×2)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 6,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 109,
+        "latency_s": 1.9
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 72,
+        "latency_s": 1.31
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 382,
+        "latency_s": 6.93
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 358,
+        "latency_s": 6.41
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 470,
+        "latency_s": 8.67
+      },
+      {
+        "chunk": 5,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 287,
+        "latency_s": 5.57
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 2,
+      "tok": 600,
+      "latency_s": 11.11
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00917",
+    "b_v1": {
+      "triples": 75,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "causesEvent": 2
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 2,
+        "entity_typed:Orbit": 2,
+        "entity_typed:Satellite": 1,
+        "entity_typed:EarthOrbit": 1,
+        "entity_typed:RocketBody": 1,
+        "event_typed:FragmentationEvent": 2,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 3,
+        "causal_typed:DirectCausalAssertion": 1,
+        "causal_typed:InhibitingCausalAssertion": 1
+      }
+    },
+    "c_l1": {
+      "triples": 55,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 2,
+        "entity_typed:Orbit": 2,
+        "entity_typed:Satellite": 1,
+        "entity_typed:EarthOrbit": 1,
+        "entity_typed:RocketBody": 1,
+        "event_typed:FragmentationEvent": 2,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 3
+      }
+    },
+    "c_full": {
+      "triples": 55,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 2,
+        "entity_typed:Orbit": 2,
+        "entity_typed:Satellite": 1,
+        "entity_typed:EarthOrbit": 1,
+        "entity_typed:RocketBody": 1,
+        "event_typed:FragmentationEvent": 2,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 3
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 因果证据无机制词支撑删除: c1 quote='This event is the 45th breakup of this class of object over '",
+      "L1 因果证据无机制词支撑删除: c2 quote='Ullage motors, used to provide three-axis control to the Blo'"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c2_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "involvesObject": "c2_o1"
+          },
+          "evidence_quote": "ASOZ (Sistema Obespecheniya Zapuska) ullage motor, or SL-12 auxiliary motor, from a Proton Block DM fourth stage has been identified as a possible breakup."
+        },
+        {
+          "local_id": "c3_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c3_o1",
+            "hasEndTime": "2023-01-01T00:00:00Z",
+            "hasEventID": "SOZ breakup 2023",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z",
+            "hasStartTime": "2023-01-01T00:00:00Z",
+            "involvesObject": "c3_o1",
+            "occursInOrbit": "c3_o_orbit"
+          },
+          "evidence_quote": "This event is the 45th breakup of this class of object over its history and is the sister of the SOZ unit whose 27 March 2016 breakup was reported in the previous Orbital Debris Quarterly News (ODQN, vol. 20, combined issue 1/2,April 2016, p. 4)."
+        },
+        {
+          "local_id": "c4_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "c4_o1",
+            "hasManeuverType": "ejection of ullage motors",
+            "affectsObject": "c4_o1",
+            "occursInOrbit": "c4_o1",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z"
+          },
+          "evidence_quote": "Ullage motors, used to provide three-axis control to the Block DM during coast and to settle propellants prior to an engine restart, are routinely ejected after the Block DM stage ignites for the final time."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c2_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectName": "Proton Block DM fourth stage ullage motor or SL-12 auxiliary motor",
+            "hasOrbit": "c2_o2"
+          }
+        },
+        {
+          "local_id": "c2_o2",
+          "class": "Orbit",
+          "slots": {}
+        },
+        {
+          "local_id": "c3_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "SOZ",
+            "hasOrbit": "c3_o_orbit"
+          }
+        },
+        {
+          "local_id": "c3_o_orbit",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c4_o1",
+          "class": "Satellite",
+          "slots": {
+            "hasObjectName": "Block DM",
+            "hasOrbit": "c4_o1",
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "orbit_norad_33473",
+          "class": "EarthOrbit",
+          "slots": {
+            "hasOrbitType": "HEO",
+            "hasOrbitalPeriod": 337.85
+          }
+        },
+        {
+          "local_id": "obj_norad_33473",
+          "class": "RocketBody",
+          "slots": {
+            "hasObjectID": "2008-067H",
+            "hasObjectName": "SL-12 R/B(AUX MOTOR)",
+            "hasOperatorName": "Russian",
+            "hasOrbit": "orbit_norad_33473"
+          },
+          "_linked": {
+            "norad": 33473,
+            "method": "cospar",
+            "satcat_name": "SL-12 R/B(AUX MOTOR)",
+            "object_type": "R/B",
+            "launch_date": "2008-12-25"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

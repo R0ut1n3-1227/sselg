@@ -1,0 +1,319 @@
+{
+  "text_id": "ssee_00153",
+  "issue": "ODQNv18i3",
+  "page": 8,
+  "split": "test",
+  "tags": [
+    "TrackingEvent"
+  ],
+  "text": "AVAILABLE 0 0 2014-028A COSMOS 2496 RUSSIA 1480 1511 82.5 1 0 2014-028B COSMOS 2497 RUSSIA 1478 1510 82.5 2014-028C COSMOS 2498 RUSSIA 1477 1509 82.5 2014-028E OBJECT E RUSSIA 1477 1509 82.5 2014-029A ALOS 2 JAPAN 630 632 97.9 1 1 2014-029B UNIFORM 1 JAPAN 621 629 97.9 2014-029C SOCRATES JAPAN 619 627 97.9 2014-029D RISING 2 JAPAN 625 631 97.9 2014-029E SPROUT JAPAN 615 627 97.9 2014-030A EUTE 3B EUTELSAT 35777 35795 0.1 1 0 2014-031A SOYUZ-TMA 13M RUSSIA 413 418 51.6 1 0 2014-032A COSMOS 2500 (GLONASS) RUSSIA 19115 19145 64.8 1 0 2014-033A KAZEOSAT 2 KAZAKHSTAN 611 637 98.0 1 2 2014-033B HODOYOSHI 4 JAPAN 612 651 98.0 2014-033C UNISAT 6 ITALY 614 700 98.0 2014-033D DEIMOS 2 SPAIN 597 619 98.0 2014-033E BUGSAT 1 ARGENTINA 571 616 98.0 2014-033F HODOYOSHI 3 JAPAN 612 666 98.0 2014-033G SAUDISAT 4 SAUDI ARABIA 613 682 98.0 2014-033H TABLETSAT AURORA RUSSIA 584 617 98.0 2014-033J APRIZESAT 9 USA 613 716 98.0 2014-033K APRIZESAT 10 USA 613 734 98.0 2014-033 (27 ADDITIONAL PAYLOADS) (VARIOUS) 2014-034A SPOT 7 FRANCE 688 691 98.2 1 0 2014-034B AISAT GERMANY 643 660 98.3 2014-034C NLS 7.1/CANX 4 CANADA 641 660 98.3 2014-034D NLS 7.2/CANX 5 CANADA 642 657 98.3 2014-034E VELOX 1 SINGAPORE 641 656 98.3 INTERNATIONAL SPACE MISSIONS 1 April 2014 – 30 June 2014 SATELLITE BOX SCORE (as of 2 July 2014, cataloged by the U.S. SPACE SURVEILLANCE NETWORK) Technical Editor Phillip Anz-Meador Managing Editor Debi Shoots Correspondence concerning the ODQN can be sent to:",
+  "link_details": [
+    {
+      "mention": "2014-028A",
+      "old_id": "c0_o1",
+      "method": "cospar",
+      "norad": 39761,
+      "cospar": "2014-028A",
+      "class": "SpaceObject→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=115.86min",
+      "global_id": "obj_norad_39761"
+    },
+    {
+      "mention": "2014-028B",
+      "old_id": "c0_o2",
+      "method": "cospar",
+      "norad": 39762,
+      "cospar": "2014-028B",
+      "class": "SpaceObject→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=115.86min",
+      "global_id": "obj_norad_39762"
+    },
+    {
+      "mention": "2014-028C",
+      "old_id": "c0_o3",
+      "method": "cospar",
+      "norad": 39763,
+      "cospar": "2014-028C",
+      "class": "SpaceObject→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=115.85min",
+      "global_id": "obj_norad_39763"
+    },
+    {
+      "mention": "2014-028E",
+      "old_id": "c0_o4",
+      "method": "cospar",
+      "norad": 39765,
+      "cospar": "2014-028E",
+      "class": "SpaceObject→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=112.25min",
+      "global_id": "obj_norad_39765"
+    },
+    {
+      "mention": "2014-029A",
+      "old_id": "c0_o5",
+      "method": "cospar",
+      "norad": 39766,
+      "cospar": "2014-029A",
+      "class": "Satellite→Payload",
+      "orbit": "SSO/LowEarthOrbit/T=97.33min",
+      "global_id": "obj_norad_39766"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 6,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 611,
+        "latency_s": 11.43
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 100,
+        "latency_s": 1.87
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 65,
+        "latency_s": 1.24
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 73,
+        "latency_s": 1.38
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 73,
+        "latency_s": 1.4
+      },
+      {
+        "chunk": 5,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 38,
+        "latency_s": 0.71
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00153",
+    "b_v1": {
+      "triples": 50,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 5,
+        "entity_typed:Payload": 5
+      }
+    },
+    "c_l1": {
+      "triples": 50,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 5,
+        "entity_typed:Payload": 5
+      }
+    },
+    "c_full": {
+      "triples": 50,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 5,
+        "entity_typed:Payload": 5
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [
+        {
+          "local_id": "orbit_norad_39761",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 115.86
+          }
+        },
+        {
+          "local_id": "obj_norad_39761",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2014-028A",
+            "hasObjectName": "COSMOS 2496 (RODNIK-S 10)",
+            "hasLaunchCountry": "RUSSIA",
+            "hasMass": 1480,
+            "hasSize": 1511,
+            "hasOrbit": "orbit_norad_39761"
+          },
+          "_linked": {
+            "norad": 39761,
+            "method": "cospar",
+            "satcat_name": "COSMOS 2496 (RODNIK-S 10)",
+            "object_type": "PAY",
+            "launch_date": "2014-05-23"
+          }
+        },
+        {
+          "local_id": "orbit_norad_39762",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 115.86
+          }
+        },
+        {
+          "local_id": "obj_norad_39762",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2014-028B",
+            "hasObjectName": "COSMOS 2497 (RODNIK-S 11)",
+            "hasLaunchCountry": "RUSSIA",
+            "hasMass": 1478,
+            "hasSize": 1510,
+            "hasOrbit": "orbit_norad_39762"
+          },
+          "_linked": {
+            "norad": 39762,
+            "method": "cospar",
+            "satcat_name": "COSMOS 2497 (RODNIK-S 11)",
+            "object_type": "PAY",
+            "launch_date": "2014-05-23"
+          }
+        },
+        {
+          "local_id": "orbit_norad_39763",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 115.85
+          }
+        },
+        {
+          "local_id": "obj_norad_39763",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2014-028C",
+            "hasObjectName": "COSMOS 2498 (RODNIK-S 12)",
+            "hasLaunchCountry": "RUSSIA",
+            "hasMass": 1477,
+            "hasSize": 1509,
+            "hasOrbit": "orbit_norad_39763"
+          },
+          "_linked": {
+            "norad": 39763,
+            "method": "cospar",
+            "satcat_name": "COSMOS 2498 (RODNIK-S 12)",
+            "object_type": "PAY",
+            "launch_date": "2014-05-23"
+          }
+        },
+        {
+          "local_id": "orbit_norad_39765",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 112.25
+          }
+        },
+        {
+          "local_id": "obj_norad_39765",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2014-028E",
+            "hasObjectName": "COSMOS 2499 (RS47)",
+            "hasLaunchCountry": "RUSSIA",
+            "hasMass": 1477,
+            "hasSize": 1509,
+            "hasOrbit": "orbit_norad_39765"
+          },
+          "_linked": {
+            "norad": 39765,
+            "method": "cospar",
+            "satcat_name": "COSMOS 2499 (RS47)",
+            "object_type": "PAY",
+            "launch_date": "2014-05-23"
+          }
+        },
+        {
+          "local_id": "orbit_norad_39766",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 97.33
+          }
+        },
+        {
+          "local_id": "obj_norad_39766",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2014-029A",
+            "hasObjectName": "ALOS-2",
+            "hasLaunchCountry": "JAPAN",
+            "hasMass": 630,
+            "hasSize": 632,
+            "hasOrbit": "orbit_norad_39766"
+          },
+          "_linked": {
+            "norad": 39766,
+            "method": "cospar",
+            "satcat_name": "ALOS-2",
+            "object_type": "PAY",
+            "launch_date": "2014-05-24"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

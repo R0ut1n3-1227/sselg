@@ -1,0 +1,106 @@
+{
+  "text_id": "ssee_00079",
+  "issue": "ODQNv24i4",
+  "page": 7,
+  "split": "train",
+  "tags": [
+    "DetectionEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "Astronautics/Utah State University Conference on Small Satellites was conducted virtually at www.SmallSat.org. The theme of this year’s conference was “Space Mission Architectures: Infinite Possibilities,” and many presentations focused on the emerging problems and opportunities as individual small satellites proliferate, large constellations deploy, and launch opportunities expand, notably with simultaneous deployments of large numbers of dissimilar small satellites. The conference keynote from National Reconnaissance Office Director, Dr. Christopher Scolese, narrated the agency’s use of small satellites over the past 50 years and the special attributes that small satellites possess, including the capability to quickly deploy new technologies, lower initial costs, and having a wide experience base that now includes universities and nontraditional vendors.A total of 22 technical sessions were held, including the pre-conference workshop, complemented by 6 poster sessions with 106 posters presented. Many of the conference topics focused on recently developed or upcoming small satellite technologies,with limited discussions on the short or long-term effects of smallsats on the orbital debris environment.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 80,
+        "latency_s": 1.54
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 83,
+        "latency_s": 1.48
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 83,
+        "latency_s": 1.53
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 80,
+        "latency_s": 1.49
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00079",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

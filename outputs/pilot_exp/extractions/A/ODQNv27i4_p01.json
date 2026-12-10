@@ -1,0 +1,119 @@
+{
+  "text_id": "ODQNv27i4_p01",
+  "group": "A",
+  "extraction": {
+    "events": [
+      {
+        "local_id": "e1",
+        "class": "FragmentationEvent",
+        "slots": {
+          "hasOccurrenceTime": "2023-06-29T06:49:00Z",
+          "hasAffectedObject": "Cosmos 2143",
+          "hasGeneratedFragments": [
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "N"
+          ],
+          "hasOrbit": {
+            "hasApogeeAltitude": 1416,
+            "hasPerigeeAltitude": 1398,
+            "hasInclination": 82.6
+          }
+        },
+        "evidence_quote": "After approximately 32 years on-orbit, the spacecraft experienced a breakup at 06:49 GMT on 29 June 2023."
+      },
+      {
+        "local_id": "e2",
+        "class": "OrbitManeuverEvent",
+        "slots": {
+          "hasOccurrenceTime": "2023-08-06T02:03:00Z",
+          "hasPerformedObject": "ISS",
+          "hasManeuverType": "Predetermined Debris Avoidance Maneuver (PDAM)",
+          "hasImpactedOrbit": {
+            "hasApogeeChange": 0.73,
+            "hasPerigeeChange": 0.4
+          }
+        },
+        "evidence_quote": "The International Space Station (ISS) performed a Predetermined Debris Avoidance Maneuver (PDAM) on 06 August 2023 at 02:03 GMT to mitigate a projected high-risk conjunction with Cosmos 1408 debris."
+      },
+      {
+        "local_id": "e3",
+        "class": "OrbitManeuverEvent",
+        "slots": {
+          "hasOccurrenceTime": "2023-08-24T15:00:00Z",
+          "hasPerformedObject": "ISS",
+          "hasManeuverType": "Predetermined Debris Avoidance Maneuver (PDAM)",
+          "hasImpactedOrbit": {
+            "hasApogeeChange": -0.18,
+            "hasPerigeeChange": -1.34
+          }
+        },
+        "evidence_quote": "A second PDAM was conducted on 24 August 2023 at 15:00 GMT to avoid a high-risk conjunction with Fengyun-1C (FY-1C) debris."
+      }
+    ],
+    "entities": [
+      {
+        "local_id": "o1",
+        "class": "Satellite",
+        "slots": {
+          "hasObjectName": "Cosmos 2143"
+        }
+      },
+      {
+        "local_id": "o2",
+        "class": "Satellite",
+        "slots": {
+          "hasObjectName": "Cosmos 1408"
+        }
+      },
+      {
+        "local_id": "o3",
+        "class": "Satellite",
+        "slots": {
+          "hasObjectName": "Fengyun-1C"
+        }
+      },
+      {
+        "local_id": "o4",
+        "class": "Satellite",
+        "slots": {
+          "hasObjectName": "ISS"
+        }
+      }
+    ],
+    "causal_assertions": [
+      {
+        "local_id": "c1",
+        "class": "DirectCausalAssertion",
+        "cause": "e1",
+        "effect": "e2",
+        "slots": {
+          "hasMechanism": "The breakup of Cosmos 2143 generated space debris that posed a collision risk to other satellites, leading to the need for collision avoidance maneuvers."
+        },
+        "evidence_quote": "The breakup of Cosmos 2143 generated space debris that posed a collision risk to other satellites, leading to the need for collision avoidance maneuvers."
+      },
+      {
+        "local_id": "c2",
+        "class": "DirectCausalAssertion",
+        "cause": "e1",
+        "effect": "e3",
+        "slots": {
+          "hasMechanism": "The breakup of Cosmos 2143 generated space debris that posed a collision risk to other satellites, leading to the need for collision avoidance maneuvers."
+        },
+        "evidence_quote": "The breakup of Cosmos 2143 generated space debris that posed a collision risk to other satellites, leading to the need for collision avoidance maneuvers."
+      }
+    ]
+  },
+  "meta": {
+    "json_valid": true,
+    "finish_reason": "stop",
+    "error": null,
+    "latency_s": 21.786,
+    "prompt_tokens": 1542,
+    "completion_tokens": 999
+  },
+  "raw_output": "```json\n{\n  \"events\": [\n    {\n      \"local_id\": \"e1\",\n      \"class\": \"FragmentationEvent\",\n      \"slots\": {\n        \"hasOccurrenceTime\": \"2023-06-29T06:49:00Z\",\n        \"hasAffectedObject\": \"Cosmos 2143\",\n        \"hasGeneratedFragments\": [\"H\", \"I\", \"J\", \"K\", \"L\", \"N\"],\n        \"hasOrbit\": {\n          \"hasApogeeAltitude\": 1416,\n          \"hasPerigeeAltitude\": 1398,\n          \"hasInclination\": 82.6\n        }\n      },\n      \"evidence_quote\": \"After approximately 32 years on-orbit, the spacecraft experienced a breakup at 06:49 GMT on 29 June 2023.\"\n    },\n    {\n      \"local_id\": \"e2\",\n      \"class\": \"OrbitManeuverEvent\",\n      \"slots\": {\n        \"hasOccurrenceTime\": \"2023-08-06T02:03:00Z\",\n        \"hasPerformedObject\": \"ISS\",\n        \"hasManeuverType\": \"Predetermined Debris Avoidance Maneuver (PDAM)\",\n        \"hasImpactedOrbit\": {\n          \"hasApogeeChange\": 0.73,\n          \"hasPerigeeChange\": 0.40\n        }\n      },\n      \"evidence_quote\": \"The International Space Station (ISS) performed a Predetermined Debris Avoidance Maneuver (PDAM) on 06 August 2023 at 02:03 GMT to mitigate a projected high-risk conjunction with Cosmos 1408 debris.\"\n    },\n    {\n      \"local_id\": \"e3\",\n      \"class\": \"OrbitManeuverEvent\",\n      \"slots\": {\n        \"hasOccurrenceTime\": \"2023-08-24T15:00:00Z\",\n        \"hasPerformedObject\": \"ISS\",\n        \"hasManeuverType\": \"Predetermined Debris Avoidance Maneuver (PDAM)\",\n        \"hasImpactedOrbit\": {\n          \"hasApogeeChange\": -0.18,\n          \"hasPerigeeChange\": -1.34\n        }\n      },\n      \"evidence_quote\": \"A second PDAM was conducted on 24 August 2023 at 15:00 GMT to avoid a high-risk conjunction with Fengyun-1C (FY-1C) debris.\"\n    }\n  ],\n  \"entities\": [\n    {\n      \"local_id\": \"o1\",\n      \"class\": \"Satellite\",\n      \"slots\": {\n        \"hasObjectName\": \"Cosmos 2143\"\n      }\n    },\n    {\n      \"local_id\": \"o2\",\n      \"class\": \"Satellite\",\n      \"slots\": {\n        \"hasObjectName\": \"Cosmos 1408\"\n      }\n    },\n    {\n      \"local_id\": \"o3\",\n      \"class\": \"Satellite\",\n      \"slots\": {\n        \"hasObjectName\": \"Fengyun-1C\"\n      }\n    },\n    {\n      \"local_id\": \"o4\",\n      \"class\": \"Satellite\",\n      \"slots\": {\n        \"hasObjectName\": \"ISS\"\n      }\n    }\n  ],\n  \"causal_assertions\": [\n    {\n      \"local_id\": \"c1\",\n      \"class\": \"DirectCausalAssertion\",\n      \"cause\": \"e1\",\n      \"effect\": \"e2\",\n      \"slots\": {\n        \"hasMechanism\": \"The breakup of Cosmos 2143 generated space debris that posed a collision risk to other satellites, leading to the need for collision avoidance maneuvers.\"\n      },\n      \"evidence_quote\": \"The breakup of Cosmos 2143 generated space debris that posed a collision risk to other satellites, leading to the need for collision avoidance maneuvers.\"\n    },\n    {\n      \"local_id\": \"c2\",\n      \"class\": \"DirectCausalAssertion\",\n      \"cause\": \"e1\",\n      \"effect\": \"e3\",\n      \"slots\": {\n        \"hasMechanism\": \"The breakup of Cosmos 2143 generated space debris that posed a collision risk to other satellites, leading to the need for collision avoidance maneuvers.\"\n      },\n      \"evidence_quote\": \"The breakup of Cosmos 2143 generated space debris that posed a collision risk to other satellites, leading to the need for collision avoidance maneuvers.\"\n    }\n  ]\n}\n```"
+}

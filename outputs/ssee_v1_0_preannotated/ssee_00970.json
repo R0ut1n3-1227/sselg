@@ -1,0 +1,134 @@
+{
+  "text_id": "ssee_00970",
+  "issue": "ODQNv24i2",
+  "page": 6,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "TrackingEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "study the susceptibility of FRPs to fire damage [4-5]. However, the heat flux of a natural decay reentry can be an order of magnitude greater. The in situ, strength-retention test investigated the strength of the material at the elevated temperature of reentry. Similar tests also have been done at lower heat fluxes to study the effect of fire on structural composites [6]. In the current test, we exposed the same size coupons to a constant 4-point bending load, diagrammed in Figure 4, during plasma exposure, and measured (1) the time to mechanical failure and (2) the change in centerline deflection under load as a function of plasma exposure time.To apply the 4-point load, a new upper jaw was installed in the sample holder pictured in Figure 1 with jaws offset from the lower jaws by 14 mm.To keep the upper jaws from overheating due to increased proximity to the plasma, the jaws were encased in LI-2200 insulating tile material. The counterweight ensured a constant load throughout the travel distance of the lower jaw. During the test, the stagnation point and backside temperatures were monitored with infrared thermometry, and a video camera monitored the deflection of the sample under load. After the test, image processing was used to measure the deflection of the sample between the two inner load points of the 4-point bend jig. Accurate char rate, thermal properties, and thermogravimetric data for the materials tested will aid in development of a charring/ablation model for structural composites to replace the melting/shredding assumption currently used. Measured strengths during and after peak heating of the material will help develop a reentry breakup model to more accurately reflect the mechanical behavior of structural materials during destructive reentry. The addition of these models will greatly improve the accuracy of the reentry risk analysis tools maintained by the ODPO. References",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 7,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 85,
+        "latency_s": 1.55
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 77,
+        "latency_s": 1.45
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 57,
+        "latency_s": 1.07
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 59,
+        "latency_s": 1.1
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 77,
+        "latency_s": 1.41
+      },
+      {
+        "chunk": 5,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 73,
+        "latency_s": 1.29
+      },
+      {
+        "chunk": 6,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 74,
+        "latency_s": 1.4
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00970",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

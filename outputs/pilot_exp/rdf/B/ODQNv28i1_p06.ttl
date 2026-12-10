@@ -1,0 +1,12 @@
+@prefix tc: <https://w3id.org/tc-sssao#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv28i1_p06/debri_sat> a tc:SpaceDebris ;
+    tc:hasObjectID "56 kg class spacecraft"^^xsd:string ;
+    tc:hasObjectName "DebriSat"^^xsd:string ;
+    tc:hasOperatorName "ODPO, Space Force Space Systems Command, The Aerospace Corporation, University of Florida (UF), Air Force Arnold Engineering Development Complex (AEDC)"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv28i1_p06/omc> a tc:Orbit ;
+    tc:hasObjectName "Orbital Debris Characterization Facility (OMC)"^^xsd:string ;
+    tc:hasOperatorName "NASA"^^xsd:string .
+

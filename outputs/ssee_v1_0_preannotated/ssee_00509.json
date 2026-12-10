@@ -1,0 +1,123 @@
+{
+  "text_id": "ssee_00509",
+  "issue": "ODQNv22i4",
+  "page": 3,
+  "split": "train",
+  "tags": [
+    "TrackingEvent"
+  ],
+  "text": "The simulations of this numerical study are similar to those described by Carrasquilla and Miller [10] where metallic, ellipsoidal projectiles impacting an all-aluminum, doublewall shield were considered. Similar to Ref. 10, these simulations have been performed using the multi-dimensional, nonlinear, structural-dynamics suite of codes called CTH [11]. The simulations use a three-dimensional, rectangular mesh with a minimum cubic cell-size of 0.15 mm in the vicinity of the impact. All together the simulation space extends to a minimum of 6 cm from the impact location. In time, the simulations are performed to at least 35 μs elapsed time after impact. If structural elements continue to evolve in timelapsed evaluation, simulations are extended until the movement is less than a meter per second. An illustration of a pair of representative simulations is shown in Fig 2. In this graphic, logarithmic density contours of the mid-plane of the simulation space are shown. The density contours range over five decades from 10-4 g/ cm3 to 10 g/cm3 ; although, in the simulations the material is tracked until 10-5 g/cm3 . In Fig. 2a the simulation of an impact of a rightcircular cylinder with a diameter of 8.8 mm and length of 0.275 mm (L/D ratio of 1:32) is shown. For this impact simulation, the central-axis of the cylinder is aligned with the velocity vector for a 7 km/s impact into the surface-normal of the shield.In Fig.2b,this graphic shows a simulation of an equivalent impact condition and diameter, but in this simulation the length of the right-circular cylinder is 0.55 mm (i.e., twice as long and as massive, an L/D of 1:16).",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 6,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 76,
+        "latency_s": 1.37
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 66,
+        "latency_s": 1.18
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 69,
+        "latency_s": 1.28
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 70,
+        "latency_s": 1.3
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 143,
+        "latency_s": 2.61
+      },
+      {
+        "chunk": 5,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 75,
+        "latency_s": 1.4
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00509",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

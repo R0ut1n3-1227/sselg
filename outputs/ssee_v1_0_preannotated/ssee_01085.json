@@ -1,0 +1,267 @@
+{
+  "text_id": "ssee_01085",
+  "issue": "ODQNv19i1",
+  "page": 8,
+  "split": "dev",
+  "tags": [
+    "OrbitManeuverEvent"
+  ],
+  "text": "Errata for ODQN \"International Space Missions\" The ODQN 18-4 noted that there was one cataloged debris object associated with the International Designator 2013-076 (ODQN, vol. 18, issue 4, October 2014, p. 12). This object has been identified as Cosmos 2491, International Designator 2013-076E, SSN #39497. According to the Radio Amateur Satellite Corporation, AMSAT, it has activated an amateur radio payload, Radio Sputnik (RS) 46. An evidently similar spacecraft, International Designator 2014-028E, SSN #39765 (“OBJECT E” – see ODQN, vol. 18, issue 3, July 2014, p. 8) has been identified as Cosmos 2499; it also has activated an amateur radio payload, RS-47, after drawing considerable interest due to its demonstrated maneuver capability.",
+  "link_details": [
+    {
+      "mention": "2013-076E",
+      "old_id": "c0_o1",
+      "method": "cospar",
+      "norad": 39497,
+      "cospar": "2013-076E",
+      "class": "SpaceObject→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=115.8min",
+      "global_id": "obj_norad_39497"
+    },
+    {
+      "mention": "Radio Sputnik (RS) 46",
+      "old_id": "c1_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "2014-028E",
+      "old_id": "c2_o1",
+      "method": "cospar",
+      "norad": 39765,
+      "cospar": "2014-028E",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=112.25min",
+      "global_id": "obj_norad_39765"
+    },
+    {
+      "mention": "(清理未引用占位轨道 ×1)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 357,
+        "latency_s": 6.31
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 165,
+        "latency_s": 2.91
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 350,
+        "latency_s": 6.25
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 0,
+      "tok": 162,
+      "latency_s": 3.0
+    }
+  },
+  "repair": {
+    "text_id": "ssee_01085",
+    "b_v1": {
+      "triples": 43,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 1,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_01085/c1_o1",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:Payload": 3,
+        "coercion_failure": 2,
+        "coercion_failure:hasSize": 1,
+        "coercion_failure:hasMass": 1,
+        "event_typed:DetectionEvent": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_l1": {
+      "triples": 44,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:Payload": 3,
+        "coercion_failure": 2,
+        "coercion_failure:hasSize": 1,
+        "coercion_failure:hasMass": 1,
+        "event_typed:DetectionEvent": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_full": {
+      "triples": 44,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:Payload": 3,
+        "coercion_failure": 2,
+        "coercion_failure:hasSize": 1,
+        "coercion_failure:hasMass": 1,
+        "event_typed:DetectionEvent": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 2
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 R16 补轨道链接: c1_o1→orbit_norad_39497"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "affectsObject": "obj_norad_39497",
+            "hasOccurrenceTime": "2014-10-01T00:00:00Z"
+          },
+          "evidence_quote": "This object has been identified as Cosmos 2491, International Designator 2013-076E, SSN #39497."
+        },
+        {
+          "local_id": "c2_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "obj_norad_39765",
+            "hasManeuverType": "maneuver capability",
+            "affectsObject": "obj_norad_39765",
+            "hasOccurrenceTime": "2014-07-01T00:00:00Z",
+            "hasStartTime": "2014-07-01T00:00:00Z",
+            "hasEndTime": "2014-07-01T00:00:00Z",
+            "occursInOrbit": "obj_norad_39765"
+          },
+          "evidence_quote": "it also has activated an amateur radio payload, RS-47, after drawing considerable interest due to its demonstrated maneuver capability."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_39497",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 115.8
+          }
+        },
+        {
+          "local_id": "obj_norad_39497",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2013-076E",
+            "hasObjectName": "COSMOS 2491 (RS46)",
+            "hasOperatorName": "",
+            "hasOrbit": "orbit_norad_39497"
+          },
+          "_linked": {
+            "norad": 39497,
+            "method": "cospar",
+            "satcat_name": "COSMOS 2491 (RS46)",
+            "object_type": "PAY",
+            "launch_date": "2013-12-25"
+          }
+        },
+        {
+          "local_id": "c1_o1",
+          "class": "Payload",
+          "slots": {
+            "hasObjectName": "Radio Sputnik (RS) 46",
+            "hasOperatorName": "AMSAT",
+            "hasOrbit": "orbit_norad_39497"
+          }
+        },
+        {
+          "local_id": "orbit_norad_39765",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 112.25
+          }
+        },
+        {
+          "local_id": "obj_norad_39765",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2014-028E",
+            "hasObjectName": "COSMOS 2499 (RS47)",
+            "hasOperatorName": "未提供",
+            "hasOrbit": "orbit_norad_39765",
+            "hasSize": "未提供",
+            "hasMass": "未提供"
+          },
+          "_linked": {
+            "norad": 39765,
+            "method": "cospar",
+            "satcat_name": "COSMOS 2499 (RS47)",
+            "object_type": "PAY",
+            "launch_date": "2014-05-23"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "text_id": "ssee_01073",
+  "issue": "ODQNv22i1",
+  "page": 6,
+  "split": "train",
+  "tags": [
+    "OrbitManeuverEvent",
+    "DetectionEvent",
+    "ResponseMeasure"
+  ],
+  "text": "The baseline population in this study depicts a future environment without the introduction of cluster deployments of CubeSats [1]. Actual historical launches and evolution from 1957 through 2014 are simulated as the initial condition for future traffic projection, which runs for 200 years starting in 2015. Future launches repeat the historical launch traffic cycle from 2007 to 2014 inclusive. The rate of future explosions is set to zero, assuming 100% passivation in the future projection, and the mission lifetime for payloads is set at 8 years. A specified percentage of spacecraft and rocket bodies are repositioned in decay orbits following PMD maneuvers, where they will re-enter the atmosphere within 25 years. The baseline population is projected using two PMD success rates of 60% and 90%. Each simulation includes 100 Monte Carlo runs to ensure a thorough statistical sampling of the future environment.",
+  "link_details": [
+    {
+      "mention": "spacecraft_or_rocket_body",
+      "old_id": "c1_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 83,
+        "latency_s": 1.49
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 648,
+        "latency_s": 11.69
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 50,
+        "latency_s": 0.99
+      }
+    ],
+    "stage2": {
+      "json_valid": false,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 0,
+      "tok": 503,
+      "latency_s": 9.13
+    }
+  },
+  "repair": {
+    "text_id": "ssee_01073",
+    "b_v1": {
+      "triples": 40,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "overlapsWithEvent": 2
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "event_typed:DebrisRiskEvent": 1,
+        "provenance:ObservationData": 2,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 40,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "overlapsWithEvent": 2
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "event_typed:DebrisRiskEvent": 1,
+        "provenance:ObservationData": 2,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "c_full": {
+      "triples": 40,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "overlapsWithEvent": 2
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "event_typed:DebrisRiskEvent": 1,
+        "provenance:ObservationData": 2,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 重复ID重命名: c1_o1(Orbit) → c1_o1_x1"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c1_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "c1_o1",
+            "hasManeuverType": "PMD",
+            "affectsObject": "c1_o1",
+            "hasEndTime": "2047-12-31T23:59:59Z",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z",
+            "hasStartTime": "2023-01-01T00:00:00Z",
+            "involvesObject": "c1_o1",
+            "occursInOrbit": "c1_o1"
+          },
+          "evidence_quote": "A specified percentage of spacecraft and rocket bodies are repositioned in decay orbits following PMD maneuvers, where they will re-enter the atmosphere within 25 years."
+        },
+        {
+          "local_id": "c1_e2",
+          "class": "DebrisRiskEvent",
+          "slots": {
+            "affectsObject": "c1_o1",
+            "hasEndTime": "2047-12-31T23:59:59Z",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z",
+            "hasStartTime": "2023-01-01T00:00:00Z",
+            "involvesObject": "c1_o1",
+            "occursInOrbit": "c1_o1"
+          },
+          "evidence_quote": "The baseline population is projected using two PMD success rates of 60% and 90%"
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c1_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasMass": 1000,
+            "hasObjectID": "spacecraft_or_rocket_body",
+            "hasOperatorName": "unknown",
+            "hasOrbit": "c1_o1_x1",
+            "hasSize": 10
+          }
+        },
+        {
+          "local_id": "c1_o1_x1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "decay orbit"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

@@ -1,0 +1,30 @@
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix tc: <https://w3id.org/tc-sssao#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv27i4_p05/e1> a tc:FragmentationEvent ;
+    tc:affectsObject <https://w3id.org/tc-sssao/inst/ODQNv27i4_p05/o1> ;
+    tc:detectedFromData <https://w3id.org/tc-sssao/inst/ODQNv27i4_p05/data_e1> ;
+    tc:hasEndTime "2021-11-15T00:00:00+00:00"^^xsd:dateTime ;
+    tc:hasEventID "C1408 ASAT test"^^xsd:string ;
+    tc:hasOccurrenceTime "2021-11-15T00:00:00+00:00"^^xsd:dateTime ;
+    tc:hasStartTime "2021-11-15T00:00:00+00:00"^^xsd:dateTime ;
+    tc:involvesObject <https://w3id.org/tc-sssao/inst/ODQNv27i4_p05/o1> ;
+    tc:occursInOrbit <https://w3id.org/tc-sssao/inst/ODQNv27i4_p05/o2> ;
+    tc:supportedByData <https://w3id.org/tc-sssao/inst/ODQNv27i4_p05/data_e1> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv27i4_p05/o2> a tc:Orbit ;
+    tc:hasObjectID "sun_synchronous_orbit"^^xsd:string ;
+    tc:hasObjectName "Sun-synchronous orbit"^^xsd:string ;
+    tc:hasOperatorName "NASA"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv27i4_p05/data_e1> a tc:ObservationData ;
+    rdfs:comment "On 15 November 2021, the C1408 ASAT test generated at least 1500 debris fragments trackable by the SSN as well as many smaller debris fragments."^^xsd:string ;
+    tc:hasDataID "ODQNv27i4_p05/e1/provenance"^^xsd:string ;
+    tc:hasDataSource "ODQNv27i4_p05"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv27i4_p05/o1> a tc:RocketBody ;
+    tc:hasObjectID "C1408"^^xsd:string ;
+    tc:hasObjectName "C1408"^^xsd:string ;
+    tc:hasOperatorName "Unknown"^^xsd:string .
+

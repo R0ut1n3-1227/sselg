@@ -1,0 +1,122 @@
+{
+  "text_id": "ODQNv29i2_p01",
+  "extraction": {
+    "events": [
+      {
+        "local_id": "e1",
+        "class": "OrbitManeuverEvent",
+        "slots": {
+          "changesOrbit": "o1",
+          "hasManeuverType": "Pre-planned Debris Avoidance Maneuver (PDAM)",
+          "occursInOrbit": "o1",
+          "hasOccurrenceTime": "2024-11-19T03:24:00Z",
+          "hasStartTime": "2024-11-19T03:24:00Z",
+          "hasEndTime": "2024-11-19T03:24:00Z",
+          "involvesObject": "o1",
+          "affectsObject": "o1"
+        },
+        "evidence_quote": "The International Space Station (ISS) conducted two Pre-planned Debris Avoidance Maneuvers (PDAMs) to mitigate high-risk conjunctions with two different fragmentation debris in November 2024. The first PDAM took place at 3:24 GMT on 19 November 2024."
+      },
+      {
+        "local_id": "e2",
+        "class": "OrbitManeuverEvent",
+        "slots": {
+          "changesOrbit": "o1",
+          "hasManeuverType": "Pre-planned Debris Avoidance Maneuver (PDAM)",
+          "occursInOrbit": "o1",
+          "hasOccurrenceTime": "2024-11-25T03:30:00Z",
+          "hasStartTime": "2024-11-25T03:30:00Z",
+          "hasEndTime": "2024-11-25T03:30:00Z",
+          "involvesObject": "o1",
+          "affectsObject": "o1"
+        },
+        "evidence_quote": "Less than a week later, at 3:30 GMT on 25 November 2024, the ISS conducted another PDAM."
+      }
+    ],
+    "entities": [
+      {
+        "local_id": "o1",
+        "class": "SpaceObject",
+        "slots": {
+          "hasObjectName": "International Space Station (ISS)",
+          "hasOrbit": "o1_orbit"
+        }
+      },
+      {
+        "local_id": "o1_orbit",
+        "class": "Orbit",
+        "slots": {
+          "hasOrbitType": "LEO"
+        }
+      },
+      {
+        "local_id": "d1",
+        "class": "SpaceDebris",
+        "slots": {
+          "hasObjectName": "Fragment generated from the accidental explosion of a Defense Meteorological Satellite Program (DMSP) 5D-2 F13 spacecraft in 2015",
+          "hasObjectID": "1995-015FU",
+          "hasOperatorName": "U.S.",
+          "hasOrbit": "d1_orbit"
+        }
+      },
+      {
+        "local_id": "d1_orbit",
+        "class": "Orbit",
+        "slots": {
+          "hasOrbitType": "LEO"
+        }
+      },
+      {
+        "local_id": "d2",
+        "class": "SpaceDebris",
+        "slots": {
+          "hasObjectName": "Fragment generated from the Fengyun-1C (FY-1C) anti-satellite test conducted by China in 2007",
+          "hasObjectID": "1999-025AEN",
+          "hasOperatorName": "China",
+          "hasOrbit": "d2_orbit"
+        }
+      },
+      {
+        "local_id": "d2_orbit",
+        "class": "Orbit",
+        "slots": {
+          "hasOrbitType": "LEO"
+        }
+      }
+    ],
+    "causal_assertions": [
+      {
+        "local_id": "c1",
+        "class": "DirectCausalAssertion",
+        "cause": "e1",
+        "effect": "e2",
+        "slots": {
+          "hasCausalMechanism": "The second PDAM was conducted due to the detection of another high-risk conjunction with a different fragment.",
+          "hasCausalConfidence": 0.9
+        },
+        "evidence_quote": "Less than a week later, at 3:30 GMT on 25 November 2024, the ISS conducted another PDAM. The target this time was a different fragment (International Designator 1999-025AEN, U.S. Satellite Catalog Number 30423), which was generated from the Fengyun-1C (FY-1C) anti-satellite test conducted by China in 2007 (ODQN, vol. 11, issue 2, April 2007, pp. 2-3)."
+      }
+    ]
+  },
+  "meta": {
+    "n_chunks": 1,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "tok": 881,
+        "latency_s": 20.29
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 1,
+      "tok": 239,
+      "latency_s": 5.53
+    }
+  }
+}

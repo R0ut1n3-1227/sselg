@@ -1,0 +1,321 @@
+{
+  "text_id": "ssee_00256",
+  "issue": "ODQNv27i2",
+  "page": 1,
+  "split": "dev",
+  "tags": [
+    "FragmentationEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "The first breakup of calendar year 2023 occurred on 04 January 2023 at 03:57 GMT when the Cosmos 2499 spacecraft suffered its second known breakup event after more than 8 years on orbit, and 1.2 years after the 23 October 2021 event (ODQN vol. 26, issue 1, March 2022, p. 7). The vehicle (International Designator 2014-028E, U.S. Satellite Catalog Number 39765) had an orbital apogee and perigee altitude of 1537 km and 1163 km, respectively, with an inclination of 82.45°. In addition to the parent body, 20 fragments (piece tags AD-AY, corresponding to Catalog Numbers 55717 to 55736) have entered the catalog. A Gabbard plot of this debris cloud is presented in the figure. Readers are referred to a prior ODQN news article for a description of Cosmos 2491-class vehicles, of which Cosmos 2499 is a member (ODQN vol. 24, issue 1, February 2020, p. 3). As noted in that article, vehicles of this class, predicated upon their observed orbital behavior, likely feature multiple stored energy elements that may have initiated or contributed to the breakup process.",
+  "link_details": [
+    {
+      "mention": "2014-028E",
+      "old_id": "c0_o1",
+      "method": "cospar",
+      "norad": 39765,
+      "cospar": "2014-028E",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=112.25min",
+      "global_id": "obj_norad_39765"
+    },
+    {
+      "mention": "39765",
+      "old_id": "c1_o1",
+      "method": "norad",
+      "norad": 39765,
+      "merged_into": "obj_norad_39765"
+    },
+    {
+      "mention": "Cosmos 2499",
+      "old_id": "c2_o1",
+      "method": "name",
+      "norad": 39765,
+      "merged_into": "obj_norad_39765"
+    },
+    {
+      "mention": "c3_o1",
+      "old_id": "c3_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "(清理未引用占位轨道 ×1)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 384,
+        "latency_s": 6.98
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 369,
+        "latency_s": 7.09
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 540,
+        "latency_s": 9.3
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 317,
+        "latency_s": 5.38
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 2,
+      "tok": 516,
+      "latency_s": 9.55
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00256",
+    "b_v1": {
+      "triples": 75,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 2,
+      "violations_by_shape": {
+        "CauseBeforeEffectShape": 1,
+        "MultiCauseMinShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "CauseBeforeEffectShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00256/c0_e1",
+          "message": "原因事件的发生时间晚于结果事件",
+          "path": null,
+          "value": "https://w3id.org/tc-sssao/inst/ssee_00256/c0_e1",
+          "severity": "Violation"
+        },
+        {
+          "shape": "MultiCauseMinShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00256/c2",
+          "message": "MultiCauseAssertion 至少需要两个 hasCause",
+          "path": "hasCause",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1,
+        "causesEvent": 2
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 3,
+        "entity_typed:SpaceObject": 1,
+        "event_typed:FragmentationEvent": 2,
+        "event_typed:DetectionEvent": 1,
+        "coercion_failure": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "provenance:ObservationData": 3,
+        "causal_typed:DirectCausalAssertion": 1,
+        "causal_typed:MultiCauseAssertion": 1
+      }
+    },
+    "c_l1": {
+      "triples": 65,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1,
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 3,
+        "entity_typed:SpaceObject": 1,
+        "event_typed:FragmentationEvent": 2,
+        "event_typed:DetectionEvent": 1,
+        "coercion_failure": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "provenance:ObservationData": 3,
+        "causal_typed:DirectCausalAssertion": 1
+      }
+    },
+    "c_full": {
+      "triples": 65,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1,
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 3,
+        "entity_typed:SpaceObject": 1,
+        "event_typed:FragmentationEvent": 2,
+        "event_typed:DetectionEvent": 1,
+        "coercion_failure": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "provenance:ObservationData": 3,
+        "causal_typed:DirectCausalAssertion": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 因果证据无机制词支撑删除: c1 quote='The first breakup of calendar year 2023 occurred on 04 Janua'",
+      "L1 MultiCause单因降级Direct: c2"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_39765",
+            "hasEndTime": "2023-01-04T03:57:00Z",
+            "hasEventID": "Cosmos 2499 第二次解体事件",
+            "hasOccurrenceTime": "2023-01-04T03:57:00Z",
+            "hasStartTime": "2023-01-04T03:57:00Z",
+            "involvesObject": "obj_norad_39765",
+            "occursInOrbit": "c0_o2"
+          },
+          "evidence_quote": "The first breakup of calendar year 2023 occurred on 04 January 2023 at 03:57 GMT when the Cosmos 2499 spacecraft suffered its second known breakup event after more than 8 years on orbit, and 1.2 years after the 23 October 2021 event."
+        },
+        {
+          "local_id": "c2_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "affectsObject": "obj_norad_39765",
+            "hasEndTime": "2020-02-01T00:00:00Z",
+            "hasEventID": "DE-2020-02-01",
+            "hasOccurrenceTime": "2020-02-01T00:00:00Z",
+            "hasStartTime": "2020-02-01T00:00:00Z",
+            "involvesObject": "obj_norad_39765",
+            "occursInOrbit": "c2_o2"
+          },
+          "evidence_quote": "20 fragments (piece tags AD-AY, corresponding to Catalog Numbers 55717 to 55736) have entered the catalog."
+        },
+        {
+          "local_id": "c3_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c3_o1",
+            "hasOccurrenceTime": "unknown",
+            "involvesObject": "c3_o1",
+            "occursInOrbit": "c3_o_orbit"
+          },
+          "evidence_quote": "vehicles of this class, predicated upon their observed orbital behavior, likely feature multiple stored energy elements that may have initiated or contributed to the breakup process."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_39765",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 112.25
+          }
+        },
+        {
+          "local_id": "obj_norad_39765",
+          "class": "Payload",
+          "slots": {
+            "hasLaunchCountry": "U.S.",
+            "hasObjectID": "2014-028E",
+            "hasObjectName": "COSMOS 2499 (RS47)",
+            "hasOrbit": "orbit_norad_39765"
+          },
+          "_linked": {
+            "norad": 39765,
+            "method": "cospar",
+            "satcat_name": "COSMOS 2499 (RS47)",
+            "object_type": "PAY",
+            "launch_date": "2014-05-23"
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c2_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c3_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasOrbit": "c3_o_orbit"
+          }
+        },
+        {
+          "local_id": "c3_o_orbit",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "unknown"
+          }
+        }
+      ],
+      "causal_assertions": [
+        {
+          "local_id": "c2",
+          "class": "DirectCausalAssertion",
+          "cause": "c0_e1",
+          "effect": "c3_e1",
+          "slots": {
+            "hasCausalMechanism": "The fragmentation event of Cosmos 2499 spacecraft, along with other stored energy elements, likely contributed to the initiation or contribution to the breakup process.",
+            "hasCausalConfidence": 0.8
+          },
+          "evidence_quote": "vehicles of this class, predicated upon their observed orbital behavior, likely feature multiple stored energy elements that may have initiated or contributed to the breakup process."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,15 @@
+@prefix tc: <https://w3id.org/tc-sssao#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv27i4_p10/o1> a tc:Orbit ;
+    tc:hasObjectName "Low Earth orbit (LEO)"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv27i4_p10/o2> a tc:Orbit ;
+    tc:hasObjectName "Medium Earth orbit (MEO)"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv27i4_p10/o3> a tc:Orbit ;
+    tc:hasObjectName "Geosynchronous orbit (GEO)"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv27i4_p10/o4> a tc:Orbit ;
+    tc:hasObjectName "Super-GEO"^^xsd:string .
+

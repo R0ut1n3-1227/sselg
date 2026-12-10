@@ -1,0 +1,196 @@
+{
+  "text_id": "ssee_00762",
+  "issue": "ODQNv21i2",
+  "page": 6,
+  "split": "train",
+  "tags": [
+    "DetectionEvent",
+    "ResponseMeasure"
+  ],
+  "text": "In this fictional example, Humphrey and Lauren’s passive drag enhancement device is a thin, aluminized Mylar sheet, which has been sized in thickness to endure atomic oxygen erosion over the PMD lifetime. As the sheet is mechanically stiffened it is not subject to small particle penetrations as a balloon would be, so no further analysis is conducted in DAS with regard to the device itself. However, the mission remains subject to the requirement that the probability of PMD device failure be less than 0.01, and the analyst uses the “Requirements Assessments”/ Requirement 4.5-2 – Probability of Damage from Small Objects module to evaluate the probability of a disabling impact and penetration on the device deployment electronics. The module allows the user to define orientation (randomly tumbling, fixed orientation, or gravity-gradient stabilized), the critical surface area (5-cm square yielding an area of 0.0025 m2 in this example), and the surface’s areal density, defined as the product of material mass density and surface thickness. After several unsuccessful trials involving thin aluminum plates, the analyst switches the electronics radiator’s material to steel. Trial and error results in a thickness of 85 mil/2.16 mm being found sufficient to reduce the probability of penetration/PMD failure over the 3-year operational orbit to 0.009349. This thickness (and attendant mass) could be reduced by removing the PMD deployment electronics from the inner surface of the radiator (a monolithic shield) to an electronics box a small distance behind the radiator—in this geometry, the radiator would act as a Whipple shield for the PMD electronics box. The DAS module can simulate this geometry.",
+  "link_details": [
+    {
+      "mention": "device deployment electronics",
+      "old_id": "c2_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 8,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 73,
+        "latency_s": 1.33
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 55,
+        "latency_s": 0.97
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 365,
+        "latency_s": 6.39
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 76,
+        "latency_s": 1.38
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 70,
+        "latency_s": 1.28
+      },
+      {
+        "chunk": 5,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 66,
+        "latency_s": 1.4
+      },
+      {
+        "chunk": 6,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 69,
+        "latency_s": 1.3
+      },
+      {
+        "chunk": 7,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 69,
+        "latency_s": 1.28
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00762",
+    "b_v1": {
+      "triples": 18,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Satellite": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DebrisRiskEvent": 1,
+        "provenance:ObservationData": 1,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 18,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Satellite": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DebrisRiskEvent": 1,
+        "provenance:ObservationData": 1,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "c_full": {
+      "triples": 18,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Satellite": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DebrisRiskEvent": 1,
+        "provenance:ObservationData": 1,
+        "provenance:AssessmentData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c2_e1",
+          "class": "DebrisRiskEvent",
+          "slots": {
+            "involvesObject": "c2_o1",
+            "occursInOrbit": "c2_o2",
+            "hasOccurrenceTime": "",
+            "hasStartTime": "",
+            "hasEndTime": ""
+          },
+          "evidence_quote": "the analyst uses the “Requirements Assessments”/ Requirement 4.5-2 – Probability of Damage from Small Objects module to evaluate the probability of a disabling impact and penetration on the device deployment electronics."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c2_o1",
+          "class": "Satellite",
+          "slots": {
+            "hasObjectName": "device deployment electronics",
+            "hasOrbit": "c2_o2"
+          }
+        },
+        {
+          "local_id": "c2_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

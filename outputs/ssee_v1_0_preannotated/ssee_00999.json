@@ -1,0 +1,202 @@
+{
+  "text_id": "ssee_00999",
+  "issue": "ODQNv19i4",
+  "page": 1,
+  "split": "test",
+  "tags": [
+    "OrbitManeuverEvent",
+    "ApproachEvent",
+    "ResponseMeasure"
+  ],
+  "text": "Due to the high drag profile, the debris was not a concern until less than 8 hours prior to the time of closest approach. The probability of collision exceeded the red threshold for a maneuver before theinitiationof thepre-determined avoidance maneuver (PDAM) on 26 July at 03:48 GMT, as shown in Fig. 1. The 0.5 m/s maneuver was executed using thrusters from the Progress 58P visiting vehicle.",
+  "link_details": [
+    {
+      "mention": "Progress 58P",
+      "old_id": "o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "debris",
+      "old_id": "o2",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 1,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 616,
+        "latency_s": 10.75
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 1,
+      "tok": 148,
+      "latency_s": 2.81
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00999",
+    "b_v1": {
+      "triples": 56,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 2,
+        "entity_typed:Orbit": 1,
+        "event_typed:CollisionRiskEvent": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 2,
+        "provenance:AssessmentData": 1,
+        "causal_typed:InhibitingCausalAssertion": 1
+      }
+    },
+    "c_l1": {
+      "triples": 54,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 2,
+        "entity_typed:Orbit": 1,
+        "event_typed:CollisionRiskEvent": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 2,
+        "provenance:AssessmentData": 1,
+        "causal_typed:InhibitingCausalAssertion": 1
+      }
+    },
+    "c_full": {
+      "triples": 54,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 2,
+        "entity_typed:Orbit": 1,
+        "event_typed:CollisionRiskEvent": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 2,
+        "provenance:AssessmentData": 1,
+        "causal_typed:InhibitingCausalAssertion": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 数值无原文出处删除: e1.hasCollisionProbability=1.0",
+      "L1 数值无原文出处删除: e1.hasPredictedMissDistance=0.0"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "e1",
+          "class": "CollisionRiskEvent",
+          "slots": {
+            "hasEncounterID": "PDAM",
+            "hasPrimaryObject": "o1",
+            "hasSecondaryObject": "o2",
+            "hasSpatialRelationship": "close approach",
+            "occursInOrbit": "o_orbit",
+            "hasOccurrenceTime": "2023-07-26T03:48:00Z",
+            "hasStartTime": "2023-07-26T03:48:00Z",
+            "hasEndTime": "2023-07-26T03:48:00Z",
+            "involvesObject": [
+              "o1",
+              "o2"
+            ]
+          },
+          "evidence_quote": "The probability of collision exceeded the red threshold for a maneuver before the initiation of the pre-determined avoidance maneuver (PDAM) on 26 July at 03:48 GMT"
+        },
+        {
+          "local_id": "e2",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "o_orbit",
+            "hasManeuverType": "avoidance maneuver",
+            "occursInOrbit": "o_orbit",
+            "hasOccurrenceTime": "2023-07-26T03:48:00Z",
+            "hasStartTime": "2023-07-26T03:48:00Z",
+            "hasEndTime": "2023-07-26T03:48:00Z",
+            "involvesObject": "o1",
+            "affectsObject": "o1"
+          },
+          "evidence_quote": "The 0.5 m/s maneuver was executed using thrusters from the Progress 58P visiting vehicle."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "Progress 58P",
+            "hasOrbit": "o_orbit"
+          }
+        },
+        {
+          "local_id": "o2",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "debris",
+            "hasOrbit": "o_orbit"
+          }
+        },
+        {
+          "local_id": "o_orbit",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": [
+        {
+          "local_id": "c1",
+          "class": "InhibitingCausalAssertion",
+          "cause": "e1",
+          "effect": "e2",
+          "slots": {
+            "hasCausalMechanism": "The probability of collision exceeding the red threshold triggered the pre-determined avoidance maneuver.",
+            "hasCausalConfidence": 0.9
+          },
+          "evidence_quote": "The probability of collision exceeded the red threshold for a maneuver before the initiation of the pre-determined avoidance maneuver (PDAM) on 26 July at 03:48"
+        }
+      ]
+    }
+  }
+}

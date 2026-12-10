@@ -1,0 +1,201 @@
+{
+  "text_id": "ssee_00923",
+  "issue": "ODQNv29i1",
+  "page": 1,
+  "split": "test",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent"
+  ],
+  "text": "The second breakup was associated with Intelsat 33E (International Designator 2016-053B, U.S. Satellite Catalog Number 41748) in geosynchronous orbit (GEO) at approximately 04:30 UTC on 19 October 2024. At the time of the breakup, the apogee and perigee altitudes of Intelsat 33E were 35,797 km and 35,773 km, respectively, with an inclination of 0.037 degree. Intelsat 33E was launched in 2016 and was still operational when the breakup occurred. The S4S had cataloged 18 fragments from the breakup as of 13 January 2025. ♦",
+  "link_details": [
+    {
+      "mention": "2016-053B",
+      "old_id": "c0_o1",
+      "method": "cospar",
+      "norad": 41748,
+      "cospar": "2016-053B",
+      "class": "Satellite→Payload",
+      "orbit": "GEO/EarthOrbit/T=1436.36min",
+      "global_id": "obj_norad_41748"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 389,
+        "latency_s": 7.62
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 438,
+        "latency_s": 7.75
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 0,
+      "tok": 136,
+      "latency_s": 2.68
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00923",
+    "b_v1": {
+      "triples": 41,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:EarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 2,
+        "event_typed:FragmentationEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_l1": {
+      "triples": 41,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:EarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 2,
+        "event_typed:FragmentationEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_full": {
+      "triples": 41,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:EarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 2,
+        "event_typed:FragmentationEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_41748",
+            "hasEndTime": "2024-10-19T04:30:00Z",
+            "hasEventID": "2016-053B",
+            "hasOccurrenceTime": "2024-10-19T04:30:00Z",
+            "hasStartTime": "2024-10-19T04:30:00Z",
+            "involvesObject": "obj_norad_41748",
+            "occursInOrbit": "c0_o2"
+          },
+          "evidence_quote": "The second breakup was associated with Intelsat 33E (International Designator 2016-053B, U.S. Satellite Catalog Number 41748) in geosynchronous orbit (GEO) at approximately 04:30 UTC on 19 October 2024."
+        },
+        {
+          "local_id": "c1_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_41748",
+            "hasEndTime": "2025-01-13T00:00:00Z",
+            "hasEventID": "Intelsat_33E_breakup",
+            "hasOccurrenceTime": "2025-01-13T00:00:00Z",
+            "hasStartTime": "2025-01-13T00:00:00Z",
+            "involvesObject": "obj_norad_41748",
+            "occursInOrbit": "c1_o2"
+          },
+          "evidence_quote": "At the time of the breakup, the apogee and perigee altitudes of Intelsat 33E were 35,797 km and 35,773 km, respectively, with an inclination of 0.037 degree. Intelsat 33E was launched in 2016 and was still operational when the breakup occurred. The S4S had cataloged 18 fragments from the breakup as of 13 January 2025."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_41748",
+          "class": "EarthOrbit",
+          "slots": {
+            "hasOrbitType": "GEO",
+            "hasOrbitalPeriod": 1436.36
+          }
+        },
+        {
+          "local_id": "obj_norad_41748",
+          "class": "Payload",
+          "slots": {
+            "hasLaunchCountry": "United States",
+            "hasObjectID": "2016-053B",
+            "hasObjectName": "INTELSAT 33E (IS-33E)",
+            "hasOperatorName": "Intelsat",
+            "hasOrbit": "orbit_norad_41748"
+          },
+          "_linked": {
+            "norad": 41748,
+            "method": "cospar",
+            "satcat_name": "INTELSAT 33E (IS-33E)",
+            "object_type": "PAY",
+            "launch_date": "2016-08-24"
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "GEO"
+          }
+        },
+        {
+          "local_id": "c1_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "GEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

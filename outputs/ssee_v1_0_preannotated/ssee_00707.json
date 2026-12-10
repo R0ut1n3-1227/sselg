@@ -1,0 +1,114 @@
+{
+  "text_id": "ssee_00707",
+  "issue": "ODQNv23i1",
+  "page": 9,
+  "split": "test",
+  "tags": [
+    "ResponseMeasure"
+  ],
+  "text": "During the meeting, NASA delivered seven presentations and the DOD delivered four presentations and led two additional discussions (no slides submitted). Dr. Liou discussed the history of the United Nations/Committee on the Peaceful Uses of Outer Space, Longterm Sustainability of Outer Space Activities; a summary from the recent Inter Agency Space Debris Coordination Committee (IADC); and reviewed on-going efforts to address the U.S. Space Policy Directive-3, the first National Space Traffic Management Policy; and update the U.S. Orbital Debris Mitigation Standard and Practices. Dr. Sue Lederer presented the status of the Eugene Stansbery Meter-Class Autonomous Telescope (ES-MCAT) located at the John Africano NASA-AFRL Orbital Debris Observatory (on Ascension Island.This included ES-MCAT goals, FY18 accomplishments, and the project’s current status, including the mirror recoating status and Initial Operation Capability completion. The presentation also showcased the install of the new dome and ringwall for the smaller 0.4-m telescope, designated the James R. Benbrook Telescope, co-located with ES-MCAT (refer to ODQN, vol 21, issue 1, February 2017, pp. 3-4).",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 38,
+        "latency_s": 0.71
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 87,
+        "latency_s": 1.62
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 72,
+        "latency_s": 1.31
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 120,
+        "latency_s": 2.35
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 78,
+        "latency_s": 1.5
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00707",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

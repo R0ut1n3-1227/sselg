@@ -1,0 +1,123 @@
+{
+  "text_id": "ssee_00215",
+  "issue": "ODQNv25i3",
+  "page": 7,
+  "split": "train",
+  "tags": [
+    "DebrisRiskEvent"
+  ],
+  "text": "Conclusions The ODPO is developing a new model for the reentry demise of fiber-reinforced plastic materials based on data obtained in the Phase I and Phase II Reentry SurvivabilityTest Campaign.To validate the new model, the char extent inside 27 test coupons was measured using a novel X-ray CT approach.It is clear fromTable 1 and Figure 4 that the model provides a reasonably accurate approximation of the pyrolysis front progression within both materials over the full range of exposure times tested. Further work remaining on this project includes implementing the model in FORTRAN and optimizing computation time. Following that, further TGA tests need to be done to refine the mass loss models and specific heat capacity coefficients for the materials of interest.These improvements to FRP modeling in ORSAT 7 will enable more accurate reentry risk analysis of modern spacecraft and upper stages. References 1. T. Lips, et al., \"About the Demisability of PropellantTanks During Atmospheric Re-Entry from LEO,\" in 8th International Association for the Advancement of Space Safety Conference, Melbourne, FL, 2016. 2. B. R. Greene, et al., \"Demisability of GFRP and CFRP Components of Reentering Orbital Debris: Phase I Test Results,\" in 10th International Association for theAdvancement of Space Safety Conference, El Segundo, CA, 2019.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 6,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 65,
+        "latency_s": 1.33
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 66,
+        "latency_s": 1.27
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 50,
+        "latency_s": 1.05
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 83,
+        "latency_s": 1.57
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 70,
+        "latency_s": 1.28
+      },
+      {
+        "chunk": 5,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 59,
+        "latency_s": 1.13
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00215",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

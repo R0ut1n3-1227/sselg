@@ -1,0 +1,164 @@
+{
+  "text_id": "ssee_00311",
+  "issue": "ODQNv26i2",
+  "page": 6,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent"
+  ],
+  "text": "Additionally, a black ellipse highlighting a new minor grouping of detections is shown near 53° inclination: one at an altitude of 550 km and the other at 392 km, the latter altitude corresponding to the lower range-window limit of the radar waveform used. These groupings are more readily apparent when comparing to data from CY2019. Note that Doppler inclination estimates for detections at or below the range window limit will exhibit some spread due to error in the measured range,and the new cluster at this lower altitude appears to be spread over more Doppler inclinations as a result.This new family of detections is associated with the increased satellite traffic associated with Starlink. By the end of CY2020, SpaceX deployed 833 Starlink satellites to 550 km altitude and 53° inclination orbits. Starlink satellites also have a “checkout orbit”after launch of about 350 km,which may manifest as 392 km in the data due to HUSIR’s range window.Additionally, a second fragmentation of a Fregat upper stage debris object previously identified as “SL-23 DEBRIS,” (International Designator 2011037B, Catalog Number 37756) occurred near this inclination in CY2020.",
+  "link_details": [
+    {
+      "mention": "SL-23 DEBRIS",
+      "old_id": "c3_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 80,
+        "latency_s": 1.47
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 73,
+        "latency_s": 1.27
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 71,
+        "latency_s": 1.25
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 393,
+        "latency_s": 6.87
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00311",
+    "b_v1": {
+      "triples": 22,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 22,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 22,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceDebris": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c3_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c3_o1",
+            "hasEndTime": "2020-12-31T23:59:59Z",
+            "hasEventID": "fragmentation_sl_23_debris_cy2020",
+            "hasOccurrenceTime": "2020-01-01T00:00:00Z",
+            "hasStartTime": "2020-01-01T00:00:00Z",
+            "involvesObject": "c3_o1",
+            "occursInOrbit": "c3_o2"
+          },
+          "evidence_quote": "Additionally, a second fragmentation of a Fregat upper stage debris object previously identified as “SL-23 DEBRIS,” (International Designator 2011037B, Catalog Number 37756) occurred near this inclination in CY2020."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c3_o1",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasLaunchCountry": "Unknown",
+            "hasMass": null,
+            "hasObjectID": "SL-23 DEBRIS",
+            "hasObjectName": "Fregat upper stage debris",
+            "hasOperatorName": "Unknown",
+            "hasOrbit": "c3_o2",
+            "hasSize": null
+          }
+        },
+        {
+          "local_id": "c3_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

@@ -1,0 +1,220 @@
+{
+  "text_id": "ssee_00711",
+  "issue": "ODQNv19i4",
+  "page": 3,
+  "split": "test",
+  "tags": [
+    "OrbitManeuverEvent",
+    "DetectionEvent",
+    "ResponseMeasure"
+  ],
+  "text": "Between 2003 and 2014, inclusive, the U.S. launched 141 CubeSats, representing approximately 61% of all CubeSat-envelope spacecraft launched. As depicted in the figure, 129 meet the guideline referred to as the “25 year rule” while 12 do not. In this latter class are four CubeSats whose estimated lifetime excess are 4 years or less. Others, with estimated excess lifetimes of 10 years or more, may deploy drag enhancement devices to curtail their lifetimes on-orbit. Of course, all estimates are predicated upon current estimates of area-tomass ratio derived from the observed orbital decay to-date and current projections of future solar activity. Maneuvers or deployments of drag enhancement devices can alter the CubeSat’s area-to-mass ratio, reducing their nominal orbital lifetime, while differences in actual versus projected solar activity over the next century can either increase or decrease estimated lifetimes. As such, the current figure remains subject to revision, and readers are encouraged to recall the assumptions and caveats associated with it when seeking to interpret it or use it as the basis for discussions. ♦",
+  "link_details": [
+    {
+      "mention": "c1_o1",
+      "old_id": "c1_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 100,
+        "latency_s": 1.91
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 419,
+        "latency_s": 7.42
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 356,
+        "latency_s": 6.31
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 50,
+        "latency_s": 0.95
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 1,
+      "tok": 147,
+      "latency_s": 2.83
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00711",
+    "b_v1": {
+      "triples": 40,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 1,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00711/c2_o1",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 2,
+        "event_typed:OrbitManeuverEvent": 2,
+        "provenance:ObservationData": 2,
+        "causal_typed:InhibitingCausalAssertion": 1
+      }
+    },
+    "c_l1": {
+      "triples": 39,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 2,
+        "event_typed:OrbitManeuverEvent": 2,
+        "provenance:ObservationData": 2,
+        "causal_typed:InhibitingCausalAssertion": 1
+      }
+    },
+    "c_full": {
+      "triples": 39,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 2,
+        "event_typed:OrbitManeuverEvent": 2,
+        "provenance:ObservationData": 2,
+        "causal_typed:InhibitingCausalAssertion": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 重复ID重命名: c1_o1(Orbit) → c1_o1_x1",
+      "L1 因果证据锚定放宽(端点证据含机制词): c1",
+      "L1 类型错配引用移除: c2_e1.affectsObject c2_o1(Orbit 非 SpaceObject 族)"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c1_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "c1_o1",
+            "hasManeuverType": "deploy drag enhancement devices",
+            "affectsObject": "c1_o1",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z",
+            "hasStartTime": "2023-01-01T00:00:00Z",
+            "hasEndTime": "2023-01-01T00:00:00Z",
+            "occursInOrbit": "c1_o1"
+          },
+          "evidence_quote": "Others, with estimated excess lifetimes of 10 years or more, may deploy drag enhancement devices to curtail their lifetimes on-orbit."
+        },
+        {
+          "local_id": "c2_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "c2_o1",
+            "hasManeuverType": "maneuver or deployment of drag enhancement devices",
+            "occursInOrbit": "c2_o1",
+            "hasOccurrenceTime": null,
+            "hasStartTime": null,
+            "hasEndTime": null
+          },
+          "evidence_quote": "Maneuvers or deployments of drag enhancement devices can alter the CubeSat’s area-to-mass ratio, reducing their nominal orbital lifetime"
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c1_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasOrbit": "c1_o1_x1"
+          }
+        },
+        {
+          "local_id": "c1_o1_x1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c2_o1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": null
+          }
+        }
+      ],
+      "causal_assertions": [
+        {
+          "local_id": "c1",
+          "class": "InhibitingCausalAssertion",
+          "cause": "c1_e1",
+          "effect": "c2_e1",
+          "slots": {
+            "hasCausalMechanism": "deploying drag enhancement devices reduces the nominal orbital lifetime by altering the area-to-mass ratio",
+            "hasCausalConfidence": 0.9
+          },
+          "evidence_quote": "Others, with estimated excess lifetimes of 10 years or more, may deploy drag enhancement devices to curtail their lifetimes on-orbit."
+        }
+      ]
+    }
+  }
+}

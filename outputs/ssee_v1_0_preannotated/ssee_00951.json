@@ -1,0 +1,106 @@
+{
+  "text_id": "ssee_00951",
+  "issue": "ODQNv19i2",
+  "page": 4,
+  "split": "test",
+  "tags": [
+    "DetectionEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "Orbital Debris Quarterly News 4 P. KRISKO, S. FLEGEL, M. MATNEY, D. JARKEY, AND V. BRAUN The latest versions of the orbital debris engineering models, NASA’s Orbital Debris Engineering Model (ORDEM) 3.0 and the European Space Agency’s (ESA’s) Meteoroid and Space Debris Terrestrial Environment Reference (MASTER)-2009, have been publically released. Both models have gone through significant advancements since inception, and now represent the state-of-the-art in orbital debris knowledge of their respective agencies. The purpose of these models is to provide satellite designers/operators and debris researchers with reliable and timely estimates of the artificial debris environment in near-Earth orbit. The small debris environment within the “critical size range” of 1 mm-to-1 cm is of particular interest to both human and robotic spacecraft programs. These objects are much more numerous than larger trackable debris and are still large enough to cause significant, if not catastrophic, damage to spacecraft upon impact. They are also small enough to elude routine detection by existing radars and telescopes.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 82,
+        "latency_s": 1.51
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 68,
+        "latency_s": 1.2
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 102,
+        "latency_s": 1.83
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 81,
+        "latency_s": 1.44
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00951",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

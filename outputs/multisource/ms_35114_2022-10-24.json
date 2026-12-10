@@ -1,0 +1,81 @@
+{
+  "events": [
+    {
+      "local_id": "e_mnv",
+      "class": "OrbitManeuverEvent",
+      "slots": {
+        "hasOccurrenceTime": "2022-10-18T22:10:16.466880Z",
+        "hasManeuverType": "orbit raise (TLE-detected)",
+        "affectsObject": "obj_norad_25544",
+        "involvesObject": [
+          "obj_norad_25544"
+        ],
+        "changesOrbit": "orb_iss",
+        "occursInOrbit": "orb_iss"
+      },
+      "evidence_quote": "TLE semi-major axis jump +1.7336 km on 2022-10-18 (pre 6794.489 km → post 6796.129 km, drag trend -90.9 m/day)"
+    },
+    {
+      "local_id": "e_app",
+      "class": "ApproachEvent",
+      "slots": {
+        "hasOccurrenceTime": "2022-10-20T01:05:53Z",
+        "hasPrimaryObject": "obj_norad_25544",
+        "hasSecondaryObject": "obj_norad_35114",
+        "hasRelativeDistance": 126.86,
+        "hasSpatialRelationship": "conjunction",
+        "occursInOrbit": "orb_iss"
+      },
+      "evidence_quote": "SGP4 propagation of real TLEs: ISS vs FENGYUN 1C DEB minimum relative distance 126.86 km at TCA 2022-10-20T01:05:53Z (window 2022-10-09~2022-11-08)"
+    },
+    {
+      "local_id": "e_risk",
+      "class": "CollisionRiskEvent",
+      "slots": {
+        "hasOccurrenceTime": "2022-10-24T19:25:00Z",
+        "hasPrimaryObject": "obj_norad_25544",
+        "hasSecondaryObject": "obj_norad_35114",
+        "hasSpatialRelationship": "conjunction",
+        "occursInOrbit": "orb_iss"
+      },
+      "evidence_quote": "The International Space Station (ISS) conducted a second collision avoidance maneuver for the year"
+    }
+  ],
+  "entities": [
+    {
+      "local_id": "obj_norad_25544",
+      "class": "SpaceObject",
+      "slots": {
+        "hasObjectID": "25544",
+        "hasObjectName": "ISS (ZARYA)",
+        "hasOrbit": "orb_iss"
+      }
+    },
+    {
+      "local_id": "obj_norad_35114",
+      "class": "SpaceObject",
+      "slots": {
+        "hasObjectID": "35114",
+        "hasObjectName": "FENGYUN 1C DEB",
+        "hasOrbit": "orb_deb"
+      }
+    },
+    {
+      "local_id": "orb_iss",
+      "class": "Orbit",
+      "slots": {
+        "hasOrbitType": "LEO",
+        "hasSemiMajorAxis": 6795.9
+      }
+    },
+    {
+      "local_id": "orb_deb",
+      "class": "Orbit",
+      "slots": {
+        "hasOrbitType": "LEO",
+        "hasSemiMajorAxis": 6897.5
+      }
+    }
+  ],
+  "causal_assertions": []
+}

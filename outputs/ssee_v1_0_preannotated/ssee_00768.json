@@ -1,0 +1,135 @@
+{
+  "text_id": "ssee_00768",
+  "issue": "ODQNv23i1",
+  "page": 8,
+  "split": "test",
+  "tags": [],
+  "text": "Currently, data is being taken with DSS-14 pointing eastward at an elevation of 75 degrees and either DSS-25 or DSS-26 pointed such that the beam centers intersect at 800 km from DSS-14, which roughly corresponds to the altitude regime with the highest debris flux.The normalized gain product, as a function of range from DSS-14, is shown in Fig. 2. Whereas DSS-14 and DSS-15 can cover LEO in a single pointing, DSS-14 and DSS-25 can only cover a roughly 100-km altitude extent.",
+  "link_details": [
+    {
+      "mention": "(清理未引用占位轨道 ×1)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 406,
+        "latency_s": 7.5
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 83,
+        "latency_s": 1.6
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00768",
+    "b_v1": {
+      "triples": 13,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 1,
+      "violations_by_shape": {
+        "SpaceObjectOrbitShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00768/c0_o1",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ObservationSystem": 1,
+        "event_typed:TrackingEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 12,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ObservationSystem": 1,
+        "event_typed:TrackingEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 12,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ObservationSystem": 1,
+        "event_typed:TrackingEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 类型错配引用移除: c0_e1.involvesObject c0_o1(ObservationSystem 非 SpaceObject 族)",
+      "L1 观测系统数据挂载: c0_o1.generatesData→data_c0_e1（原值 ['c0_d1']）"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "TrackingEvent",
+          "slots": {
+            "occursInOrbit": "c0_o1",
+            "hasOccurrenceTime": "2023-04-01T00:00:00Z"
+          },
+          "evidence_quote": "Currently, data is being taken with DSS-14 pointing eastward at an elevation of 75 degrees and either DSS-25 or DSS-26 pointed such that the beam centers intersect at 800 km from DSS-14, which roughly corresponds to the altitude regime with"
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "ObservationSystem",
+          "slots": {
+            "generatesData": "data_c0_e1",
+            "hasLocation": "eastward at an elevation of 75 degrees"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

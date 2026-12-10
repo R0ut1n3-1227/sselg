@@ -1,0 +1,576 @@
+@prefix tc: <https://w3id.org/tc-sssao#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/tc-sssao/inst/kelvins/12629/cre_00> a tc:CollisionRiskEvent ;
+    tc:affectsObject <https://w3id.org/tc-sssao/inst/kelvins/12629/primary> ;
+    tc:detectedFromData <https://w3id.org/tc-sssao/inst/kelvins/12629/obs_00> ;
+    tc:hasCollisionProbability "7.5e-07"^^xsd:float ;
+    tc:hasCombinedHardBodyRadius "0.00555"^^xsd:float ;
+    tc:hasEncounterID "12629"^^xsd:string ;
+    tc:hasEndTime "2020-12-25T09:32:13+00:00"^^xsd:dateTime ;
+    tc:hasEventID "kelvins_12629_cre_00"^^xsd:string ;
+    tc:hasOccurrenceTime "2020-12-25T09:32:13+00:00"^^xsd:dateTime ;
+    tc:hasPredictedMissDistance "16.669"^^xsd:float ;
+    tc:hasPrimaryObject <https://w3id.org/tc-sssao/inst/kelvins/12629/primary> ;
+    tc:hasSecondaryObject <https://w3id.org/tc-sssao/inst/kelvins/12629/secondary> ;
+    tc:hasStartTime "2020-12-25T09:32:13+00:00"^^xsd:dateTime ;
+    tc:involvesObject <https://w3id.org/tc-sssao/inst/kelvins/12629/primary>,
+        <https://w3id.org/tc-sssao/inst/kelvins/12629/secondary> ;
+    tc:occursInOrbit <https://w3id.org/tc-sssao/inst/kelvins/12629/orbit> ;
+    tc:supportedByData <https://w3id.org/tc-sssao/inst/kelvins/12629/assess_00> .
+
+<https://w3id.org/tc-sssao/inst/kelvins/12629/cre_01> a tc:CollisionRiskEvent ;
+    tc:affectsObject <https://w3id.org/tc-sssao/inst/kelvins/12629/primary> ;
+    tc:detectedFromData <https://w3id.org/tc-sssao/inst/kelvins/12629/obs_01> ;
+    tc:hasCollisionProbability "1.071e-06"^^xsd:float ;
+    tc:hasCombinedHardBodyRadius "0.00555"^^xsd:float ;
+    tc:hasEncounterID "12629"^^xsd:string ;
+    tc:hasEndTime "2020-12-25T15:32:07+00:00"^^xsd:dateTime ;
+    tc:hasEventID "kelvins_12629_cre_01"^^xsd:string ;
+    tc:hasOccurrenceTime "2020-12-25T15:32:07+00:00"^^xsd:dateTime ;
+    tc:hasPredictedMissDistance "13.319"^^xsd:float ;
+    tc:hasPrimaryObject <https://w3id.org/tc-sssao/inst/kelvins/12629/primary> ;
+    tc:hasSecondaryObject <https://w3id.org/tc-sssao/inst/kelvins/12629/secondary> ;
+    tc:hasStartTime "2020-12-25T15:32:07+00:00"^^xsd:dateTime ;
+    tc:involvesObject <https://w3id.org/tc-sssao/inst/kelvins/12629/primary>,
+        <https://w3id.org/tc-sssao/inst/kelvins/12629/secondary> ;
+    tc:occursInOrbit <https://w3id.org/tc-sssao/inst/kelvins/12629/orbit> ;
+    tc:supportedByData <https://w3id.org/tc-sssao/inst/kelvins/12629/assess_01> .
+
+<https://w3id.org/tc-sssao/inst/kelvins/12629/cre_02> a tc:CollisionRiskEvent ;
+    tc:affectsObject <https://w3id.org/tc-sssao/inst/kelvins/12629/primary> ;
+    tc:detectedFromData <https://w3id.org/tc-sssao/inst/kelvins/12629/obs_02> ;
+    tc:hasCollisionProbability "5.643e-08"^^xsd:float ;
+    tc:hasCombinedHardBodyRadius "0.00555"^^xsd:float ;
+    tc:hasEncounterID "12629"^^xsd:string ;
+    tc:hasEndTime "2020-12-26T01:00:39+00:00"^^xsd:dateTime ;
+    tc:hasEventID "kelvins_12629_cre_02"^^xsd:string ;
+    tc:hasOccurrenceTime "2020-12-26T01:00:39+00:00"^^xsd:dateTime ;
+    tc:hasPredictedMissDistance "23.823"^^xsd:float ;
+    tc:hasPrimaryObject <https://w3id.org/tc-sssao/inst/kelvins/12629/primary> ;
+    tc:hasSecondaryObject <https://w3id.org/tc-sssao/inst/kelvins/12629/secondary> ;
+    tc:hasStartTime "2020-12-26T01:00:39+00:00"^^xsd:dateTime ;
+    tc:involvesObject <https://w3id.org/tc-sssao/inst/kelvins/12629/primary>,
+        <https://w3id.org/tc-sssao/inst/kelvins/12629/secondary> ;
+    tc:occursInOrbit <https://w3id.org/tc-sssao/inst/kelvins/12629/orbit> ;
+    tc:supportedByData <https://w3id.org/tc-sssao/inst/kelvins/12629/assess_02> .
+
+<https://w3id.org/tc-sssao/inst/kelvins/12629/cre_03> a tc:CollisionRiskEvent ;
+    tc:affectsObject <https://w3id.org/tc-sssao/inst/kelvins/12629/primary> ;
+    tc:detectedFromData <https://w3id.org/tc-sssao/inst/kelvins/12629/obs_03> ;
+    tc:hasCollisionProbability "3.208e-07"^^xsd:float ;
+    tc:hasCombinedHardBodyRadius "0.00555"^^xsd:float ;
+    tc:hasEncounterID "12629"^^xsd:string ;
+    tc:hasEndTime "2020-12-26T08:12:56+00:00"^^xsd:dateTime ;
+    tc:hasEventID "kelvins_12629_cre_03"^^xsd:string ;
+    tc:hasOccurrenceTime "2020-12-26T08:12:56+00:00"^^xsd:dateTime ;
+    tc:hasPredictedMissDistance "20.035"^^xsd:float ;
+    tc:hasPrimaryObject <https://w3id.org/tc-sssao/inst/kelvins/12629/primary> ;
+    tc:hasSecondaryObject <https://w3id.org/tc-sssao/inst/kelvins/12629/secondary> ;
+    tc:hasStartTime "2020-12-26T08:12:56+00:00"^^xsd:dateTime ;
+    tc:involvesObject <https://w3id.org/tc-sssao/inst/kelvins/12629/primary>,
+        <https://w3id.org/tc-sssao/inst/kelvins/12629/secondary> ;
+    tc:occursInOrbit <https://w3id.org/tc-sssao/inst/kelvins/12629/orbit> ;
+    tc:supportedByData <https://w3id.org/tc-sssao/inst/kelvins/12629/assess_03> .
+
+<https://w3id.org/tc-sssao/inst/kelvins/12629/cre_04> a tc:CollisionRiskEvent ;
+    tc:affectsObject <https://w3id.org/tc-sssao/inst/kelvins/12629/primary> ;
+    tc:detectedFromData <https://w3id.org/tc-sssao/inst/kelvins/12629/obs_04> ;
+    tc:hasCollisionProbability "6.417e-07"^^xsd:float ;
+    tc:hasCombinedHardBodyRadius "0.00555"^^xsd:float ;
+    tc:hasEncounterID "12629"^^xsd:string ;
+    tc:hasEndTime "2020-12-26T17:59:16+00:00"^^xsd:dateTime ;
+    tc:hasEventID "kelvins_12629_cre_04"^^xsd:string ;
+    tc:hasOccurrenceTime "2020-12-26T17:59:16+00:00"^^xsd:dateTime ;
+    tc:hasPredictedMissDistance "17.373"^^xsd:float ;
+    tc:hasPrimaryObject <https://w3id.org/tc-sssao/inst/kelvins/12629/primary> ;
+    tc:hasSecondaryObject <https://w3id.org/tc-sssao/inst/kelvins/12629/secondary> ;
+    tc:hasStartTime "2020-12-26T17:59:16+00:00"^^xsd:dateTime ;
+    tc:involvesObject <https://w3id.org/tc-sssao/inst/kelvins/12629/primary>,
+        <https://w3id.org/tc-sssao/inst/kelvins/12629/secondary> ;
+    tc:occursInOrbit <https://w3id.org/tc-sssao/inst/kelvins/12629/orbit> ;
+    tc:supportedByData <https://w3id.org/tc-sssao/inst/kelvins/12629/assess_04> .
+
+<https://w3id.org/tc-sssao/inst/kelvins/12629/cre_05> a tc:CollisionRiskEvent ;
+    tc:affectsObject <https://w3id.org/tc-sssao/inst/kelvins/12629/primary> ;
+    tc:detectedFromData <https://w3id.org/tc-sssao/inst/kelvins/12629/obs_05> ;
+    tc:hasCollisionProbability "8.75900000000001e-07"^^xsd:float ;
+    tc:hasCombinedHardBodyRadius "0.00555"^^xsd:float ;
+    tc:hasEncounterID "12629"^^xsd:string ;
+    tc:hasEndTime "2020-12-27T01:06:15+00:00"^^xsd:dateTime ;
+    tc:hasEventID "kelvins_12629_cre_05"^^xsd:string ;
+    tc:hasOccurrenceTime "2020-12-27T01:06:15+00:00"^^xsd:dateTime ;
+    tc:hasPredictedMissDistance "15.694"^^xsd:float ;
+    tc:hasPrimaryObject <https://w3id.org/tc-sssao/inst/kelvins/12629/primary> ;
+    tc:hasSecondaryObject <https://w3id.org/tc-sssao/inst/kelvins/12629/secondary> ;
+    tc:hasStartTime "2020-12-27T01:06:15+00:00"^^xsd:dateTime ;
+    tc:involvesObject <https://w3id.org/tc-sssao/inst/kelvins/12629/primary>,
+        <https://w3id.org/tc-sssao/inst/kelvins/12629/secondary> ;
+    tc:occursInOrbit <https://w3id.org/tc-sssao/inst/kelvins/12629/orbit> ;
+    tc:supportedByData <https://w3id.org/tc-sssao/inst/kelvins/12629/assess_05> .
+
+<https://w3id.org/tc-sssao/inst/kelvins/12629/cre_06> a tc:CollisionRiskEvent ;
+    tc:affectsObject <https://w3id.org/tc-sssao/inst/kelvins/12629/primary> ;
+    tc:detectedFromData <https://w3id.org/tc-sssao/inst/kelvins/12629/obs_06> ;
+    tc:hasCollisionProbability "5.072e-07"^^xsd:float ;
+    tc:hasCombinedHardBodyRadius "0.00555"^^xsd:float ;
+    tc:hasEncounterID "12629"^^xsd:string ;
+    tc:hasEndTime "2020-12-27T09:19:18+00:00"^^xsd:dateTime ;
+    tc:hasEventID "kelvins_12629_cre_06"^^xsd:string ;
+    tc:hasOccurrenceTime "2020-12-27T09:19:18+00:00"^^xsd:dateTime ;
+    tc:hasPredictedMissDistance "18.227"^^xsd:float ;
+    tc:hasPrimaryObject <https://w3id.org/tc-sssao/inst/kelvins/12629/primary> ;
+    tc:hasSecondaryObject <https://w3id.org/tc-sssao/inst/kelvins/12629/secondary> ;
+    tc:hasStartTime "2020-12-27T09:19:18+00:00"^^xsd:dateTime ;
+    tc:involvesObject <https://w3id.org/tc-sssao/inst/kelvins/12629/primary>,
+        <https://w3id.org/tc-sssao/inst/kelvins/12629/secondary> ;
+    tc:occursInOrbit <https://w3id.org/tc-sssao/inst/kelvins/12629/orbit> ;
+    tc:supportedByData <https://w3id.org/tc-sssao/inst/kelvins/12629/assess_06> .
+
+<https://w3id.org/tc-sssao/inst/kelvins/12629/cre_07> a tc:CollisionRiskEvent ;
+    tc:affectsObject <https://w3id.org/tc-sssao/inst/kelvins/12629/primary> ;
+    tc:detectedFromData <https://w3id.org/tc-sssao/inst/kelvins/12629/obs_07> ;
+    tc:hasCollisionProbability "7.82999999999998e-07"^^xsd:float ;
+    tc:hasCombinedHardBodyRadius "0.00555"^^xsd:float ;
+    tc:hasEncounterID "12629"^^xsd:string ;
+    tc:hasEndTime "2020-12-27T18:12:15+00:00"^^xsd:dateTime ;
+    tc:hasEventID "kelvins_12629_cre_07"^^xsd:string ;
+    tc:hasOccurrenceTime "2020-12-27T18:12:15+00:00"^^xsd:dateTime ;
+    tc:hasPredictedMissDistance "16.521"^^xsd:float ;
+    tc:hasPrimaryObject <https://w3id.org/tc-sssao/inst/kelvins/12629/primary> ;
+    tc:hasSecondaryObject <https://w3id.org/tc-sssao/inst/kelvins/12629/secondary> ;
+    tc:hasStartTime "2020-12-27T18:12:15+00:00"^^xsd:dateTime ;
+    tc:involvesObject <https://w3id.org/tc-sssao/inst/kelvins/12629/primary>,
+        <https://w3id.org/tc-sssao/inst/kelvins/12629/secondary> ;
+    tc:occursInOrbit <https://w3id.org/tc-sssao/inst/kelvins/12629/orbit> ;
+    tc:supportedByData <https://w3id.org/tc-sssao/inst/kelvins/12629/assess_07> .
+
+<https://w3id.org/tc-sssao/inst/kelvins/12629/cre_08> a tc:CollisionRiskEvent ;
+    tc:affectsObject <https://w3id.org/tc-sssao/inst/kelvins/12629/primary> ;
+    tc:detectedFromData <https://w3id.org/tc-sssao/inst/kelvins/12629/obs_08> ;
+    tc:hasCollisionProbability "6.23100000000001e-07"^^xsd:float ;
+    tc:hasCombinedHardBodyRadius "0.00555"^^xsd:float ;
+    tc:hasEncounterID "12629"^^xsd:string ;
+    tc:hasEndTime "2020-12-28T00:53:20+00:00"^^xsd:dateTime ;
+    tc:hasEventID "kelvins_12629_cre_08"^^xsd:string ;
+    tc:hasOccurrenceTime "2020-12-28T00:53:20+00:00"^^xsd:dateTime ;
+    tc:hasPredictedMissDistance "17.609"^^xsd:float ;
+    tc:hasPrimaryObject <https://w3id.org/tc-sssao/inst/kelvins/12629/primary> ;
+    tc:hasSecondaryObject <https://w3id.org/tc-sssao/inst/kelvins/12629/secondary> ;
+    tc:hasStartTime "2020-12-28T00:53:20+00:00"^^xsd:dateTime ;
+    tc:involvesObject <https://w3id.org/tc-sssao/inst/kelvins/12629/primary>,
+        <https://w3id.org/tc-sssao/inst/kelvins/12629/secondary> ;
+    tc:occursInOrbit <https://w3id.org/tc-sssao/inst/kelvins/12629/orbit> ;
+    tc:supportedByData <https://w3id.org/tc-sssao/inst/kelvins/12629/assess_08> .
+
+<https://w3id.org/tc-sssao/inst/kelvins/12629/cre_09> a tc:CollisionRiskEvent ;
+    tc:affectsObject <https://w3id.org/tc-sssao/inst/kelvins/12629/primary> ;
+    tc:detectedFromData <https://w3id.org/tc-sssao/inst/kelvins/12629/obs_09> ;
+    tc:hasCollisionProbability "8.72300000000001e-07"^^xsd:float ;
+    tc:hasCombinedHardBodyRadius "0.00555"^^xsd:float ;
+    tc:hasEncounterID "12629"^^xsd:string ;
+    tc:hasEndTime "2020-12-28T08:40:12+00:00"^^xsd:dateTime ;
+    tc:hasEventID "kelvins_12629_cre_09"^^xsd:string ;
+    tc:hasOccurrenceTime "2020-12-28T08:40:12+00:00"^^xsd:dateTime ;
+    tc:hasPredictedMissDistance "15.85"^^xsd:float ;
+    tc:hasPrimaryObject <https://w3id.org/tc-sssao/inst/kelvins/12629/primary> ;
+    tc:hasSecondaryObject <https://w3id.org/tc-sssao/inst/kelvins/12629/secondary> ;
+    tc:hasStartTime "2020-12-28T08:40:12+00:00"^^xsd:dateTime ;
+    tc:involvesObject <https://w3id.org/tc-sssao/inst/kelvins/12629/primary>,
+        <https://w3id.org/tc-sssao/inst/kelvins/12629/secondary> ;
+    tc:occursInOrbit <https://w3id.org/tc-sssao/inst/kelvins/12629/orbit> ;
+    tc:supportedByData <https://w3id.org/tc-sssao/inst/kelvins/12629/assess_09> .
+
+<https://w3id.org/tc-sssao/inst/kelvins/12629/cre_10> a tc:CollisionRiskEvent ;
+    tc:affectsObject <https://w3id.org/tc-sssao/inst/kelvins/12629/primary> ;
+    tc:detectedFromData <https://w3id.org/tc-sssao/inst/kelvins/12629/obs_10> ;
+    tc:hasCollisionProbability "9.60699999999999e-07"^^xsd:float ;
+    tc:hasCombinedHardBodyRadius "0.00555"^^xsd:float ;
+    tc:hasEncounterID "12629"^^xsd:string ;
+    tc:hasEndTime "2020-12-28T18:35:37+00:00"^^xsd:dateTime ;
+    tc:hasEventID "kelvins_12629_cre_10"^^xsd:string ;
+    tc:hasOccurrenceTime "2020-12-28T18:35:37+00:00"^^xsd:dateTime ;
+    tc:hasPredictedMissDistance "15.019"^^xsd:float ;
+    tc:hasPrimaryObject <https://w3id.org/tc-sssao/inst/kelvins/12629/primary> ;
+    tc:hasSecondaryObject <https://w3id.org/tc-sssao/inst/kelvins/12629/secondary> ;
+    tc:hasStartTime "2020-12-28T18:35:37+00:00"^^xsd:dateTime ;
+    tc:involvesObject <https://w3id.org/tc-sssao/inst/kelvins/12629/primary>,
+        <https://w3id.org/tc-sssao/inst/kelvins/12629/secondary> ;
+    tc:occursInOrbit <https://w3id.org/tc-sssao/inst/kelvins/12629/orbit> ;
+    tc:supportedByData <https://w3id.org/tc-sssao/inst/kelvins/12629/assess_10> .
+
+<https://w3id.org/tc-sssao/inst/kelvins/12629/cre_11> a tc:CollisionRiskEvent ;
+    tc:affectsObject <https://w3id.org/tc-sssao/inst/kelvins/12629/primary> ;
+    tc:detectedFromData <https://w3id.org/tc-sssao/inst/kelvins/12629/obs_11> ;
+    tc:hasCollisionProbability "7.12299999999999e-07"^^xsd:float ;
+    tc:hasCombinedHardBodyRadius "0.00555"^^xsd:float ;
+    tc:hasEncounterID "12629"^^xsd:string ;
+    tc:hasEndTime "2020-12-29T01:30:58+00:00"^^xsd:dateTime ;
+    tc:hasEventID "kelvins_12629_cre_11"^^xsd:string ;
+    tc:hasOccurrenceTime "2020-12-29T01:30:58+00:00"^^xsd:dateTime ;
+    tc:hasPredictedMissDistance "16.978"^^xsd:float ;
+    tc:hasPrimaryObject <https://w3id.org/tc-sssao/inst/kelvins/12629/primary> ;
+    tc:hasSecondaryObject <https://w3id.org/tc-sssao/inst/kelvins/12629/secondary> ;
+    tc:hasStartTime "2020-12-29T01:30:58+00:00"^^xsd:dateTime ;
+    tc:involvesObject <https://w3id.org/tc-sssao/inst/kelvins/12629/primary>,
+        <https://w3id.org/tc-sssao/inst/kelvins/12629/secondary> ;
+    tc:occursInOrbit <https://w3id.org/tc-sssao/inst/kelvins/12629/orbit> ;
+    tc:supportedByData <https://w3id.org/tc-sssao/inst/kelvins/12629/assess_11> .
+
+<https://w3id.org/tc-sssao/inst/kelvins/12629/cre_12> a tc:CollisionRiskEvent ;
+    tc:affectsObject <https://w3id.org/tc-sssao/inst/kelvins/12629/primary> ;
+    tc:detectedFromData <https://w3id.org/tc-sssao/inst/kelvins/12629/obs_12> ;
+    tc:hasCollisionProbability "7.71399999999998e-07"^^xsd:float ;
+    tc:hasCombinedHardBodyRadius "0.00555"^^xsd:float ;
+    tc:hasEncounterID "12629"^^xsd:string ;
+    tc:hasEndTime "2020-12-29T07:58:59+00:00"^^xsd:dateTime ;
+    tc:hasEventID "kelvins_12629_cre_12"^^xsd:string ;
+    tc:hasOccurrenceTime "2020-12-29T07:58:59+00:00"^^xsd:dateTime ;
+    tc:hasPredictedMissDistance "16.474"^^xsd:float ;
+    tc:hasPrimaryObject <https://w3id.org/tc-sssao/inst/kelvins/12629/primary> ;
+    tc:hasSecondaryObject <https://w3id.org/tc-sssao/inst/kelvins/12629/secondary> ;
+    tc:hasStartTime "2020-12-29T07:58:59+00:00"^^xsd:dateTime ;
+    tc:involvesObject <https://w3id.org/tc-sssao/inst/kelvins/12629/primary>,
+        <https://w3id.org/tc-sssao/inst/kelvins/12629/secondary> ;
+    tc:occursInOrbit <https://w3id.org/tc-sssao/inst/kelvins/12629/orbit> ;
+    tc:supportedByData <https://w3id.org/tc-sssao/inst/kelvins/12629/assess_12> .
+
+<https://w3id.org/tc-sssao/inst/kelvins/12629/cre_13> a tc:CollisionRiskEvent ;
+    tc:affectsObject <https://w3id.org/tc-sssao/inst/kelvins/12629/primary> ;
+    tc:detectedFromData <https://w3id.org/tc-sssao/inst/kelvins/12629/obs_13> ;
+    tc:hasCollisionProbability "8.77699999999999e-07"^^xsd:float ;
+    tc:hasCombinedHardBodyRadius "0.00555"^^xsd:float ;
+    tc:hasEncounterID "12629"^^xsd:string ;
+    tc:hasEndTime "2020-12-29T16:15:42+00:00"^^xsd:dateTime ;
+    tc:hasEventID "kelvins_12629_cre_13"^^xsd:string ;
+    tc:hasOccurrenceTime "2020-12-29T16:15:42+00:00"^^xsd:dateTime ;
+    tc:hasPredictedMissDistance "15.651"^^xsd:float ;
+    tc:hasPrimaryObject <https://w3id.org/tc-sssao/inst/kelvins/12629/primary> ;
+    tc:hasSecondaryObject <https://w3id.org/tc-sssao/inst/kelvins/12629/secondary> ;
+    tc:hasStartTime "2020-12-29T16:15:42+00:00"^^xsd:dateTime ;
+    tc:involvesObject <https://w3id.org/tc-sssao/inst/kelvins/12629/primary>,
+        <https://w3id.org/tc-sssao/inst/kelvins/12629/secondary> ;
+    tc:occursInOrbit <https://w3id.org/tc-sssao/inst/kelvins/12629/orbit> ;
+    tc:supportedByData <https://w3id.org/tc-sssao/inst/kelvins/12629/assess_13> .
+
+<https://w3id.org/tc-sssao/inst/kelvins/12629/cre_14> a tc:CollisionRiskEvent ;
+    tc:affectsObject <https://w3id.org/tc-sssao/inst/kelvins/12629/primary> ;
+    tc:detectedFromData <https://w3id.org/tc-sssao/inst/kelvins/12629/obs_14> ;
+    tc:hasCollisionProbability "1.51900000000001e-13"^^xsd:float ;
+    tc:hasCombinedHardBodyRadius "0.00555"^^xsd:float ;
+    tc:hasEncounterID "12629"^^xsd:string ;
+    tc:hasEndTime "2020-12-30T01:25:37+00:00"^^xsd:dateTime ;
+    tc:hasEventID "kelvins_12629_cre_14"^^xsd:string ;
+    tc:hasOccurrenceTime "2020-12-30T01:25:37+00:00"^^xsd:dateTime ;
+    tc:hasPredictedMissDistance "3.057"^^xsd:float ;
+    tc:hasPrimaryObject <https://w3id.org/tc-sssao/inst/kelvins/12629/primary> ;
+    tc:hasSecondaryObject <https://w3id.org/tc-sssao/inst/kelvins/12629/secondary> ;
+    tc:hasStartTime "2020-12-30T01:25:37+00:00"^^xsd:dateTime ;
+    tc:involvesObject <https://w3id.org/tc-sssao/inst/kelvins/12629/primary>,
+        <https://w3id.org/tc-sssao/inst/kelvins/12629/secondary> ;
+    tc:occursInOrbit <https://w3id.org/tc-sssao/inst/kelvins/12629/orbit> ;
+    tc:supportedByData <https://w3id.org/tc-sssao/inst/kelvins/12629/assess_14> .
+
+<https://w3id.org/tc-sssao/inst/kelvins/12629/cre_15> a tc:CollisionRiskEvent ;
+    tc:affectsObject <https://w3id.org/tc-sssao/inst/kelvins/12629/primary> ;
+    tc:detectedFromData <https://w3id.org/tc-sssao/inst/kelvins/12629/obs_15> ;
+    tc:hasCollisionProbability "4.1719999999999897e-16"^^xsd:float ;
+    tc:hasCombinedHardBodyRadius "0.00555"^^xsd:float ;
+    tc:hasEncounterID "12629"^^xsd:string ;
+    tc:hasEndTime "2020-12-30T07:30:12+00:00"^^xsd:dateTime ;
+    tc:hasEventID "kelvins_12629_cre_15"^^xsd:string ;
+    tc:hasOccurrenceTime "2020-12-30T07:30:12+00:00"^^xsd:dateTime ;
+    tc:hasPredictedMissDistance "3.561"^^xsd:float ;
+    tc:hasPrimaryObject <https://w3id.org/tc-sssao/inst/kelvins/12629/primary> ;
+    tc:hasSecondaryObject <https://w3id.org/tc-sssao/inst/kelvins/12629/secondary> ;
+    tc:hasStartTime "2020-12-30T07:30:12+00:00"^^xsd:dateTime ;
+    tc:involvesObject <https://w3id.org/tc-sssao/inst/kelvins/12629/primary>,
+        <https://w3id.org/tc-sssao/inst/kelvins/12629/secondary> ;
+    tc:occursInOrbit <https://w3id.org/tc-sssao/inst/kelvins/12629/orbit> ;
+    tc:supportedByData <https://w3id.org/tc-sssao/inst/kelvins/12629/assess_15> .
+
+<https://w3id.org/tc-sssao/inst/kelvins/12629/cre_16> a tc:CollisionRiskEvent ;
+    tc:affectsObject <https://w3id.org/tc-sssao/inst/kelvins/12629/primary> ;
+    tc:detectedFromData <https://w3id.org/tc-sssao/inst/kelvins/12629/obs_16> ;
+    tc:hasCollisionProbability "2.152e-15"^^xsd:float ;
+    tc:hasCombinedHardBodyRadius "0.00555"^^xsd:float ;
+    tc:hasEncounterID "12629"^^xsd:string ;
+    tc:hasEndTime "2020-12-30T15:16:14+00:00"^^xsd:dateTime ;
+    tc:hasEventID "kelvins_12629_cre_16"^^xsd:string ;
+    tc:hasOccurrenceTime "2020-12-30T15:16:14+00:00"^^xsd:dateTime ;
+    tc:hasPredictedMissDistance "3.43"^^xsd:float ;
+    tc:hasPrimaryObject <https://w3id.org/tc-sssao/inst/kelvins/12629/primary> ;
+    tc:hasSecondaryObject <https://w3id.org/tc-sssao/inst/kelvins/12629/secondary> ;
+    tc:hasStartTime "2020-12-30T15:16:14+00:00"^^xsd:dateTime ;
+    tc:involvesObject <https://w3id.org/tc-sssao/inst/kelvins/12629/primary>,
+        <https://w3id.org/tc-sssao/inst/kelvins/12629/secondary> ;
+    tc:occursInOrbit <https://w3id.org/tc-sssao/inst/kelvins/12629/orbit> ;
+    tc:supportedByData <https://w3id.org/tc-sssao/inst/kelvins/12629/assess_16> .
+
+<https://w3id.org/tc-sssao/inst/kelvins/12629/cre_17> a tc:CollisionRiskEvent ;
+    tc:affectsObject <https://w3id.org/tc-sssao/inst/kelvins/12629/primary> ;
+    tc:detectedFromData <https://w3id.org/tc-sssao/inst/kelvins/12629/obs_17> ;
+    tc:hasCollisionProbability "4.88100000000003e-15"^^xsd:float ;
+    tc:hasCombinedHardBodyRadius "0.00555"^^xsd:float ;
+    tc:hasEncounterID "12629"^^xsd:string ;
+    tc:hasEndTime "2020-12-31T00:46:05+00:00"^^xsd:dateTime ;
+    tc:hasEventID "kelvins_12629_cre_17"^^xsd:string ;
+    tc:hasOccurrenceTime "2020-12-31T00:46:05+00:00"^^xsd:dateTime ;
+    tc:hasPredictedMissDistance "3.375"^^xsd:float ;
+    tc:hasPrimaryObject <https://w3id.org/tc-sssao/inst/kelvins/12629/primary> ;
+    tc:hasSecondaryObject <https://w3id.org/tc-sssao/inst/kelvins/12629/secondary> ;
+    tc:hasStartTime "2020-12-31T00:46:05+00:00"^^xsd:dateTime ;
+    tc:involvesObject <https://w3id.org/tc-sssao/inst/kelvins/12629/primary>,
+        <https://w3id.org/tc-sssao/inst/kelvins/12629/secondary> ;
+    tc:occursInOrbit <https://w3id.org/tc-sssao/inst/kelvins/12629/orbit> ;
+    tc:supportedByData <https://w3id.org/tc-sssao/inst/kelvins/12629/assess_17> .
+
+<https://w3id.org/tc-sssao/inst/kelvins/12629/cre_18> a tc:CollisionRiskEvent ;
+    tc:affectsObject <https://w3id.org/tc-sssao/inst/kelvins/12629/primary> ;
+    tc:detectedFromData <https://w3id.org/tc-sssao/inst/kelvins/12629/obs_18> ;
+    tc:hasCollisionProbability "2.517e-14"^^xsd:float ;
+    tc:hasCombinedHardBodyRadius "0.00555"^^xsd:float ;
+    tc:hasEncounterID "12629"^^xsd:string ;
+    tc:hasEndTime "2020-12-31T10:49:46+00:00"^^xsd:dateTime ;
+    tc:hasEventID "kelvins_12629_cre_18"^^xsd:string ;
+    tc:hasOccurrenceTime "2020-12-31T10:49:46+00:00"^^xsd:dateTime ;
+    tc:hasPredictedMissDistance "3.207"^^xsd:float ;
+    tc:hasPrimaryObject <https://w3id.org/tc-sssao/inst/kelvins/12629/primary> ;
+    tc:hasSecondaryObject <https://w3id.org/tc-sssao/inst/kelvins/12629/secondary> ;
+    tc:hasStartTime "2020-12-31T10:49:46+00:00"^^xsd:dateTime ;
+    tc:involvesObject <https://w3id.org/tc-sssao/inst/kelvins/12629/primary>,
+        <https://w3id.org/tc-sssao/inst/kelvins/12629/secondary> ;
+    tc:occursInOrbit <https://w3id.org/tc-sssao/inst/kelvins/12629/orbit> ;
+    tc:supportedByData <https://w3id.org/tc-sssao/inst/kelvins/12629/assess_18> .
+
+<https://w3id.org/tc-sssao/inst/kelvins/12629/cre_19> a tc:CollisionRiskEvent ;
+    tc:affectsObject <https://w3id.org/tc-sssao/inst/kelvins/12629/primary> ;
+    tc:detectedFromData <https://w3id.org/tc-sssao/inst/kelvins/12629/obs_19> ;
+    tc:hasCollisionProbability "2.33099999999999e-14"^^xsd:float ;
+    tc:hasCombinedHardBodyRadius "0.00555"^^xsd:float ;
+    tc:hasEncounterID "12629"^^xsd:string ;
+    tc:hasEndTime "2020-12-31T15:50:56+00:00"^^xsd:dateTime ;
+    tc:hasEventID "kelvins_12629_cre_19"^^xsd:string ;
+    tc:hasOccurrenceTime "2020-12-31T15:50:56+00:00"^^xsd:dateTime ;
+    tc:hasPredictedMissDistance "3.215"^^xsd:float ;
+    tc:hasPrimaryObject <https://w3id.org/tc-sssao/inst/kelvins/12629/primary> ;
+    tc:hasSecondaryObject <https://w3id.org/tc-sssao/inst/kelvins/12629/secondary> ;
+    tc:hasStartTime "2020-12-31T15:50:56+00:00"^^xsd:dateTime ;
+    tc:involvesObject <https://w3id.org/tc-sssao/inst/kelvins/12629/primary>,
+        <https://w3id.org/tc-sssao/inst/kelvins/12629/secondary> ;
+    tc:occursInOrbit <https://w3id.org/tc-sssao/inst/kelvins/12629/orbit> ;
+    tc:supportedByData <https://w3id.org/tc-sssao/inst/kelvins/12629/assess_19> .
+
+<https://w3id.org/tc-sssao/inst/kelvins/12629/assess_00> a tc:AssessmentData ;
+    tc:hasDataID "kelvins_12629_assess_00"^^xsd:string ;
+    tc:hasDataSource "esa_kelvins_cdm"^^xsd:string ;
+    tc:hasDataType "collision_risk_assessment"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/kelvins/12629/assess_01> a tc:AssessmentData ;
+    tc:hasDataID "kelvins_12629_assess_01"^^xsd:string ;
+    tc:hasDataSource "esa_kelvins_cdm"^^xsd:string ;
+    tc:hasDataType "collision_risk_assessment"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/kelvins/12629/assess_02> a tc:AssessmentData ;
+    tc:hasDataID "kelvins_12629_assess_02"^^xsd:string ;
+    tc:hasDataSource "esa_kelvins_cdm"^^xsd:string ;
+    tc:hasDataType "collision_risk_assessment"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/kelvins/12629/assess_03> a tc:AssessmentData ;
+    tc:hasDataID "kelvins_12629_assess_03"^^xsd:string ;
+    tc:hasDataSource "esa_kelvins_cdm"^^xsd:string ;
+    tc:hasDataType "collision_risk_assessment"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/kelvins/12629/assess_04> a tc:AssessmentData ;
+    tc:hasDataID "kelvins_12629_assess_04"^^xsd:string ;
+    tc:hasDataSource "esa_kelvins_cdm"^^xsd:string ;
+    tc:hasDataType "collision_risk_assessment"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/kelvins/12629/assess_05> a tc:AssessmentData ;
+    tc:hasDataID "kelvins_12629_assess_05"^^xsd:string ;
+    tc:hasDataSource "esa_kelvins_cdm"^^xsd:string ;
+    tc:hasDataType "collision_risk_assessment"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/kelvins/12629/assess_06> a tc:AssessmentData ;
+    tc:hasDataID "kelvins_12629_assess_06"^^xsd:string ;
+    tc:hasDataSource "esa_kelvins_cdm"^^xsd:string ;
+    tc:hasDataType "collision_risk_assessment"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/kelvins/12629/assess_07> a tc:AssessmentData ;
+    tc:hasDataID "kelvins_12629_assess_07"^^xsd:string ;
+    tc:hasDataSource "esa_kelvins_cdm"^^xsd:string ;
+    tc:hasDataType "collision_risk_assessment"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/kelvins/12629/assess_08> a tc:AssessmentData ;
+    tc:hasDataID "kelvins_12629_assess_08"^^xsd:string ;
+    tc:hasDataSource "esa_kelvins_cdm"^^xsd:string ;
+    tc:hasDataType "collision_risk_assessment"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/kelvins/12629/assess_09> a tc:AssessmentData ;
+    tc:hasDataID "kelvins_12629_assess_09"^^xsd:string ;
+    tc:hasDataSource "esa_kelvins_cdm"^^xsd:string ;
+    tc:hasDataType "collision_risk_assessment"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/kelvins/12629/assess_10> a tc:AssessmentData ;
+    tc:hasDataID "kelvins_12629_assess_10"^^xsd:string ;
+    tc:hasDataSource "esa_kelvins_cdm"^^xsd:string ;
+    tc:hasDataType "collision_risk_assessment"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/kelvins/12629/assess_11> a tc:AssessmentData ;
+    tc:hasDataID "kelvins_12629_assess_11"^^xsd:string ;
+    tc:hasDataSource "esa_kelvins_cdm"^^xsd:string ;
+    tc:hasDataType "collision_risk_assessment"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/kelvins/12629/assess_12> a tc:AssessmentData ;
+    tc:hasDataID "kelvins_12629_assess_12"^^xsd:string ;
+    tc:hasDataSource "esa_kelvins_cdm"^^xsd:string ;
+    tc:hasDataType "collision_risk_assessment"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/kelvins/12629/assess_13> a tc:AssessmentData ;
+    tc:hasDataID "kelvins_12629_assess_13"^^xsd:string ;
+    tc:hasDataSource "esa_kelvins_cdm"^^xsd:string ;
+    tc:hasDataType "collision_risk_assessment"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/kelvins/12629/assess_14> a tc:AssessmentData ;
+    tc:hasDataID "kelvins_12629_assess_14"^^xsd:string ;
+    tc:hasDataSource "esa_kelvins_cdm"^^xsd:string ;
+    tc:hasDataType "collision_risk_assessment"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/kelvins/12629/assess_15> a tc:AssessmentData ;
+    tc:hasDataID "kelvins_12629_assess_15"^^xsd:string ;
+    tc:hasDataSource "esa_kelvins_cdm"^^xsd:string ;
+    tc:hasDataType "collision_risk_assessment"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/kelvins/12629/assess_16> a tc:AssessmentData ;
+    tc:hasDataID "kelvins_12629_assess_16"^^xsd:string ;
+    tc:hasDataSource "esa_kelvins_cdm"^^xsd:string ;
+    tc:hasDataType "collision_risk_assessment"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/kelvins/12629/assess_17> a tc:AssessmentData ;
+    tc:hasDataID "kelvins_12629_assess_17"^^xsd:string ;
+    tc:hasDataSource "esa_kelvins_cdm"^^xsd:string ;
+    tc:hasDataType "collision_risk_assessment"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/kelvins/12629/assess_18> a tc:AssessmentData ;
+    tc:hasDataID "kelvins_12629_assess_18"^^xsd:string ;
+    tc:hasDataSource "esa_kelvins_cdm"^^xsd:string ;
+    tc:hasDataType "collision_risk_assessment"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/kelvins/12629/assess_19> a tc:AssessmentData ;
+    tc:hasDataID "kelvins_12629_assess_19"^^xsd:string ;
+    tc:hasDataSource "esa_kelvins_cdm"^^xsd:string ;
+    tc:hasDataType "collision_risk_assessment"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/kelvins/12629/obs_00> a tc:ObservationData ;
+    tc:hasDataID "kelvins_12629_obs_00"^^xsd:string ;
+    tc:hasDataSource "esa_kelvins_cdm"^^xsd:string ;
+    tc:hasErrorValue "1.0074999999999998"^^xsd:float .
+
+<https://w3id.org/tc-sssao/inst/kelvins/12629/obs_01> a tc:ObservationData ;
+    tc:hasDataID "kelvins_12629_obs_01"^^xsd:string ;
+    tc:hasDataSource "esa_kelvins_cdm"^^xsd:string ;
+    tc:hasErrorValue "1.011"^^xsd:float .
+
+<https://w3id.org/tc-sssao/inst/kelvins/12629/obs_02> a tc:ObservationData ;
+    tc:hasDataID "kelvins_12629_obs_02"^^xsd:string ;
+    tc:hasDataSource "esa_kelvins_cdm"^^xsd:string ;
+    tc:hasErrorValue "1.0145"^^xsd:float .
+
+<https://w3id.org/tc-sssao/inst/kelvins/12629/obs_03> a tc:ObservationData ;
+    tc:hasDataID "kelvins_12629_obs_03"^^xsd:string ;
+    tc:hasDataSource "esa_kelvins_cdm"^^xsd:string ;
+    tc:hasErrorValue "1.01"^^xsd:float .
+
+<https://w3id.org/tc-sssao/inst/kelvins/12629/obs_04> a tc:ObservationData ;
+    tc:hasDataID "kelvins_12629_obs_04"^^xsd:string ;
+    tc:hasDataSource "esa_kelvins_cdm"^^xsd:string ;
+    tc:hasErrorValue "1.012"^^xsd:float .
+
+<https://w3id.org/tc-sssao/inst/kelvins/12629/obs_05> a tc:ObservationData ;
+    tc:hasDataID "kelvins_12629_obs_05"^^xsd:string ;
+    tc:hasDataSource "esa_kelvins_cdm"^^xsd:string ;
+    tc:hasErrorValue "1.0085"^^xsd:float .
+
+<https://w3id.org/tc-sssao/inst/kelvins/12629/obs_06> a tc:ObservationData ;
+    tc:hasDataID "kelvins_12629_obs_06"^^xsd:string ;
+    tc:hasDataSource "esa_kelvins_cdm"^^xsd:string ;
+    tc:hasErrorValue "1.0045"^^xsd:float .
+
+<https://w3id.org/tc-sssao/inst/kelvins/12629/obs_07> a tc:ObservationData ;
+    tc:hasDataID "kelvins_12629_obs_07"^^xsd:string ;
+    tc:hasDataSource "esa_kelvins_cdm"^^xsd:string ;
+    tc:hasErrorValue "1.0194999999999999"^^xsd:float .
+
+<https://w3id.org/tc-sssao/inst/kelvins/12629/obs_08> a tc:ObservationData ;
+    tc:hasDataID "kelvins_12629_obs_08"^^xsd:string ;
+    tc:hasDataSource "esa_kelvins_cdm"^^xsd:string ;
+    tc:hasErrorValue "1.0314999999999999"^^xsd:float .
+
+<https://w3id.org/tc-sssao/inst/kelvins/12629/obs_09> a tc:ObservationData ;
+    tc:hasDataID "kelvins_12629_obs_09"^^xsd:string ;
+    tc:hasDataSource "esa_kelvins_cdm"^^xsd:string ;
+    tc:hasErrorValue "0.9884999999999999"^^xsd:float .
+
+<https://w3id.org/tc-sssao/inst/kelvins/12629/obs_10> a tc:ObservationData ;
+    tc:hasDataID "kelvins_12629_obs_10"^^xsd:string ;
+    tc:hasDataSource "esa_kelvins_cdm"^^xsd:string ;
+    tc:hasErrorValue "1.0065"^^xsd:float .
+
+<https://w3id.org/tc-sssao/inst/kelvins/12629/obs_11> a tc:ObservationData ;
+    tc:hasDataID "kelvins_12629_obs_11"^^xsd:string ;
+    tc:hasDataSource "esa_kelvins_cdm"^^xsd:string ;
+    tc:hasErrorValue "1.0215"^^xsd:float .
+
+<https://w3id.org/tc-sssao/inst/kelvins/12629/obs_12> a tc:ObservationData ;
+    tc:hasDataID "kelvins_12629_obs_12"^^xsd:string ;
+    tc:hasDataSource "esa_kelvins_cdm"^^xsd:string ;
+    tc:hasErrorValue "1.0095"^^xsd:float .
+
+<https://w3id.org/tc-sssao/inst/kelvins/12629/obs_13> a tc:ObservationData ;
+    tc:hasDataID "kelvins_12629_obs_13"^^xsd:string ;
+    tc:hasDataSource "esa_kelvins_cdm"^^xsd:string ;
+    tc:hasErrorValue "1.017"^^xsd:float .
+
+<https://w3id.org/tc-sssao/inst/kelvins/12629/obs_14> a tc:ObservationData ;
+    tc:hasDataID "kelvins_12629_obs_14"^^xsd:string ;
+    tc:hasDataSource "esa_kelvins_cdm"^^xsd:string ;
+    tc:hasErrorValue "1.0805"^^xsd:float .
+
+<https://w3id.org/tc-sssao/inst/kelvins/12629/obs_15> a tc:ObservationData ;
+    tc:hasDataID "kelvins_12629_obs_15"^^xsd:string ;
+    tc:hasDataSource "esa_kelvins_cdm"^^xsd:string ;
+    tc:hasErrorValue "1.065"^^xsd:float .
+
+<https://w3id.org/tc-sssao/inst/kelvins/12629/obs_16> a tc:ObservationData ;
+    tc:hasDataID "kelvins_12629_obs_16"^^xsd:string ;
+    tc:hasDataSource "esa_kelvins_cdm"^^xsd:string ;
+    tc:hasErrorValue "1.076"^^xsd:float .
+
+<https://w3id.org/tc-sssao/inst/kelvins/12629/obs_17> a tc:ObservationData ;
+    tc:hasDataID "kelvins_12629_obs_17"^^xsd:string ;
+    tc:hasDataSource "esa_kelvins_cdm"^^xsd:string ;
+    tc:hasErrorValue "1.0745"^^xsd:float .
+
+<https://w3id.org/tc-sssao/inst/kelvins/12629/obs_18> a tc:ObservationData ;
+    tc:hasDataID "kelvins_12629_obs_18"^^xsd:string ;
+    tc:hasDataSource "esa_kelvins_cdm"^^xsd:string ;
+    tc:hasErrorValue "1.0745"^^xsd:float .
+
+<https://w3id.org/tc-sssao/inst/kelvins/12629/obs_19> a tc:ObservationData ;
+    tc:hasDataID "kelvins_12629_obs_19"^^xsd:string ;
+    tc:hasDataSource "esa_kelvins_cdm"^^xsd:string ;
+    tc:hasErrorValue "1.0859999999999999"^^xsd:float .
+
+<https://w3id.org/tc-sssao/inst/kelvins/12629/orbit> a tc:Orbit ;
+    tc:hasOrbitType "kelvins_12629_orbit"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/kelvins/12629/secondary> a tc:SpaceObject ;
+    tc:hasObjectID "kelvins_12629_c"^^xsd:string ;
+    tc:hasObjectName "kelvins_12629_chaser_unknown"^^xsd:string ;
+    tc:hasOrbit <https://w3id.org/tc-sssao/inst/kelvins/12629/orbit> .
+
+<https://w3id.org/tc-sssao/inst/kelvins/12629/primary> a tc:SpaceObject ;
+    tc:hasObjectID "kelvins_12629_t"^^xsd:string ;
+    tc:hasObjectName "kelvins_12629_target"^^xsd:string ;
+    tc:hasOrbit <https://w3id.org/tc-sssao/inst/kelvins/12629/orbit> .
+

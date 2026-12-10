@@ -1,0 +1,184 @@
+{
+  "text_id": "ssee_00932",
+  "issue": "ODQNv21i4",
+  "page": 11,
+  "split": "train",
+  "tags": [
+    "OrbitManeuverEvent",
+    "DetectionEvent",
+    "TrackingEvent"
+  ],
+  "text": "In addition Objects B-E, inclusive, of launch 2017-019 have been identified as Lemur 2 3U CubeSats, but their unique identities, so far, have not been correlated with the Space Surveillance Network catalog as of 5 October 2017. The primary payload of this launch was the Cygnus OA-7 cargo vessel S.S. John Glenn; following departure from the International Space Station the vehicle maneuvered to a higher altitude orbit and deployed the CubeSats.",
+  "link_details": [
+    {
+      "mention": "2017-019B",
+      "old_id": "c0_o1",
+      "method": "cospar",
+      "norad": 42752,
+      "cospar": "2017-019B",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=88.34min",
+      "global_id": "obj_norad_42752"
+    },
+    {
+      "mention": "Cygnus OA-7 cargo vessel S.S. John Glenn",
+      "old_id": "c1_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 539,
+        "latency_s": 9.55
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 259,
+        "latency_s": 4.68
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00932",
+    "b_v1": {
+      "triples": 24,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Satellite": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 24,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Satellite": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 24,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Satellite": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c1_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "c1_o2",
+            "hasManeuverType": "maneuver to a higher altitude orbit",
+            "affectsObject": "c1_o1",
+            "occursInOrbit": "c1_o2",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z"
+          },
+          "evidence_quote": "following departure from the International Space Station the vehicle maneuvered to a higher altitude orbit and deployed the CubeSats."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_42752",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 88.34
+          }
+        },
+        {
+          "local_id": "obj_norad_42752",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "2017-019B",
+            "hasObjectName": "LEMUR-2-ANGELA",
+            "hasOperatorName": "",
+            "hasLaunchCountry": "",
+            "hasMass": null,
+            "hasSize": null,
+            "hasOrbit": "orbit_norad_42752"
+          },
+          "_linked": {
+            "norad": 42752,
+            "method": "cospar",
+            "satcat_name": "LEMUR-2-ANGELA",
+            "object_type": "PAY",
+            "launch_date": "2017-04-18"
+          }
+        },
+        {
+          "local_id": "c1_o1",
+          "class": "Satellite",
+          "slots": {
+            "hasObjectName": "Cygnus OA-7 cargo vessel S.S. John Glenn",
+            "hasOrbit": "c1_o2"
+          }
+        },
+        {
+          "local_id": "c1_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "text_id": "ssee_00278",
+  "issue": "ODQNv27i2",
+  "page": 4,
+  "split": "train",
+  "tags": [
+    "TrackingEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "As a stretch goal for the test series, UTSA and the ODPO testedtheperformanceofthewindtunnelusingheliumasthetest gas rather than air. This change was expected to change the test section Mach number from approximately 7.0 to approximately 11.5 at the possible cost of degradation of the smoothness of the flow in the test section. While the tests at Mach 7.0 provided valuable validation data, a Mach number of 11.5 more closely matches the Mach number of reentering spacecraft at an altitude of between 60 km and 80 km, the altitude at which spacecraft typically encounter peak aerodynamic and heating effects. The two tests indicated that the Mach number indeed increased but only to approximately 11.0 due to unanticipated viscous effects. The flow in the test section also did not appear to be significantly degraded. These two test shots demonstrated additional capability at the UTSA Wind Tunnel facility to achieve flow conditions relevant to critical phases of atmospheric reentry. Data processing is still underway to finalize the object tracking and TSP calibration. Once this data",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 76,
+        "latency_s": 1.5
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.45
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 80,
+        "latency_s": 1.5
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 88,
+        "latency_s": 1.61
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00278",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

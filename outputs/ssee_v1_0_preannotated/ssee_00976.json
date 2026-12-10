@@ -1,0 +1,158 @@
+{
+  "text_id": "ssee_00976",
+  "issue": "ODQNv28i1",
+  "page": 12,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent",
+    "TrackingEvent",
+    "DebrisRiskEvent",
+    "ResponseMeasure"
+  ],
+  "text": "CRUZ Automated Detection and Analysis of Resident Space Objects with the 1.3-Meter Eugene Stansbery-Meter Class Autonomous Telescope We report the results of Monte-Carlo simulations to determine the sensitivity and completeness of optical observations of RSOs obtained with the 1.3-m ES-MCAT telescope on Ascension Island. [6148] S. HULL, T. HYDE, AND J.-C. LIOU NOAA-17 Break-up Engineering Investigation The NOAA-17 weather satellite broke up almost eight years after it was decommissioned and passivated. An investigation was made to determine the cause of the break-up. Recommendations include an update to the decommissioning procedure. [6127] A. MANIS, J. ARNOLD, J. MURRAY, B. BUCKALEW, AND C. CRUZ An Overview of Ground-based Radar and Optical Measurements Utilized by the NASA Orbital Debris Program Office Overview of the ground-based radar and optical sensors used by the NASA Orbital Debris Program Office for a statistical sampling of the orbital debris environment and building orbital debris environment models. [6045] M. MATNEY, P. ANZ-MEADOR, A. KING, A. MANIS, J. SEAGO, ET AL.",
+  "link_details": [
+    {
+      "mention": "NOAA-17",
+      "old_id": "c1_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 70,
+        "latency_s": 1.28
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 342,
+        "latency_s": 6.41
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 83,
+        "latency_s": 1.57
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00976",
+    "b_v1": {
+      "triples": 22,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Satellite": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 22,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Satellite": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 22,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Satellite": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:FragmentationEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c1_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c1_o1",
+            "hasEndTime": "2021-01-01T00:00:00Z",
+            "hasEventID": "6127",
+            "hasOccurrenceTime": "2021-01-01T00:00:00Z",
+            "hasStartTime": "2021-01-01T00:00:00Z",
+            "involvesObject": "c1_o1",
+            "occursInOrbit": "c1_o2"
+          },
+          "evidence_quote": "The NOAA-17 weather satellite broke up almost eight years after it was decommissioned and passivated."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c1_o1",
+          "class": "Satellite",
+          "slots": {
+            "hasLaunchCountry": "USA",
+            "hasMass": null,
+            "hasObjectID": "NOAA-17",
+            "hasObjectName": "NOAA-17",
+            "hasOperatorName": "NOAA",
+            "hasOrbit": "c1_o2",
+            "hasSize": null
+          }
+        },
+        {
+          "local_id": "c1_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "text_id": "ssee_00052",
+  "issue": "ODQNv21i4",
+  "page": 10,
+  "split": "train",
+  "tags": [
+    "TrackingEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "Orbital Debris Quarterly News 10 The 68th International Astronautical Congress (IAC), 25-29 September 2017, Adelaide, Australia team. Dr. Gouri Radhakrishnan (The Aerospace Corporation) presented her work on using laser ablation as an alternative method to high-velocity impact testing to simulate how different materials would react to debris impacts on orbit. This work was done in support of the DebriSat project. Vatali Braun (ESA) presented ESA’s recent work on improving their orbital debris environment models. Finally, a paper was presented on the application of the Magdalena Ridge Observatory’s 2.4-meter telescope to tracking Titan IIIC Transtage debris presented by Dr. William Ryan. Following the day of talks, a poster session was held where Dr. Susan Lederer presented the paper “NASA’s Optical Program on Ascension Island: Bringing MCAT to life as the Eugene Stansbery-Meter Class AutonomousTelescope (ES-MCAT).” Day two of the conference began with a keynote address by Colonel Shinichiro Tsui (National Space Policy Secretariat, Cabinet Office, Government of Japan) who provided an overview of Japan’s space policy.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 44,
+        "latency_s": 0.84
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 76,
+        "latency_s": 1.4
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 86,
+        "latency_s": 1.55
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00052",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

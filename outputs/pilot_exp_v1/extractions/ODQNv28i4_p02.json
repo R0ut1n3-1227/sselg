@@ -1,0 +1,59 @@
+{
+  "text_id": "ODQNv28i4_p02",
+  "extraction": {
+    "events": [
+      {
+        "local_id": "c1_e1",
+        "class": "FragmentationEvent",
+        "slots": {
+          "involvesObject": "c1_o1",
+          "occursInOrbit": "c1_o2",
+          "hasOccurrenceTime": "2022-01-01T00:00:00Z"
+        },
+        "evidence_quote": "Prior to this breakup, another CZ-6A upper stage, 2022-151B, also experienced a major breakup at 847 km x 813 km in 2022."
+      }
+    ],
+    "entities": [
+      {
+        "local_id": "c1_o1",
+        "class": "Satellite",
+        "slots": {
+          "hasObjectID": "2022-151B",
+          "hasOrbit": "c1_o2"
+        }
+      },
+      {
+        "local_id": "c1_o2",
+        "class": "Orbit",
+        "slots": {
+          "hasOrbitType": "LEO"
+        }
+      }
+    ],
+    "causal_assertions": []
+  },
+  "meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "tok": 17,
+        "latency_s": 0.67
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "tok": 251,
+        "latency_s": 5.86
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  }
+}

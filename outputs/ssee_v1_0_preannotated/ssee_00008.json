@@ -1,0 +1,126 @@
+{
+  "text_id": "ssee_00008",
+  "issue": "ODQNv19i1",
+  "page": 8,
+  "split": "train",
+  "tags": [
+    "DetectionEvent",
+    "TrackingEvent",
+    "DebrisRiskEvent",
+    "ResponseMeasure"
+  ],
+  "text": "The 6th International Association for the Advancement of Space Safety Conference (IAASS) Workshop on Public Safety of Launch & Reentry Operations 23-24 October 2014, Stuttgart, Germany The 12th International Academy of Astronautics (IAA) Symposium on Space Debris (at the 65th International Astronautical Congress [IAC]), 29 September 03 October 2014, Toronto, Canada The 12th IAA Symposium on Space Debris was held during the 2014 IAC in Toronto, Canada. The Symposium addressed the complete spectrum of technical issues of space debris, ranging from measurements, modeling, risk assessment in space and on the ground, reentry, hypervelocity impacts and protection, mitigation and standards, to space situational awareness and surveillance. The Symposium consisted of nine oral sessions and one poster session, including more than 70 oral presentations and 40 posters. One of the sessions, A6.8, “Policy, Legal, Institutional and Economic Aspects of Space Debris Detection, Mitigation, and Removal” was a joint session with the Space Security Committee. The poster, “Ground-based Optical Observation System for LEO Objects” by Dr. T. Yanagisawa (JAXA) won the Best Poster Award during the conference. Overall, the Symposium brought subject matter experts from academia, government, and industry around the world together for focused, as well as crossdisciplinary, presentations and discussions on various aspects of space debris. It was a very successful event. More than 20 high quality papers were also selected and recommended for submission to Acta Astronautica by Session Chairs and Rapporteurs. ♦",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 6,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.42
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 71,
+        "latency_s": 1.32
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 80,
+        "latency_s": 1.42
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 80,
+        "latency_s": 1.53
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 96,
+        "latency_s": 1.7
+      },
+      {
+        "chunk": 5,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.5
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00008",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

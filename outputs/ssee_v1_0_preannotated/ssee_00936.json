@@ -1,0 +1,130 @@
+{
+  "text_id": "ssee_00936",
+  "issue": "ODQNv22i3",
+  "page": 1,
+  "split": "train",
+  "tags": [
+    "DetectionEvent",
+    "TrackingEvent"
+  ],
+  "text": "This stage (2013-065B, U.S. Strategic Command [USSTRATCOM] Space Surveillance Network [SSN] catalog number 39411) launched the Yaogan 19 Earth observing spacecraft.",
+  "link_details": [
+    {
+      "mention": "2013-065B",
+      "old_id": "o1",
+      "method": "cospar",
+      "norad": 39411,
+      "cospar": "2013-065B",
+      "class": "Satellite→RocketBody",
+      "orbit": "SSO/LowEarthOrbit/T=107.18min",
+      "global_id": "obj_norad_39411"
+    },
+    {
+      "mention": "(清理未引用占位轨道 ×1)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 1,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 273,
+        "latency_s": 4.84
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00936",
+    "b_v1": {
+      "triples": 9,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:RocketBody": 1
+      }
+    },
+    "c_l1": {
+      "triples": 9,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:RocketBody": 1
+      }
+    },
+    "c_full": {
+      "triples": 9,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:RocketBody": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [
+        {
+          "local_id": "orbit_norad_39411",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 107.18
+          }
+        },
+        {
+          "local_id": "obj_norad_39411",
+          "class": "RocketBody",
+          "slots": {
+            "hasObjectID": "2013-065B",
+            "hasObjectName": "CZ-4C R/B",
+            "hasLaunchCountry": "China",
+            "hasOperatorName": "U.S. Strategic Command [USSTRATCOM]",
+            "hasOrbit": "orbit_norad_39411"
+          },
+          "_linked": {
+            "norad": 39411,
+            "method": "cospar",
+            "satcat_name": "CZ-4C R/B",
+            "object_type": "R/B",
+            "launch_date": "2013-11-20"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

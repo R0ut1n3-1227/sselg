@@ -1,0 +1,135 @@
+{
+  "text_id": "ssee_00030",
+  "issue": "ODQNv19i4",
+  "page": 8,
+  "split": "test",
+  "tags": [
+    "DetectionEvent"
+  ],
+  "text": "A selection of primarily non-operational HS-376 spacecraft launched over a 20-year time period were observed using the United Kingdom Infrared Telescope on Mauna Kea and multi-band near-infrared photometry produced. Each spacecraft was observed for an entire night cycling through ZYJHK filters and time-varying colors produced to compare near-infrared color as a function of launch date. The resulting analysis shown here may help in the future to set launch date constraints on the parent object of unidentified debris objects or other unknown spacecraft. ♦",
+  "link_details": [
+    {
+      "mention": "HS-376",
+      "old_id": "c0_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 374,
+        "latency_s": 6.68
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 84,
+        "latency_s": 1.59
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00030",
+    "b_v1": {
+      "triples": 11,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "entity_typed:ObservationSystem": 1,
+        "entity_typed:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 9,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "entity_typed:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 9,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 1,
+        "entity_typed:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 R16 补轨道链接: c0_o3→c0_o2",
+      "L1 删除无数据观测系统: c0_sys1（页面无事件）"
+    ],
+    "final_extraction": {
+      "events": [],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "HS-376",
+            "hasObjectName": "HS-376",
+            "hasLaunchCountry": "United Kingdom",
+            "hasOrbit": "c0_o2"
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c0_o3",
+          "class": "ObservationData",
+          "slots": {
+            "hasOrbit": "c0_o2"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

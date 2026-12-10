@@ -1,0 +1,236 @@
+{
+  "text_id": "ssee_00159",
+  "issue": "ODQNv18i4",
+  "page": 4,
+  "split": "train",
+  "tags": [
+    "DetectionEvent"
+  ],
+  "text": "continued from page 3 Impact Damage on ISS Figure 5. ISS Solar Array 3A damage (front of panel 58). MMOD hole Disconnected bypass diode Figure 6. ISS Solar Array 2A, panel 66 damage. MMOD hole Disconnected bypass diode Overheated cell Figure 7. Another burned area in ISS Solar Array 3A (panel 42). A. MOORHEAD, NASA METEOROID ENVIRONMENT OFFICE On 19 October 2014, Comet C/2013 A1 (Siding Spring) will pass within 140,000 km of Mars, making a closer approach to the red planet than any comet has to Earth in recorded history (the closest known approach to Earth by a comet was made by comet Lexell at 2.3 million kilometers – more than 15 times the distance). Comet Siding Spring was discovered in early 2013 by Robert McNaught and named after its discovery site, Siding Spring Observatory [1]. These discovery images, combined with prediscovery images from the Catalina Sky Survey and subsequent observations, enabled Jet Propulsion Laboratory scientists to rule out a “nightmare scenario” in which the comet nucleus hits Mars within a few months of the comet’s discovery. Missing the comet nucleus, however, does not alone remove the danger posed to the Martian system. The nucleus will be embedded continued on page 5 Comet Siding Spring's Shift from Impact Hazard to Science Opportunity",
+  "link_details": [
+    {
+      "mention": "ISS",
+      "old_id": "c0_o1",
+      "method": "alias",
+      "norad": 25544,
+      "cospar": "1998-067A",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=92.93min",
+      "global_id": "obj_norad_25544"
+    },
+    {
+      "mention": "Comet Nucleus",
+      "old_id": "c3_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 338,
+        "latency_s": 6.29
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 93,
+        "latency_s": 1.71
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.5
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 433,
+        "latency_s": 7.57
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 75,
+        "latency_s": 1.37
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 0,
+      "tok": 109,
+      "latency_s": 2.1
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00159",
+    "b_v1": {
+      "triples": 42,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 2,
+        "entity_typed:SpaceObject": 1,
+        "event_typed:FragmentationEvent": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_l1": {
+      "triples": 42,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 2,
+        "entity_typed:SpaceObject": 1,
+        "event_typed:FragmentationEvent": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_full": {
+      "triples": 42,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 2,
+        "entity_typed:SpaceObject": 1,
+        "event_typed:FragmentationEvent": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 2
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_25544",
+            "hasEndTime": "2023-01-01T00:00:00Z",
+            "hasEventID": "ISS-SolarArray-Damage",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z",
+            "hasStartTime": "2023-01-01T00:00:00Z",
+            "involvesObject": "obj_norad_25544",
+            "occursInOrbit": "c0_o2"
+          },
+          "evidence_quote": "MMOD hole Disconnected bypass diode Overheated cell"
+        },
+        {
+          "local_id": "c3_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "involvesObject": "c3_o1",
+            "occursInOrbit": "c3_o2",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z"
+          },
+          "evidence_quote": "These discovery images, combined with prediscovery images from the Catalina Sky Survey and subsequent observations, enabled Jet Propulsion Laboratory scientists to rule out a “nightmare scenario” in which the comet nucleus hits Mars within a few months."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_25544",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 92.93
+          }
+        },
+        {
+          "local_id": "obj_norad_25544",
+          "class": "Payload",
+          "slots": {
+            "hasLaunchCountry": "USA",
+            "hasMass": 419000,
+            "hasObjectID": "1998-067A",
+            "hasObjectName": "ISS (ZARYA)",
+            "hasOperatorName": "NASA",
+            "hasOrbit": "orbit_norad_25544",
+            "hasSize": 1088
+          },
+          "_linked": {
+            "norad": 25544,
+            "method": "alias",
+            "satcat_name": "ISS (ZARYA)",
+            "object_type": "PAY",
+            "launch_date": "1998-11-20"
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c3_o1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectName": "Comet Nucleus",
+            "hasOrbit": "c3_o2"
+          }
+        },
+        {
+          "local_id": "c3_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

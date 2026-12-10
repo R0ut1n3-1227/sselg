@@ -1,0 +1,106 @@
+{
+  "text_id": "ssee_00020",
+  "issue": "ODQNv26i4",
+  "page": 4,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "TrackingEvent"
+  ],
+  "text": "Assessing the DebriSat data by these three RCC shape categories yields a multimodal distribution shown in Figure 3 for four density categories. The far left corresponds to plate-like shapes with CFRP dominating, followed by low-density (LD) and medium-density (MD) material distributions. The length-to-diameter ratio distribution of CFRP is distinguished from other LD materials due to the fragmentation modes of CFRP. On the far right, the count of CFRP objects that fall into rod categories dominates LD, MD, and high-density (HD) fragments. These results are consistent with the CFRP and Metal category distributions discussed previously. The third histogram peak centered near length to diameter of 1 is consistent with spheres or “nuggets.” In this region, non-CFRP LD dominates the shape distribution when RCC shapes are evaluated; only a small fraction of CFRP fragments is present near length-to-diameter ratio of 1 relative to the amount of CFRP rods and plates. The amount of HD rods from copper wiring is underrepresented in Figure 3 using only unbent samples.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 71,
+        "latency_s": 1.31
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 82,
+        "latency_s": 1.55
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 70,
+        "latency_s": 1.37
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 68,
+        "latency_s": 1.26
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00020",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

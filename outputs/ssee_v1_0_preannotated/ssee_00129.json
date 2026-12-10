@@ -1,0 +1,259 @@
+{
+  "text_id": "ssee_00129",
+  "issue": "ODQNv24i4",
+  "page": 2,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent",
+    "TrackingEvent"
+  ],
+  "text": "The fairing cover’s mass is estimated to be more than 100 kg. It is made of aluminum alloy honeycomb with carbon fiber reinforced plastic skin. A total of 74 additional fragments from the breakup of 2018-084C had been cataloged by early October. Nine of them decayed and reentered in less than three months after the event. Figure 1 shows the Gabbard diagram of the fragments.The 18 SPCS conducted a detailed data analysis to screen all tracked objects near 2018-084C around the time of the breakup but could not identify any candidate for a likely collision with 2018-084C. Since the fairing cover did not appear to contain any energy sources, explosion was out of the question.A hypervelocity collision with an object below the SSN detection limit is a logical explanation for the breakup of 2018-084C.",
+  "link_details": [
+    {
+      "mention": "fairing cover",
+      "old_id": "c0_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "2018-084C",
+      "old_id": "c1_o1",
+      "method": "cospar",
+      "norad": 43673,
+      "cospar": "2018-084C",
+      "class": "Satellite→SpaceDebris",
+      "orbit": "SSO/LowEarthOrbit/T=92.19min",
+      "global_id": "obj_norad_43673"
+    },
+    {
+      "mention": "2018-084C",
+      "old_id": "c2_o1",
+      "method": "cospar",
+      "norad": 43673,
+      "merged_into": "obj_norad_43673"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 276,
+        "latency_s": 4.89
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 339,
+        "latency_s": 6.22
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 263,
+        "latency_s": 4.71
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 1,
+      "tok": 326,
+      "latency_s": 5.82
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00129",
+    "b_v1": {
+      "triples": 55,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:SpaceDebris": 2,
+        "entity_typed:Orbit": 3,
+        "entity_typed:LowEarthOrbit": 1,
+        "event_typed:FragmentationEvent": 2,
+        "coercion_failure": 2,
+        "coercion_failure:hasEndTime": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "provenance:ObservationData": 2,
+        "causal_typed:IndirectCausalAssertion": 1
+      }
+    },
+    "c_l1": {
+      "triples": 55,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:SpaceDebris": 2,
+        "entity_typed:Orbit": 3,
+        "entity_typed:LowEarthOrbit": 1,
+        "event_typed:FragmentationEvent": 2,
+        "coercion_failure": 2,
+        "coercion_failure:hasEndTime": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "provenance:ObservationData": 2,
+        "causal_typed:IndirectCausalAssertion": 1
+      }
+    },
+    "c_full": {
+      "triples": 55,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:SpaceDebris": 2,
+        "entity_typed:Orbit": 3,
+        "entity_typed:LowEarthOrbit": 1,
+        "event_typed:FragmentationEvent": 2,
+        "coercion_failure": 2,
+        "coercion_failure:hasEndTime": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "provenance:ObservationData": 2,
+        "causal_typed:IndirectCausalAssertion": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c1_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_43673",
+            "hasEndTime": "2018-11-11T00:00:00Z",
+            "hasEventID": "2018-084C",
+            "hasOccurrenceTime": "2018-08-11T00:00:00Z",
+            "hasStartTime": "2018-08-11T00:00:00Z",
+            "involvesObject": "obj_norad_43673",
+            "occursInOrbit": "c1_o2"
+          },
+          "evidence_quote": "The 18 SPCS conducted a detailed data analysis to screen all tracked objects near 2018-084C around the time of the breakup but could not identify any candidate for a likely collision with 2018-084C."
+        },
+        {
+          "local_id": "c2_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_43673",
+            "hasEndTime": "2018-084C的解体时间未明确",
+            "hasOccurrenceTime": "2018-084C的解体时间未明确",
+            "involvesObject": "obj_norad_43673",
+            "occursInOrbit": "c2_orbit1"
+          },
+          "evidence_quote": "A hypervelocity collision with an object below the SSN detection limit is a logical explanation for the breakup of 2018-084C."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasMass": 100,
+            "hasObjectName": "fairing cover",
+            "hasLaunchCountry": "Unknown",
+            "hasOperatorName": "Unknown",
+            "hasOrbit": "c0_o2"
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "Unknown"
+          }
+        },
+        {
+          "local_id": "orbit_norad_43673",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "SSO",
+            "hasOrbitalPeriod": 92.19
+          }
+        },
+        {
+          "local_id": "obj_norad_43673",
+          "class": "SpaceDebris",
+          "slots": {
+            "hasObjectID": "2018-084C",
+            "hasOrbit": "orbit_norad_43673",
+            "hasObjectName": "H-2A DEB"
+          },
+          "_linked": {
+            "norad": 43673,
+            "method": "cospar",
+            "satcat_name": "H-2A DEB",
+            "object_type": "DEB",
+            "launch_date": "2018-10-29"
+          }
+        },
+        {
+          "local_id": "c1_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c2_orbit1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": [
+        {
+          "local_id": "c1",
+          "class": "IndirectCausalAssertion",
+          "cause": "c2_e1",
+          "effect": "c1_e1",
+          "slots": {
+            "hasCausalMechanism": "hypervelocity collision with an object below the SSN detection limit",
+            "hasCausalConfidence": 0.9
+          },
+          "evidence_quote": "A hypervelocity collision with an object below the SSN detection limit is a logical explanation for the breakup of 2018-084C."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,13 @@
+@prefix tc: <https://w3id.org/tc-sssao#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/tc-sssao/inst/ODQNv28i1_p05/o1> a tc:Orbit ;
+    tc:hasObjectID "orbit_id"^^xsd:string ;
+    tc:hasObjectName "orbit"^^xsd:string ;
+    tc:hasOperatorName "NASA"^^xsd:string .
+
+<https://w3id.org/tc-sssao/inst/ODQNv28i1_p05/o2> a tc:Orbit ;
+    tc:hasObjectID "orbit_id_2"^^xsd:string ;
+    tc:hasObjectName "orbit"^^xsd:string ;
+    tc:hasOperatorName "NASA"^^xsd:string .
+

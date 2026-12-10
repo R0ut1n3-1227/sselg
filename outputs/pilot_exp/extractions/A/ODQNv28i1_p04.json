@@ -1,0 +1,125 @@
+{
+  "text_id": "ODQNv28i1_p04",
+  "group": "A",
+  "extraction": {
+    "events": [
+      {
+        "local_id": "e1",
+        "class": "FragmentationEvent",
+        "slots": {
+          "hasOccurrenceTime": "2007-01-11T00:00:00Z",
+          "hasObjectType": "Satellite",
+          "hasObject": "Fengyun-1C",
+          "hasFragmentationType": "ASAT test",
+          "hasProducedObjects": "space debris"
+        },
+        "evidence_quote": "the Fengyun-1C anti-satellite (ASAT) test"
+      },
+      {
+        "local_id": "e2",
+        "class": "FragmentationEvent",
+        "slots": {
+          "hasOccurrenceTime": "1991-01-21T00:00:00Z",
+          "hasObjectType": "Satellite",
+          "hasObject": "Cosmos 1823",
+          "hasFragmentationType": "satellite breakup",
+          "hasProducedObjects": "space debris"
+        },
+        "evidence_quote": "the breakup of Cosmos 1823 (C1823)"
+      },
+      {
+        "local_id": "e3",
+        "class": "FragmentationEvent",
+        "slots": {
+          "hasOccurrenceTime": "2013-01-31T00:00:00Z",
+          "hasObjectType": "Satellite",
+          "hasObject": "ORBCOMM FM-5",
+          "hasFragmentationType": "satellite fragmentation",
+          "hasProducedObjects": "space debris"
+        },
+        "evidence_quote": "the fragmentation of ORBCOMM FM-5"
+      },
+      {
+        "local_id": "e4",
+        "class": "CollisionRiskEvent",
+        "slots": {
+          "hasOccurrenceTime": "2009-02-10T00:00:00Z",
+          "hasPrimaryObject": "Cosmos 2251",
+          "hasSecondaryObject": "Iridium 33",
+          "hasCollisionProbability": null,
+          "hasClosestApproachDistance": null,
+          "hasCombinedHardwaresRadius": null,
+          "hasConjunctionNumber": null,
+          "hasOccurrenceDate": null
+        },
+        "evidence_quote": "the accidental collision between Cosmos 2251 (C2251) and Iridium 33"
+      },
+      {
+        "local_id": "e5",
+        "class": "FragmentationEvent",
+        "slots": {
+          "hasOccurrenceTime": "2009-01-11T00:00:00Z",
+          "hasObjectType": "Satellite",
+          "hasObject": "Cosmos 1408",
+          "hasFragmentationType": "ASAT test",
+          "hasProducedObjects": "space debris"
+        },
+        "evidence_quote": "the Cosmos 1408 (C1408) ASAT test"
+      }
+    ],
+    "entities": [
+      {
+        "local_id": "o1",
+        "class": "Satellite",
+        "slots": {
+          "hasObjectName": "Fengyun-1C"
+        }
+      },
+      {
+        "local_id": "o2",
+        "class": "Satellite",
+        "slots": {
+          "hasObjectName": "Cosmos 1823"
+        }
+      },
+      {
+        "local_id": "o3",
+        "class": "Satellite",
+        "slots": {
+          "hasObjectName": "ORBCOMM FM-5"
+        }
+      },
+      {
+        "local_id": "o4",
+        "class": "Satellite",
+        "slots": {
+          "hasObjectName": "Cosmos 2251"
+        }
+      },
+      {
+        "local_id": "o5",
+        "class": "Satellite",
+        "slots": {
+          "hasObjectName": "Iridium 33"
+        }
+      },
+      {
+        "local_id": "o6",
+        "class": "Satellite",
+        "slots": {
+          "hasObjectName": "Cosmos 1408"
+        }
+      }
+    ],
+    "causal_assertions": []
+  },
+  "meta": {
+    "json_valid": true,
+    "finish_reason": "stop",
+    "error": null,
+    "latency_s": 20.721,
+    "prompt_tokens": 1341,
+    "completion_tokens": 949
+  },
+  "raw_output": "```json\n{\n  \"events\": [\n    {\n      \"local_id\": \"e1\",\n      \"class\": \"FragmentationEvent\",\n      \"slots\": {\n        \"hasOccurrenceTime\": \"2007-01-11T00:00:00Z\",\n        \"hasObjectType\": \"Satellite\",\n        \"hasObject\": \"Fengyun-1C\",\n        \"hasFragmentationType\": \"ASAT test\",\n        \"hasProducedObjects\": \"space debris\"\n      },\n      \"evidence_quote\": \"the Fengyun-1C anti-satellite (ASAT) test\"\n    },\n    {\n      \"local_id\": \"e2\",\n      \"class\": \"FragmentationEvent\",\n      \"slots\": {\n        \"hasOccurrenceTime\": \"1991-01-21T00:00:00Z\",\n        \"hasObjectType\": \"Satellite\",\n        \"hasObject\": \"Cosmos 1823\",\n        \"hasFragmentationType\": \"satellite breakup\",\n        \"hasProducedObjects\": \"space debris\"\n      },\n      \"evidence_quote\": \"the breakup of Cosmos 1823 (C1823)\"\n    },\n    {\n      \"local_id\": \"e3\",\n      \"class\": \"FragmentationEvent\",\n      \"slots\": {\n        \"hasOccurrenceTime\": \"2013-01-31T00:00:00Z\",\n        \"hasObjectType\": \"Satellite\",\n        \"hasObject\": \"ORBCOMM FM-5\",\n        \"hasFragmentationType\": \"satellite fragmentation\",\n        \"hasProducedObjects\": \"space debris\"\n      },\n      \"evidence_quote\": \"the fragmentation of ORBCOMM FM-5\"\n    },\n    {\n      \"local_id\": \"e4\",\n      \"class\": \"CollisionRiskEvent\",\n      \"slots\": {\n        \"hasOccurrenceTime\": \"2009-02-10T00:00:00Z\",\n        \"hasPrimaryObject\": \"Cosmos 2251\",\n        \"hasSecondaryObject\": \"Iridium 33\",\n        \"hasCollisionProbability\": null,\n        \"hasClosestApproachDistance\": null,\n        \"hasCombinedHardwaresRadius\": null,\n        \"hasConjunctionNumber\": null,\n        \"hasOccurrenceDate\": null\n      },\n      \"evidence_quote\": \"the accidental collision between Cosmos 2251 (C2251) and Iridium 33\"\n    },\n    {\n      \"local_id\": \"e5\",\n      \"class\": \"FragmentationEvent\",\n      \"slots\": {\n        \"hasOccurrenceTime\": \"2009-01-11T00:00:00Z\",\n        \"hasObjectType\": \"Satellite\",\n        \"hasObject\": \"Cosmos 1408\",\n        \"hasFragmentationType\": \"ASAT test\",\n        \"hasProducedObjects\": \"space debris\"\n      },\n      \"evidence_quote\": \"the Cosmos 1408 (C1408) ASAT test\"\n    }\n  ],\n  \"entities\": [\n    {\n      \"local_id\": \"o1\",\n      \"class\": \"Satellite\",\n      \"slots\": {\n        \"hasObjectName\": \"Fengyun-1C\"\n      }\n    },\n    {\n      \"local_id\": \"o2\",\n      \"class\": \"Satellite\",\n      \"slots\": {\n        \"hasObjectName\": \"Cosmos 1823\"\n      }\n    },\n    {\n      \"local_id\": \"o3\",\n      \"class\": \"Satellite\",\n      \"slots\": {\n        \"hasObjectName\": \"ORBCOMM FM-5\"\n      }\n    },\n    {\n      \"local_id\": \"o4\",\n      \"class\": \"Satellite\",\n      \"slots\": {\n        \"hasObjectName\": \"Cosmos 2251\"\n      }\n    },\n    {\n      \"local_id\": \"o5\",\n      \"class\": \"Satellite\",\n      \"slots\": {\n        \"hasObjectName\": \"Iridium 33\"\n      }\n    },\n    {\n      \"local_id\": \"o6\",\n      \"class\": \"Satellite\",\n      \"slots\": {\n        \"hasObjectName\": \"Cosmos 1408\"\n      }\n    }\n  ],\n  \"causal_assertions\": []\n}\n```"
+}

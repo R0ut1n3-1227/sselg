@@ -1,0 +1,359 @@
+{
+  "text_id": "ssee_00446",
+  "issue": "ODQNv19i1",
+  "page": 2,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent",
+    "TrackingEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "Orbital Debris Quarterly News 2 On 28 October 2014, the International Space Station (ISS) Program approved development of the Debris Resistive Acoustic Grid Orbital Navy-NASA Sensor (DRAGONS) as an experiment to fly on the ISS, possibly as early as October 2016. The DRAGONS is a calibrated impact sensor designed to directly measure the ISS orbital debris environment for 2 to 3 years. The sensor will have about 1 m2 of detection area mounted at an external payload site facing the velocity vector to maximize detections. As shown in Figure 1, it combines observation techniques to measure the size, speed, direction, time, and energy of small debris impacting the sensor. The front layer of DRAGONS is a thin film of Kapton with The year 2014 saw two puzzling debrisproducing events involving Iridium satellites. Neither produced a large number of debris, but both illustrate how mysterious many of the debris phenomena in Earth orbit still remain. Thefirsteventwasabreakupof Iridium 47 (International Designator 1997-082C, U.S. Strategic Command [USSTRATCOM] Space Surveillance Network [SSN] catalog number 25106, launched 20 December 1997). On 7 June 2014, this spacecraft produced 10 pieces of debris that are currently tracked and catalogued by the U.S. Joint Space Operations Center (JSpOC). As can be seen in the figure, some of these pieces were created with considerable delta-velocity – in one case exceeding 80 meters per second. According to Iridium Communications Inc., the parent spacecraft continued to function normally and did not show any obvious changes in its orbit at the time of breakup.",
+  "link_details": [
+    {
+      "mention": "International Space Station (ISS)",
+      "old_id": "c0_o1",
+      "method": "alias",
+      "norad": 25544,
+      "cospar": "1998-067A",
+      "class": "SpaceObject→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=92.93min",
+      "global_id": "obj_norad_25544"
+    },
+    {
+      "mention": "Iridium satellite",
+      "old_id": "c2_satellite1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "1997-082C",
+      "old_id": "c3_o1",
+      "method": "cospar",
+      "norad": 25106,
+      "cospar": "1997-082C",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=86.98min",
+      "global_id": "obj_norad_25106"
+    },
+    {
+      "mention": "parent_spacecraft",
+      "old_id": "c4_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "(清理未引用占位轨道 ×1)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 364,
+        "latency_s": 6.66
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 69,
+        "latency_s": 1.32
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 353,
+        "latency_s": 6.39
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 352,
+        "latency_s": 6.25
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 342,
+        "latency_s": 6.32
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 1,
+      "tok": 172,
+      "latency_s": 3.44
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00446",
+    "b_v1": {
+      "triples": 90,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 3,
+        "followsEvent": 3,
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:Payload": 2,
+        "entity_typed:Satellite": 2,
+        "entity_typed:Orbit": 3,
+        "event_typed:DetectionEvent": 1,
+        "event_typed:FragmentationEvent": 3,
+        "coercion_failure": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "provenance:ObservationData": 4,
+        "causal_typed:IndirectCausalAssertion": 1
+      }
+    },
+    "c_l1": {
+      "triples": 90,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 3,
+        "followsEvent": 3,
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:Payload": 2,
+        "entity_typed:Satellite": 2,
+        "entity_typed:Orbit": 3,
+        "event_typed:DetectionEvent": 1,
+        "event_typed:FragmentationEvent": 3,
+        "coercion_failure": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "provenance:ObservationData": 4,
+        "causal_typed:IndirectCausalAssertion": 1
+      }
+    },
+    "c_full": {
+      "triples": 90,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 3,
+        "followsEvent": 3,
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:LowEarthOrbit": 2,
+        "entity_typed:Payload": 2,
+        "entity_typed:Satellite": 2,
+        "entity_typed:Orbit": 3,
+        "event_typed:DetectionEvent": 1,
+        "event_typed:FragmentationEvent": 3,
+        "coercion_failure": 1,
+        "coercion_failure:hasOccurrenceTime": 1,
+        "provenance:ObservationData": 4,
+        "causal_typed:IndirectCausalAssertion": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "occursInOrbit": "obj_norad_25544",
+            "involvesObject": "obj_norad_25544",
+            "affectsObject": "obj_norad_25544",
+            "hasOccurrenceTime": "2014-10-28T00:00:00Z"
+          },
+          "evidence_quote": "On 28 October 2014, the International Space Station (ISS) Program approved development of the Debris Resistive Acoustic Grid Orbital Navy-NASA Sensor (DRAGONS) as an experiment to fly on the ISS, possibly as early as October 2016."
+        },
+        {
+          "local_id": "c2_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "occursInOrbit": "c2_orbit1",
+            "involvesObject": "c2_satellite1",
+            "hasOccurrenceTime": "2014"
+          },
+          "evidence_quote": "The year 2014 saw two puzzling debris-producing events involving Iridium satellites."
+        },
+        {
+          "local_id": "c3_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_25106",
+            "hasEndTime": "2014-06-07T00:00:00Z",
+            "hasEventID": "Fragmentation of Iridium 47",
+            "hasOccurrenceTime": "2014-06-07T00:00:00Z",
+            "hasStartTime": "2014-06-07T00:00:00Z",
+            "involvesObject": "obj_norad_25106",
+            "occursInOrbit": "c3_o_orbit"
+          },
+          "evidence_quote": "On 7 June 2014, this spacecraft produced 10 pieces of debris that are currently tracked and catalogued by the U.S."
+        },
+        {
+          "local_id": "c4_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c4_o1",
+            "hasEndTime": "2023-01-01T00:00:00Z",
+            "hasEventID": "fragmentation_event_1",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z",
+            "hasStartTime": "2023-01-01T00:00:00Z",
+            "occursInOrbit": "c4_o_orbit"
+          },
+          "evidence_quote": "According to Iridium Communications Inc., the parent spacecraft continued to function normally and did not show any obvious changes in its orbit at the time of breakup."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_25544",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 92.93
+          }
+        },
+        {
+          "local_id": "obj_norad_25544",
+          "class": "Payload",
+          "slots": {
+            "hasObjectName": "ISS (ZARYA)",
+            "hasOrbit": "orbit_norad_25544",
+            "hasObjectID": "1998-067A"
+          },
+          "_linked": {
+            "norad": 25544,
+            "method": "alias",
+            "satcat_name": "ISS (ZARYA)",
+            "object_type": "PAY",
+            "launch_date": "1998-11-20"
+          }
+        },
+        {
+          "local_id": "c2_satellite1",
+          "class": "Satellite",
+          "slots": {
+            "hasObjectName": "Iridium satellite",
+            "hasOrbit": "c2_orbit1"
+          }
+        },
+        {
+          "local_id": "c2_orbit1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "orbit_norad_25106",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 86.98
+          }
+        },
+        {
+          "local_id": "obj_norad_25106",
+          "class": "Payload",
+          "slots": {
+            "hasLaunchCountry": "United States",
+            "hasObjectID": "1997-082C",
+            "hasObjectName": "IRIDIUM 47",
+            "hasOperatorName": "Iridium",
+            "hasOrbit": "orbit_norad_25106"
+          },
+          "_linked": {
+            "norad": 25106,
+            "method": "cospar",
+            "satcat_name": "IRIDIUM 47",
+            "object_type": "PAY",
+            "launch_date": "1997-12-20"
+          }
+        },
+        {
+          "local_id": "c3_o_orbit",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c4_o1",
+          "class": "Satellite",
+          "slots": {
+            "hasLaunchCountry": "USA",
+            "hasMass": null,
+            "hasObjectID": "parent_spacecraft",
+            "hasObjectName": "parent spacecraft",
+            "hasOperatorName": "Iridium Communications Inc.",
+            "hasOrbit": "c4_o_orbit",
+            "hasSize": null
+          }
+        },
+        {
+          "local_id": "c4_o_orbit",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": [
+        {
+          "local_id": "c1",
+          "class": "IndirectCausalAssertion",
+          "cause": "c2_e1",
+          "effect": "c0_e1",
+          "slots": {
+            "hasCausalMechanism": "The approval of the DRAGONS sensor development was indirectly influenced by the puzzling debris-producing events involving Iridium satellites in 2014.",
+            "hasCausalConfidence": 0.8,
+            "hasCausalEvidence": "http://example.com/orbital_debris_quarterly_news_2"
+          },
+          "evidence_quote": "The year 2014 saw two puzzling debris-producing events involving Iridium satellites."
+        }
+      ]
+    }
+  }
+}

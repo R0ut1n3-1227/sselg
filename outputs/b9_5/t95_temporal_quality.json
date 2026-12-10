@@ -1,0 +1,53 @@
+{
+ "v2_3ep": {
+  "matched_with_ref_time": 14,
+  "covered": 14,
+  "coverage": 1.0,
+  "granularity_same": 14,
+  "granularity_diff": 0,
+  "granularity_agree": 1.0,
+  "n_output_times": 103,
+  "placeholder_round": 57,
+  "placeholder_ratio": 0.5534,
+  "output_levels": {
+   "day": 24,
+   "month": 7,
+   "year": 17,
+   "unsupported": 55
+  }
+ },
+ "v3_1ep": {
+  "matched_with_ref_time": 14,
+  "covered": 10,
+  "coverage": 0.7143,
+  "granularity_same": 10,
+  "granularity_diff": 0,
+  "granularity_agree": 1.0,
+  "n_output_times": 25,
+  "placeholder_round": 2,
+  "placeholder_ratio": 0.08,
+  "output_levels": {
+   "day": 14,
+   "month": 2,
+   "year": 4,
+   "unsupported": 5
+  }
+ },
+ "v3_3ep": {
+  "matched_with_ref_time": 15,
+  "covered": 12,
+  "coverage": 0.8,
+  "granularity_same": 12,
+  "granularity_diff": 0,
+  "granularity_agree": 1.0,
+  "n_output_times": 57,
+  "placeholder_round": 7,
+  "placeholder_ratio": 0.1228,
+  "output_levels": {
+   "day": 25,
+   "month": 5,
+   "year": 9,
+   "unsupported": 18
+  }
+ }
+}

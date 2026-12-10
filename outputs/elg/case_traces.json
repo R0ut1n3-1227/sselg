@@ -1,0 +1,2294 @@
+{
+  "CZ-6A上面级解体": {
+    "norads": [
+      "54236",
+      "60397"
+    ],
+    "n_events": 5,
+    "events": [
+      {
+        "gid": "ev_00203",
+        "class": "FragmentationEvent",
+        "time": "2022-01-01~2022-01-01",
+        "n_sources": 1,
+        "sources": [
+          "ssee_00373"
+        ],
+        "quote": "another CZ-6A upper stage, 2022-151B, also experienced a major breakup at 847 km x 813 km in 2022"
+      },
+      {
+        "gid": "ev_00254",
+        "class": "FragmentationEvent",
+        "time": "2024-01-01~2024-01-01",
+        "n_sources": 1,
+        "sources": [
+          "ssee_00492"
+        ],
+        "quote": "The third breakup was associated with a Long March 6A (CZ-6A) upper stage after its successful deployment of t"
+      },
+      {
+        "gid": "ev_00255",
+        "class": "DetectionEvent",
+        "time": "2024-08-06~2024-08-06",
+        "n_sources": 1,
+        "sources": [
+          "ssee_00492"
+        ],
+        "quote": "Satellite Catalog Number 60397), which had a dry mass of approximately 5800 kg, at 17:15 GMT on 6 August 2024."
+      },
+      {
+        "gid": "ev_00256",
+        "class": "FragmentationEvent",
+        "time": "2024-09-15~2024-09-15",
+        "n_sources": 1,
+        "sources": [
+          "ssee_00492"
+        ],
+        "quote": "As of 15 September 2024, 283 large fragments have been cataloged."
+      },
+      {
+        "gid": "ev_00047",
+        "class": "CollisionRiskEvent",
+        "time": "None~None",
+        "n_sources": 1,
+        "sources": [
+          "ssee_00081"
+        ],
+        "quote": "2022-151B CZ-6A upper stage 2022 847 813 533 529 Accide"
+      }
+    ],
+    "causals": [
+      {
+        "class": "DirectCausalAssertion",
+        "cause": "ev_00203",
+        "effect": "ev_00204",
+        "quote": "It is likely that hundreds of thousands of fragments too small to be tracked but large enough to threaten miss"
+      }
+    ]
+  },
+  "Cosmos1408_ASAT": {
+    "norads": [
+      "13552"
+    ],
+    "n_events": 16,
+    "events": [
+      {
+        "gid": "ev_00265",
+        "class": "DetectionEvent",
+        "time": "2021-11-01~2021-11-01",
+        "n_sources": 1,
+        "sources": [
+          "ssee_00519"
+        ],
+        "quote": "For example, following the anti-satellite (ASAT) test on Cosmos 1408 conducted by the Russian Federation in No"
+      },
+      {
+        "gid": "ev_00043",
+        "class": "CollisionRiskEvent",
+        "time": "2021-11-15~2021-11-15",
+        "n_sources": 1,
+        "sources": [
+          "ssee_00081"
+        ],
+        "quote": "2 1982-092A Cosmos 1408 2021 490 465 1785 364 ASAT test"
+      },
+      {
+        "gid": "ev_00205",
+        "class": "CollisionRiskEvent",
+        "time": "2021-11-15~2021-11-15",
+        "n_sources": 1,
+        "sources": [
+          "ssee_00378"
+        ],
+        "quote": "Soon after the direct-ascent antisatellite test (ASAT) against Cosmos 1408 on 15 November 2021 by the Russian "
+      },
+      {
+        "gid": "ev_00098",
+        "class": "DetectionEvent",
+        "time": "2021-12-31~2021-12-31",
+        "n_sources": 1,
+        "sources": [
+          "ssee_00133"
+        ],
+        "quote": "Due to the timing of the ASAT test late in 2021, the C1408 fragments were not captured in the background CY202"
+      },
+      {
+        "gid": "ev_00003",
+        "class": "FragmentationEvent",
+        "time": "2022-01-01~2022-01-01",
+        "n_sources": 1,
+        "sources": [
+          "ssee_00010"
+        ],
+        "quote": "Data from CY 2022 provided the first opportunity for analysis of the Cosmos 1408 breakup fragments over the co"
+      },
+      {
+        "gid": "ev_00288",
+        "class": "DetectionEvent",
+        "time": "2022-01-01~2022-01-01",
+        "n_sources": 1,
+        "sources": [
+          "ssee_00598"
+        ],
+        "quote": "To characterize the small debris component of the Cosmos 1408 ASAT test, a series of observation campaigns wer"
+      },
+      {
+        "gid": "ev_00336",
+        "class": "FragmentationEvent",
+        "time": "2022-01-01~2022-01-01",
+        "n_sources": 1,
+        "sources": [
+          "ssee_00694"
+        ],
+        "quote": "Prior to the ASAT test, Cosmos 1408 had decayed to an orbit of 490 × 465 km altitude."
+      },
+      {
+        "gid": "ev_00426",
+        "class": "DetectionEvent",
+        "time": "2022-01-01~2022-01-01",
+        "n_sources": 1,
+        "sources": [
+          "ssee_00904"
+        ],
+        "quote": "presented details on the response of the 18SDS to the breakup of Cosmos 1408, including the rapid cataloging o"
+      },
+      {
+        "gid": "ev_00131",
+        "class": "FragmentationEvent",
+        "time": "2022-01-15~2022-01-15",
+        "n_sources": 1,
+        "sources": [
+          "ssee_00216"
+        ],
+        "quote": "anti-satellite (ASAT) test against its Cosmos 1408 satellite, which had been in orbit since 1982. The test pro"
+      },
+      {
+        "gid": "ev_00136",
+        "class": "FragmentationEvent",
+        "time": "2022-01-15~2022-01-15",
+        "n_sources": 1,
+        "sources": [
+          "ssee_00220"
+        ],
+        "quote": "The outcome of the ASAT test was a catastrophic destruction of Cosmos 1408."
+      },
+      {
+        "gid": "ev_00166",
+        "class": "DetectionEvent",
+        "time": "2022-01-15~2022-01-15",
+        "n_sources": 1,
+        "sources": [
+          "ssee_00265"
+        ],
+        "quote": "the first Cosmos 1408 breakup debris entered the public catalog approximately 2 weeks after the event."
+      },
+      {
+        "gid": "ev_00456",
+        "class": "DebrisRiskEvent",
+        "time": "2022-03-01~2022-03-01",
+        "n_sources": 1,
+        "sources": [
+          "ssee_00975"
+        ],
+        "quote": "Russia ASAT test against its Cosmos 1408 (C1408) satellite"
+      },
+      {
+        "gid": "ev_00137",
+        "class": "DetectionEvent",
+        "time": "2022-03-07~2022-03-07",
+        "n_sources": 1,
+        "sources": [
+          "ssee_00220"
+        ],
+        "quote": "As of 7 March 2022, 1604 Cosmos 1408 fragments with unique identifications and orbital element histories have "
+      },
+      {
+        "gid": "ev_00096",
+        "class": "DetectionEvent",
+        "time": "2023-01-01~2023-01-01",
+        "n_sources": 1,
+        "sources": [
+          "ssee_00133"
+        ],
+        "quote": "Within a day of the C1408 fragmentation event, the ODPO initiated a 25-day study to monitor the evolution of t"
+      },
+      {
+        "gid": "ev_00097",
+        "class": "TrackingEvent",
+        "time": "2023-01-01~2023-01-01",
+        "n_sources": 1,
+        "sources": [
+          "ssee_00133"
+        ],
+        "quote": "Within a day of the C1408 fragmentation event, the ODPO initiated a 25-day study to monitor the evolution of t"
+      },
+      {
+        "gid": "ev_00513",
+        "class": "CollisionRiskEvent",
+        "time": "None~None",
+        "n_sources": 1,
+        "sources": [
+          "ssee_01094"
+        ],
+        "quote": "Cosmos 1408 and Cosmos 2251 in 2009"
+      }
+    ],
+    "causals": [
+      {
+        "class": "DirectCausalAssertion",
+        "cause": "ev_00042",
+        "effect": "ev_00043",
+        "quote": "Cataloged Debris in Orbit Assessed Cause of Breakup 1 1999-025A Fengyun-1C 2007"
+      },
+      {
+        "class": "DirectCausalAssertion",
+        "cause": "ev_00098",
+        "effect": "ev_00096",
+        "quote": "Due to the timing of the ASAT test late in 2021, the C1408 fragments were not captured in the background CY202"
+      },
+      {
+        "class": "DirectCausalAssertion",
+        "cause": "ev_00131",
+        "effect": "ev_00132",
+        "quote": "The test produced at least 1500 fragments trackable by the U.S. Space Surveillance Network (SSN). The test is "
+      },
+      {
+        "class": "InhibitingCausalAssertion",
+        "cause": null,
+        "effect": "ev_00265",
+        "quote": "the ODPO worked closely with the ISS Program to assess the immediate risk to the ISS and supported the develop"
+      }
+    ]
+  },
+  "ISS碎片规避": {
+    "norads": [
+      "25544"
+    ],
+    "n_events": 181,
+    "events": [
+      {
+        "gid": "ev_00001",
+        "class": "OrbitManeuverEvent",
+        "time": "1999-01-01~1999-01-01",
+        "n_sources": 2,
+        "sources": [
+          "ssee_00006",
+          "ssee_01147"
+        ],
+        "quote": "Presently, the ISS has conducted 30 collision avoidance maneuvers since 1999."
+      },
+      {
+        "gid": "ev_00018",
+        "class": "OrbitManeuverEvent",
+        "time": "1999-01-01~1999-01-01",
+        "n_sources": 1,
+        "sources": [
+          "ssee_00049"
+        ],
+        "quote": "These events constitute the 34th and 35th collision avoidance maneuvers conducted by the ISS against tracked o"
+      },
+      {
+        "gid": "ev_00019",
+        "class": "OrbitManeuverEvent",
+        "time": "1999-01-01~1999-01-01",
+        "n_sources": 1,
+        "sources": [
+          "ssee_00049"
+        ],
+        "quote": "These events constitute the 34th and 35th collision avoidance maneuvers conducted by the ISS against tracked o"
+      },
+      {
+        "gid": "ev_00094",
+        "class": "OrbitManeuverEvent",
+        "time": "1999-01-01~1999-01-01",
+        "n_sources": 1,
+        "sources": [
+          "ssee_00132"
+        ],
+        "quote": "on a separate occasion in 1999 a planned maneuver attempt failed"
+      },
+      {
+        "gid": "ev_00163",
+        "class": "OrbitManeuverEvent",
+        "time": "1999-01-01~1999-01-01",
+        "n_sources": 2,
+        "sources": [
+          "ssee_00260",
+          "ssee_01099"
+        ],
+        "quote": "This PDAM increased the total number of collision avoidance maneuvers conducted by the ISS to avoid potential "
+      },
+      {
+        "gid": "ev_00093",
+        "class": "OrbitManeuverEvent",
+        "time": "2004-01-01~2004-01-01",
+        "n_sources": 1,
+        "sources": [
+          "ssee_00132"
+        ],
+        "quote": "During its first 15 years of operations, the ISS successfully conducted 16 collision avoidance maneuvers"
+      },
+      {
+        "gid": "ev_00542",
+        "class": "OrbitManeuverEvent",
+        "time": "2009-01-01~2009-01-01",
+        "n_sources": 1,
+        "sources": [
+          "ssee_01145"
+        ],
+        "quote": "Because of the conjunction’s timing, the ISS Program used the opportunity of a planned deboost maneuver (to se"
+      },
+      {
+        "gid": "ev_00164",
+        "class": "OrbitManeuverEvent",
+        "time": "2012-01-01~2012-01-01",
+        "n_sources": 1,
+        "sources": [
+          "ssee_00263"
+        ],
+        "quote": "The International Space Station conducted such a maneuver in January 2012"
+      },
+      {
+        "gid": "ev_00219",
+        "class": "CollisionRiskEvent",
+        "time": "2013-02-15~2013-02-15",
+        "n_sources": 1,
+        "sources": [
+          "ssee_00391"
+        ],
+        "quote": "Cosmos 2251 debris (International Designator 1993-036ACU, U.S. Strategic Command [USSTRATCOM] Space Surveillan"
+      },
+      {
+        "gid": "ev_00530",
+        "class": "OrbitManeuverEvent",
+        "time": "2014-01-01~2014-01-01",
+        "n_sources": 1,
+        "sources": [
+          "ssee_01103"
+        ],
+        "quote": "This was the 19th ISS collision avoidance maneuver since 1999, and the third performed in 2014"
+      },
+      {
+        "gid": "ev_00528",
+        "class": "OrbitManeuverEvent",
+        "time": "2014-07-15~2014-07-15",
+        "n_sources": 1,
+        "sources": [
+          "ssee_01103"
+        ],
+        "quote": "In mid-July, the International Space Station (ISS) performed a maneuver to avoid the close approach of a debri"
+      },
+      {
+        "gid": "ev_00529",
+        "class": "CollisionRiskEvent",
+        "time": "2014-07-15~2014-07-15",
+        "n_sources": 1,
+        "sources": [
+          "ssee_01103"
+        ],
+        "quote": "In mid-July, the International Space Station (ISS) performed a maneuver to avoid the close approach of a debri"
+      },
+      {
+        "gid": "ev_00531",
+        "class": "CollisionRiskEvent",
+        "time": "2014-07-23~2014-07-23",
+        "n_sources": 1,
+        "sources": [
+          "ssee_01103"
+        ],
+        "quote": "The probability of collision without the maneuver was estimated to be about 1 in 500."
+      },
+      {
+        "gid": "ev_00241",
+        "class": "DetectionEvent",
+        "time": "2014-10-28~2014-10-28",
+        "n_sources": 1,
+        "sources": [
+          "ssee_00446"
+        ],
+        "quote": "On 28 October 2014, the International Space Station (ISS) Program approved development of the Debris Resistive"
+      },
+      {
+        "gid": "ev_00041",
+        "class": "OrbitManeuverEvent",
+        "time": "2017-01-01~2017-01-01",
+        "n_sources": 1,
+        "sources": [
+          "ssee_00075"
+        ],
+        "quote": "The plan is to deploy a 1 m2 DRAGONS on the ISS with the detection surface facing the ram-direction for 2 to 3"
+      },
+      {
+        "gid": "ev_00553",
+        "class": "OrbitManeuverEvent",
+        "time": "2018-01-18~2018-01-18",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +0.3559 km on 2018-01-18"
+      },
+      {
+        "gid": "ev_00554",
+        "class": "OrbitManeuverEvent",
+        "time": "2018-01-30~2018-01-30",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +0.6387 km on 2018-01-30"
+      },
+      {
+        "gid": "ev_00555",
+        "class": "OrbitManeuverEvent",
+        "time": "2018-03-14~2018-03-14",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +0.3466 km on 2018-03-14"
+      },
+      {
+        "gid": "ev_00556",
+        "class": "OrbitManeuverEvent",
+        "time": "2018-04-18~2018-04-18",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +0.3684 km on 2018-04-18"
+      },
+      {
+        "gid": "ev_00557",
+        "class": "OrbitManeuverEvent",
+        "time": "2018-05-13~2018-05-13",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +0.5884 km on 2018-05-13"
+      },
+      {
+        "gid": "ev_00558",
+        "class": "OrbitManeuverEvent",
+        "time": "2018-06-23~2018-06-23",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +0.8733 km on 2018-06-23"
+      },
+      {
+        "gid": "ev_00559",
+        "class": "OrbitManeuverEvent",
+        "time": "2018-07-27~2018-07-27",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +0.6876 km on 2018-07-27"
+      },
+      {
+        "gid": "ev_00560",
+        "class": "OrbitManeuverEvent",
+        "time": "2018-09-06~2018-09-06",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +0.3121 km on 2018-09-06"
+      },
+      {
+        "gid": "ev_00561",
+        "class": "OrbitManeuverEvent",
+        "time": "2018-09-21~2018-09-21",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +0.3764 km on 2018-09-21"
+      },
+      {
+        "gid": "ev_00025",
+        "class": "CollisionRiskEvent",
+        "time": "2018-09-22~2018-09-22",
+        "n_sources": 1,
+        "sources": [
+          "ssee_00054"
+        ],
+        "quote": "As the fragment (2018-084CQ, SSN# 46477) approached that altitude, it had repeated high-risk conjunctions with"
+      },
+      {
+        "gid": "ev_00026",
+        "class": "OrbitManeuverEvent",
+        "time": "2018-09-22~2018-09-22",
+        "n_sources": 1,
+        "sources": [
+          "ssee_00054"
+        ],
+        "quote": "To mitigate the risk, the ISS conducted a debris avoidance maneuver on September 22."
+      },
+      {
+        "gid": "ev_00562",
+        "class": "OrbitManeuverEvent",
+        "time": "2018-12-27~2018-12-27",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +1.0901 km on 2018-12-27"
+      },
+      {
+        "gid": "ev_00563",
+        "class": "OrbitManeuverEvent",
+        "time": "2019-01-19~2019-01-19",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +1.7481 km on 2019-01-19"
+      },
+      {
+        "gid": "ev_00564",
+        "class": "OrbitManeuverEvent",
+        "time": "2019-02-26~2019-02-26",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +1.608 km on 2019-02-26"
+      },
+      {
+        "gid": "ev_00565",
+        "class": "OrbitManeuverEvent",
+        "time": "2019-03-24~2019-03-24",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +1.2331 km on 2019-03-24"
+      },
+      {
+        "gid": "ev_00566",
+        "class": "OrbitManeuverEvent",
+        "time": "2019-05-24~2019-05-24",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +4.4754 km on 2019-05-24"
+      },
+      {
+        "gid": "ev_00567",
+        "class": "OrbitManeuverEvent",
+        "time": "2019-07-03~2019-07-03",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +0.8997 km on 2019-07-03"
+      },
+      {
+        "gid": "ev_00568",
+        "class": "OrbitManeuverEvent",
+        "time": "2019-08-15~2019-08-15",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +2.4554 km on 2019-08-15"
+      },
+      {
+        "gid": "ev_00569",
+        "class": "OrbitManeuverEvent",
+        "time": "2019-09-15~2019-09-15",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +1.0253 km on 2019-09-15"
+      },
+      {
+        "gid": "ev_00570",
+        "class": "OrbitManeuverEvent",
+        "time": "2019-11-09~2019-11-09",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +0.7586 km on 2019-11-09"
+      },
+      {
+        "gid": "ev_00571",
+        "class": "OrbitManeuverEvent",
+        "time": "2019-12-27~2019-12-27",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +1.6644 km on 2019-12-27"
+      },
+      {
+        "gid": "ev_00572",
+        "class": "OrbitManeuverEvent",
+        "time": "2020-01-24~2020-01-24",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +1.386 km on 2020-01-24"
+      },
+      {
+        "gid": "ev_00573",
+        "class": "OrbitManeuverEvent",
+        "time": "2020-03-20~2020-03-20",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +1.037 km on 2020-03-20"
+      },
+      {
+        "gid": "ev_00574",
+        "class": "OrbitManeuverEvent",
+        "time": "2020-04-03~2020-04-03",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +0.7627 km on 2020-04-03"
+      },
+      {
+        "gid": "ev_00575",
+        "class": "OrbitManeuverEvent",
+        "time": "2020-04-24~2020-04-24",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +0.7354 km on 2020-04-24"
+      },
+      {
+        "gid": "ev_00576",
+        "class": "OrbitManeuverEvent",
+        "time": "2020-07-04~2020-07-04",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +0.8604 km on 2020-07-04"
+      },
+      {
+        "gid": "ev_00577",
+        "class": "OrbitManeuverEvent",
+        "time": "2020-07-16~2020-07-16",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +0.407 km on 2020-07-16"
+      },
+      {
+        "gid": "ev_00578",
+        "class": "OrbitManeuverEvent",
+        "time": "2020-07-30~2020-07-30",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +1.2851 km on 2020-07-30"
+      },
+      {
+        "gid": "ev_00579",
+        "class": "OrbitManeuverEvent",
+        "time": "2020-09-11~2020-09-11",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +0.7926 km on 2020-09-11"
+      },
+      {
+        "gid": "ev_00580",
+        "class": "OrbitManeuverEvent",
+        "time": "2020-09-23~2020-09-23",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +0.5091 km on 2020-09-23"
+      },
+      {
+        "gid": "ev_00581",
+        "class": "OrbitManeuverEvent",
+        "time": "2020-10-12~2020-10-12",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +0.5464 km on 2020-10-12"
+      },
+      {
+        "gid": "ev_00344",
+        "class": "FragmentationEvent",
+        "time": "2020-11-01~2020-11-01",
+        "n_sources": 1,
+        "sources": [
+          "ssee_00717"
+        ],
+        "quote": "Two New Breakups with One Resulting in an ISS Maneuver"
+      },
+      {
+        "gid": "ev_00582",
+        "class": "OrbitManeuverEvent",
+        "time": "2020-11-13~2020-11-13",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +1.1696 km on 2020-11-13"
+      },
+      {
+        "gid": "ev_00583",
+        "class": "OrbitManeuverEvent",
+        "time": "2021-01-22~2021-01-22",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +1.261 km on 2021-01-22"
+      },
+      {
+        "gid": "ev_00584",
+        "class": "OrbitManeuverEvent",
+        "time": "2021-03-13~2021-03-13",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +0.3633 km on 2021-03-13"
+      },
+      {
+        "gid": "ev_00585",
+        "class": "OrbitManeuverEvent",
+        "time": "2021-04-03~2021-04-03",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +0.3699 km on 2021-04-03"
+      },
+      {
+        "gid": "ev_00586",
+        "class": "OrbitManeuverEvent",
+        "time": "2021-05-21~2021-05-21",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +0.3349 km on 2021-05-21"
+      },
+      {
+        "gid": "ev_00587",
+        "class": "OrbitManeuverEvent",
+        "time": "2021-06-24~2021-06-24",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +1.0391 km on 2021-06-24"
+      },
+      {
+        "gid": "ev_00588",
+        "class": "OrbitManeuverEvent",
+        "time": "2021-08-21~2021-08-21",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +1.2164 km on 2021-08-21"
+      },
+      {
+        "gid": "ev_00589",
+        "class": "OrbitManeuverEvent",
+        "time": "2021-09-12~2021-09-12",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +1.0189 km on 2021-09-12"
+      },
+      {
+        "gid": "ev_00590",
+        "class": "OrbitManeuverEvent",
+        "time": "2021-09-29~2021-09-29",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +0.526 km on 2021-09-29"
+      },
+      {
+        "gid": "ev_00591",
+        "class": "OrbitManeuverEvent",
+        "time": "2021-10-12~2021-10-12",
+        "n_sources": 2,
+        "sources": [
+          "tle_25544",
+          "ms_35114_2021-11-10"
+        ],
+        "quote": "TLE semi-major axis jump +0.8937 km on 2021-10-12"
+      },
+      {
+        "gid": "ev_00036",
+        "class": "OrbitManeuverEvent",
+        "time": "2021-11-01~2021-11-01",
+        "n_sources": 1,
+        "sources": [
+          "ssee_00069"
+        ],
+        "quote": "In both instances, the visiting Progress mission 79 vehicle’s thrusters were used to execute the ISS Program’s"
+      },
+      {
+        "gid": "ev_00748",
+        "class": "ApproachEvent",
+        "time": "2021-11-02~2021-11-02",
+        "n_sources": 1,
+        "sources": [
+          "ms_35114_2021-11-10"
+        ],
+        "quote": "SGP4 real-TLE propagation: ISS vs 35114 min distance 53.24 km at 2021-11-02T03:44:02Z"
+      },
+      {
+        "gid": "ev_00086",
+        "class": "OrbitManeuverEvent",
+        "time": "2021-11-10~2021-11-10",
+        "n_sources": 1,
+        "sources": [
+          "ssee_00122"
+        ],
+        "quote": "The International Space Station (ISS) conducted two maneuvers in 2021’s fourth quarter to avoid potential coll"
+      },
+      {
+        "gid": "ev_00749",
+        "class": "CollisionRiskEvent",
+        "time": "2021-11-10~2021-11-10",
+        "n_sources": 1,
+        "sources": [
+          "ms_35114_2021-11-10"
+        ],
+        "quote": "ODQN reported avoidance/risk on 2021-11-10"
+      },
+      {
+        "gid": "ev_00592",
+        "class": "OrbitManeuverEvent",
+        "time": "2021-11-11~2021-11-11",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +1.4059 km on 2021-11-11"
+      },
+      {
+        "gid": "ev_00037",
+        "class": "OrbitManeuverEvent",
+        "time": "2021-12-01~2021-12-01",
+        "n_sources": 1,
+        "sources": [
+          "ssee_00069"
+        ],
+        "quote": "In both instances, the visiting Progress mission 79 vehicle’s thrusters were used to execute the ISS Program’s"
+      },
+      {
+        "gid": "ev_00087",
+        "class": "OrbitManeuverEvent",
+        "time": "2021-12-03~2021-12-03",
+        "n_sources": 1,
+        "sources": [
+          "ssee_00122"
+        ],
+        "quote": "The International Space Station (ISS) conducted two maneuvers in 2021’s fourth quarter to avoid potential coll"
+      },
+      {
+        "gid": "ev_00751",
+        "class": "CollisionRiskEvent",
+        "time": "2021-12-03~2021-12-03",
+        "n_sources": 1,
+        "sources": [
+          "ms_35114_2021-12-03"
+        ],
+        "quote": "ODQN reported avoidance/risk on 2021-12-03"
+      },
+      {
+        "gid": "ev_00593",
+        "class": "OrbitManeuverEvent",
+        "time": "2021-12-08~2021-12-08",
+        "n_sources": 2,
+        "sources": [
+          "tle_25544",
+          "ms_35114_2021-12-03"
+        ],
+        "quote": "TLE semi-major axis jump +0.2504 km on 2021-12-08"
+      },
+      {
+        "gid": "ev_00750",
+        "class": "ApproachEvent",
+        "time": "2021-12-14~2021-12-14",
+        "n_sources": 1,
+        "sources": [
+          "ms_35114_2021-12-03"
+        ],
+        "quote": "SGP4 real-TLE propagation: ISS vs 35114 min distance 180.52 km at 2021-12-14T01:56:47Z"
+      },
+      {
+        "gid": "ev_00594",
+        "class": "OrbitManeuverEvent",
+        "time": "2021-12-29~2021-12-29",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +0.8006 km on 2021-12-29"
+      },
+      {
+        "gid": "ev_00052",
+        "class": "CollisionRiskEvent",
+        "time": "2022-01-01~2022-01-01",
+        "n_sources": 1,
+        "sources": [
+          "ssee_00081"
+        ],
+        "quote": "The International Space Station (ISS) maneuvered to avoid a high-probability collision with a cataloged object"
+      },
+      {
+        "gid": "ev_00053",
+        "class": "OrbitManeuverEvent",
+        "time": "2022-01-01~2022-01-01",
+        "n_sources": 1,
+        "sources": [
+          "ssee_00081"
+        ],
+        "quote": "The International Space Station (ISS) maneuvered to avoid a high-probability collision with a cataloged object"
+      },
+      {
+        "gid": "ev_00595",
+        "class": "OrbitManeuverEvent",
+        "time": "2022-01-13~2022-01-13",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +1.3446 km on 2022-01-13"
+      },
+      {
+        "gid": "ev_00596",
+        "class": "OrbitManeuverEvent",
+        "time": "2022-02-08~2022-02-08",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +0.5564 km on 2022-02-08"
+      },
+      {
+        "gid": "ev_00597",
+        "class": "OrbitManeuverEvent",
+        "time": "2022-02-26~2022-02-26",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +1.4419 km on 2022-02-26"
+      },
+      {
+        "gid": "ev_00598",
+        "class": "OrbitManeuverEvent",
+        "time": "2022-03-12~2022-03-12",
+        "n_sources": 2,
+        "sources": [
+          "tle_25544",
+          "ms_35114_2022-03-17"
+        ],
+        "quote": "TLE semi-major axis jump +0.8486 km on 2022-03-12"
+      },
+      {
+        "gid": "ev_00419",
+        "class": "OrbitManeuverEvent",
+        "time": "2022-03-17~2022-03-17",
+        "n_sources": 1,
+        "sources": [
+          "ssee_00893"
+        ],
+        "quote": "The first maneuver was implemented at 1:30 GMT on 17 March against tracked debris (International Designator 19"
+      },
+      {
+        "gid": "ev_00753",
+        "class": "CollisionRiskEvent",
+        "time": "2022-03-17~2022-03-17",
+        "n_sources": 1,
+        "sources": [
+          "ms_35114_2022-03-17"
+        ],
+        "quote": "ODQN reported avoidance/risk on 2022-03-17"
+      },
+      {
+        "gid": "ev_00752",
+        "class": "ApproachEvent",
+        "time": "2022-03-29~2022-03-29",
+        "n_sources": 1,
+        "sources": [
+          "ms_35114_2022-03-17"
+        ],
+        "quote": "SGP4 real-TLE propagation: ISS vs 35114 min distance 148.46 km at 2022-03-29T22:10:59Z"
+      },
+      {
+        "gid": "ev_00599",
+        "class": "OrbitManeuverEvent",
+        "time": "2022-04-24~2022-04-24",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +1.709 km on 2022-04-24"
+      },
+      {
+        "gid": "ev_00600",
+        "class": "OrbitManeuverEvent",
+        "time": "2022-05-15~2022-05-15",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +1.8446 km on 2022-05-15"
+      },
+      {
+        "gid": "ev_00601",
+        "class": "OrbitManeuverEvent",
+        "time": "2022-06-20~2022-06-20",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +0.2863 km on 2022-06-20"
+      },
+      {
+        "gid": "ev_00602",
+        "class": "OrbitManeuverEvent",
+        "time": "2022-06-26~2022-06-26",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +0.5533 km on 2022-06-26"
+      },
+      {
+        "gid": "ev_00603",
+        "class": "OrbitManeuverEvent",
+        "time": "2022-08-10~2022-08-10",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +0.4407 km on 2022-08-10"
+      },
+      {
+        "gid": "ev_00604",
+        "class": "OrbitManeuverEvent",
+        "time": "2022-08-25~2022-08-25",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +1.1461 km on 2022-08-25"
+      },
+      {
+        "gid": "ev_00605",
+        "class": "OrbitManeuverEvent",
+        "time": "2022-09-16~2022-09-16",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +0.3603 km on 2022-09-16"
+      },
+      {
+        "gid": "ev_00606",
+        "class": "OrbitManeuverEvent",
+        "time": "2022-10-01~2022-10-01",
+        "n_sources": 2,
+        "sources": [
+          "tle_25544",
+          "ms_52960_2022-10-24"
+        ],
+        "quote": "TLE semi-major axis jump +2.4611 km on 2022-10-01"
+      },
+      {
+        "gid": "ev_00756",
+        "class": "ApproachEvent",
+        "time": "2022-10-13~2022-10-13",
+        "n_sources": 1,
+        "sources": [
+          "ms_52960_2022-10-24"
+        ],
+        "quote": "SGP4 real-TLE propagation: ISS vs 52960 min distance 88.05 km at 2022-10-13T13:45:10Z"
+      },
+      {
+        "gid": "ev_00607",
+        "class": "OrbitManeuverEvent",
+        "time": "2022-10-18~2022-10-18",
+        "n_sources": 2,
+        "sources": [
+          "tle_25544",
+          "ms_35114_2022-10-24"
+        ],
+        "quote": "TLE semi-major axis jump +1.7336 km on 2022-10-18"
+      },
+      {
+        "gid": "ev_00754",
+        "class": "ApproachEvent",
+        "time": "2022-10-20~2022-10-20",
+        "n_sources": 1,
+        "sources": [
+          "ms_35114_2022-10-24"
+        ],
+        "quote": "SGP4 real-TLE propagation: ISS vs 35114 min distance 126.86 km at 2022-10-20T01:05:53Z"
+      },
+      {
+        "gid": "ev_00307",
+        "class": "OrbitManeuverEvent",
+        "time": "2022-10-24~2022-10-24",
+        "n_sources": 1,
+        "sources": [
+          "ssee_00634"
+        ],
+        "quote": "The International Space Station (ISS) conducted a second collision avoidance maneuver for the year at 19:25 CD"
+      },
+      {
+        "gid": "ev_00755",
+        "class": "CollisionRiskEvent",
+        "time": "2022-10-24~2022-10-24",
+        "n_sources": 2,
+        "sources": [
+          "ms_35114_2022-10-24",
+          "ms_52960_2022-10-24"
+        ],
+        "quote": "ODQN reported avoidance/risk on 2022-10-24"
+      },
+      {
+        "gid": "ev_00608",
+        "class": "OrbitManeuverEvent",
+        "time": "2022-10-25~2022-10-25",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +0.7711 km on 2022-10-25"
+      },
+      {
+        "gid": "ev_00609",
+        "class": "OrbitManeuverEvent",
+        "time": "2022-12-01~2022-12-01",
+        "n_sources": 2,
+        "sources": [
+          "tle_25544",
+          "ms_52960_2022-12-21"
+        ],
+        "quote": "TLE semi-major axis jump +2.1143 km on 2022-12-01"
+      },
+      {
+        "gid": "ev_00757",
+        "class": "ApproachEvent",
+        "time": "2022-12-14~2022-12-14",
+        "n_sources": 1,
+        "sources": [
+          "ms_52960_2022-12-21"
+        ],
+        "quote": "SGP4 real-TLE propagation: ISS vs 52960 min distance 138.59 km at 2022-12-14T01:39:49Z"
+      },
+      {
+        "gid": "ev_00054",
+        "class": "OrbitManeuverEvent",
+        "time": "2022-12-21~2022-12-21",
+        "n_sources": 1,
+        "sources": [
+          "ssee_00081"
+        ],
+        "quote": "This collision avoidance maneuver took place at 13:42 GMT on 21 December 2022, and it raised the apogee and pe"
+      },
+      {
+        "gid": "ev_00758",
+        "class": "CollisionRiskEvent",
+        "time": "2022-12-21~2022-12-21",
+        "n_sources": 1,
+        "sources": [
+          "ms_52960_2022-12-21"
+        ],
+        "quote": "ODQN reported avoidance/risk on 2022-12-21"
+      },
+      {
+        "gid": "ev_00610",
+        "class": "OrbitManeuverEvent",
+        "time": "2022-12-22~2022-12-22",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +1.814 km on 2022-12-22"
+      },
+      {
+        "gid": "ev_00069",
+        "class": "OrbitManeuverEvent",
+        "time": "2023-01-01~2023-01-01",
+        "n_sources": 1,
+        "sources": [
+          "ssee_00103"
+        ],
+        "quote": "The 24th and 25th collision avoidance maneuvers in the history of the International Space Station (ISS) were p"
+      },
+      {
+        "gid": "ev_00070",
+        "class": "OrbitManeuverEvent",
+        "time": "2023-01-01~2023-01-01",
+        "n_sources": 1,
+        "sources": [
+          "ssee_00103"
+        ],
+        "quote": "These were the 3rd and 4th of this calendar year."
+      },
+      {
+        "gid": "ev_00095",
+        "class": "CollisionRiskEvent",
+        "time": "2023-01-01~2023-01-01",
+        "n_sources": 1,
+        "sources": [
+          "ssee_00132"
+        ],
+        "quote": "three incidents arose when insufficient time permitted a collision avoidance maneuver, forcing the crew of the"
+      },
+      {
+        "gid": "ev_00102",
+        "class": "DebrisRiskEvent",
+        "time": "2023-01-01~2023-01-01",
+        "n_sources": 1,
+        "sources": [
+          "ssee_00157"
+        ],
+        "quote": "hat debris risk. Since then, the ODPO and HVIT teams have worked closely with the ISS Program Office, includin"
+      },
+      {
+        "gid": "ev_00103",
+        "class": "FragmentationEvent",
+        "time": "2023-01-01~2023-01-01",
+        "n_sources": 1,
+        "sources": [
+          "ssee_00159"
+        ],
+        "quote": "MMOD hole Disconnected bypass diode Overheated cell"
+      },
+      {
+        "gid": "ev_00132",
+        "class": "DetectionEvent",
+        "time": "2023-01-01~2023-01-01",
+        "n_sources": 1,
+        "sources": [
+          "ssee_00216"
+        ],
+        "quote": "The test is a significant event because the resulting cloud has the potential to endanger the International Sp"
+      },
+      {
+        "gid": "ev_00147",
+        "class": "OrbitManeuverEvent",
+        "time": "2023-01-01~2023-01-01",
+        "n_sources": 1,
+        "sources": [
+          "ssee_00245"
+        ],
+        "quote": "This was a rare retrograde maneuver."
+      },
+      {
+        "gid": "ev_00272",
+        "class": "DebrisRiskEvent",
+        "time": "2023-01-01~2023-01-01",
+        "n_sources": 1,
+        "sources": [
+          "ssee_00542"
+        ],
+        "quote": "This indicates that the risk to the asset from the debris generated by the explosion is unacceptable and furth"
+      },
+      {
+        "gid": "ev_00409",
+        "class": "OrbitManeuverEvent",
+        "time": "2023-01-01~2023-01-01",
+        "n_sources": 1,
+        "sources": [
+          "ssee_00871"
+        ],
+        "quote": "However, at that time the ISS was already under thruster control for attitude which could perturb the trajecto"
+      },
+      {
+        "gid": "ev_00420",
+        "class": "OrbitManeuverEvent",
+        "time": "2023-01-01~2023-01-01",
+        "n_sources": 1,
+        "sources": [
+          "ssee_00893"
+        ],
+        "quote": "Space Surveillance Network [SSN] satellite number 36917). This was the 17th ISS collision avoidance maneuver s"
+      },
+      {
+        "gid": "ev_00494",
+        "class": "CollisionRiskEvent",
+        "time": "2023-01-01~2023-01-01",
+        "n_sources": 1,
+        "sources": [
+          "ssee_01071"
+        ],
+        "quote": "The collision probability of any fragment that could damage the ISS was calculated for 10 days after the event"
+      },
+      {
+        "gid": "ev_00498",
+        "class": "OrbitManeuverEvent",
+        "time": "2023-01-01~2023-01-01",
+        "n_sources": 1,
+        "sources": [
+          "ssee_01079"
+        ],
+        "quote": "These PDAMs are the 36th and 37th collision avoidance maneuvers conducted by the ISS against tracked objects s"
+      },
+      {
+        "gid": "ev_00534",
+        "class": "FragmentationEvent",
+        "time": "2023-01-01~2023-01-01",
+        "n_sources": 1,
+        "sources": [
+          "ssee_01121"
+        ],
+        "quote": "Even so, it was fortunate that the trajectory of this particular impact appeared to “miss” the flow tubes for "
+      },
+      {
+        "gid": "ev_00611",
+        "class": "OrbitManeuverEvent",
+        "time": "2023-01-19~2023-01-19",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +1.5916 km on 2023-01-19"
+      },
+      {
+        "gid": "ev_00612",
+        "class": "OrbitManeuverEvent",
+        "time": "2023-02-03~2023-02-03",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +2.2994 km on 2023-02-03"
+      },
+      {
+        "gid": "ev_00613",
+        "class": "OrbitManeuverEvent",
+        "time": "2023-02-20~2023-02-20",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +3.2366 km on 2023-02-20"
+      },
+      {
+        "gid": "ev_00614",
+        "class": "OrbitManeuverEvent",
+        "time": "2023-03-06~2023-03-06",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +1.4207 km on 2023-03-06"
+      },
+      {
+        "gid": "ev_00615",
+        "class": "OrbitManeuverEvent",
+        "time": "2023-03-31~2023-03-31",
+        "n_sources": 2,
+        "sources": [
+          "tle_25544",
+          "ms_52960_2023-04-19"
+        ],
+        "quote": "TLE semi-major axis jump +1.6297 km on 2023-03-31"
+      },
+      {
+        "gid": "ev_00759",
+        "class": "ApproachEvent",
+        "time": "2023-04-17~2023-04-17",
+        "n_sources": 1,
+        "sources": [
+          "ms_52960_2023-04-19"
+        ],
+        "quote": "SGP4 real-TLE propagation: ISS vs 52960 min distance 154.48 km at 2023-04-17T05:15:58Z"
+      },
+      {
+        "gid": "ev_00305",
+        "class": "OrbitManeuverEvent",
+        "time": "2023-04-19~2023-04-19",
+        "n_sources": 1,
+        "sources": [
+          "ssee_00631"
+        ],
+        "quote": "The International Space Station (ISS) conducted two maneuvers to avoid potential collisions with large debris "
+      },
+      {
+        "gid": "ev_00760",
+        "class": "CollisionRiskEvent",
+        "time": "2023-04-19~2023-04-19",
+        "n_sources": 1,
+        "sources": [
+          "ms_52960_2023-04-19"
+        ],
+        "quote": "ODQN reported avoidance/risk on 2023-04-19"
+      },
+      {
+        "gid": "ev_00616",
+        "class": "OrbitManeuverEvent",
+        "time": "2023-04-30~2023-04-30",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +1.9557 km on 2023-04-30"
+      },
+      {
+        "gid": "ev_00617",
+        "class": "OrbitManeuverEvent",
+        "time": "2023-05-19~2023-05-19",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +0.9344 km on 2023-05-19"
+      },
+      {
+        "gid": "ev_00618",
+        "class": "OrbitManeuverEvent",
+        "time": "2023-06-16~2023-06-16",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +2.0584 km on 2023-06-16"
+      },
+      {
+        "gid": "ev_00306",
+        "class": "OrbitManeuverEvent",
+        "time": "2023-07-03~2023-07-03",
+        "n_sources": 1,
+        "sources": [
+          "ssee_00631"
+        ],
+        "quote": "The International Space Station (ISS) conducted two maneuvers to avoid potential collisions with large debris "
+      },
+      {
+        "gid": "ev_00762",
+        "class": "CollisionRiskEvent",
+        "time": "2023-07-03~2023-07-03",
+        "n_sources": 1,
+        "sources": [
+          "ms_52960_2023-07-03"
+        ],
+        "quote": "ODQN reported avoidance/risk on 2023-07-03"
+      },
+      {
+        "gid": "ev_00619",
+        "class": "OrbitManeuverEvent",
+        "time": "2023-07-05~2023-07-05",
+        "n_sources": 3,
+        "sources": [
+          "tle_25544",
+          "ms_52960_2023-07-03",
+          "ms_52960_2023-07-26"
+        ],
+        "quote": "TLE semi-major axis jump +3.3073 km on 2023-07-05"
+      },
+      {
+        "gid": "ev_00761",
+        "class": "ApproachEvent",
+        "time": "2023-07-13~2023-07-16",
+        "n_sources": 2,
+        "sources": [
+          "ms_52960_2023-07-03",
+          "ms_52960_2023-07-26"
+        ],
+        "quote": "SGP4 real-TLE propagation: ISS vs 52960 min distance 133.3 km at 2023-07-16T16:07:56Z"
+      },
+      {
+        "gid": "ev_00763",
+        "class": "CollisionRiskEvent",
+        "time": "2023-07-26~2023-07-26",
+        "n_sources": 1,
+        "sources": [
+          "ms_52960_2023-07-26"
+        ],
+        "quote": "ODQN reported avoidance/risk on 2023-07-26"
+      },
+      {
+        "gid": "ev_00620",
+        "class": "OrbitManeuverEvent",
+        "time": "2023-07-28~2023-07-28",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +0.7444 km on 2023-07-28"
+      },
+      {
+        "gid": "ev_00764",
+        "class": "ApproachEvent",
+        "time": "2023-07-28~2023-07-28",
+        "n_sources": 1,
+        "sources": [
+          "ms_52960_2023-08-06"
+        ],
+        "quote": "SGP4 real-TLE propagation: ISS vs 52960 min distance 163.81 km at 2023-07-28T03:49:45Z"
+      },
+      {
+        "gid": "ev_00250",
+        "class": "OrbitManeuverEvent",
+        "time": "2023-08-06~2023-08-06",
+        "n_sources": 1,
+        "sources": [
+          "ssee_00466"
+        ],
+        "quote": "The International Space Station (ISS) performed a Predetermined Debris Avoidance Maneuver (PDAM) on 06 August "
+      },
+      {
+        "gid": "ev_00621",
+        "class": "OrbitManeuverEvent",
+        "time": "2023-08-06~2023-08-06",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +0.5356 km on 2023-08-06"
+      },
+      {
+        "gid": "ev_00765",
+        "class": "CollisionRiskEvent",
+        "time": "2023-08-06~2023-08-06",
+        "n_sources": 1,
+        "sources": [
+          "ms_52960_2023-08-06"
+        ],
+        "quote": "ODQN reported avoidance/risk on 2023-08-06"
+      },
+      {
+        "gid": "ev_00622",
+        "class": "OrbitManeuverEvent",
+        "time": "2023-08-12~2023-08-12",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +2.3606 km on 2023-08-12"
+      },
+      {
+        "gid": "ev_00623",
+        "class": "OrbitManeuverEvent",
+        "time": "2023-08-30~2023-08-30",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +0.3373 km on 2023-08-30"
+      },
+      {
+        "gid": "ev_00624",
+        "class": "OrbitManeuverEvent",
+        "time": "2023-09-09~2023-09-09",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +3.6406 km on 2023-09-09"
+      },
+      {
+        "gid": "ev_00625",
+        "class": "OrbitManeuverEvent",
+        "time": "2023-09-30~2023-09-30",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +0.9283 km on 2023-09-30"
+      },
+      {
+        "gid": "ev_00626",
+        "class": "OrbitManeuverEvent",
+        "time": "2023-10-19~2023-10-19",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +2.7481 km on 2023-10-19"
+      },
+      {
+        "gid": "ev_00627",
+        "class": "OrbitManeuverEvent",
+        "time": "2023-11-10~2023-11-10",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +2.5727 km on 2023-11-10"
+      },
+      {
+        "gid": "ev_00628",
+        "class": "OrbitManeuverEvent",
+        "time": "2023-12-23~2023-12-23",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +3.1679 km on 2023-12-23"
+      },
+      {
+        "gid": "ev_00629",
+        "class": "OrbitManeuverEvent",
+        "time": "2024-01-13~2024-01-13",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +2.7616 km on 2024-01-13"
+      },
+      {
+        "gid": "ev_00630",
+        "class": "OrbitManeuverEvent",
+        "time": "2024-01-28~2024-01-28",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +2.0621 km on 2024-01-28"
+      },
+      {
+        "gid": "ev_00631",
+        "class": "OrbitManeuverEvent",
+        "time": "2024-02-24~2024-02-24",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +3.0077 km on 2024-02-24"
+      },
+      {
+        "gid": "ev_00632",
+        "class": "OrbitManeuverEvent",
+        "time": "2024-03-15~2024-03-15",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +2.7331 km on 2024-03-15"
+      },
+      {
+        "gid": "ev_00633",
+        "class": "OrbitManeuverEvent",
+        "time": "2024-04-26~2024-04-26",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +1.0441 km on 2024-04-26"
+      },
+      {
+        "gid": "ev_00634",
+        "class": "OrbitManeuverEvent",
+        "time": "2024-05-25~2024-05-25",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +4.0841 km on 2024-05-25"
+      },
+      {
+        "gid": "ev_00635",
+        "class": "OrbitManeuverEvent",
+        "time": "2024-06-09~2024-06-09",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +1.989 km on 2024-06-09"
+      },
+      {
+        "gid": "ev_00636",
+        "class": "OrbitManeuverEvent",
+        "time": "2024-06-15~2024-06-15",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +3.159 km on 2024-06-15"
+      },
+      {
+        "gid": "ev_00637",
+        "class": "OrbitManeuverEvent",
+        "time": "2024-06-30~2024-06-30",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +1.2217 km on 2024-06-30"
+      },
+      {
+        "gid": "ev_00638",
+        "class": "OrbitManeuverEvent",
+        "time": "2024-07-31~2024-07-31",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +3.0551 km on 2024-07-31"
+      },
+      {
+        "gid": "ev_00639",
+        "class": "OrbitManeuverEvent",
+        "time": "2024-08-23~2024-08-23",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +2.0621 km on 2024-08-23"
+      },
+      {
+        "gid": "ev_00640",
+        "class": "OrbitManeuverEvent",
+        "time": "2024-08-28~2024-08-28",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +2.4541 km on 2024-08-28"
+      },
+      {
+        "gid": "ev_00641",
+        "class": "OrbitManeuverEvent",
+        "time": "2024-09-06~2024-09-06",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +2.4204 km on 2024-09-06"
+      },
+      {
+        "gid": "ev_00642",
+        "class": "OrbitManeuverEvent",
+        "time": "2024-10-04~2024-10-04",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +2.7846 km on 2024-10-04"
+      },
+      {
+        "gid": "ev_00643",
+        "class": "OrbitManeuverEvent",
+        "time": "2024-11-09~2024-11-09",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +0.4597 km on 2024-11-09"
+      },
+      {
+        "gid": "ev_00644",
+        "class": "OrbitManeuverEvent",
+        "time": "2024-11-14~2024-11-14",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +4.7806 km on 2024-11-14"
+      },
+      {
+        "gid": "ev_00645",
+        "class": "OrbitManeuverEvent",
+        "time": "2024-11-21~2024-11-21",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +0.3601 km on 2024-11-21"
+      },
+      {
+        "gid": "ev_00646",
+        "class": "OrbitManeuverEvent",
+        "time": "2024-11-26~2024-11-26",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +0.2919 km on 2024-11-26"
+      },
+      {
+        "gid": "ev_00647",
+        "class": "OrbitManeuverEvent",
+        "time": "2024-12-22~2024-12-22",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +2.1357 km on 2024-12-22"
+      },
+      {
+        "gid": "ev_00648",
+        "class": "OrbitManeuverEvent",
+        "time": "2025-01-12~2025-01-12",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +3.1207 km on 2025-01-12"
+      },
+      {
+        "gid": "ev_00649",
+        "class": "OrbitManeuverEvent",
+        "time": "2025-02-02~2025-02-02",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +3.1384 km on 2025-02-02"
+      },
+      {
+        "gid": "ev_00650",
+        "class": "OrbitManeuverEvent",
+        "time": "2025-02-20~2025-02-20",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +3.2747 km on 2025-02-20"
+      },
+      {
+        "gid": "ev_00651",
+        "class": "OrbitManeuverEvent",
+        "time": "2025-03-18~2025-03-18",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +1.5396 km on 2025-03-18"
+      },
+      {
+        "gid": "ev_00652",
+        "class": "OrbitManeuverEvent",
+        "time": "2025-04-03~2025-04-03",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +3.6649 km on 2025-04-03"
+      },
+      {
+        "gid": "ev_00653",
+        "class": "OrbitManeuverEvent",
+        "time": "2025-04-24~2025-04-24",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +2.2656 km on 2025-04-24"
+      },
+      {
+        "gid": "ev_00162",
+        "class": "OrbitManeuverEvent",
+        "time": "2025-04-30~2025-04-30",
+        "n_sources": 1,
+        "sources": [
+          "ssee_00260"
+        ],
+        "quote": "The PDAM took place at 22:10 GMT on 30 April 2025 and raised the altitude of the ISS by approximately 0.53 km."
+      },
+      {
+        "gid": "ev_00517",
+        "class": "OrbitManeuverEvent",
+        "time": "2025-05-02~2025-05-02",
+        "n_sources": 1,
+        "sources": [
+          "ssee_01099"
+        ],
+        "quote": "The International Space Station (ISS) conducted two Pre-planned Debris Avoidance Maneuvers."
+      },
+      {
+        "gid": "ev_00654",
+        "class": "OrbitManeuverEvent",
+        "time": "2025-05-02~2025-05-02",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +0.262 km on 2025-05-02"
+      },
+      {
+        "gid": "ev_00655",
+        "class": "OrbitManeuverEvent",
+        "time": "2025-06-19~2025-06-19",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +0.5494 km on 2025-06-19"
+      },
+      {
+        "gid": "ev_00656",
+        "class": "OrbitManeuverEvent",
+        "time": "2025-07-17~2025-07-17",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +1.941 km on 2025-07-17"
+      },
+      {
+        "gid": "ev_00657",
+        "class": "OrbitManeuverEvent",
+        "time": "2025-08-14~2025-08-14",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +1.719 km on 2025-08-14"
+      },
+      {
+        "gid": "ev_00658",
+        "class": "OrbitManeuverEvent",
+        "time": "2025-09-04~2025-09-04",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +0.9641 km on 2025-09-04"
+      },
+      {
+        "gid": "ev_00659",
+        "class": "OrbitManeuverEvent",
+        "time": "2025-09-27~2025-09-27",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +2.9067 km on 2025-09-27"
+      },
+      {
+        "gid": "ev_00660",
+        "class": "OrbitManeuverEvent",
+        "time": "2025-10-15~2025-10-15",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +2.3686 km on 2025-10-15"
+      },
+      {
+        "gid": "ev_00661",
+        "class": "OrbitManeuverEvent",
+        "time": "2025-11-08~2025-11-08",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +1.1519 km on 2025-11-08"
+      },
+      {
+        "gid": "ev_00662",
+        "class": "OrbitManeuverEvent",
+        "time": "2025-11-20~2025-11-20",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +2.7136 km on 2025-11-20"
+      },
+      {
+        "gid": "ev_00663",
+        "class": "OrbitManeuverEvent",
+        "time": "2025-12-30~2025-12-30",
+        "n_sources": 1,
+        "sources": [
+          "tle_25544"
+        ],
+        "quote": "TLE semi-major axis jump +2.9979 km on 2025-12-30"
+      },
+      {
+        "gid": "ev_00161",
+        "class": "OrbitManeuverEvent",
+        "time": "None~None",
+        "n_sources": 1,
+        "sources": [
+          "ssee_00260"
+        ],
+        "quote": "The International Space Station (ISS) conducted its first Predetermined Avoidance Maneuver (PDAM) of 2025 to m"
+      },
+      {
+        "gid": "ev_00211",
+        "class": "CollisionRiskEvent",
+        "time": "None~None",
+        "n_sources": 1,
+        "sources": [
+          "ssee_00381"
+        ],
+        "quote": "The collision probability of any fragment that can damage the ISS was calculated for 10 days after the event."
+      },
+      {
+        "gid": "ev_00230",
+        "class": "OrbitManeuverEvent",
+        "time": "None~None",
+        "n_sources": 1,
+        "sources": [
+          "ssee_00403"
+        ],
+        "quote": "The 83P Progress vehicle’s thrusters were again used to perform a 0.3 m/s posigrade maneuver."
+      },
+      {
+        "gid": "ev_00249",
+        "class": "CollisionRiskEvent",
+        "time": "None~None",
+        "n_sources": 1,
+        "sources": [
+          "ssee_00464"
+        ],
+        "quote": "ISS Maneuvers to Avoid Potential November 2023 Collision"
+      },
+      {
+        "gid": "ev_00329",
+        "class": "OrbitManeuverEvent",
+        "time": "None~None",
+        "n_sources": 1,
+        "sources": [
+          "ssee_00680"
+        ],
+        "quote": "The International Space Station (ISS) performed a Predetermined Debris Avoidance Maneuver"
+      },
+      {
+        "gid": "ev_00335",
+        "class": "OrbitManeuverEvent",
+        "time": "None~None",
+        "n_sources": 1,
+        "sources": [
+          "ssee_00694"
+        ],
+        "quote": "International Space Station Maneuvers Twice to Avoid Fragmentation Debris"
+      },
+      {
+        "gid": "ev_00544",
+        "class": "CollisionRiskEvent",
+        "time": "None~None",
+        "n_sources": 1,
+        "sources": [
+          "ssee_01147"
+        ],
+        "quote": "there was a high-risk conjunction between the ISS and NASA’s operational Global Precipitation Measurement (GPM"
+      }
+    ],
+    "causals": [
+      {
+        "class": "InhibitingCausalAssertion",
+        "cause": "ev_00026",
+        "effect": "ev_00025",
+        "quote": "To mitigate the risk, the ISS conducted a debris avoidance maneuver on September 22."
+      },
+      {
+        "class": "DirectCausalAssertion",
+        "cause": "ev_00024",
+        "effect": "ev_00025",
+        "quote": "As the fragment (2018-084CQ, SSN# 46477) approached that altitude, it had repeated high-risk conjunctions with"
+      },
+      {
+        "class": "DirectCausalAssertion",
+        "cause": "ev_00036",
+        "effect": "ev_00034",
+        "quote": "In both instances, the visiting Progress mission 79 vehicle’s thrusters were used to execute the ISS Program’s"
+      },
+      {
+        "class": "InhibitingCausalAssertion",
+        "cause": "ev_00053",
+        "effect": "ev_00052",
+        "quote": "The International Space Station (ISS) maneuvered to avoid a high-probability collision with a cataloged object"
+      },
+      {
+        "class": "InhibitingCausalAssertion",
+        "cause": "ev_00086",
+        "effect": "ev_00087",
+        "quote": "The International Space Station (ISS) conducted two maneuvers in 2021’s fourth quarter to avoid potential coll"
+      },
+      {
+        "class": "InhibitingCausalAssertion",
+        "cause": "ev_00093",
+        "effect": "ev_00095",
+        "quote": "During its first 15 years of operations, the ISS successfully conducted 16 collision avoidance maneuvers"
+      },
+      {
+        "class": "InhibitingCausalAssertion",
+        "cause": "ev_00094",
+        "effect": "ev_00095",
+        "quote": "on a separate occasion in 1999 a planned maneuver attempt failed"
+      },
+      {
+        "class": "DirectCausalAssertion",
+        "cause": "ev_00131",
+        "effect": "ev_00132",
+        "quote": "The test produced at least 1500 fragments trackable by the U.S. Space Surveillance Network (SSN). The test is "
+      },
+      {
+        "class": "InhibitingCausalAssertion",
+        "cause": "ev_00163",
+        "effect": "ev_00162",
+        "quote": "This PDAM increased the total number of collision avoidance maneuvers conducted by the ISS to avoid potential "
+      },
+      {
+        "class": "IndirectCausalAssertion",
+        "cause": "ev_00242",
+        "effect": "ev_00241",
+        "quote": "The year 2014 saw two puzzling debris-producing events involving Iridium satellites."
+      },
+      {
+        "class": "InhibitingCausalAssertion",
+        "cause": "ev_00307",
+        "effect": "ev_00308",
+        "quote": "The International Space Station (ISS) conducted a second collision avoidance maneuver for the year at 19:25 CD"
+      },
+      {
+        "class": "InhibitingCausalAssertion",
+        "cause": "ev_00419",
+        "effect": null,
+        "quote": "The first maneuver was implemented at 1:30 GMT on 17 March against tracked debris (International Designator 19"
+      },
+      {
+        "class": "IndirectCausalAssertion",
+        "cause": "ev_00527",
+        "effect": "ev_00528",
+        "quote": "On 9 July, an SL-12 Aux motor (International Designator 2010-007G, SSN# 36406) fragmented"
+      },
+      {
+        "class": "DirectCausalAssertion",
+        "cause": "ev_00529",
+        "effect": "ev_00528",
+        "quote": "In mid-July, the International Space Station (ISS) performed a maneuver to avoid the close approach of a debri"
+      },
+      {
+        "class": "InhibitingCausalAssertion",
+        "cause": "ev_00528",
+        "effect": "ev_00531",
+        "quote": "The probability of collision without the maneuver was estimated to be about 1 in 500."
+      },
+      {
+        "class": "InhibitingCausalAssertion",
+        "cause": "ev_00543",
+        "effect": "ev_00544",
+        "quote": "The July maneuver was to avoid an object with International Designator 1987-079AG and SSN# 27923, which was ge"
+      },
+      {
+        "class": "InhibitingCausalAssertion",
+        "cause": "ev_00545",
+        "effect": "ev_00544",
+        "quote": "the GPM spacecraft maneuvered to mitigate the risk of collision"
+      },
+      {
+        "class": "DirectCausalAssertion",
+        "cause": "ev_00591",
+        "effect": "ev_00748",
+        "quote": "R3 materialized (formal fixed-point): maneuver 2021-10-12 → approach 2021-11-02"
+      },
+      {
+        "class": "DirectCausalAssertion",
+        "cause": "ev_00748",
+        "effect": "ev_00749",
+        "quote": "R4 materialized (formal fixed-point): approach 2021-11-02 → collision risk 2021-11-10"
+      },
+      {
+        "class": "DirectCausalAssertion",
+        "cause": "ev_00593",
+        "effect": "ev_00750",
+        "quote": "R3 materialized (formal fixed-point): maneuver 2021-12-08 → approach 2021-12-14"
+      },
+      {
+        "class": "DirectCausalAssertion",
+        "cause": "ev_00598",
+        "effect": "ev_00752",
+        "quote": "R3 materialized (formal fixed-point): maneuver 2022-03-12 → approach 2022-03-29"
+      },
+      {
+        "class": "DirectCausalAssertion",
+        "cause": "ev_00607",
+        "effect": "ev_00754",
+        "quote": "R3 materialized (formal fixed-point): maneuver 2022-10-18 → approach 2022-10-20"
+      },
+      {
+        "class": "DirectCausalAssertion",
+        "cause": "ev_00754",
+        "effect": "ev_00755",
+        "quote": "R4 materialized (formal fixed-point): approach 2022-10-20 → collision risk 2022-10-24"
+      },
+      {
+        "class": "DirectCausalAssertion",
+        "cause": "ev_00606",
+        "effect": "ev_00756",
+        "quote": "R3 materialized (formal fixed-point): maneuver 2022-10-01 → approach 2022-10-13"
+      },
+      {
+        "class": "DirectCausalAssertion",
+        "cause": "ev_00756",
+        "effect": "ev_00755",
+        "quote": "R4 materialized (formal fixed-point): approach 2022-10-13 → collision risk 2022-10-24"
+      },
+      {
+        "class": "DirectCausalAssertion",
+        "cause": "ev_00609",
+        "effect": "ev_00757",
+        "quote": "R3 materialized (formal fixed-point): maneuver 2022-12-01 → approach 2022-12-14"
+      },
+      {
+        "class": "DirectCausalAssertion",
+        "cause": "ev_00757",
+        "effect": "ev_00758",
+        "quote": "R4 materialized (formal fixed-point): approach 2022-12-14 → collision risk 2022-12-21"
+      },
+      {
+        "class": "DirectCausalAssertion",
+        "cause": "ev_00615",
+        "effect": "ev_00759",
+        "quote": "R3 materialized (formal fixed-point): maneuver 2023-03-31 → approach 2023-04-17"
+      },
+      {
+        "class": "DirectCausalAssertion",
+        "cause": "ev_00759",
+        "effect": "ev_00760",
+        "quote": "R4 materialized (formal fixed-point): approach 2023-04-17 → collision risk 2023-04-19"
+      },
+      {
+        "class": "DirectCausalAssertion",
+        "cause": "ev_00619",
+        "effect": "ev_00761",
+        "quote": "R3 materialized (formal fixed-point): maneuver 2023-07-05 → approach 2023-07-16"
+      },
+      {
+        "class": "DirectCausalAssertion",
+        "cause": "ev_00619",
+        "effect": "ev_00761",
+        "quote": "R3 materialized (formal fixed-point): maneuver 2023-07-05 → approach 2023-07-13"
+      },
+      {
+        "class": "DirectCausalAssertion",
+        "cause": "ev_00761",
+        "effect": "ev_00763",
+        "quote": "R4 materialized (formal fixed-point): approach 2023-07-13 → collision risk 2023-07-26"
+      },
+      {
+        "class": "DirectCausalAssertion",
+        "cause": "ev_00764",
+        "effect": "ev_00765",
+        "quote": "R4 materialized (formal fixed-point): approach 2023-07-28 → collision risk 2023-08-06"
+      }
+    ]
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "text_id": "ssee_00604",
+  "issue": "ODQNv23i3",
+  "page": 12,
+  "split": "train",
+  "tags": [
+    "DetectionEvent"
+  ],
+  "text": "Orbital Debris Quarterly News 12 A.VAVRIN,A. MANIS, D. GATES, J.-C. LIOU, AND M. MATNEY In recent years, several commercial companies have proposed telecommunications constellations consisting of hundreds to thousands of 100-to-300-kg class spacecraft in low Earth orbit (LEO, the region below 2000-km altitude). If deployed, such large constellations (LCs) will dramatically change the landscape of satellite operations in LEO. From the large number of spacecraft and large amount of mass involved, it is clear that the deployment, operations, and frequent de-orbit and replenishment of the proposed LCs could significantly contribute to the existing orbital debris problem.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 71,
+        "latency_s": 1.37
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 75,
+        "latency_s": 1.36
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00604",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

@@ -1,0 +1,245 @@
+{
+  "text_id": "ssee_00598",
+  "issue": "ODQNv26i4",
+  "page": 10,
+  "split": "test",
+  "tags": [
+    "FragmentationEvent",
+    "TrackingEvent",
+    "DebrisRiskEvent"
+  ],
+  "text": "Imaging Radar (HUSIR), operated by the Massachusetts Institute of Technology’s Lincoln Laboratory to perform statistical measurements of debris in LEO too small to be tracked by the SSN, nominally down to 5.5 mm at 1000 km altitude. The ODPO also utilizes the Goldstone Orbital Debris Radar (Goldstone), operated by NASA’s Jet Propulsion Laboratory, to characterize the small debris environment in LEO down to approximately 3 mm at 1000 km altitude. To characterize the small debris component of the Cosmos 1408 ASAT test, a series of observation campaigns were conducted with the HUSIR and Goldstone radars. This paper discusses the observation planning, including beam overlap analysis needed for Goldstone bistatic operation, using a model of the debris cloud produced with the NASA Standard Satellite Breakup Model. A description of the radars and the data processing techniques used to analyze the data are also discussed. Finally, results of the measurement campaigns including cumulative count rate versus size and surface area flux versus altitude and inclination are presented. ♦",
+  "link_details": [
+    {
+      "mention": "Cosmos 1408",
+      "old_id": "c2_o1",
+      "method": "name",
+      "norad": 13552,
+      "cospar": "1982-092A",
+      "class": "SpaceObject→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=87.4min",
+      "global_id": "obj_norad_13552"
+    },
+    {
+      "mention": "(清理未引用占位轨道 ×1)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 198,
+        "latency_s": 3.68
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 223,
+        "latency_s": 4.21
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 603,
+        "latency_s": 10.8
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 68,
+        "latency_s": 1.32
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 80,
+        "latency_s": 1.51
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00598",
+    "b_v1": {
+      "triples": 38,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ObservationSystem": 5,
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 38,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ObservationSystem": 5,
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 38,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:ObservationSystem": 5,
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 观测系统数据挂载: c0_o1.generatesData→data_c2_e1（原值 ['d1']）",
+      "L1 观测系统数据挂载: c1_sys1.generatesData→data_c2_e1（原值 ['c1_o1']）",
+      "L1 观测系统数据挂载: c2_o3.generatesData→data_c2_e1（原值 ['c2_o4']）",
+      "L1 观测系统数据挂载: c2_o4.generatesData→data_c2_e1（原值 ['c2_o5']）",
+      "L1 观测系统数据挂载: c2_o5.generatesData→data_c2_e1（原值 ['o6']）"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c2_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "affectsObject": "obj_norad_13552",
+            "hasEndTime": "2022-01-01T00:00:00Z",
+            "hasEventID": "DE1",
+            "hasOccurrenceTime": "2022-01-01T00:00:00Z",
+            "hasStartTime": "2022-01-01T00:00:00Z",
+            "involvesObject": "obj_norad_13552",
+            "occursInOrbit": "c2_o2"
+          },
+          "evidence_quote": "To characterize the small debris component of the Cosmos 1408 ASAT test, a series of observation campaigns were conducted with the HUSIR and Goldstone radars."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "ObservationSystem",
+          "slots": {
+            "generatesData": "data_c2_e1",
+            "hasLocation": "Massachusetts Institute of Technology's Lincoln Laboratory"
+          }
+        },
+        {
+          "local_id": "c1_sys1",
+          "class": "ObservationSystem",
+          "slots": {
+            "generatesData": "data_c2_e1",
+            "hasLocation": "Goldstone"
+          }
+        },
+        {
+          "local_id": "orbit_norad_13552",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 87.4
+          }
+        },
+        {
+          "local_id": "obj_norad_13552",
+          "class": "Payload",
+          "slots": {
+            "hasObjectID": "1982-092A",
+            "hasOrbit": "orbit_norad_13552",
+            "hasObjectName": "COSMOS 1408"
+          },
+          "_linked": {
+            "norad": 13552,
+            "method": "name",
+            "satcat_name": "COSMOS 1408",
+            "object_type": "PAY",
+            "launch_date": "1982-09-16"
+          }
+        },
+        {
+          "local_id": "c2_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c2_o3",
+          "class": "ObservationSystem",
+          "slots": {
+            "generatesData": "data_c2_e1",
+            "hasLocation": "HUSIR"
+          }
+        },
+        {
+          "local_id": "c2_o4",
+          "class": "ObservationSystem",
+          "slots": {
+            "generatesData": "data_c2_e1",
+            "hasLocation": "Goldstone"
+          }
+        },
+        {
+          "local_id": "c2_o5",
+          "class": "ObservationSystem",
+          "slots": {
+            "generatesData": "data_c2_e1",
+            "hasLocation": "radar"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

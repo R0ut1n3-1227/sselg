@@ -1,0 +1,254 @@
+{
+  "text_id": "ODQNv27i4_p01",
+  "b_v1": {
+    "triples": 112,
+    "formal_ran": true,
+    "p_codes": [],
+    "formal_error": null,
+    "n_violations": 3,
+    "violations_by_shape": {
+      "EventDataEvidenceShape": 3
+    },
+    "violation_details": [
+      {
+        "shape": "EventDataEvidenceShape",
+        "focus": "https://w3id.org/tc-sssao/inst/ODQNv27i4_p01/null",
+        "message": "空间事件缺少数据证据（detectedFromData 或 supportedByData）",
+        "path": null,
+        "value": "https://w3id.org/tc-sssao/inst/ODQNv27i4_p01/null",
+        "severity": "Violation"
+      },
+      {
+        "shape": "EventDataEvidenceShape",
+        "focus": "https://w3id.org/tc-sssao/inst/ODQNv27i4_p01/e3",
+        "message": "空间事件缺少数据证据（detectedFromData 或 supportedByData）",
+        "path": null,
+        "value": "https://w3id.org/tc-sssao/inst/ODQNv27i4_p01/e3",
+        "severity": "Violation"
+      },
+      {
+        "shape": "EventDataEvidenceShape",
+        "focus": "https://w3id.org/tc-sssao/inst/ODQNv27i4_p01/e2",
+        "message": "空间事件缺少数据证据（detectedFromData 或 supportedByData）",
+        "path": null,
+        "value": "https://w3id.org/tc-sssao/inst/ODQNv27i4_p01/e2",
+        "severity": "Violation"
+      }
+    ],
+    "rule_tracked": {
+      "precedesEvent": 5,
+      "causesEvent": 4,
+      "followsEvent": 3
+    },
+    "map_stats": {
+      "entity_typed:Satellite": 2,
+      "entity_typed:Orbit": 1,
+      "entity_typed:SpaceObject": 1,
+      "event_typed:FragmentationEvent": 2,
+      "event_typed:OrbitManeuverEvent": 3,
+      "provenance:ObservationData": 5,
+      "causal_typed:DirectCausalAssertion": 2
+    }
+  },
+  "c_l1": {
+    "triples": 108,
+    "formal_ran": true,
+    "p_codes": [],
+    "formal_error": null,
+    "n_violations": 0,
+    "violations_by_shape": {},
+    "violation_details": [],
+    "rule_tracked": {
+      "precedesEvent": 3,
+      "causesEvent": 2,
+      "followsEvent": 3
+    },
+    "map_stats": {
+      "entity_typed:Satellite": 2,
+      "entity_typed:Orbit": 1,
+      "entity_typed:SpaceObject": 1,
+      "event_typed:FragmentationEvent": 2,
+      "event_typed:OrbitManeuverEvent": 3,
+      "provenance:ObservationData": 5,
+      "causal_typed:DirectCausalAssertion": 2
+    }
+  },
+  "c_full": {
+    "triples": 108,
+    "formal_ran": true,
+    "p_codes": [],
+    "formal_error": null,
+    "n_violations": 0,
+    "violations_by_shape": {},
+    "violation_details": [],
+    "rule_tracked": {
+      "precedesEvent": 3,
+      "causesEvent": 2,
+      "followsEvent": 3
+    },
+    "map_stats": {
+      "entity_typed:Satellite": 2,
+      "entity_typed:Orbit": 1,
+      "entity_typed:SpaceObject": 1,
+      "event_typed:FragmentationEvent": 2,
+      "event_typed:OrbitManeuverEvent": 3,
+      "provenance:ObservationData": 5,
+      "causal_typed:DirectCausalAssertion": 2
+    }
+  },
+  "l2_curve": [
+    {
+      "k": 0,
+      "n_violations": 0,
+      "formal_ran": true,
+      "p_codes": []
+    }
+  ],
+  "repair_log": [
+    "L1 悬空对象引用删除: c0_e1.causesEvent ['e2']",
+    "L1 悬空对象引用删除: c0_e3.precedesEvent ['null']",
+    "L1 剥离规则派生谓词直接断言: c0_e2.precedesEvent=c0_e3",
+    "L1 剥离规则派生谓词直接断言: c1_e1.causesEvent=c0_e2"
+  ],
+  "final_extraction": {
+    "events": [
+      {
+        "local_id": "c0_e1",
+        "class": "FragmentationEvent",
+        "slots": {
+          "affectsObject": "c1_o1",
+          "hasEndTime": "2023-06-29T06:49:00Z",
+          "hasEventID": "cosmos_2143_breakup",
+          "hasOccurrenceTime": "2023-06-29T06:49:00Z",
+          "hasStartTime": "2023-06-29T06:49:00Z",
+          "involvesObject": "c1_o1",
+          "occursInOrbit": "c0_orbit1"
+        },
+        "evidence_quote": "the spacecraft experienced a breakup at 06:49 GMT on 29 June 2023."
+      },
+      {
+        "local_id": "c0_e2",
+        "class": "OrbitManeuverEvent",
+        "slots": {
+          "affectsObject": "c0_iss",
+          "changesOrbit": "c0_orbit1",
+          "hasManeuverType": "Predetermined Debris Avoidance Maneuver (PDAM)",
+          "hasOccurrenceTime": "2023-08-06T02:03:00Z",
+          "hasStartTime": "2023-08-06T02:03:00Z",
+          "hasEndTime": "2023-08-06T02:03:00Z",
+          "involvesObject": "c0_iss",
+          "occursInOrbit": "c0_orbit1"
+        },
+        "evidence_quote": "The International Space Station (ISS) performed a Predetermined Debris Avoidance Maneuver (PDAM) on 06 August 2023 at 02:03 GMT to mitigate a projected high-risk conjunction with Cosmos 1408 debris."
+      },
+      {
+        "local_id": "c0_e3",
+        "class": "OrbitManeuverEvent",
+        "slots": {
+          "affectsObject": "c0_iss",
+          "changesOrbit": "c0_orbit1",
+          "hasManeuverType": "Predetermined Debris Avoidance Maneuver (PDAM)",
+          "hasOccurrenceTime": "2023-08-24T15:00:00Z",
+          "hasStartTime": "2023-08-24T15:00:00Z",
+          "hasEndTime": "2023-08-24T15:00:00Z",
+          "involvesObject": "c0_iss",
+          "occursInOrbit": "c0_orbit1"
+        },
+        "evidence_quote": "A second PDAM was conducted on 24 August 2023 at 15:00 GMT to avoid a high-risk conjunction with Fengyun-1C (FY-1C) debris."
+      },
+      {
+        "local_id": "c1_e1",
+        "class": "OrbitManeuverEvent",
+        "slots": {
+          "changesOrbit": "c1_o1",
+          "hasManeuverType": "PDAM",
+          "occursInOrbit": "c1_o1",
+          "involvesObject": "c1_o1",
+          "hasStartTime": "2023-06-01T00:00:00Z",
+          "hasEndTime": "2023-06-01T00:00:00Z",
+          "affectsObject": "c1_o1"
+        },
+        "evidence_quote": "The Zvezda Service Module’s main engines were used to perform a standard -0.3 m/s (retrograde) maneuver."
+      },
+      {
+        "local_id": "c1_e2",
+        "class": "FragmentationEvent",
+        "slots": {
+          "occursInOrbit": "c1_o1",
+          "involvesObject": "c1_o1",
+          "hasStartTime": "2023-06-01T00:00:00Z",
+          "hasEndTime": "2023-06-01T00:00:00Z"
+        },
+        "evidence_quote": "Derelict Cosmos Communications Spacecraft Breaks Up in June 2023"
+      }
+    ],
+    "entities": [
+      {
+        "local_id": "c0_o1",
+        "class": "Satellite",
+        "slots": {
+          "hasLaunchCountry": "Soviet Union",
+          "hasMass": 225,
+          "hasObjectID": "1991-033A",
+          "hasObjectName": "Cosmos 2143",
+          "hasOperatorName": "U.S. Space Force",
+          "hasOrbit": "c0_orbit1",
+          "hasSize": null
+        }
+      },
+      {
+        "local_id": "c0_iss",
+        "class": "Satellite",
+        "slots": {
+          "hasLaunchCountry": "United States",
+          "hasMass": null,
+          "hasObjectID": "ISS",
+          "hasObjectName": "International Space Station (ISS)",
+          "hasOperatorName": "NASA",
+          "hasOrbit": "c0_orbit1",
+          "hasSize": null
+        }
+      },
+      {
+        "local_id": "c0_orbit1",
+        "class": "Orbit",
+        "slots": {
+          "hasOrbitType": "LEO"
+        }
+      },
+      {
+        "local_id": "c1_o1",
+        "class": "SpaceObject",
+        "slots": {
+          "hasObjectName": "Cosmos Communications Spacecraft",
+          "hasOrbit": "c1_o1",
+          "hasOrbitType": "LEO"
+        }
+      }
+    ],
+    "causal_assertions": [
+      {
+        "local_id": "c1",
+        "class": "DirectCausalAssertion",
+        "cause": "c1_e2",
+        "effect": "c0_e2",
+        "slots": {
+          "hasCausalMechanism": "The breakup of the Cosmos 2143 spacecraft created debris that posed a risk to other satellites, leading to collision avoidance maneuvers.",
+          "hasCausalConfidence": 0.9
+        },
+        "evidence_quote": "The International Space Station (ISS) performed a Predetermined Debris Avoidance Maneuver (PDAM) on 06 August 2023 at 02:03 GMT to mitigate a projected high-risk conjunction with Cosmos 1408 debris."
+      },
+      {
+        "local_id": "c2",
+        "class": "DirectCausalAssertion",
+        "cause": "c1_e2",
+        "effect": "c0_e3",
+        "slots": {
+          "hasCausalMechanism": "The breakup of the Cosmos 2143 spacecraft created debris that posed a risk to other satellites, leading to collision avoidance maneuvers.",
+          "hasCausalConfidence": 0.9
+        },
+        "evidence_quote": "A second PDAM was conducted on 24 August 2023 at 15:00 GMT to avoid a high-risk conjunction with Fengyun-1C (FY-1C) debris."
+      }
+    ]
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "text_id": "ssee_00653",
+  "issue": "ODQNv24i2",
+  "page": 2,
+  "split": "train",
+  "tags": [],
+  "text": "The NASA Orbital Debris Program Office (ODPO) has developed the Orbital Debris Engineering Model (ORDEM) primarily as a tool for upper stage and spacecraft owners and operators and other users to understand the long-term risk of collisions with orbital debris.The newest version, ORDEM 3.1, incorporates the most recent high-fidelity datasets available to build and validate representative orbital debris populations encompassing low Earth orbit (LEO) to geosynchronous Earth orbit (GEO) altitudes for the years 2016-2050. In addition, newly developed data analysis techniques were applied to both new and legacy data to improve the assessment of orbital debris populations.A brief overview of the model updates is presented here; additional details can be found in [1]. The ODPO began development of orbital debris engineering models in the mid-1980s in support of the NASA Space Station Program Office. ORDEM 3.0 (see Orbital Debris Quarterly News [ODQN] vol. 18, issue 1, pp. 5-8) represented a significant upgrade in terms of model features and capabilities by extending the model to the GEO region; including uncertainties on the reported orbital debris flux; and most significantly, including a distribution in material density of orbital debris fluxes to better assess the risk to upper stages and spacecraft from different families of debris. ORDEM 3.1 maintains the same model architecture as ORDEM 3.0, while updating the model populations using newer data and selected analytical improvements.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 6,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 91,
+        "latency_s": 1.6
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 77,
+        "latency_s": 1.35
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 80,
+        "latency_s": 1.4
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 85,
+        "latency_s": 1.51
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 81,
+        "latency_s": 1.43
+      },
+      {
+        "chunk": 5,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.48
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00653",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

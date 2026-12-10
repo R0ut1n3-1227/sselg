@@ -1,0 +1,259 @@
+{
+  "text_id": "ssee_00459",
+  "issue": "ODQNv26i1",
+  "page": 7,
+  "split": "dev",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent"
+  ],
+  "text": "The final known breakup event of 2021, the fragmentation of the ORBCOMM FM-5 spacecraft, was noted to have occurred between 0600-0700 GMT on 18 November. This breakup also represents the second known event for this bus/class of satellite, the first having been the 22 December 2018 fragmentation of ORBCOMM FM-16. The event occurred approximately 23.9 years after launch, with the parent spacecraft being in a 771 × 758 km, 45° orbit at the time. The spacecraft (International Designator 1997-084F, Catalog Number 25117) is a firstgeneration ORBCOMM communications spacecraft; the reader is referred to the article “2018 Ends with Breakup of an ORBCOMM Constellation Spacecraft” (ODQN vol. 23, issue 1 & 2, May 2019, pp. 1-2) for a general description of this class of spacecraft, including an inventory of the on-board stored energy complement, which potentially could contribute to an energetic fragmentation event.",
+  "link_details": [
+    {
+      "mention": "ORBCOMM FM-5",
+      "old_id": "c0_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "1997-084F",
+      "old_id": "c1_o1",
+      "method": "cospar",
+      "norad": 25117,
+      "cospar": "1997-084F",
+      "class": "Satellite→Payload",
+      "orbit": "LEO/LowEarthOrbit/T=99.47min",
+      "global_id": "obj_norad_25117"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 332,
+        "latency_s": 5.94
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 378,
+        "latency_s": 7.19
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 70,
+        "latency_s": 1.32
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 0,
+      "tok": 188,
+      "latency_s": 3.65
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00459",
+    "b_v1": {
+      "triples": 44,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 1,
+      "violations_by_shape": {
+        "EventStartEndTimeShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "EventStartEndTimeShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00459/c1_e1",
+          "message": "事件开始时间晚于结束时间",
+          "path": null,
+          "value": "https://w3id.org/tc-sssao/inst/ssee_00459/c1_e1",
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:Satellite": 1,
+        "entity_typed:Orbit": 2,
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "event_typed:FragmentationEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_l1": {
+      "triples": 44,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 1,
+      "violations_by_shape": {
+        "EventStartEndTimeShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "EventStartEndTimeShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00459/c1_e1",
+          "message": "事件开始时间晚于结束时间",
+          "path": null,
+          "value": "https://w3id.org/tc-sssao/inst/ssee_00459/c1_e1",
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:Satellite": 1,
+        "entity_typed:Orbit": 2,
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "event_typed:FragmentationEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_full": {
+      "triples": 43,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:Satellite": 1,
+        "entity_typed:Orbit": 2,
+        "entity_typed:LowEarthOrbit": 1,
+        "entity_typed:Payload": 1,
+        "event_typed:FragmentationEvent": 2,
+        "provenance:ObservationData": 2
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 1,
+        "formal_ran": true,
+        "p_codes": []
+      },
+      {
+        "k": 1,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": [],
+        "n_instructions": 1
+      }
+    ],
+    "repair_log": [
+      "L2 轮次: targets=['c1_e1'] finish=stop 2.7s patched=OK"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c0_o1",
+            "hasEndTime": "2021-11-18T07:00:00Z",
+            "hasEventID": "ORBCOMM FM-5 fragmentation",
+            "hasOccurrenceTime": "2021-11-18T06:00:00Z",
+            "hasStartTime": "2021-11-18T06:00:00Z",
+            "involvesObject": "c0_o1",
+            "occursInOrbit": "c0_o_orbit"
+          },
+          "evidence_quote": "The final known breakup event of 2021, the fragmentation of the ORBCOMM FM-5 spacecraft, was noted to have occurred between 0600-0700 GMT on 18 November."
+        },
+        {
+          "local_id": "c1_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_25117",
+            "hasEndTime": "2018-08-01T00:00:00Z",
+            "hasEventID": "FragmentationEvent_1997_084F",
+            "hasOccurrenceTime": "2018-08-01T00:00:00Z",
+            "hasStartTime": "1997-08-01T00:00:00Z",
+            "involvesObject": "obj_norad_25117",
+            "occursInOrbit": "c1_o2"
+          }
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "Satellite",
+          "slots": {
+            "hasObjectID": "ORBCOMM FM-5",
+            "hasOrbit": "c0_o_orbit"
+          }
+        },
+        {
+          "local_id": "c0_o_orbit",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "orbit_norad_25117",
+          "class": "LowEarthOrbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasOrbitalPeriod": 99.47
+          }
+        },
+        {
+          "local_id": "obj_norad_25117",
+          "class": "Payload",
+          "slots": {
+            "hasLaunchCountry": "USA",
+            "hasMass": null,
+            "hasObjectID": "1997-084F",
+            "hasObjectName": "ORBCOMM FM05",
+            "hasOperatorName": "ORBCOMM",
+            "hasOrbit": "orbit_norad_25117",
+            "hasSize": null
+          },
+          "_linked": {
+            "norad": 25117,
+            "method": "cospar",
+            "satcat_name": "ORBCOMM FM05",
+            "object_type": "PAY",
+            "launch_date": "1997-12-23"
+          }
+        },
+        {
+          "local_id": "c1_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

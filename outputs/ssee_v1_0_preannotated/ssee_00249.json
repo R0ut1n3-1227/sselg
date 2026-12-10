@@ -1,0 +1,236 @@
+{
+  "text_id": "ssee_00249",
+  "issue": "ODQNv22i1",
+  "page": 7,
+  "split": "train",
+  "tags": [
+    "OrbitManeuverEvent",
+    "DetectionEvent",
+    "ResponseMeasure"
+  ],
+  "text": "www.orbitaldebris.jsc.nasa.gov 7 all Monte Carlo runs. Only objects ≥10 cm are considered for collision assessment in this study. The CubeSat traffic scenarios use the same initial conditions and launch traffic cycle for regular intact objects as the baseline scenario, and additionally deploy CubeSats (1U, 3U, and 6U configurations) from a small satellite deployment system in the LEO region (200 km to 2000 km altitude). The mission lifetime of each CubeSat deployed in LEO is assumed to be 2 years for all future scenarios, during which time each CubeSat will apply its own set of collision avoidance maneuvers. After its mission lifetime, the CubeSat is placed in a post-mission disposal orbit where it will decay within 25 years with a 0%, 60%, or 90% probability of success. This study makes the following assumptions: 1) there are no launch failures or explosions of any CubeSats in the future environment, 2) the deployment system can support the launch of hundreds of CubeSats at a given time, and 3) each CubeSat does not perform any collision avoidance once in a PMD orbit.",
+  "link_details": [
+    {
+      "mention": "CubeSat",
+      "old_id": "c1_c1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 70,
+        "latency_s": 1.52
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 665,
+        "latency_s": 11.56
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 78,
+        "latency_s": 1.42
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 1,
+      "tok": 164,
+      "latency_s": 3.17
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00249",
+    "b_v1": {
+      "triples": 48,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 2,
+      "violations_by_shape": {
+        "EventDataEvidenceShape": 1,
+        "SpaceObjectOrbitShape": 1
+      },
+      "violation_details": [
+        {
+          "shape": "EventDataEvidenceShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00249/c1_c1",
+          "message": "空间事件缺少数据证据（detectedFromData 或 supportedByData）",
+          "path": null,
+          "value": "https://w3id.org/tc-sssao/inst/ssee_00249/c1_c1",
+          "severity": "Violation"
+        },
+        {
+          "shape": "SpaceObjectOrbitShape",
+          "focus": "https://w3id.org/tc-sssao/inst/ssee_00249/c1_o1",
+          "message": "空间目标缺少轨道（hasOrbit）",
+          "path": "hasOrbit",
+          "value": null,
+          "severity": "Violation"
+        }
+      ],
+      "rule_tracked": {
+        "precedesEvent": 2,
+        "followsEvent": 2,
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:Orbit": 2,
+        "unknown_slot:hasAltitudeRange": 1,
+        "unknown_slot:hasDecayPeriod": 1,
+        "entity_typed:SpaceObject": 1,
+        "event_typed:OrbitManeuverEvent": 2,
+        "provenance:ObservationData": 2,
+        "causal_typed:InhibitingCausalAssertion": 1
+      }
+    },
+    "c_l1": {
+      "triples": 44,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1,
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:Orbit": 2,
+        "unknown_slot:hasAltitudeRange": 1,
+        "unknown_slot:hasDecayPeriod": 1,
+        "entity_typed:SpaceObject": 1,
+        "event_typed:OrbitManeuverEvent": 2,
+        "provenance:ObservationData": 2,
+        "causal_typed:InhibitingCausalAssertion": 1
+      }
+    },
+    "c_full": {
+      "triples": 44,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 1,
+        "followsEvent": 1,
+        "causesEvent": 1
+      },
+      "map_stats": {
+        "entity_typed:Orbit": 2,
+        "unknown_slot:hasAltitudeRange": 1,
+        "unknown_slot:hasDecayPeriod": 1,
+        "entity_typed:SpaceObject": 1,
+        "event_typed:OrbitManeuverEvent": 2,
+        "provenance:ObservationData": 2,
+        "causal_typed:InhibitingCausalAssertion": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 类型错配引用移除: c1_e1.affectsObject c1_o1(Orbit 非 SpaceObject 族)",
+      "L1 类型错配引用移除: c1_e2.affectsObject c1_o1(Orbit 非 SpaceObject 族)",
+      "L1 实体剥离事件槽位: c1_c1.hasEndTime=2025-01-01T00:00:00Z",
+      "L1 实体剥离事件槽位: c1_c1.hasOccurrenceTime=2023-01-01T00:00:00Z"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c1_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "c1_o1",
+            "hasManeuverType": "collision avoidance",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z",
+            "hasStartTime": "2023-01-01T00:00:00Z",
+            "hasEndTime": "2025-01-01T00:00:00Z",
+            "occursInOrbit": "c1_o1"
+          },
+          "evidence_quote": "The mission lifetime of each CubeSat deployed in LEO is assumed to be 2 years for all future scenarios, during which time each CubeSat will apply its own set of collision avoidance maneuvers."
+        },
+        {
+          "local_id": "c1_e2",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "c1_o2",
+            "hasManeuverType": "post-mission disposal",
+            "hasOccurrenceTime": "2025-01-01T00:00:00Z",
+            "hasStartTime": "2025-01-01T00:00:00Z",
+            "hasEndTime": "2050-01-01T00:00:00Z",
+            "occursInOrbit": "c1_o2"
+          },
+          "evidence_quote": "After its mission lifetime, the CubeSat is placed in a post-mission disposal orbit where it will decay within 25 years with a 0%, 60%, or 90% probability of success."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c1_o1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO",
+            "hasAltitudeRange": "200 km to 2000 km"
+          }
+        },
+        {
+          "local_id": "c1_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "post-mission disposal orbit",
+            "hasDecayPeriod": "25 years"
+          }
+        },
+        {
+          "local_id": "c1_c1",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "CubeSat",
+            "hasMissionType": "collision avoidance",
+            "hasOrbit": "c1_o1"
+          }
+        }
+      ],
+      "causal_assertions": [
+        {
+          "local_id": "c1",
+          "class": "InhibitingCausalAssertion",
+          "cause": "c1_e1",
+          "effect": "c1_e2",
+          "slots": {
+            "hasCausalMechanism": "Each CubeSat applies its own set of collision avoidance maneuvers during its mission lifetime, which reduces the likelihood of collisions after its mission ends.",
+            "hasCausalConfidence": 0.9
+          },
+          "evidence_quote": "The mission lifetime of each CubeSat deployed in LEO is assumed to be 2 years for all future scenarios, during which time each CubeSat will apply its own set of collision avoidance maneuvers."
+        }
+      ]
+    }
+  }
+}

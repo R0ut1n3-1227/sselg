@@ -1,0 +1,138 @@
+{
+  "text_id": "ODQNv29i2_p01",
+  "group": "A",
+  "extraction": {
+    "events": [
+      {
+        "local_id": "e1",
+        "class": "OrbitManeuverEvent",
+        "slots": {
+          "hasOccurrenceTime": "2024-11-19T03:24:00Z",
+          "hasInvolvedObject": [
+            "ISS"
+          ],
+          "hasAffectedObject": [
+            "1995-015FU"
+          ],
+          "hasAffectedOrbit": [
+            "ISS Orbit"
+          ]
+        },
+        "evidence_quote": "The International Space Station (ISS) conducted two Pre-planned Debris Avoidance Maneuvers (PDAMs) to mitigate high-risk conjunctions with two different fragmentation debris in November 2024. The first PDAM took place at 3:24 GMT on 19 November 2024."
+      },
+      {
+        "local_id": "e2",
+        "class": "FragmentationEvent",
+        "slots": {
+          "hasOccurrenceTime": "2015",
+          "hasInvolvedObject": [
+            "DMSP 5D-2 F13"
+          ],
+          "hasProducedFragment": [
+            "1995-015FU"
+          ]
+        },
+        "evidence_quote": "The avoided object (International Designator 1995-015FU, U.S. Satellite Catalog Number 40680) was a fragment generated from the accidental explosion of a Defense Meteorological Satellite Program (DMSP) 5D-2 F13 spacecraft in 2015"
+      },
+      {
+        "local_id": "e3",
+        "class": "OrbitManeuverEvent",
+        "slots": {
+          "hasOccurrenceTime": "2024-11-25T03:30:00Z",
+          "hasInvolvedObject": [
+            "ISS"
+          ],
+          "hasAffectedObject": [
+            "1999-025AEN"
+          ],
+          "hasAffectedOrbit": [
+            "ISS Orbit"
+          ]
+        },
+        "evidence_quote": "Less than a week later, at 3:30 GMT on 25 November 2024, the ISS conducted another PDAM. The target this time was a different fragment (International Designator 1999-025AEN, U.S. Satellite Catalog Number 30423)"
+      },
+      {
+        "local_id": "e4",
+        "class": "FragmentationEvent",
+        "slots": {
+          "hasOccurrenceTime": "2007",
+          "hasInvolvedObject": [
+            "Fengyun-1C (FY-1C)"
+          ],
+          "hasProducedFragment": [
+            "1999-025AEN"
+          ]
+        },
+        "evidence_quote": "which was generated from the Fengyun-1C (FY-1C) anti-satellite test conducted by China in 2007"
+      }
+    ],
+    "entities": [
+      {
+        "local_id": "o1",
+        "class": "Satellite",
+        "slots": {
+          "hasObjectName": "ISS"
+        }
+      },
+      {
+        "local_id": "o2",
+        "class": "SpaceDebris",
+        "slots": {
+          "hasObjectName": "1995-015FU"
+        }
+      },
+      {
+        "local_id": "o3",
+        "class": "Satellite",
+        "slots": {
+          "hasObjectName": "DMSP 5D-2 F13"
+        }
+      },
+      {
+        "local_id": "o4",
+        "class": "SpaceDebris",
+        "slots": {
+          "hasObjectName": "1999-025AEN"
+        }
+      },
+      {
+        "local_id": "o5",
+        "class": "Satellite",
+        "slots": {
+          "hasObjectName": "Fengyun-1C (FY-1C)"
+        }
+      }
+    ],
+    "causal_assertions": [
+      {
+        "local_id": "c1",
+        "class": "DirectCausalAssertion",
+        "cause": "e2",
+        "effect": "e1",
+        "slots": {
+          "hasMechanism": "Fragmentation event produced space debris that required an avoidance maneuver."
+        },
+        "evidence_quote": "The avoided object (International Designator 1995-015FU, U.S. Satellite Catalog Number 40680) was a fragment generated from the accidental explosion of a Defense Meteorological Satellite Program (DMSP) 5D-2 F13 spacecraft in 2015"
+      },
+      {
+        "local_id": "c2",
+        "class": "DirectCausalAssertion",
+        "cause": "e4",
+        "effect": "e3",
+        "slots": {
+          "hasMechanism": "Fragmentation event produced space debris that required an avoidance maneuver."
+        },
+        "evidence_quote": "which was generated from the Fengyun-1C (FY-1C) anti-satellite test conducted by China in 2007"
+      }
+    ]
+  },
+  "meta": {
+    "json_valid": true,
+    "finish_reason": "stop",
+    "error": null,
+    "latency_s": 24.018,
+    "prompt_tokens": 1186,
+    "completion_tokens": 1106
+  },
+  "raw_output": "{\n  \"events\": [\n    {\n      \"local_id\": \"e1\",\n      \"class\": \"OrbitManeuverEvent\",\n      \"slots\": {\n        \"hasOccurrenceTime\": \"2024-11-19T03:24:00Z\",\n        \"hasInvolvedObject\": [\"ISS\"],\n        \"hasAffectedObject\": [\"1995-015FU\"],\n        \"hasAffectedOrbit\": [\"ISS Orbit\"]\n      },\n      \"evidence_quote\": \"The International Space Station (ISS) conducted two Pre-planned Debris Avoidance Maneuvers (PDAMs) to mitigate high-risk conjunctions with two different fragmentation debris in November 2024. The first PDAM took place at 3:24 GMT on 19 November 2024.\"\n    },\n    {\n      \"local_id\": \"e2\",\n      \"class\": \"FragmentationEvent\",\n      \"slots\": {\n        \"hasOccurrenceTime\": \"2015\",\n        \"hasInvolvedObject\": [\"DMSP 5D-2 F13\"],\n        \"hasProducedFragment\": [\"1995-015FU\"]\n      },\n      \"evidence_quote\": \"The avoided object (International Designator 1995-015FU, U.S. Satellite Catalog Number 40680) was a fragment generated from the accidental explosion of a Defense Meteorological Satellite Program (DMSP) 5D-2 F13 spacecraft in 2015\"\n    },\n    {\n      \"local_id\": \"e3\",\n      \"class\": \"OrbitManeuverEvent\",\n      \"slots\": {\n        \"hasOccurrenceTime\": \"2024-11-25T03:30:00Z\",\n        \"hasInvolvedObject\": [\"ISS\"],\n        \"hasAffectedObject\": [\"1999-025AEN\"],\n        \"hasAffectedOrbit\": [\"ISS Orbit\"]\n      },\n      \"evidence_quote\": \"Less than a week later, at 3:30 GMT on 25 November 2024, the ISS conducted another PDAM. The target this time was a different fragment (International Designator 1999-025AEN, U.S. Satellite Catalog Number 30423)\"\n    },\n    {\n      \"local_id\": \"e4\",\n      \"class\": \"FragmentationEvent\",\n      \"slots\": {\n        \"hasOccurrenceTime\": \"2007\",\n        \"hasInvolvedObject\": [\"Fengyun-1C (FY-1C)\"],\n        \"hasProducedFragment\": [\"1999-025AEN\"]\n      },\n      \"evidence_quote\": \"which was generated from the Fengyun-1C (FY-1C) anti-satellite test conducted by China in 2007\"\n    }\n  ],\n  \"entities\": [\n    {\n      \"local_id\": \"o1\",\n      \"class\": \"Satellite\",\n      \"slots\": {\n        \"hasObjectName\": \"ISS\"\n      }\n    },\n    {\n      \"local_id\": \"o2\",\n      \"class\": \"SpaceDebris\",\n      \"slots\": {\n        \"hasObjectName\": \"1995-015FU\"\n      }\n    },\n    {\n      \"local_id\": \"o3\",\n      \"class\": \"Satellite\",\n      \"slots\": {\n        \"hasObjectName\": \"DMSP 5D-2 F13\"\n      }\n    },\n    {\n      \"local_id\": \"o4\",\n      \"class\": \"SpaceDebris\",\n      \"slots\": {\n        \"hasObjectName\": \"1999-025AEN\"\n      }\n    },\n    {\n      \"local_id\": \"o5\",\n      \"class\": \"Satellite\",\n      \"slots\": {\n        \"hasObjectName\": \"Fengyun-1C (FY-1C)\"\n      }\n    }\n  ],\n  \"causal_assertions\": [\n    {\n      \"local_id\": \"c1\",\n      \"class\": \"DirectCausalAssertion\",\n      \"cause\": \"e2\",\n      \"effect\": \"e1\",\n      \"slots\": {\n        \"hasMechanism\": \"Fragmentation event produced space debris that required an avoidance maneuver.\"\n      },\n      \"evidence_quote\": \"The avoided object (International Designator 1995-015FU, U.S. Satellite Catalog Number 40680) was a fragment generated from the accidental explosion of a Defense Meteorological Satellite Program (DMSP) 5D-2 F13 spacecraft in 2015\"\n    },\n    {\n      \"local_id\": \"c2\",\n      \"class\": \"DirectCausalAssertion\",\n      \"cause\": \"e4\",\n      \"effect\": \"e3\",\n      \"slots\": {\n        \"hasMechanism\": \"Fragmentation event produced space debris that required an avoidance maneuver.\"\n      },\n      \"evidence_quote\": \"which was generated from the Fengyun-1C (FY-1C) anti-satellite test conducted by China in 2007\"\n    }\n  ]\n}"
+}

@@ -1,0 +1,252 @@
+{
+  "text_id": "ssee_00734",
+  "issue": "ODQNv23i4",
+  "page": 1,
+  "split": "dev",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent",
+    "TrackingEvent"
+  ],
+  "text": "Three breakups of derelict rocket bodies have recently been observed. The first occurred in May 2019, but was not reported until after publication of the ODQN 23-3.The second two occurred inAugust 2019. The first event was the Titan IIIC Transtage rocket body (International Designator 1976-023F, U.S. Strategic Command [USSTRATCOM] Space Surveillance Network [SSN] Catalog # 8751) that launchedthecomplexLincolnExperimentSatellite8and 9, and SOLRAD 11A/11B, payload stack.The event is estimated to have occurred at 1902 GMT on 7 May 2019, after over 43 years on-orbit.The rocket body was in a 16.4° inclination, 36889 × 35793 km-altitude orbit.The approximately 1640 kg (dry mass)Transtage No. 30 was the thirdTranstage launched without a passive or active Heat Rejection System for stage thermal management, and employed a monopropellant, anhydrous hydrazine (N2 H4 )Attitude Control System.",
+  "link_details": [
+    {
+      "mention": "1976-023F",
+      "old_id": "c0_o1",
+      "method": "cospar",
+      "norad": 8751,
+      "cospar": "1976-023F",
+      "class": "SpaceObject→RocketBody",
+      "orbit": "MEO/EarthOrbit/T=1464.55min",
+      "global_id": "obj_norad_8751"
+    },
+    {
+      "mention": "unknown",
+      "old_id": "c0_o2",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "8751",
+      "old_id": "c1_o1",
+      "method": "norad",
+      "norad": 8751,
+      "merged_into": "obj_norad_8751"
+    },
+    {
+      "mention": "(清理未引用占位轨道 ×1)",
+      "method": "prune"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 793,
+        "latency_s": 14.79
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 385,
+        "latency_s": 7.11
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 74,
+        "latency_s": 1.37
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 0,
+      "tok": 71,
+      "latency_s": 1.51
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00734",
+    "b_v1": {
+      "triples": 57,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 2,
+        "followsEvent": 2
+      },
+      "map_stats": {
+        "entity_typed:EarthOrbit": 1,
+        "entity_typed:RocketBody": 1,
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 2,
+        "event_typed:FragmentationEvent": 3,
+        "provenance:ObservationData": 3
+      }
+    },
+    "c_l1": {
+      "triples": 57,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 2,
+        "followsEvent": 2
+      },
+      "map_stats": {
+        "entity_typed:EarthOrbit": 1,
+        "entity_typed:RocketBody": 1,
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 2,
+        "event_typed:FragmentationEvent": 3,
+        "provenance:ObservationData": 3
+      }
+    },
+    "c_full": {
+      "triples": 57,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {
+        "precedesEvent": 2,
+        "followsEvent": 2
+      },
+      "map_stats": {
+        "entity_typed:EarthOrbit": 1,
+        "entity_typed:RocketBody": 1,
+        "entity_typed:SpaceObject": 1,
+        "entity_typed:Orbit": 2,
+        "event_typed:FragmentationEvent": 3,
+        "provenance:ObservationData": 3
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c0_e1",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "obj_norad_8751",
+            "hasEndTime": "2019-05-01T00:00:00Z",
+            "hasEventID": "fragmentation_2019_05",
+            "hasOccurrenceTime": "2019-05-01T00:00:00Z",
+            "hasStartTime": "2019-05-01T00:00:00Z",
+            "involvesObject": "obj_norad_8751",
+            "occursInOrbit": "c0_orbit1"
+          },
+          "evidence_quote": "The first occurred in May 2019, but was not reported until after publication of the ODQN 23-3."
+        },
+        {
+          "local_id": "c0_e2",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c0_o2",
+            "hasEndTime": "2019-08-01T00:00:00Z",
+            "hasEventID": "fragmentation_2019_08_1",
+            "hasOccurrenceTime": "2019-08-01T00:00:00Z",
+            "hasStartTime": "2019-08-01T00:00:00Z",
+            "involvesObject": "c0_o2",
+            "occursInOrbit": "c0_orbit2"
+          },
+          "evidence_quote": "The second two occurred in August 2019."
+        },
+        {
+          "local_id": "c0_e3",
+          "class": "FragmentationEvent",
+          "slots": {
+            "affectsObject": "c0_o2",
+            "hasEndTime": "2019-08-01T00:00:00Z",
+            "hasEventID": "fragmentation_2019_08_2",
+            "hasOccurrenceTime": "2019-08-01T00:00:00Z",
+            "hasStartTime": "2019-08-01T00:00:00Z",
+            "involvesObject": "c0_o2",
+            "occursInOrbit": "c0_orbit2"
+          },
+          "evidence_quote": "The second two occurred in August 2019."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_8751",
+          "class": "EarthOrbit",
+          "slots": {
+            "hasOrbitType": "MEO",
+            "hasOrbitalPeriod": 1464.55
+          }
+        },
+        {
+          "local_id": "obj_norad_8751",
+          "class": "RocketBody",
+          "slots": {
+            "hasObjectID": "1976-023F",
+            "hasObjectName": "TITAN 3C TRANSTAGE R/B",
+            "hasOrbit": "orbit_norad_8751"
+          },
+          "_linked": {
+            "norad": 8751,
+            "method": "cospar",
+            "satcat_name": "TITAN 3C TRANSTAGE R/B",
+            "object_type": "R/B",
+            "launch_date": "1976-03-15"
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "SpaceObject",
+          "slots": {
+            "hasObjectID": "unknown",
+            "hasObjectName": "derelict rocket body",
+            "hasOrbit": "c0_orbit2"
+          }
+        },
+        {
+          "local_id": "c0_orbit1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c0_orbit2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

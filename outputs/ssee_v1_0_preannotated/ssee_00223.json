@@ -1,0 +1,141 @@
+{
+  "text_id": "ssee_00223",
+  "issue": "ODQNv23i1",
+  "page": 1,
+  "split": "test",
+  "tags": [
+    "FragmentationEvent",
+    "TrackingEvent"
+  ],
+  "text": "The spacecraft (International Designator 1998046E, U.S. Strategic Command [USSTRATCOM] Space Surveillance Network [SSN] catalog number 25417) is a first-generation ORBCOMM communications spacecraft, a member of the first so-called “little LEO” communication constellations. The spacecraft, shown in Fig. 1, used the Northup Grumman (Orbital Sciences Corp.) MicroStar 40-kg CentaurV Upper Stage Fragmentation Update 2 2019 Fragmentations Commence with Japanese RB Breakup 3 ES-MCAT's Primary Mirror Gets New Coating 3 Analysis of Stable LaPlace Plane for Observation of GEO Debris 4 Debris by the Numbers 6 New Geometry for Debris Observations using Goldstone OD Radar 8 Workshop Reports 9 Abstract from the NASA ODPO 10 Monthly ObjectType Charts by Number and Mass 13 Space Missions/Satellite Box Score 12,14 Orbital Debris Quarterly News Volume 23, Issues 1 & 2 May 2019 National Aeronautics and Space Administration A publication of the NASA Orbital Debris Program Office Inside...",
+  "link_details": [
+    {
+      "mention": "1998046E",
+      "old_id": "c0_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 239,
+        "latency_s": 4.2
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 59,
+        "latency_s": 1.29
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 53,
+        "latency_s": 0.98
+      },
+      {
+        "chunk": 3,
+        "json_valid": false,
+        "finish": "stop",
+        "err": null,
+        "retried": true,
+        "tok": 35,
+        "latency_s": 0.64
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00223",
+    "b_v1": {
+      "triples": 8,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Satellite": 1,
+        "entity_typed:Orbit": 1
+      }
+    },
+    "c_l1": {
+      "triples": 8,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Satellite": 1,
+        "entity_typed:Orbit": 1
+      }
+    },
+    "c_full": {
+      "triples": 8,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Satellite": 1,
+        "entity_typed:Orbit": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [
+        {
+          "local_id": "c0_o1",
+          "class": "Satellite",
+          "slots": {
+            "hasObjectID": "1998046E",
+            "hasObjectName": "first-generation ORBCOMM communications spacecraft",
+            "hasOperatorName": "ORBCOMM",
+            "hasLaunchCountry": "USA",
+            "hasOrbit": "c0_o2"
+          }
+        },
+        {
+          "local_id": "c0_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

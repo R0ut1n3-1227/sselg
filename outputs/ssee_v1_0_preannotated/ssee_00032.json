@@ -1,0 +1,96 @@
+{
+  "text_id": "ssee_00032",
+  "issue": "ODQNv18i4",
+  "page": 2,
+  "split": "train",
+  "tags": [
+    "ResponseMeasure"
+  ],
+  "text": "The Russian Federation and its predecessor states have long used Orders to recognize and celebrate civil or military service to the state, with occasional presentation of Orders or medals to foreign citizens. The Federation of Cosmonautics of Russia awarded Mr. Johnson the Order of Gagarin on 27 February 2014 for many a c h i e v e m e n t s over his 35 years of active work in orbital debris and, in particular, for his efforts to broaden and foster debris mitigation standards among the international s p a c e f a r i n g community of nations. Dr. Mark Matney accepted the Order on behalf of Mr. Johnson from Mr. Alexander Kokorin, the permanent representative of Roscosmos in Beijing, at the 32nd meeting of the Inter-Agency Space Debris Coordination Committee in May.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 3,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 73,
+        "latency_s": 1.35
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 72,
+        "latency_s": 1.32
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 88,
+        "latency_s": 1.63
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00032",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "text_id": "ssee_00798",
+  "issue": "ODQNv19i4",
+  "page": 4,
+  "split": "test",
+  "tags": [
+    "FragmentationEvent",
+    "DetectionEvent"
+  ],
+  "text": "The ground observations were plagued by poor weather and bright aurora, but the airborne telescope saw very few debris, prompting questions about the number of debris predicted by the models. These had predicted that the optical telescopes might see many small debris, under the assumption that the metallic pieces would be shiny. Because ground tests conducted at the U.S. Air Force Arnold Engineering Development Center had produced debris pieces that were black with soot, Potter hypothesized that the unexpected Solwind darkening was due to the vaporization of plastics inside Solwind, which condensed on the metal pieces as carbon soot. Infrared observations of the P78 debris displayed Figure 1. The Boeing F-15A-Eagle, named “Celestial Eagle,” as observed from a chase plane during the ASAT missile launch, 13 September 1985 (U.S. Air Force). The antisatellite missile is shown shortly after separation from the F-15, but before ignition. The missile will release a miniature homing vehicle to destroy the satellite on impact.",
+  "link_details": [
+    {
+      "mention": "F-15A-Eagle",
+      "old_id": "c2_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    },
+    {
+      "mention": "c3_o1",
+      "old_id": "c3_o1",
+      "method": "miss",
+      "reason": "SATCAT 索引未命中（partial 截止 NORAD 63124/名称不规范/同名歧义）"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 4,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 69,
+        "latency_s": 1.27
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 76,
+        "latency_s": 1.38
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 351,
+        "latency_s": 6.21
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 377,
+        "latency_s": 6.82
+      }
+    ],
+    "stage2": {
+      "json_valid": true,
+      "finish": "stop",
+      "err": null,
+      "n_causals": 0,
+      "tok": 184,
+      "latency_s": 3.5
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00798",
+    "b_v1": {
+      "triples": 36,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Satellite": 2,
+        "entity_typed:Orbit": 2,
+        "event_typed:DetectionEvent": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_l1": {
+      "triples": 37,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Satellite": 2,
+        "entity_typed:Orbit": 2,
+        "event_typed:DetectionEvent": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 2
+      }
+    },
+    "c_full": {
+      "triples": 37,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:Satellite": 2,
+        "entity_typed:Orbit": 2,
+        "event_typed:DetectionEvent": 1,
+        "event_typed:OrbitManeuverEvent": 1,
+        "provenance:ObservationData": 2
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [
+      "L1 重复ID重命名: c3_o1(Orbit) → c3_o1_x1",
+      "L1 补齐 affectsObject: c3_e1"
+    ],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "c2_e1",
+          "class": "DetectionEvent",
+          "slots": {
+            "affectsObject": "c2_o1",
+            "hasEndTime": "1985-09-13T00:00:00Z",
+            "hasEventID": "ASAT missile launch detection",
+            "hasOccurrenceTime": "1985-09-13T00:00:00Z",
+            "hasStartTime": "1985-09-13T00:00:00Z",
+            "involvesObject": "c2_o1",
+            "occursInOrbit": "c2_o2"
+          },
+          "evidence_quote": "The Boeing F-15A-Eagle, named “Celestial Eagle,” as observed from a chase plane during the ASAT missile launch, 13 September 1985 (U.S. Air Force)"
+        },
+        {
+          "local_id": "c3_e1",
+          "class": "OrbitManeuverEvent",
+          "slots": {
+            "changesOrbit": "c3_o1",
+            "hasManeuverType": "destruction",
+            "hasOccurrenceTime": "",
+            "hasStartTime": "",
+            "hasEndTime": "",
+            "involvesObject": "c3_o1",
+            "occursInOrbit": "c3_o1",
+            "affectsObject": "c3_o1"
+          },
+          "evidence_quote": "The missile will release a miniature homing vehicle to destroy the satellite on impact."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "c2_o1",
+          "class": "Satellite",
+          "slots": {
+            "hasLaunchCountry": "USA",
+            "hasObjectID": "F-15A-Eagle",
+            "hasObjectName": "Celestial Eagle",
+            "hasOperatorName": "Boeing",
+            "hasOrbit": "c2_o2"
+          }
+        },
+        {
+          "local_id": "c2_o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "LEO"
+          }
+        },
+        {
+          "local_id": "c3_o1",
+          "class": "Satellite",
+          "slots": {
+            "hasObjectID": "",
+            "hasObjectName": "",
+            "hasOperatorName": "",
+            "hasOrbit": "c3_o1_x1",
+            "hasSize": "",
+            "hasMass": ""
+          }
+        },
+        {
+          "local_id": "c3_o1_x1",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": ""
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

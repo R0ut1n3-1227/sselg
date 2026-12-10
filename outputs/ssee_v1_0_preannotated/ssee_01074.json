@@ -1,0 +1,158 @@
+{
+  "text_id": "ssee_01074",
+  "issue": "ODQNv18i3",
+  "page": 2,
+  "split": "test",
+  "tags": [
+    "DetectionEvent"
+  ],
+  "text": "The other SOZ ullage motor was SSN# 33385 (International Designator 2008-046H) from a Proton Block DM fourth stage. It was in an 865 x 18,720 km elliptical orbit at a 65° inclination. Five to seven objects were detected and two have been added to the SSN catalog. Both Proton rockets were used to launch three Russian global positioning navigation system (GLONASS) satellites.",
+  "link_details": [
+    {
+      "mention": "2008-046H",
+      "old_id": "o1",
+      "method": "cospar",
+      "norad": 33385,
+      "cospar": "2008-046H",
+      "class": "SpaceObject→RocketBody",
+      "orbit": "HEO/EarthOrbit/T=341.31min",
+      "global_id": "obj_norad_33385"
+    }
+  ],
+  "extract_meta": {
+    "n_chunks": 1,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 341,
+        "latency_s": 6.08
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 1 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_01074",
+    "b_v1": {
+      "triples": 24,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:EarthOrbit": 1,
+        "entity_typed:RocketBody": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_l1": {
+      "triples": 24,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:EarthOrbit": 1,
+        "entity_typed:RocketBody": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "c_full": {
+      "triples": 24,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {
+        "entity_typed:EarthOrbit": 1,
+        "entity_typed:RocketBody": 1,
+        "entity_typed:Orbit": 1,
+        "event_typed:DetectionEvent": 1,
+        "provenance:ObservationData": 1
+      }
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [
+        {
+          "local_id": "d1",
+          "class": "DetectionEvent",
+          "slots": {
+            "affectsObject": "obj_norad_33385",
+            "hasEndTime": "2023-01-01T00:00:00Z",
+            "hasEventID": "detection_event_1",
+            "hasOccurrenceTime": "2023-01-01T00:00:00Z",
+            "hasStartTime": "2023-01-01T00:00:00Z",
+            "involvesObject": "obj_norad_33385",
+            "occursInOrbit": "o2"
+          },
+          "evidence_quote": "Five to seven objects were detected and two have been added to the SSN catalog."
+        }
+      ],
+      "entities": [
+        {
+          "local_id": "orbit_norad_33385",
+          "class": "EarthOrbit",
+          "slots": {
+            "hasOrbitType": "HEO",
+            "hasOrbitalPeriod": 341.31
+          }
+        },
+        {
+          "local_id": "obj_norad_33385",
+          "class": "RocketBody",
+          "slots": {
+            "hasLaunchCountry": "Russia",
+            "hasMass": null,
+            "hasObjectID": "2008-046H",
+            "hasObjectName": "SL-12 R/B(AUX MOTOR)",
+            "hasOperatorName": null,
+            "hasOrbit": "orbit_norad_33385",
+            "hasSize": null
+          },
+          "_linked": {
+            "norad": 33385,
+            "method": "cospar",
+            "satcat_name": "SL-12 R/B(AUX MOTOR)",
+            "object_type": "R/B",
+            "launch_date": "2008-09-25"
+          }
+        },
+        {
+          "local_id": "o2",
+          "class": "Orbit",
+          "slots": {
+            "hasOrbitType": "elliptical"
+          }
+        }
+      ],
+      "causal_assertions": []
+    }
+  }
+}

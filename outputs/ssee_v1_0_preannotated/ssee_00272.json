@@ -1,0 +1,116 @@
+{
+  "text_id": "ssee_00272",
+  "issue": "ODQNv26i1",
+  "page": 8,
+  "split": "test",
+  "tags": [
+    "TrackingEvent",
+    "DebrisRiskEvent",
+    "ResponseMeasure"
+  ],
+  "text": "This year, the conference focused on nine primary topics, including, but not limited to: 1) spacecraft charging: simulation and testing, 2) radiation effects on parts and testing, 3) instrument and measurement techniques, 4) space weather environment impacts and modeling, 5) atomic oxygen environment, effects, testing, and mitigation, 6) current and future missions, 7) the micrometeoroid and orbital debris environment, effects, testing, and mitigation, 8) in-flight observations and events, and 9) radiation effects on humans and materials. In addition to the technical discussions, a tutorial was presented on ESA’s Space Environment Information System. ♦ The NASA Aerospace Battery Workshop was conducted virtually from 16-18 November 2021.This annual workshop is hosted by the Marshall Space Flight Center and sponsored by the NASA Engineering and Safety Center.The global battery engineering community was represented by many participants from academia, industry, and government.The workshop was held in a live, virtual format similar to last year’s workshop, which allowed for a larger attendance, maintained the live question-and-answer periods, but returned scheduled breaks based on participant feedback. This year’s workshop included 28 presentations covering topics such as battery health monitoring andsafety;performancecomputermodelingandprediction;causes,modeling, and imaging of thermal runaway; new lithium-ion chemistries and capacities; specific case studies; and the state of the industry.",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 80,
+        "latency_s": 1.47
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 80,
+        "latency_s": 1.5
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 79,
+        "latency_s": 1.42
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 80,
+        "latency_s": 1.42
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 88,
+        "latency_s": 1.58
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00272",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

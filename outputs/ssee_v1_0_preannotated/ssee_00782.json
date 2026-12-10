@@ -1,0 +1,87 @@
+{
+  "text_id": "ssee_00782",
+  "issue": "ODQNv18i4",
+  "page": 12,
+  "split": "train",
+  "tags": [
+    "TrackingEvent"
+  ],
+  "text": "AVAILABLE 1 0 2014-056A DRAGON CRS-4 USA 413 416 51.6 0 2 2014-057A SOYUZ-TMA 14M RUSSIA 413 416 51.6 1 0 2014-058A SJ-11-07 RUSSIA 35588 35765 0.0 1 1 2014-059A OBJECT A CHINA 686 706 98.1 1 1 Country/ Organization Payloads Rocket Bodies & Debris Total CHINA 166 3619 3785 CIS 1450 4935 6385 ESA 50 46 96 FRANCE 60 445 505 INDIA 55 119 174 JAPAN 130 72 202 USA 1248 3780 5028 OTHER 698 121 819 TOTAL 3857 13137 16994 INTERNATIONAL SPACE MISSIONS 1 July 2014 – 30 September 2014 SATELLITE BOX SCORE (as of 1 October 2014, cataloged by the U.S. SPACE SURVEILLANCE NETWORK) Technical Editor Phillip Anz-Meador Managing Editor Debi Shoots Correspondence concerning the ODQN can be sent to:",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 2,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 67,
+        "latency_s": 1.39
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 61,
+        "latency_s": 1.14
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00782",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}

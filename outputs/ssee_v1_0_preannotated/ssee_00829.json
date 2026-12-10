@@ -1,0 +1,116 @@
+{
+  "text_id": "ssee_00829",
+  "issue": "ODQNv23i3",
+  "page": 5,
+  "split": "train",
+  "tags": [
+    "FragmentationEvent",
+    "DebrisRiskEvent",
+    "ResponseMeasure"
+  ],
+  "text": "The effectiveness of increasing PMD rates and decreasing explosion probabilities over time for LC spacecraft is determined based upon the increase in effective number of objects greater than 10 cm in LEO at the end of 200 years. The effective number is defined as the fractional time, per orbital period, that an object remains in LEO. For each of these scenarios the projected debris population is taken as the average of 100 Monte Carlo (MC) simulations of the LEGEND model. Post-mission Disposal of Constellations The first assessment covers the effect of allowing the successful PMD rate of the constellation spacecraft to vary over the 20-year constellation lifetime for each replenishment cycle and/or spacecraft generation. For all scenarios in this set, the accidental explosion probability of LC spacecraft is consistent with spacecraft in the background population. A control scenario is used for comparison, in which all background and LC spacecraft maintain a PMD rate of 90%. Five additional scenarios are considered with Testing Demisability continued from page 4 continued on page 6 5% of the total thickness of the material (Eq. 3), and then the density of each phase is set such that the total mass of the material and mass fraction of polymer and matrix is preserved (Eqs. 4-8). The calculated density of each phase is then used to weight the thermal conductivity such that the temperature response of the two phases is identical to that of the original Graphite Epoxy 1 model (Eqs. 9 and 10).",
+  "link_details": [],
+  "extract_meta": {
+    "n_chunks": 5,
+    "stage1": [
+      {
+        "chunk": 0,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 132,
+        "latency_s": 2.47
+      },
+      {
+        "chunk": 1,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 71,
+        "latency_s": 1.4
+      },
+      {
+        "chunk": 2,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 70,
+        "latency_s": 1.28
+      },
+      {
+        "chunk": 3,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 69,
+        "latency_s": 1.28
+      },
+      {
+        "chunk": 4,
+        "json_valid": true,
+        "finish": "stop",
+        "err": null,
+        "retried": false,
+        "tok": 59,
+        "latency_s": 1.07
+      }
+    ],
+    "stage2": {
+      "skipped": "仅 0 个事件(<2)"
+    }
+  },
+  "repair": {
+    "text_id": "ssee_00829",
+    "b_v1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_l1": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "c_full": {
+      "triples": 0,
+      "formal_ran": true,
+      "p_codes": [],
+      "formal_error": null,
+      "n_violations": 0,
+      "violations_by_shape": {},
+      "violation_details": [],
+      "rule_tracked": {},
+      "map_stats": {}
+    },
+    "l2_curve": [
+      {
+        "k": 0,
+        "n_violations": 0,
+        "formal_ran": true,
+        "p_codes": []
+      }
+    ],
+    "repair_log": [],
+    "final_extraction": {
+      "events": [],
+      "entities": [],
+      "causal_assertions": []
+    }
+  }
+}
